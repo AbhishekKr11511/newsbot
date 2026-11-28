@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-11-28T10:31:41Z",
+ "last_run_at": "2026-11-28T14:39:07Z",
  "categories": [
   {
    "id": "gaming",
@@ -15,8 +15,14 @@
   }
  ],
  "feed_errors": [
-  "IGN: ChunkedEncodingError: Response ended prematurely",
-  "AP Business: ReadTimeout: HTTPSConnectionPool(host='news.google.com', port=443): Read timed out. (read timeout=15)"
+  "Kotaku: ReadTimeout: HTTPSConnectionPool(host='kotaku.com', port=443): Read timed out. (read timeout=15)",
+  "Reuters World: ReadTimeout: HTTPSConnectionPool(host='news.google.com', port=443): Read timed out. (read timeout=15)",
+  "Reuters Business: ConnectionError: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?hl=en-US&gl=US&ceid=US:en&q=site:reuters.com+business+when:1d (Caused by NameResolutionError(\"HTTPSConnection(host='news.google.com', port=443): Failed to resolve 'news.google.com' ([Errno 8] nodename nor servname provided, or not known)\"))",
+  "Reuters Markets: ConnectionError: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?hl=en-US&gl=US&ceid=US:en&q=site:reuters.com+(economy+OR+markets)+when:1d (Caused by NameResolutionError(\"HTTPSConnection(host='news.google.com', port=443): Failed to resolve 'news.google.com' ([Errno 8] nodename nor servname provided, or not known)\"))",
+  "AP Top Stories: ConnectionError: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?hl=en-US&gl=US&ceid=US:en&q=site:apnews.com+when:1d (Caused by NameResolutionError(\"HTTPSConnection(host='news.google.com', port=443): Failed to resolve 'news.google.com' ([Errno 8] nodename nor servname provided, or not known)\"))",
+  "AP Business: ConnectionError: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?hl=en-US&gl=US&ceid=US:en&q=site:apnews.com+business+when:1d (Caused by NameResolutionError(\"HTTPSConnection(host='news.google.com', port=443): Failed to resolve 'news.google.com' ([Errno 8] nodename nor servname provided, or not known)\"))",
+  "BBC News: ConnectionError: HTTPSConnectionPool(host='feeds.bbci.co.uk', port=443): Max retries exceeded with url: /news/rss.xml (Caused by NameResolutionError(\"HTTPSConnection(host='feeds.bbci.co.uk', port=443): Failed to resolve 'feeds.bbci.co.uk' ([Errno 8] nodename nor servname provided, or not known)\"))",
+  "BBC Business: ConnectionError: HTTPSConnectionPool(host='feeds.bbci.co.uk', port=443): Max retries exceeded with url: /news/business/rss.xml (Caused by NameResolutionError(\"HTTPSConnection(host='feeds.bbci.co.uk', port=443): Failed to resolve 'feeds.bbci.co.uk' ([Errno 8] nodename nor servname provided, or not known)\"))"
  ],
  "card": {
   "handle": "@nomicsexpress",
