@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-11-28T14:39:07Z",
+ "last_run_at": "2026-11-28T18:38:51Z",
  "categories": [
   {
    "id": "gaming",
@@ -15,14 +15,28 @@
   }
  ],
  "feed_errors": [
-  "Kotaku: ReadTimeout: HTTPSConnectionPool(host='kotaku.com', port=443): Read timed out. (read timeout=15)",
-  "Reuters World: ReadTimeout: HTTPSConnectionPool(host='news.google.com', port=443): Read timed out. (read timeout=15)",
-  "Reuters Business: ConnectionError: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?hl=en-US&gl=US&ceid=US:en&q=site:reuters.com+business+when:1d (Caused by NameResolutionError(\"HTTPSConnection(host='news.google.com', port=443): Failed to resolve 'news.google.com' ([Errno 8] nodename nor servname provided, or not known)\"))",
-  "Reuters Markets: ConnectionError: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?hl=en-US&gl=US&ceid=US:en&q=site:reuters.com+(economy+OR+markets)+when:1d (Caused by NameResolutionError(\"HTTPSConnection(host='news.google.com', port=443): Failed to resolve 'news.google.com' ([Errno 8] nodename nor servname provided, or not known)\"))",
-  "AP Top Stories: ConnectionError: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?hl=en-US&gl=US&ceid=US:en&q=site:apnews.com+when:1d (Caused by NameResolutionError(\"HTTPSConnection(host='news.google.com', port=443): Failed to resolve 'news.google.com' ([Errno 8] nodename nor servname provided, or not known)\"))",
-  "AP Business: ConnectionError: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?hl=en-US&gl=US&ceid=US:en&q=site:apnews.com+business+when:1d (Caused by NameResolutionError(\"HTTPSConnection(host='news.google.com', port=443): Failed to resolve 'news.google.com' ([Errno 8] nodename nor servname provided, or not known)\"))",
-  "BBC News: ConnectionError: HTTPSConnectionPool(host='feeds.bbci.co.uk', port=443): Max retries exceeded with url: /news/rss.xml (Caused by NameResolutionError(\"HTTPSConnection(host='feeds.bbci.co.uk', port=443): Failed to resolve 'feeds.bbci.co.uk' ([Errno 8] nodename nor servname provided, or not known)\"))",
-  "BBC Business: ConnectionError: HTTPSConnectionPool(host='feeds.bbci.co.uk', port=443): Max retries exceeded with url: /news/business/rss.xml (Caused by NameResolutionError(\"HTTPSConnection(host='feeds.bbci.co.uk', port=443): Failed to resolve 'feeds.bbci.co.uk' ([Errno 8] nodename nor servname provided, or not known)\"))"
+  "TechCrunch AI: ChunkedEncodingError: ('Connection broken: IncompleteRead(818 bytes read, 3936 more expected)', IncompleteRead(818 bytes read, 3936 more expected))",
+  "The Verge: ConnectionError: ('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer'))",
+  "Windows Central: ConnectionError: HTTPSConnectionPool(host='www.windowscentral.com', port=443): Read timed out.",
+  "Reuters Chips: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+  "EE Times: TimeoutError: feed download took too long",
+  "Dexerto: TimeoutError: feed download took too long",
+  "VGC: ConnectionError: ('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer'))",
+  "Insider Gaming: TimeoutError: feed download took too long",
+  "IGN: ReadTimeout: HTTPSConnectionPool(host='feeds.feedburner.com', port=443): Read timed out. (read timeout=15)",
+  "GameSpot: TimeoutError: feed download took too long",
+  "Eurogamer: ConnectionError: HTTPSConnectionPool(host='www.eurogamer.net', port=443): Read timed out.",
+  "PC Gamer: ConnectionError: HTTPSConnectionPool(host='www.pcgamer.com', port=443): Read timed out.",
+  "Kotaku: ConnectionError: HTTPSConnectionPool(host='kotaku.com', port=443): Read timed out.",
+  "Skill Up: ChunkedEncodingError: (\"Connection broken: BrokenPipeError(32, 'Broken pipe')\", BrokenPipeError(32, 'Broken pipe'))",
+  "Inc42: TimeoutError: feed download took too long",
+  "ET Tech: ReadTimeout: HTTPSConnectionPool(host='economictimes.indiatimes.com', port=443): Read timed out. (read timeout=15)",
+  "YourStory: TimeoutError: feed download took too long",
+  "Mint Technology: TimeoutError: feed download took too long",
+  "Reuters India Tech: ConnectionError: HTTPSConnectionPool(host='news.google.com', port=443): Read timed out.",
+  "Reuters World: ConnectionError: ('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer'))",
+  "Reuters Markets: ReadTimeout: HTTPSConnectionPool(host='news.google.com', port=443): Read timed out. (read timeout=15)",
+  "AP Business: ChunkedEncodingError: ('Connection broken: IncompleteRead(1633 bytes read, 5591 more expected)', IncompleteRead(1633 bytes read, 5591 more expected))"
  ],
  "card": {
   "handle": "@nomicsexpress",
