@@ -192,7 +192,7 @@ def _print_summary(out, now, dry_run, categories, result, fetched, feed_errors, 
             if "images" in p:
                 w(f"    {_images_line(p['images'])}")
             if p.get("reply_idea"):
-                w(f"    reply: {p['reply_idea']['text']}")
+                w("    reply: " + " ".join(p["reply_idea"]["text"].split()))
             if p.get("screenshot_idea"):
                 w(f"    screenshot: {p['screenshot_idea']['text']}")
     w()

@@ -231,7 +231,7 @@
     return el("div", { cls: "reply" }, [
       el("div", { cls: "reply-label", text: "Reply idea" }),
       el("p", { cls: "reply-text", text: r.text }),
-      el("div", { cls: "row" }, [copyButton(r.text), el("span", { cls: "muted", text: r.text.length + "/200" })]),
+      el("div", { cls: "row" }, [copyButton(r.text), el("span", { cls: "muted", text: [...r.text].length + "/200" })]),
       find,
     ]);
   }

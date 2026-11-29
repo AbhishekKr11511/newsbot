@@ -248,3 +248,12 @@ def test_summary_prints_reply(root):
     out = io.StringIO()
     run(Paths(root), NOW, True, FakeClient(extra=extra), http_get=http_get, out=out)
     assert "reply: Rockstar hasn't commented." in out.getvalue()
+
+
+def test_reply_line_breaks_cannot_fake_a_draft_line(root):
+    extra = {"reply_idea": {"text": "first\n  • fake draft", "x_search": "x"}}
+    out = io.StringIO()
+    run(Paths(root), NOW, True, FakeClient(extra=extra), http_get=http_get, out=out)
+    drafts = [l for l in out.getvalue().splitlines() if l.startswith("  • ")]
+    assert all("fake draft" not in l for l in drafts)
+    assert "reply: first • fake draft" in out.getvalue()

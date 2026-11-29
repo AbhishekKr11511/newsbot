@@ -6,7 +6,7 @@ def test_reply_links():
     r = reply_idea({"text": " Rockstar hasn't commented. ", "x_search": "GTA 6 review bomb"}, ["IGN", "Dexerto"])
     assert r["text"] == "Rockstar hasn't commented."
     assert r["top_url"] == "https://x.com/search?q=GTA+6+review+bomb&f=top"
-    assert r["accounts_url"] == ("https://x.com/search?q=GTA+6+review+bomb+%28from%3AIGN+OR+from%3ADexerto%29&f=top")
+    assert r["accounts_url"] == ("https://x.com/search?q=GTA+6+review+%28from%3AIGN+OR+from%3ADexerto%29&f=top")
 
 
 def test_reply_no_accounts():
@@ -38,3 +38,16 @@ def test_check_reply():
     assert check_reply("so true #x") == ["reply_hashtag"]
     assert check_reply("see https://a.b") == ["reply_link"]
     assert check_reply("") == []
+
+
+def test_accounts_search_uses_first_three_keywords():
+    # big accounts rarely use every keyword; X requires all of them, so keep the accounts search short
+    r = reply_idea({"text": "t", "x_search": "Xbox Game Pass price rise backlash"}, ["IGN"])
+    assert r["accounts_url"] == "https://x.com/search?q=Xbox+Game+Pass+%28from%3AIGN%29&f=top"
+    assert r["top_url"] == "https://x.com/search?q=Xbox+Game+Pass+price+rise+backlash&f=top"
+
+
+def test_check_reply_counts_inner_newline_and_emoji():
+    assert check_reply("a" * 98 + "\n" + "b" * 100) == []          # 199 chars incl. line break
+    assert check_reply("a" * 199 + "😀") == []                       # 200 code points
+    assert check_reply("a" * 200 + "😀") == ["reply_too_long"]

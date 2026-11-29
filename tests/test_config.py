@@ -149,3 +149,11 @@ def test_bad_reply_account(tmp_path):
 def test_real_topics_have_reply_accounts():
     cats = {c.id: c for c in load_categories(ROOT / "topics.yaml")}
     assert "Pirat_Nation" in cats["gaming"].reply_accounts
+
+
+@pytest.mark.parametrize("bad", ["[IGN, null]", "[IGN, yes]", "[IGN, '']"])
+def test_blank_or_non_text_reply_account_rejected(tmp_path, bad):
+    p = tmp_path / "t.yaml"
+    p.write_text(f"- id: g\n  name: G\n  reply_accounts: {bad}\n")
+    with pytest.raises(ConfigError, match="reply_accounts"):
+        load_categories(p)

@@ -131,7 +131,9 @@ def _load_handles(raw, path, cat_id) -> tuple[str, ...]:
         raise ConfigError(f"{path}: {cat_id}.reply_accounts must be a list of X handles")
     out = []
     for h in raw:
-        handle = str(h).strip().removeprefix("@")
+        if not isinstance(h, str):  # YAML turns a bare "-", null or yes into None/True
+            raise ConfigError(f"{path}: {cat_id}.reply_accounts has an entry that isn't an X handle: {h!r}")
+        handle = h.strip().removeprefix("@")
         if not X_HANDLE.fullmatch(handle):
             raise ConfigError(f"{path}: {cat_id}.reply_accounts has an invalid X handle {str(h)!r}")
         out.append(handle)

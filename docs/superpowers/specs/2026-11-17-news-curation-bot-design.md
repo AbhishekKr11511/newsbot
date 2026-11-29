@@ -340,3 +340,5 @@ About 5 Claude calls per run × 6 runs/day = ~30 calls/day, each with up to a fe
 - Cost: ~40 extra output tokens per pick on the Pro plan.
 
 **Left to the builder:** exact prompt wording, CSS.
+
+**Changed after review (2026-11-29):** the "Big accounts" search uses only the first 3 keywords (X requires every keyword, so longer searches rarely match a big account's post); the prompt asks for 2–4 keywords, most important first. Non-text `reply_accounts` entries (a bare `-`, `null`, `yes`) are a ConfigError. The dry-run reply line is flattened to one line, and the page's character counter counts emoji like Python does.
