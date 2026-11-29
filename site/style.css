@@ -93,3 +93,9 @@ a { color: var(--accent); }
 .found-item a, .shot a { color: var(--accent); }
 .shot { font-size: .9rem; margin: 4px 0; overflow-wrap: anywhere; }
 .shot-label { color: var(--muted); }
+
+.reply { margin: 10px 0 4px; padding: 8px 10px; border-left: 3px solid var(--accent); background: color-mix(in srgb, var(--accent) 8%, transparent); border-radius: 4px; }
+.reply-label { font-size: .75rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin-bottom: 2px; }
+.reply-text { margin: 0 0 6px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.reply-find { font-size: .85rem; margin-top: 4px; }
+.reply-find a { color: var(--accent); }
