@@ -130,3 +130,30 @@ def test_image_min_score_range(tmp_path):
     p.write_text("model: haiku\nimages:\n  min_score: 11\n")
     with pytest.raises(ConfigError, match="min_score"):
         load_settings(p)
+
+
+def test_load_reply_accounts(tmp_path):
+    p = tmp_path / "t.yaml"
+    p.write_text("- id: g\n  name: G\n  reply_accounts: ['@Dexerto', IGN]\n- id: h\n  name: H\n")
+    cats = load_categories(p)
+    assert cats[0].reply_accounts == ("Dexerto", "IGN") and cats[1].reply_accounts == ()
+
+
+def test_bad_reply_account(tmp_path):
+    p = tmp_path / "t.yaml"
+    p.write_text("- id: g\n  name: G\n  reply_accounts: ['Pirat Nation']\n")
+    with pytest.raises(ConfigError, match="Pirat Nation"):
+        load_categories(p)
+
+
+def test_real_topics_have_reply_accounts():
+    cats = {c.id: c for c in load_categories(ROOT / "topics.yaml")}
+    assert "Pirat_Nation" in cats["gaming"].reply_accounts
+
+
+@pytest.mark.parametrize("bad", ["[IGN, null]", "[IGN, yes]", "[IGN, '']"])
+def test_blank_or_non_text_reply_account_rejected(tmp_path, bad):
+    p = tmp_path / "t.yaml"
+    p.write_text(f"- id: g\n  name: G\n  reply_accounts: {bad}\n")
+    with pytest.raises(ConfigError, match="reply_accounts"):
+        load_categories(p)

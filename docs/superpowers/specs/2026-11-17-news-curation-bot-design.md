@@ -319,3 +319,26 @@ About 5 Claude calls per run × 6 runs/day = ~30 calls/day, each with up to a fe
 - Thumbnail downloads go through `public_get`, which refuses hosts that resolve to private, loopback or link-local addresses and re-checks each redirect.
 - The dry-run summary also prints the image searches.
 - Regression pass (2026-11-24): Openverse excludes Flickr (it 403s the bot's User-Agent every time) and previews Wikimedia originals at 960 px; a garbled Ollama answer skips one image (3 in a row stops ranking); Ollama answers capped at 256 tokens; a mistyped `images:` block gives a clear ConfigError naming the setting (counts must be ≥ 1, `min_score` 0–10, `enabled` a real true/false); Steam ignores queries with no Latin letters or digits; Openverse credits are plain text.
+
+---
+
+## v1.5 change: reply ideas (2026-11-29)
+
+**Why:** From zero followers, the main way to grow on X is fast, useful replies under big accounts' posts on the same story. The owner wants each draft to say where to reply and what to say.
+
+**Constraint:** the bot can't see X (no paid API), so it can't know which account posted a story. It builds X search links instead; one click shows the big accounts' posts on that story.
+
+**Approaches:** (A, chosen) Haiku writes a reply and search keywords; code builds X search links from a per-category list of big accounts the owner edits. (B) The bot finds the posts itself via the X API: rejected, paid, and the links get the same result in one click.
+
+**Design**
+- `Pick` gains required `reply_idea: {text, x_search}`. `text` is one ready-to-use reply, max 200 chars, same voice rules (no "I", no hashtags, no links, no sarcasm), adding a fact the headline missed or the tension people will argue about. `x_search` is 2–5 keywords for the story.
+- `topics.yaml`: each category gets optional `reply_accounts` (X handles, `@` optional; must match `^[A-Za-z0-9_]{1,15}$`, else ConfigError). Starting lists: gaming Pirat_Nation, Dexerto, IGN, InsiderGaming, VGC_News; tech-ai verge, TechCrunch, WindowsCentral, Dexerto, Pirat_Nation; trending BBCBreaking, Reuters, AP, Dexerto.
+- Code builds links (never from the model): `https://x.com/search?q=<quote_plus(q)>&f=top`. "Big accounts" uses `q = "<x_search> (from:A OR from:B …)"` (omitted when the category has no accounts); "Top posts" uses `q = x_search`. Empty or >80-char `x_search` → no links. Empty `text` → `reply_idea: null`.
+- Pick dict gains `reply_idea: {text, accounts_url, top_url}` (URLs may be null). Flags: `reply_too_long` (>200), `reply_hashtag`, `reply_link` join the pick's flags.
+- Page: under each draft, a "Reply idea" line with the text, a Copy button, and "Find it on X: Big accounts · Top posts". textContent and safeHref only. Old picks without it render as before.
+- Dry-run summary prints `reply: <text>`.
+- Cost: ~40 extra output tokens per pick on the Pro plan.
+
+**Left to the builder:** exact prompt wording, CSS.
+
+**Changed after review (2026-11-29):** the "Big accounts" search uses only the first 3 keywords (X requires every keyword, so longer searches rarely match a big account's post); the prompt asks for 2–4 keywords, most important first. Non-text `reply_accounts` entries (a bare `-`, `null`, `yes`) are a ConfigError. The dry-run reply line is flattened to one line, and the page's character counter counts emoji like Python does.

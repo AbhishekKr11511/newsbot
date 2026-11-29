@@ -64,6 +64,14 @@ Each new draft gets up to 4 **found images** on the page (with credit, licence, 
 - **Licences are your call.** Steam art is promotional; Wikimedia and Openverse images mostly need a credit (shown under each image), so add it to your post if you use one.
 - Adds about 2–3 minutes per run. Only links are saved; no image files go into the repo.
 
+## Reply ideas (v1.5)
+
+Under each draft there's a **Reply idea**: a ready-to-use reply (under 200 characters) with a Copy button, plus **Find it on X** links:
+- **Big accounts** opens X search for that story, limited to the big accounts listed for the category. Edit the lists under `reply_accounts:` in `topics.yaml` (X handles, `@` optional).
+- **Top posts** opens the same search across all of X.
+
+The bot can't see X itself, so these are search links: one click shows who posted the story, and you reply there.
+
 ## Changing what it covers
 
 All of this is plain text editing. No code changes are needed. Push the change to GitHub and the next run picks it up.

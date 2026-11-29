@@ -1,8 +1,13 @@
 # Progress
 
-**Status (2026-11-24):** **LIVE** since 2026-11-23, now with v1.4 (image finder), merged and pushed 2026-11-24. 178 tests passing. The schedule runs from `~/code/newsbot` every 4 hours (00, 04, 08, 12, 16, 20) and publishes to https://abhishekkr11511.github.io/newsbot/. Repo: https://github.com/AbhishekKr11511/newsbot. Waiting on the first scheduled run with images to confirm it works under launchd.
+**Status (2026-11-29):** **LIVE** since 2026-11-23, with v1.4 (image finder) and v1.5 (reply ideas). 192 tests passing. Owner started posting to X on 2026-11-29. The bot uses a long-lived Claude token (`CLAUDE_CODE_OAUTH_TOKEN` in `~/code/newsbot/.env`, renew about Nov 2027). The schedule runs from `~/code/newsbot` every 4 hours (00, 04, 08, 12, 16, 20) and publishes to https://abhishekkr11511.github.io/newsbot/. Repo: https://github.com/AbhishekKr11511/newsbot.
 
 ## Done
+
+### v1.5: reply ideas
+- [x] Haiku writes a ready-to-use reply (≤200 chars) and X search keywords per pick
+- [x] "Big accounts" and "Top posts" X search links built in code; big-account lists per category in `topics.yaml`
+- [x] Page: Reply idea box with Copy and links; dry run prints `reply:`
 
 ### v1.4: image finder
 - [x] Haiku suggests 0–3 image searches + a screenshot idea per pick
@@ -47,8 +52,9 @@
 4. ~~Put your X handle in `settings.yaml`~~ ✅ `@nomicsexpress`.
 5. Optional: add a few of your own past posts at the bottom of `prompts/curator.md` to sharpen the voice.
 6. Keep the **Ollama app running** so found images are ranked (`ollama pull gemma3:4b` done 2026-11-24). If it's closed, images still appear, marked "unranked".
-7. Check the first scheduled run with images (20:00 IST, 2026-11-24): images on the page, no warnings in `~/code/newsbot/logs/run.log`.
-8. Later: "Post" button on a local page once the X API is paid for (design in the spec, v1.4 section).
+7. ~~Check the first scheduled run with images~~ ✅ 2026-11-24 (7 drafts, 28 ranked images).
+8. Every week: paste screenshots of posts and analytics so the voice, topics and sources can be tuned.
+9. Later: "Post" button on a local page once the X API is paid for (design in the spec, v1.4 section).
 
 ## Open decisions
 
@@ -92,6 +98,7 @@ On Pro you don't pay the $ column. Sonnet uses more of your Pro allowance per ru
 
 ## Log
 
+- **2026-11-29**: v1.5 reply ideas (192 tests). Login expired twice (Nov 27 and 28) and runs failed until `/login`; fixed for good with a long-lived token (`claude setup-token`, verified). Owner started posting.
 - **2026-11-24**: Regression pass on v1.4 (178 tests): fixed the 6 review minors plus two bugs found by real runs (a cut-off Ollama answer stopped all ranking; Openverse returned nothing because Flickr blocks the bot). Merged to `main` and pushed; the scheduled copy pulled it. X auto-posting deferred until the X API is paid for.
 - **2026-11-24**: v1.4 image finder (157 tests). Live runs: ~145 s per run incl. ~60 s of ranking; Nvidia/Outlook drafts got relevant Wikimedia photos. Learned: gemma3:4b scores nearly everything 8/10 on a free scale, so it answers yes/partly/no instead; Steam returns GTA V for "GTA VI" (now requires a name match); Openverse SVGs broke ranking (now jpg/png only, bad images skipped); Flickr 403s the bot's honest User-Agent, so Openverse now excludes Flickr.
 

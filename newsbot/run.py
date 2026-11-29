@@ -9,12 +9,13 @@ from pathlib import Path
 from typing import Callable, TextIO
 
 from . import store
-from .checks import check_card, check_post, validate_picks
+from .checks import check_card, check_post, check_reply, validate_picks
 from .config import Category, Settings, load_categories, load_settings, load_sources
 from .curate import (
     USAGE_KEYS, CurationError, Curator, build_system_prompt, build_user_message, select_candidates,
 )
 from .images import clean_searches, screenshot_link
+from .replies import reply_idea
 from .fetch import Article, default_get, fetch_all, iso
 
 log = logging.getLogger(__name__)
@@ -106,7 +107,10 @@ def curate_all(ctx: Context, curator: Curator, now: datetime) -> dict[str, dict]
                 "flags": check_post(p["post"], ctx.settings) + check_card(p.get("card_text", "")),
                 "image_searches": clean_searches(p.get("image_searches")),
                 "screenshot_idea": screenshot_link(p.get("screenshot_idea")),
+                "reply_idea": reply_idea(p.get("reply_idea"), cat.reply_accounts),
             })
+            if picks[-1]["reply_idea"]:
+                picks[-1]["flags"] += check_reply(picks[-1]["reply_idea"]["text"])
             picked_ids.add(a.id)
             this_run.append({**picks[-1], "category": cat.id})
         result[cat.id] = {"status": "ok", "error": None, "picks": picks, "usage": usage}
@@ -187,6 +191,8 @@ def _print_summary(out, now, dry_run, categories, result, fetched, feed_errors, 
                 w("    searches: " + ", ".join(f'{q["source"]} "{q["query"]}"' for q in p["image_searches"]))
             if "images" in p:
                 w(f"    {_images_line(p['images'])}")
+            if p.get("reply_idea"):
+                w("    reply: " + " ".join(p["reply_idea"]["text"].split()))
             if p.get("screenshot_idea"):
                 w(f"    screenshot: {p['screenshot_idea']['text']}")
     w()

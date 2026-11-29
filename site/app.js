@@ -203,6 +203,39 @@
     return el("div", { cls: "media" }, children);
   }
 
+  function copyButton(text) {
+    const btn = el("button", { cls: "copy", text: "Copy", attrs: { type: "button" } });
+    btn.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(text);
+        btn.textContent = "Copied";
+      } catch (e) {
+        btn.textContent = "Copy failed";
+      }
+      setTimeout(() => (btn.textContent = "Copy"), 1500);
+    });
+    return btn;
+  }
+
+  // A ready-to-use reply plus X searches to find bigger accounts' posts on the same story.
+  function replyBlock(pick) {
+    const r = pick.reply_idea;
+    if (!r || !r.text) return null;
+    const links = [];
+    if (r.accounts_url && safeHref(r.accounts_url) !== "#") links.push(extLink("Big accounts", r.accounts_url));
+    if (r.top_url && safeHref(r.top_url) !== "#") links.push(extLink("Top posts", r.top_url));
+    const find = links.length
+      ? el("div", { cls: "reply-find" }, [el("span", { cls: "muted", text: "Find it on X: " })].concat(
+          links.flatMap((a, i) => (i ? [document.createTextNode(" · "), a] : [a]))))
+      : null;
+    return el("div", { cls: "reply" }, [
+      el("div", { cls: "reply-label", text: "Reply idea" }),
+      el("p", { cls: "reply-text", text: r.text }),
+      el("div", { cls: "row" }, [copyButton(r.text), el("span", { cls: "muted", text: [...r.text].length + "/200" })]),
+      find,
+    ]);
+  }
+
   function pickCard(pick, catId) {
     const published = new Date(pick.published_at);
     const copy = el("button", { cls: "copy", text: "Copy", attrs: { type: "button" } });
@@ -228,6 +261,7 @@
       state.tab === "all" ? el("div", { cls: "cat-label", text: catName(catId) }) : null,
       el("p", { cls: "post", text: pick.post }),
       row,
+      replyBlock(pick),
       pick.reason ? el("p", { cls: "reason", text: pick.reason }) : null,
       meta,
       cardBlock(pick),

@@ -32,7 +32,7 @@ def main(out_dir: str) -> None:
                  "published_at": iso(now - timedelta(hours=h)), "summary": "Sample summary.",
                  "image_url": "https://picsum.photos/seed/%d/640/360" % i if s != "Reuters" else None}
                 for i, (c, s, t, h) in enumerate(rows)]
-    def pick(i, post, reason, flags=(), card=None, images=None, shot=None):
+    def pick(i, post, reason, flags=(), card=None, images=None, shot=None, reply=None):
         d = {**{k: articles[i][k] for k in ("title", "url", "source", "published_at", "image_url")},
              "article_id": articles[i]["id"], "post": post, "reason": reason, "flags": list(flags)}
         if card is not None:
@@ -41,6 +41,8 @@ def main(out_dir: str) -> None:
             d["images"] = images
         if shot is not None:
             d["screenshot_idea"] = shot
+        if reply is not None:
+            d["reply_idea"] = reply
         return d
 
     def img(source, url, credit, license, score, thumb=None, page=None):
@@ -59,16 +61,21 @@ def main(out_dir: str) -> None:
             page="https://www.flickr.com/photos/29479498@N05/2759159448"),
     ]
     unranked = [{**ranked[2], "score": None}, {**ranked[3], "score": None}]
+    reply_both = {"text": "The deal is bigger than the power use of some entire countries, and nobody has said who pays for the new grid lines.",
+                  "accounts_url": "https://x.com/search?q=OpenAI+10+gigawatts+%28from%3Averge+OR+from%3ATechCrunch%29&f=top",
+                  "top_url": "https://x.com/search?q=OpenAI+10+gigawatts&f=top"}
+    reply_top = {"text": "Zepto still hasn't shown a profitable year, which is the part investors will argue about.",
+                 "accounts_url": None, "top_url": "https://x.com/search?q=Zepto+IPO&f=top"}
     shot = {"text": "Metacritic user score page for GTA V Enhanced",
             "url": "https://www.google.com/search?q=GTA+V+Enhanced+metacritic+user+score"}
     runs = [{
         "run_at": iso(now - timedelta(minutes=10)),
         "categories": {
-            "ai-bigtech": {"status": "ok", "error": None, "picks": [pick(6, "OpenAI has signed a deal for 10 gigawatts of power to run its AI models.\n\nThat's roughly what 8 million homes use, and critics are asking who pays the bill.", "AI power demand story", card="10 gigawatts for a chatbot", images=ranked, shot=shot)]},
+            "ai-bigtech": {"status": "ok", "error": None, "picks": [pick(6, "OpenAI has signed a deal for 10 gigawatts of power to run its AI models.\n\nThat's roughly what 8 million homes use, and critics are asking who pays the bill.", "AI power demand story", card="10 gigawatts for a chatbot", images=ranked, shot=shot, reply=reply_both)]},
             "semis": {"status": "ok", "error": None, "picks": [pick(0, "$42 billion in capex, which is TSMC's way of saying the AI bubble isn't popping on their watch.", "Signals sustained AI chip demand", card="$42B capex for 2027"),
                                                               pick(1, "Nvidia ships samples again. Hold the champagne. #chips", "Roadmap on schedule", ["hashtag"])]},
             "gaming": {"status": "ok", "error": None, "picks": [pick(2, "Long headline test.", "wrap test")]},
-            "india-tech": {"status": "ok", "error": None, "picks": [pick(5, "Zepto wants $1.2B from public markets. Ten-minute delivery, ten-year path to profit.", "Big Indian IPO", card="$1.2B IPO for 10-minute delivery", images=unranked)]},
+            "india-tech": {"status": "ok", "error": None, "picks": [pick(5, "Zepto wants $1.2B from public markets. Ten-minute delivery, ten-year path to profit.", "Big Indian IPO", card="$1.2B IPO for 10-minute delivery", images=unranked, reply=reply_top)]},
             "world-markets": {"status": "no_candidates", "error": None, "picks": []},
         }}]
     (out / "articles.json").write_text(json.dumps(articles, indent=1))

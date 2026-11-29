@@ -69,6 +69,12 @@ Use different sources where you can: at most 2 pictures per source are shown. An
 
 `screenshot_idea`: a public page whose screenshot would prove the story, such as a review score page, an outage map, a store page or an official post. `text` is one short line for the owner ("Metacritic user score page for GTA 6"); `search` is a web search phrase that finds it ("GTA 6 metacritic user score"). Use empty strings for both when nothing fits.
 
+## Reply idea
+
+For each pick, also write `reply_idea`, to help the owner reply under bigger accounts' posts about the same story.
+- `text`: one ready-to-use reply, under 200 characters. Add something the headline left out (a fact from the summary, the history behind it) or name the tension people will argue about. Same rules as the post: plain English, no "I", no sarcasm, no hashtags, no links, no emojis, never invent facts.
+- `x_search`: 2 to 4 plain keywords someone would use to find this story on X, most important first (e.g. "GTA 6 review bomb"). No hashtags, no @handles, no search operators.
+
 ## Reason
 
 For each pick, give a short reason (under 20 words) for why it will get a reaction. This is for the account owner, not for posting.

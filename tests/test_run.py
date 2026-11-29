@@ -222,3 +222,38 @@ def test_summary_prints_searches(root):
     out = io.StringIO()
     run(Paths(root), NOW, True, FakeClient(extra=extra), http_get=http_get, out=out)
     assert 'searches: steam "Halo", wikimedia "Xbox"' in out.getvalue()
+
+
+def test_pick_has_reply_idea(root):
+    extra = {"reply_idea": {"text": "Rockstar hasn't commented.", "x_search": "GTA 6 review bomb"}}
+    run(Paths(root), NOW, False, FakeClient(extra=extra), http_get=http_get, out=io.StringIO())
+    pick = data(root, "picks")[0]["categories"]["tech-ai"]["picks"][0]
+    assert pick["reply_idea"]["text"] == "Rockstar hasn't commented."
+    assert pick["reply_idea"]["top_url"] == "https://x.com/search?q=GTA+6+review+bomb&f=top"
+
+
+def test_reply_flags_join_pick_flags(root):
+    extra = {"reply_idea": {"text": "So true #GTA", "x_search": "GTA"}}
+    run(Paths(root), NOW, False, FakeClient(extra=extra), http_get=http_get, out=io.StringIO())
+    assert "reply_hashtag" in data(root, "picks")[0]["categories"]["tech-ai"]["picks"][0]["flags"]
+
+
+def test_old_fake_pick_without_reply_idea(root):
+    run(Paths(root), NOW, False, FakeClient(), http_get=http_get, out=io.StringIO())
+    assert data(root, "picks")[0]["categories"]["tech-ai"]["picks"][0]["reply_idea"] is None
+
+
+def test_summary_prints_reply(root):
+    extra = {"reply_idea": {"text": "Rockstar hasn't commented.", "x_search": "GTA"}}
+    out = io.StringIO()
+    run(Paths(root), NOW, True, FakeClient(extra=extra), http_get=http_get, out=out)
+    assert "reply: Rockstar hasn't commented." in out.getvalue()
+
+
+def test_reply_line_breaks_cannot_fake_a_draft_line(root):
+    extra = {"reply_idea": {"text": "first\n  • fake draft", "x_search": "x"}}
+    out = io.StringIO()
+    run(Paths(root), NOW, True, FakeClient(extra=extra), http_get=http_get, out=out)
+    drafts = [l for l in out.getvalue().splitlines() if l.startswith("  • ")]
+    assert all("fake draft" not in l for l in drafts)
+    assert "reply: first • fake draft" in out.getvalue()

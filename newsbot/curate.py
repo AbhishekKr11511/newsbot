@@ -31,6 +31,11 @@ class ScreenshotIdea(BaseModel):
     search: str
 
 
+class ReplyIdea(BaseModel):
+    text: str
+    x_search: str
+
+
 class Pick(BaseModel):
     article_id: str
     post: str
@@ -38,6 +43,7 @@ class Pick(BaseModel):
     card_text: str
     image_searches: list[ImageSearch]
     screenshot_idea: ScreenshotIdea
+    reply_idea: ReplyIdea
 
 
 class CurationResult(BaseModel):
