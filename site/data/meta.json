@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-11-29T02:32:35Z",
+ "last_run_at": "2026-11-29T10:32:35Z",
  "categories": [
   {
    "id": "gaming",
@@ -15,32 +15,9 @@
   }
  ],
  "feed_errors": [
-  "Reuters Media: ReadTimeout: HTTPSConnectionPool(host='news.google.com', port=443): Read timed out. (read timeout=15)",
-  "AP Technology: ReadTimeout: HTTPSConnectionPool(host='news.google.com', port=443): Read timed out. (read timeout=15)",
-  "TechCrunch: ConnectionError: ('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer'))",
-  "The Verge: ReadTimeout: HTTPSConnectionPool(host='www.theverge.com', port=443): Read timed out. (read timeout=15)",
-  "EE Times: ConnectionError: ('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer'))",
-  "Dexerto: ConnectionError: HTTPSConnectionPool(host='www.dexerto.com', port=443): Read timed out.",
-  "VGC: ReadTimeout: HTTPSConnectionPool(host='www.videogameschronicle.com', port=443): Read timed out. (read timeout=15)",
-  "Insider Gaming: ConnectionError: ('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer'))",
-  "Reuters Gaming: ConnectionError: ('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer'))",
-  "Polygon: ConnectionError: ('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer'))",
-  "Eurogamer: ConnectionError: HTTPSConnectionPool(host='www.eurogamer.net', port=443): Read timed out.",
-  "PC Gamer: ConnectionError: HTTPSConnectionPool(host='www.pcgamer.com', port=443): Read timed out.",
-  "Rock Paper Shotgun: ReadTimeout: HTTPSConnectionPool(host='www.rockpapershotgun.com', port=443): Read timed out. (read timeout=15)",
-  "Skill Up: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-  "Inc42: TimeoutError: feed download took too long",
-  "ET Tech: TimeoutError: feed download took too long",
-  "YourStory: ConnectionError: HTTPSConnectionPool(host='yourstory.com', port=443): Max retries exceeded with url: /feed (Caused by NewConnectionError(\"HTTPSConnection(host='yourstory.com', port=443): Failed to establish a new connection: [Errno 51] Network is unreachable\"))",
-  "Mint Technology: ConnectionError: HTTPSConnectionPool(host='www.livemint.com', port=443): Max retries exceeded with url: /rss/technology (Caused by NameResolutionError(\"HTTPSConnection(host='www.livemint.com', port=443): Failed to resolve 'www.livemint.com' ([Errno 8] nodename nor servname provided, or not known)\"))",
-  "Reuters India Tech: ConnectionError: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?hl=en-US&gl=US&ceid=US:en&q=site:reuters.com+India+(startup+OR+tech+OR+jobs)+when:1d (Caused by NameResolutionError(\"HTTPSConnection(host='news.google.com', port=443): Failed to resolve 'news.google.com' ([Errno 8] nodename nor servname provided, or not known)\"))",
-  "Reuters World: ConnectionError: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?hl=en-US&gl=US&ceid=US:en&q=site:reuters.com+world+when:1d (Caused by NameResolutionError(\"HTTPSConnection(host='news.google.com', port=443): Failed to resolve 'news.google.com' ([Errno 8] nodename nor servname provided, or not known)\"))",
-  "Reuters Business: ConnectionError: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?hl=en-US&gl=US&ceid=US:en&q=site:reuters.com+business+when:1d (Caused by NameResolutionError(\"HTTPSConnection(host='news.google.com', port=443): Failed to resolve 'news.google.com' ([Errno 8] nodename nor servname provided, or not known)\"))",
-  "Reuters Markets: ConnectionError: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?hl=en-US&gl=US&ceid=US:en&q=site:reuters.com+(economy+OR+markets)+when:1d (Caused by NameResolutionError(\"HTTPSConnection(host='news.google.com', port=443): Failed to resolve 'news.google.com' ([Errno 8] nodename nor servname provided, or not known)\"))",
-  "AP Top Stories: ConnectionError: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?hl=en-US&gl=US&ceid=US:en&q=site:apnews.com+when:1d (Caused by NameResolutionError(\"HTTPSConnection(host='news.google.com', port=443): Failed to resolve 'news.google.com' ([Errno 8] nodename nor servname provided, or not known)\"))",
-  "AP Business: ConnectionError: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?hl=en-US&gl=US&ceid=US:en&q=site:apnews.com+business+when:1d (Caused by NameResolutionError(\"HTTPSConnection(host='news.google.com', port=443): Failed to resolve 'news.google.com' ([Errno 8] nodename nor servname provided, or not known)\"))",
-  "BBC News: ConnectionError: HTTPSConnectionPool(host='feeds.bbci.co.uk', port=443): Max retries exceeded with url: /news/rss.xml (Caused by NameResolutionError(\"HTTPSConnection(host='feeds.bbci.co.uk', port=443): Failed to resolve 'feeds.bbci.co.uk' ([Errno 8] nodename nor servname provided, or not known)\"))",
-  "BBC Business: ConnectionError: HTTPSConnectionPool(host='feeds.bbci.co.uk', port=443): Max retries exceeded with url: /news/business/rss.xml (Caused by NameResolutionError(\"HTTPSConnection(host='feeds.bbci.co.uk', port=443): Failed to resolve 'feeds.bbci.co.uk' ([Errno 8] nodename nor servname provided, or not known)\"))"
+  "TechCrunch AI: ConnectionError: ('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer'))",
+  "Eurogamer: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+  "Reuters Markets: ReadTimeout: HTTPSConnectionPool(host='news.google.com', port=443): Read timed out. (read timeout=15)"
  ],
  "card": {
   "handle": "@nomicsexpress",
