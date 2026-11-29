@@ -12,6 +12,7 @@ Curation runs through the **Claude Code CLI on the owner's Pro plan** (`claude -
 - `newsbot/checks.py`: post flags (length, hashtag, link, hype words) and pick validation
 - `newsbot/store.py`: `site/data/*.json` read/write/merge/prune (atomic writes)
 - `newsbot/images.py`: image finder: cleans Haiku's `image_searches`, searches Wikimedia/Steam/Openverse (JSON APIs), ranks with local Ollama (`gemma3:4b`, yes/partly/no match), `find_images` (two phases, time budget, mix-then-fill); thumbnails only via `public_get` (refuses non-public hosts)
+- `newsbot/replies.py`: reply ideas: turns Haiku's `reply_idea {text, x_search}` into `{text, accounts_url, top_url}` (X search links built in code from `topics.yaml` `reply_accounts`)
 - `newsbot/run.py`: `prepare` → `curate_all` → image finder → summary → save; `python -m newsbot` (`--no-images` to skip)
 - `prompts/curator.md`: the system prompt / voice (owner-editable)
 - `site/`: static page (`index.html`, `app.js`, `style.css`) reading `site/data/*.json`; `drawCard` in `app.js` draws the 1200×675 stat cards on canvas (never draw cross-origin article images onto the canvas, because that blocks Download)
