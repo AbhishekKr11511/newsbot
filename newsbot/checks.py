@@ -29,6 +29,21 @@ PLACEHOLDER = re.compile(r"(placeholder|lorem ipsum.*|tbd|todo|\.\.\.)\W*", re.I
 CARD_MAX_CHARS = 60
 
 
+REPLY_MAX_CHARS = 200
+
+
+def check_reply(text: str) -> list[str]:
+    text = (text or "").strip()
+    flags = []
+    if len(text) > REPLY_MAX_CHARS:
+        flags.append("reply_too_long")
+    if HASHTAG.search(text):
+        flags.append("reply_hashtag")
+    if LINK.search(text):
+        flags.append("reply_link")
+    return flags
+
+
 def check_card(text: str) -> list[str]:
     text = (text or "").strip()
     if not text:

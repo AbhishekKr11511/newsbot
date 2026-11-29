@@ -1,6 +1,7 @@
 """Load the owner-editable YAML config files."""
 from __future__ import annotations
 
+import re
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -27,6 +28,7 @@ class Category:
     max_picks: int
     covers: str
     skip: str
+    reply_accounts: tuple[str, ...] = ()
 
 
 IMAGE_SOURCES = ("wikimedia", "steam", "openverse")
@@ -117,6 +119,25 @@ def _require(entry: dict, keys: tuple[str, ...], where: str) -> None:
         raise ConfigError(f"{where}: missing {', '.join(missing)} in {entry!r}")
 
 
+X_HANDLE = re.compile(r"[A-Za-z0-9_]{1,15}")
+
+
+def _load_handles(raw, path, cat_id) -> tuple[str, ...]:
+    if raw is None:
+        return ()
+    if isinstance(raw, str):
+        raw = [raw]
+    if not isinstance(raw, list):
+        raise ConfigError(f"{path}: {cat_id}.reply_accounts must be a list of X handles")
+    out = []
+    for h in raw:
+        handle = str(h).strip().removeprefix("@")
+        if not X_HANDLE.fullmatch(handle):
+            raise ConfigError(f"{path}: {cat_id}.reply_accounts has an invalid X handle {str(h)!r}")
+        out.append(handle)
+    return tuple(out)
+
+
 def load_categories(path: Path) -> list[Category]:
     out = []
     for e in _load_list(path):
@@ -128,6 +149,7 @@ def load_categories(path: Path) -> list[Category]:
                 max_picks=int(e.get("max_picks", 3)),
                 covers=str(e.get("covers", "")),
                 skip=str(e.get("skip", "")),
+                reply_accounts=_load_handles(e.get("reply_accounts"), path, e["id"]),
             )
         )
     ids = [c.id for c in out]
