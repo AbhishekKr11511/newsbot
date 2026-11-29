@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-11-29T10:32:35Z",
+ "last_run_at": "2026-11-29T11:50:04Z",
  "categories": [
   {
    "id": "gaming",
@@ -15,9 +15,7 @@
   }
  ],
  "feed_errors": [
-  "TechCrunch AI: ConnectionError: ('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer'))",
-  "Eurogamer: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-  "Reuters Markets: ReadTimeout: HTTPSConnectionPool(host='news.google.com', port=443): Read timed out. (read timeout=15)"
+  "Reuters Gaming: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
  ],
  "card": {
   "handle": "@nomicsexpress",

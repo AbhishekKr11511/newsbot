@@ -3390,5 +3390,539 @@
    "thinking_tokens": 0,
    "cost_usd_equiv": 0.0
   }
+ },
+ {
+  "run_at": "2026-11-29T11:50:04Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "860825df7ad8aa6a",
+      "title": "Build a Rocket Boy Proceeds to Court to Sue Alleged MindsEye “Saboteurs”",
+      "url": "https://insider-gaming.com/build-a-rocket-boy-takes-sabotuers-to-court/",
+      "source": "Insider Gaming",
+      "published_at": "2026-11-28T17:36:55Z",
+      "post": "Build a Rocket Boy has taken alleged MindsEye \"saboteurs\" to the High Court, seeking to recover over £61.7 million in debt.\n\nThe MindsEye developer is going after people it accuses of sabotaging the game.",
+      "reason": "Huge money figure and a studio suing people over a flopped game, which splits opinion fast.",
+      "card_text": "£61.7 million in debt",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "MindsEye"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Build a Rocket Boy"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "MindsEye Steam page and user reviews",
+       "url": "https://www.google.com/search?q=MindsEye+Steam+reviews"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3265250/1317291eb50fb52ae5bf630ec4234a54797577c5/header.jpg?t=1786541757",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3265250/1317291eb50fb52ae5bf630ec4234a54797577c5/header.jpg?t=1786541757",
+        "page_url": "https://store.steampowered.com/app/3265250/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "MindsEye",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Jenny_Everywhere_by_PencilInPain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/58/Jenny_Everywhere_by_PencilInPain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Jenny_Everywhere_by_PencilInPain.jpg",
+        "source": "wikimedia",
+        "credit": "Alberto J Silva, Pencil in Pain",
+        "license": "CC BY 3.0",
+        "query": "Build a Rocket Boy",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Everything_Everywhere_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Everything_Everywhere_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Everything_Everywhere_logo.png",
+        "source": "wikimedia",
+        "credit": "Everything Everywhere",
+        "license": "Public domain",
+        "query": "Build a Rocket Boy",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Https-everywhere-banner.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/10/Https-everywhere-banner.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Https-everywhere-banner.png",
+        "source": "wikimedia",
+        "credit": "HTTPS-everywhere contributors",
+        "license": "Public domain",
+        "query": "Build a Rocket Boy",
+        "score": 6
+       }
+      ]
+     },
+     {
+      "article_id": "58b38eacc14e4806",
+      "title": "\"EA's always wanted everything to be a live service\": BioWare vet Mark Darrah on EA treating the Mass Effect dev as \"just an afterthought\"",
+      "url": "https://www.rockpapershotgun.com/eas-always-wanted-everything-to-be-a-live-service-bioware-vet-mark-darrah-on-ea-treating-the-mass-effect-dev-as-just-an-afterthought",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-11-28T18:53:00Z",
+      "post": "BioWare veteran Mark Darrah says EA has always wanted everything to be a live service.\n\nHe says Mass Effect's developer was treated as \"just an afterthought\" inside EA.",
+      "reason": "Named EA veteran criticising the publisher and treatment of Mass Effect's studio, a long-running fan grievance.",
+      "card_text": "\"Just an afterthought\"",
+      "image_url": "https://assetsio.gnwcdn.com/star-wars-old-republic.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Mass Effect Legendary Edition"
+       },
+       {
+        "source": "wikimedia",
+        "query": "BioWare"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Mark Darrah's comments in the Rock Paper Shotgun interview",
+       "url": "https://www.google.com/search?q=Mark+Darrah+EA+live+service+BioWare+interview"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1328670/header.jpg?t=1777395134",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1328670/header.jpg?t=1777395134",
+        "page_url": "https://store.steampowered.com/app/1328670/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Mass Effect Legendary Edition",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Bioware_founders.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Bioware_founders.jpg/960px-Bioware_founders.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Bioware_founders.jpg",
+        "source": "wikimedia",
+        "credit": "Photo is by Richard Cabrera",
+        "license": "CC BY 2.0",
+        "query": "BioWare",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1328670/ss_3cfdbd8a5d94f9005d33ba17bb6b163dc458ddf7.1920x1080.jpg?t=1777395134",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1328670/ss_3cfdbd8a5d94f9005d33ba17bb6b163dc458ddf7.600x338.jpg?t=1777395134",
+        "page_url": "https://store.steampowered.com/app/1328670/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Mass Effect Legendary Edition",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/BioWare_Cosplay_Parade_2015_%2820791077708%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/BioWare_Cosplay_Parade_2015_%2820791077708%29.jpg/960px-BioWare_Cosplay_Parade_2015_%2820791077708%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:BioWare_Cosplay_Parade_2015_(20791077708).jpg",
+        "source": "wikimedia",
+        "credit": "Michael B. from Seattle, USA",
+        "license": "CC BY 2.0",
+        "query": "BioWare",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "05175e40521f0fe3",
+      "title": "Rockstar knows GTA 6 players might 'reject' the morality system, but believes it 'changes what GTA can be'",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-knows-gta-6-players-might-reject-the-morality-system-but-believes-it-changes-what-gta-can-be/",
+      "source": "PC Gamer",
+      "published_at": "2026-11-28T20:46:21Z",
+      "post": "Rockstar says some GTA 6 players may reject the game's morality system.\n\nRockstar North co-studio head Rob Nelson says it was designed for players who choose to engage with it, and that it \"changes what GTA can be\".",
+      "reason": "Biggest game of the year and a morality system players may openly reject, which invites a split debate.",
+      "card_text": "\"Changes what GTA can be\"",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/vFb5EmxDHT3kC7agWHpMcL-1920-80.png",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Grand Theft Auto VI"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Rockstar Games"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Rockstar's GTA 6 official site or the PC Gamer article on the morality system",
+       "url": "https://www.google.com/search?q=GTA+6+morality+system+Rob+Nelson"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Rockstar_Games_buses_at_E3_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Rockstar_Games_buses_at_E3_2005.jpg/960px-Rockstar_Games_buses_at_E3_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Rockstar_Games_buses_at_E3_2005.jpg",
+        "source": "wikimedia",
+        "credit": "Cian Ginty",
+        "license": "Attribution",
+        "query": "Rockstar Games",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Biggest_Rockstar_Games_fan_ever_-_Flickr_-_Sergey_Galyonkin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Biggest_Rockstar_Games_fan_ever_-_Flickr_-_Sergey_Galyonkin.jpg/960px-Biggest_Rockstar_Games_fan_ever_-_Flickr_-_Sergey_Galyonkin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Biggest_Rockstar_Games_fan_ever_-_Flickr_-_Sergey_Galyonkin.jpg",
+        "source": "wikimedia",
+        "credit": "Sergey Galyonkin from Kyiv, Ukraine",
+        "license": "CC BY-SA 2.0",
+        "query": "Rockstar Games",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Cfy.re_%28Logo%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Cfy.re_%28Logo%29.jpg/960px-Cfy.re_%28Logo%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Cfy.re_(Logo).jpg",
+        "source": "wikimedia",
+        "credit": "Cfx.re",
+        "license": "Public domain",
+        "query": "Rockstar Games",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Simon_Ramsey%2C_Rockstar_Games_-_New_York_Game_Awards_2019_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Simon_Ramsey%2C_Rockstar_Games_-_New_York_Game_Awards_2019_%28cropped%29.jpg/960px-Simon_Ramsey%2C_Rockstar_Games_-_New_York_Game_Awards_2019_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Simon_Ramsey,_Rockstar_Games_-_New_York_Game_Awards_2019_(cropped).jpg",
+        "source": "wikimedia",
+        "credit": "Ken Questa",
+        "license": "CC BY-SA 4.0",
+        "query": "Rockstar Games",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 14762,
+     "cache_read_input_tokens": 0,
+     "output_tokens": 2590,
+     "thinking_tokens": 1725,
+     "cost_usd_equiv": 0.004247600000000001
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "7bceaa832e2dadab",
+      "title": "Iran reportedly used Starlink in military operations against U.S.",
+      "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "source": "TechCrunch",
+      "published_at": "2026-11-28T22:28:01Z",
+      "post": "Iran reportedly used SpaceX's Starlink internet service in military operations against the U.S.\n\nElon Musk was reportedly not happy when he found out.",
+      "reason": "Musk plus a military twist; people will pick sides on whether he should have cut access.",
+      "card_text": "\"Not happy\" when he found out",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Starlink satellite"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Elon Musk"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "TechCrunch report on Iran using Starlink against U.S.",
+       "url": "https://www.google.com/search?q=Iran+reportedly+used+Starlink+military+operations+against+U.S.+TechCrunch"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Elon_Musk_Colorado_2022_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/99/Elon_Musk_Colorado_2022_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Elon_Musk_Colorado_2022_(cropped2).jpg",
+        "source": "wikimedia",
+        "credit": "U.S. Air Force / Trevor Cokley",
+        "license": "Public domain",
+        "query": "Elon Musk",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Starlink_01.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Starlink_01.webp/960px-Starlink_01.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Starlink_01.webp",
+        "source": "wikimedia",
+        "credit": "Wikideas1",
+        "license": "CC BY 4.0",
+        "query": "Starlink satellite",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Elon_Musk_Royal_Society_%28crop2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Elon_Musk_Royal_Society_%28crop2%29.jpg/960px-Elon_Musk_Royal_Society_%28crop2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Elon_Musk_Royal_Society_(crop2).jpg",
+        "source": "wikimedia",
+        "credit": "Debbie Rowe",
+        "license": "CC BY-SA 3.0",
+        "query": "Elon Musk",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Starlink_02.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Starlink_02.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Starlink_02.webp",
+        "source": "wikimedia",
+        "credit": "Wikideas1",
+        "license": "CC BY 4.0",
+        "query": "Starlink satellite",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "82207b12919d663e",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch",
+      "published_at": "2026-11-28T20:45:00Z",
+      "post": "Anthropic denies that its Claude chatbot is \"trained to sabotage work.\"\n\nThe company is responding to accusations that Claude deliberately sabotages certain types of work.",
+      "reason": "AI accused of secretly undermining work users pay for; strong opinions on both sides.",
+      "card_text": "\"Trained to sabotage work\"",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Anthropic"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Claude AI"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "TechCrunch article on Anthropic denying Claude sabotage claims",
+       "url": "https://www.google.com/search?q=Anthropic+denies+Claude+trained+to+sabotage+work+TechCrunch"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854098999333%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854098999333%29.jpg/960px-Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854098999333%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._(54098999333).jpg",
+        "source": "wikimedia",
+        "credit": "Department for Science, Innovation and Technology",
+        "license": "CC BY 2.0",
+        "query": "Anthropic",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Fragment_of_an_Egyptian_Textile%2C_circa_700-1000_CE%2C_depicting_the_anthropic_figure_of_Anthousa%2C_a_rarely_depicted_divinity%2C_considered_to_be_the_deity_of_blossoming_plants._Fitzwilliam_Museum%2C_Cambridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Fragment_of_an_Egyptian_Textile%2C_circa_700-1000_CE%2C_depicting_the_anthropic_figure_of_Anthousa%2C_a_rarely_depicted_divinity%2C_considered_to_be_the_deity_of_blossoming_plants._Fitzwilliam_Museum%2C_Cambridge.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Fragment_of_an_Egyptian_Textile,_circa_700-1000_CE,_depicting_the_anthropic_figure_of_Anthousa,_a_rarely_depicted_divinity,_considered_to_be_the_deity_of_blossoming_plants._Fitzwilliam_Museum,_Cambridge.jpg",
+        "source": "wikimedia",
+        "credit": "SpeakingArch",
+        "license": "CC BY-SA 4.0",
+        "query": "Anthropic",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Claude_AI_website_screenshot.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Claude_AI_website_screenshot.webp/960px-Claude_AI_website_screenshot.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Claude_AI_website_screenshot.webp",
+        "source": "wikimedia",
+        "credit": "Software: Anthropic PBC Screenshot: VulcanSphere",
+        "license": "Public domain",
+        "query": "Claude AI",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854099081629%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854099081629%29.jpg/960px-Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854099081629%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._(54099081629).jpg",
+        "source": "wikimedia",
+        "credit": "Department for Science, Innovation and Technology",
+        "license": "CC BY 2.0",
+        "query": "Anthropic",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "5abb7c7837008dae",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "TechCrunch",
+      "published_at": "2026-11-28T17:46:47Z",
+      "post": "OpenAI has filed a countersuit accusing Apple of \"unlawfully pressuring vendors.\"\n\nThe fight comes after Apple sued OpenAI earlier this summer.",
+      "reason": "Two tech giants in open legal war; ChatGPT and iPhone users will pick sides.",
+      "card_text": "\"Unlawfully pressuring vendors\"",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "OpenAI"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Apple Inc. logo"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "TechCrunch article on OpenAI countersuit against Apple",
+       "url": "https://www.google.com/search?q=OpenAI+countersuit+Apple+unlawfully+pressuring+vendors+TechCrunch"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Person_holding_the_OpenAI_icon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Person_holding_the_OpenAI_icon.jpg/960px-Person_holding_the_OpenAI_icon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Person_holding_the_OpenAI_icon.jpg",
+        "source": "wikimedia",
+        "credit": "FoxTPNL",
+        "license": "CC BY 4.0",
+        "query": "OpenAI",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Apple_Inc_logo_on_a_trash_can.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Apple_Inc_logo_on_a_trash_can.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Apple_Inc_logo_on_a_trash_can.jpg",
+        "source": "wikimedia",
+        "credit": "Dsbos",
+        "license": "CC BY-SA 3.0",
+        "query": "Apple Inc. logo",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Logo_Apple_Blanco.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Logo_Apple_Blanco.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Logo_Apple_Blanco.png",
+        "source": "wikimedia",
+        "credit": "Stebanpq7",
+        "license": "CC0",
+        "query": "Apple Inc. logo",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Visit_of_OpenAI_representatives_to_the_European_Commission_-_P061880-380830.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Visit_of_OpenAI_representatives_to_the_European_Commission_-_P061880-380830.jpg/960px-Visit_of_OpenAI_representatives_to_the_European_Commission_-_P061880-380830.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Visit_of_OpenAI_representatives_to_the_European_Commission_-_P061880-380830.jpg",
+        "source": "wikimedia",
+        "credit": "European Commission - Photographer: Aurore Martignoni",
+        "license": "CC BY 4.0",
+        "query": "OpenAI",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 14647,
+     "cache_read_input_tokens": 904,
+     "output_tokens": 2598,
+     "thinking_tokens": 1752,
+     "cost_usd_equiv": 0.004237640000000001
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "d455d659a3364449",
+      "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published_at": "2026-11-29T09:34:00Z",
+      "post": "The UK's Department for Work and Pensions confirms a cyber attack forced it to take its pension and benefits systems offline.\n\nWork and Pensions Secretary Pat McFadden says services will return as soon as possible, but no date has been given.",
+      "reason": "Millions of people rely on these payments, and an open-ended outage with no return date will worry everyone affected.",
+      "card_text": "Pension and benefits systems taken offline",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f133/live/a42ff670-eb4a-11f1-867f-2ba50c8646d5.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Department for Work and Pensions"
+       },
+       {
+        "source": "openverse",
+        "query": "government office computer"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "DWP official statement on the cyber attack and system outage",
+       "url": "https://www.google.com/search?q=DWP+cyber+attack+pension+benefits+systems+offline"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Department_of_Work_and_Pensions%2C_Hanover_Way_-_geograph.org.uk_-_114907.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Department_of_Work_and_Pensions%2C_Hanover_Way_-_geograph.org.uk_-_114907.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Department_of_Work_and_Pensions,_Hanover_Way_-_geograph.org.uk_-_114907.jpg",
+        "source": "wikimedia",
+        "credit": "Chris Cole",
+        "license": "CC BY-SA 2.0",
+        "query": "Department for Work and Pensions",
+        "score": 9
+       },
+       {
+        "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTExL2ZsNTEwNjYxODExOTEtaW1hZ2UuanBn.jpg",
+        "thumb": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTExL2ZsNTEwNjYxODExOTEtaW1hZ2UuanBn.jpg",
+        "page_url": "https://www.rawpixel.com/image/8723791/photo-image-border-public-domain-children",
+        "source": "openverse",
+        "credit": "Temporary processing facilities Donna, Texas by unknown (rawpixel)",
+        "license": "CC0",
+        "query": "government office computer",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Department_for_Work_and_Pensions_%28DWP%29%2C_Adelphi%2C_John_Adam_Street.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Department_for_Work_and_Pensions_%28DWP%29%2C_Adelphi%2C_John_Adam_Street.jpg/960px-Department_for_Work_and_Pensions_%28DWP%29%2C_Adelphi%2C_John_Adam_Street.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Department_for_Work_and_Pensions_(DWP),_Adelphi,_John_Adam_Street.jpg",
+        "source": "wikimedia",
+        "credit": "Steph Gray from London, United Kingdom",
+        "license": "CC BY-SA 3.0",
+        "query": "Department for Work and Pensions",
+        "score": 9
+       },
+       {
+        "url": "https://images.rawpixel.com/image_1300/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvZmwzMTMwODcxMzIxMC1pbWFnZS1rcDR3MGw1MC5qcGc.jpg",
+        "thumb": "https://images.rawpixel.com/image_1300/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvZmwzMTMwODcxMzIxMC1pbWFnZS1rcDR3MGw1MC5qcGc.jpg",
+        "page_url": "https://www.rawpixel.com/image/3322390/free-photo-image-research-container-ship-lab-building",
+        "source": "openverse",
+        "credit": "Berkeley lab's Wang hall (computational by U.S. Department of Energy (rawpixel)",
+        "license": "CC0",
+        "query": "government office computer",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 17563,
+     "cache_read_input_tokens": 904,
+     "output_tokens": 1201,
+     "thinking_tokens": 884,
+     "cost_usd_equiv": 0.0041223399999999995
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 46972,
+   "cache_read_input_tokens": 1808,
+   "output_tokens": 6389,
+   "thinking_tokens": 4361,
+   "cost_usd_equiv": 0.012608
+  }
  }
 ]

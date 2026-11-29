@@ -1,13 +1,133 @@
 [
  {
+  "id": "60b76622194bc6de",
+  "title": "YouTuber sued by MindsEye developer Build a Rocket Boy says he'll likely lose his home even if he wins",
+  "url": "https://www.eurogamer.net/cyberboi-build-a-rocket-boy-mindseye-lawsuit-home",
+  "source": "Eurogamer",
+  "category": "gaming",
+  "published_at": "2026-11-29T11:43:10Z",
+  "summary": "A YouTuber being sued by MindsEye developer Build a Rocket Boy (BARB) says he is likely to lose his home, even if he wins the case. Read more",
+  "image_url": "https://assetsio.gnwcdn.com/MindsEye-cover-art-showing-two-male-characters-with-their-backs-to-each-other-holding-guns-as-drones-fly-around-them.jpg?width=690&quality=85&format=jpg&auto=webp"
+ },
+ {
+  "id": "81e25172f6bf1ee1",
+  "title": "United Kingdom",
+  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB1S1E0YzFJODBqN1ZPb0tyeFlzUW5JVTBXSHZDMjlBUk1CWlFMYzktUk53YTVVREc5MkxNSVFLcC0yc3JHY19QXzVlTFVNdw?oc=5",
+  "source": "AP Top Stories",
+  "category": "trending",
+  "published_at": "2026-11-29T11:40:58Z",
+  "summary": "United Kingdom AP News",
+  "image_url": null
+ },
+ {
+  "id": "44ba60124c7d9469",
+  "title": "Maryland",
+  "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBZRGdzVEt5MGozbEdfX3ZFZ0dObnBUQmctdWtPeDB1dGhaUkhOeTBkQ2FlbktvTk5zN1JxWWNuTk9ydUp3NHc?oc=5",
+  "source": "AP Top Stories",
+  "category": "trending",
+  "published_at": "2026-11-29T11:37:58Z",
+  "summary": "Maryland AP News",
+  "image_url": null
+ },
+ {
+  "id": "c4c46d852d142562",
+  "title": "Baseball",
+  "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1zNldiT1p2dkhWMnhBcGJxUkZ6bXVZaTVOckNJX1ZZbE1rNUd1VkFLek9fS216ck84NVpYdXJ6emJpQ1ZHQ2c?oc=5",
+  "source": "AP Top Stories",
+  "category": "trending",
+  "published_at": "2026-11-29T11:37:57Z",
+  "summary": "Baseball AP News",
+  "image_url": null
+ },
+ {
+  "id": "7f104a9c7ba4096c",
+  "title": "Tennessee",
+  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5oTF9ybnpkOUF1YjVDdnBKbGoxdFBtSHNUejlCLU5YeE9ZY1c2UUs2eFd6NXNZN2FYWVZ1UzlPQWVsNS1UVDZN?oc=5",
+  "source": "AP Top Stories",
+  "category": "trending",
+  "published_at": "2026-11-29T11:37:56Z",
+  "summary": "Tennessee AP News",
+  "image_url": null
+ },
+ {
   "id": "5668c7ec7d5fa31c",
   "title": "College football | Latest News & Updates",
   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBscF9PZzh5MHFsTGlQMzFZMkRHaDdBbmdwSFhoMGhRb0pwZzB2b2FDNXZNcUlLVnl6WlpTWFVsRXNmQlphSFd1WTdPSWQ0VUlr?oc=5",
   "source": "AP Top Stories",
   "category": "trending",
-  "published_at": "2026-11-29T11:27:28Z",
+  "published_at": "2026-11-29T11:37:55Z",
   "summary": "College football | Latest News & Updates AP News",
   "image_url": null
+ },
+ {
+  "id": "4b82061337b5b4c3",
+  "title": "New York",
+  "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5rcktUOGcwZkc4MnZkNHpWdFZsRzBQeDVSVXNiRzBqblc5eWdvTWV4bWxDaUN0aDZva3VtSzdxMjlmRVpCTUE?oc=5",
+  "source": "AP Top Stories",
+  "category": "trending",
+  "published_at": "2026-11-29T11:37:55Z",
+  "summary": "New York AP News",
+  "image_url": null
+ },
+ {
+  "id": "8f824a52ffe936fa",
+  "title": "Women’s sports",
+  "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA5YWFlRTZQZWZiQ0FncVlhNVNoT3JkTmhvby1tY3ZIVC16SkU3TGpMenZyRjZPLXI3R1pBWjJMdWRGaU1MdjR5Z202akg?oc=5",
+  "source": "AP Top Stories",
+  "category": "trending",
+  "published_at": "2026-11-29T11:37:54Z",
+  "summary": "Women’s sports AP News",
+  "image_url": null
+ },
+ {
+  "id": "24b03252c383e1c8",
+  "title": "Women’s college basketball",
+  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzZ2ZYNFdBalV2VzdCaUhOS2Y1RXRzQjRmTmpRcmltVjJxOUdaVmtXUm5QSUx3ckJCcm11Z2NRdUljRVpvQmlRNF9QMUlRTHBBTDRFXzNvMDNGUEFZ?oc=5",
+  "source": "AP Top Stories",
+  "category": "trending",
+  "published_at": "2026-11-29T11:37:52Z",
+  "summary": "Women’s college basketball AP News",
+  "image_url": null
+ },
+ {
+  "id": "19db3b75adb26bac",
+  "title": "Man suspected of murdering 16-year-old girl in London was on bail, police say",
+  "url": "https://www.bbc.co.uk/news/articles/cmze7wzl9z8xo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC News",
+  "category": "trending",
+  "published_at": "2026-11-29T11:33:16Z",
+  "summary": "A candlelit vigil was held for the girl in Grosvenor Gardens on Saturday evening.",
+  "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f9b/live/2cea24a0-ebe0-11f1-99a1-253766e7ad8b.jpg"
+ },
+ {
+  "id": "7b88d293880177a1",
+  "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-29T11:29:17Z",
+  "summary": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist Reuters",
+  "image_url": null
+ },
+ {
+  "id": "4977758b9b19251f",
+  "title": "Memory shortage splits device market: phone, laptop prices rise, earbuds, appliances fall: Report",
+  "url": "https://www.livemint.com/technology/memory-shortage-splits-device-market-phone-laptop-prices-rise-earbuds-appliances-fall-report-11795951362205.html",
+  "source": "Mint Technology",
+  "category": "trending",
+  "published_at": "2026-11-29T11:22:41Z",
+  "summary": "Memory shortage splits device market: phone, laptop prices rise, earbuds, appliances fall: Report",
+  "image_url": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech1_1734536428801_1734536438047.jpg"
+ },
+ {
+  "id": "4995c56b80d8ccb8",
+  "title": "Bertelsmann India Investments bullish on domestic IPOs; eyes around six deals a year",
+  "url": "https://economictimes.indiatimes.com/tech/startups/bertelsmann-india-investments-bullish-on-domestic-ipos-eyes-around-6-deals-a-year/articleshow/136265440.cms",
+  "source": "ET Tech",
+  "category": "trending",
+  "published_at": "2026-11-29T11:20:13Z",
+  "summary": "BII continues to be \"very bullish\" on the domestic IPO market for tech companies, which Makkar called one of the top return and exit drivers for Indian startups. He pointed to BII's portfolio company Shiprocket, whose IPO this year opened at a 35% premium.",
+  "image_url": "https://img.etimg.com/photo/msid-136265440,imgsize-803523.cms"
  },
  {
   "id": "46f99d55ffbce6ea",
@@ -37,16 +157,6 @@
   "category": "trending",
   "published_at": "2026-11-29T11:17:23Z",
   "summary": "College sports AP News",
-  "image_url": null
- },
- {
-  "id": "57f682f19155a711",
-  "title": "Artificial intelligence",
-  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4Qi1oeTk1Z21hMnphRDg4Q3FlR1NuQmd0RUpidzBDU3A4YVRlVlZoMnZDbFVNSXA5bWVtUU55UkFqaXBVR1JqY29Sd0Q4NUZOOWtSNFJEWmVZUQ?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
-  "published_at": "2026-11-29T11:15:45Z",
-  "summary": "Artificial intelligence AP News",
   "image_url": null
  },
  {
@@ -80,6 +190,36 @@
   "image_url": null
  },
  {
+  "id": "9ce3ae7d2e353d04",
+  "title": "NHL roundup: Devils' Connor Hellebuyck faces Jets, beats former team",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdlJmejRuLUdmdjVtenNpZDVFWFhpa3JQdHBhN1Q3bDVUekpkM0RnOEdzdEZzYlR5eUc0Qm9DVVpNYWlIWW8yVnJTeEM1UDBFVUllaFR3Y0txUGR5TlRqYS1WRHhUR2lUOWw5SG1MWV9fU3gzMmIzNWFsaFg4ZC1VWldtaG12emFJV3dfTEV0OEtIbk5VRTN0aXUzWm9iZGRxdXg1ZTg0ZnVzODhwS3dxODE5VQ?oc=5",
+  "source": "Reuters Media",
+  "category": "tech-ai",
+  "published_at": "2026-11-29T11:09:43Z",
+  "summary": "NHL roundup: Devils' Connor Hellebuyck faces Jets, beats former team Reuters",
+  "image_url": null
+ },
+ {
+  "id": "db48687295cd746c",
+  "title": "Houthis threaten Saudi Red Sea ports as coalition mounts 'military response'",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTlZHa0o4YTdXZkgwYlJwQ2lmQ3ZvQ3FGOHZxcVZ5T281WGl5YUI1RE83NExhSmxEOVM2UEpjakoxWDhhMkdFY205VjNycnZuSGVKTlhJcjFsTXpvblVWRnJVVmF0ankyQXFQY0NiNU13aVU1cks5WFZNS2x4clpxZ1VzRmVuWVhUSElHT1JqZV94MjMwcGpwaF9QamRXRWtKRE41T19yQnVRZzVsR292NUZTbFl0NjNsMzItS0N0QWlVQUoxc3dJeFJRSQ?oc=5",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-29T11:05:42Z",
+  "summary": "Houthis threaten Saudi Red Sea ports as coalition mounts 'military response' Reuters",
+  "image_url": null
+ },
+ {
+  "id": "351a5b1842094ad0",
+  "title": "Army plans to detonate dangerous chemicals in Iowa despite a court order blocking permit",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSHU3NmsxWHB4a0x6ZTdpdG9ZWWlqS29GMXowZ3BEQndXZVBuU0tBc1EycDY2blB2SnNhV3pxTHctWDNFajhDWENxRlVzbHBTU193TjZsVVhXQlB3ZTZwQUZNT25KWDM5bWxXTG9FSUtvOW9zZ0wwTFBsTmFGcHZEOWlvN1QzanQtd1hQYzNR?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-29T11:05:41Z",
+  "summary": "Army plans to detonate dangerous chemicals in Iowa despite a court order blocking permit AP News",
+  "image_url": null
+ },
+ {
   "id": "9258a833ab662ffb",
   "title": "Latin American News | Latest Latin American News",
   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ndGJHcWFWd3JYNVhLbDFQbjRLNDZnWlVPRUVlS0FQcVhBTzI4emRPS2dwZ2pzWWphdzZ1YXl0T0l2X1UwT1drcXliZnM?oc=5",
@@ -87,6 +227,16 @@
   "category": "trending",
   "published_at": "2026-11-29T11:05:39Z",
   "summary": "Latin American News | Latest Latin American News AP News",
+  "image_url": null
+ },
+ {
+  "id": "5b58a7a369a0545a",
+  "title": "My Fan Picks",
+  "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBRbWM5ZDY2WmNLMDRDdmxqcUZCcWxreWJkUF84bmpCU2NTSHRjWHhCeDZHWE5LTGQ1Z3RneS02N2t4Sjdh?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-29T11:03:59Z",
+  "summary": "My Fan Picks AP News",
   "image_url": null
  },
  {
@@ -100,16 +250,6 @@
   "image_url": null
  },
  {
-  "id": "b2ae056f78b42209",
-  "title": "College Basketball News: Rankings, Scores, Stats & More",
-  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55MXM5MlpRTTFlUTBkcGw2VnpuTERsQWdubVBLNDBiNmNveU5WVE1VU2hFbXhpZWpDSlh5Ujllb0tnazQwRnAzc3BQWHBhcXRDanRJ?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
-  "published_at": "2026-11-29T11:03:56Z",
-  "summary": "College Basketball News: Rankings, Scores, Stats & More AP News",
-  "image_url": null
- },
- {
   "id": "f6c9f6088ba63532",
   "title": "Colorado",
   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE55NzRWcFFacl9yS3lkM2R2SjRkYlZqa2E1QUYzOGdQU0V5US1OdlA5c1U3RmZyM0kzOGswNkVzNjhCem9OX1E?oc=5",
@@ -117,16 +257,6 @@
   "category": "trending",
   "published_at": "2026-11-29T11:03:56Z",
   "summary": "Colorado AP News",
-  "image_url": null
- },
- {
-  "id": "3505dd9f79d10529",
-  "title": "Rugby",
-  "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBGdm1kT2tMRTRtU1BOOHN2U1otMVBuOEd1cEVKS1U0aUdGYXpwbzFmNzlMRHhHVFRFOE5fNVdnQ0xQUQ?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
-  "published_at": "2026-11-29T11:02:37Z",
-  "summary": "Rugby AP News",
   "image_url": null
  },
  {
@@ -190,6 +320,26 @@
   "image_url": null
  },
  {
+  "id": "c76a876c8db9bdf2",
+  "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today",
+  "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBwMFNyak8wbjBIcmRoX2hyLUNMU3o2NzFoa3UtTFl4UUFQU18tWnVzUWxhZGsxRS1IRXFWdWhoVQ?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-29T11:02:34Z",
+  "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today AP News",
+  "image_url": null
+ },
+ {
+  "id": "d17fb8af45bfdca9",
+  "title": "NHL Scores, News & Stats | Latest NHL News",
+  "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE95bFRBdmVKUk5rWWVXSkN6WVgzRzA2S3RDQ1o3eDYxWFBISC1MSXdadkNXMy1LdU5yTEYtbDZ4SQ?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-29T11:02:33Z",
+  "summary": "NHL Scores, News & Stats | Latest NHL News AP News",
+  "image_url": null
+ },
+ {
   "id": "6d8591f12719462a",
   "title": "Samsung Electronics gears up for debut of its first humanoid robot",
   "url": "https://economictimes.indiatimes.com/tech/technology/samsung-electronics-gears-up-for-debut-of-its-first-humanoid-robot/articleshow/136265084.cms",
@@ -230,6 +380,16 @@
   "image_url": "https://assetsio.gnwcdn.com/the-sunday-papers-big.jpg?width=690&quality=85&format=jpg&auto=webp"
  },
  {
+  "id": "9f3917c07d2cc585",
+  "title": "You can grab a whole Windows on Arm laptop with Snapdragon for just $249 this Cyber Monday",
+  "url": "https://www.windowscentral.com/hardware/hp/over-1-000-people-already-bought-this-snapdragon-c-laptop-in-the-last-month-and-for-cyber-monday-its-now-down-to-just-usd249",
+  "source": "Windows Central",
+  "category": "tech-ai",
+  "published_at": "2026-11-29T11:00:00Z",
+  "summary": "Looking for a super cheap, entry-level Windows 11 laptop that lasts all day? Look no further than the HP OmniBook 3 with Snapdragon C, all for $249.",
+  "image_url": "https://cdn.mos.cms.futurecdn.net/TfeAmBcd5kPwtbQUMe7w2D-1920-80.jpg"
+ },
+ {
   "id": "12c4c1b8094fa187",
   "title": "China",
   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE14cmpvQUJHVjlsSjVVdzJUM0J1eXhnTU1ZLVRkS1IzOGRsOGRwaG5ER2ZITExjOTJ2MjI3Qk94V3J5QQ?oc=5",
@@ -263,8 +423,8 @@
   "id": "af74d54dfbfcad3f",
   "title": "Southern California Trojans football",
   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JTURxTlRkZ3lkM2dXTzZDTVFLMmFmRTJxOGxOX2RPbXlXd0RmbV8yaHJ6MDNtQ1RNenl5MWhyc250R1dRaEZUS3V6LUJvenNoY2M1R3o4Vk84MFdSOFM0bnhwZVRham9SNEpN?oc=5",
-  "source": "AP Business",
-  "category": "trending",
+  "source": "AP Technology",
+  "category": "tech-ai",
   "published_at": "2026-11-29T10:54:50Z",
   "summary": "Southern California Trojans football AP News",
   "image_url": null
@@ -330,16 +490,6 @@
   "image_url": null
  },
  {
-  "id": "db48687295cd746c",
-  "title": "Houthis threaten Saudi Red Sea ports as coalition mounts 'military response'",
-  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTlZHa0o4YTdXZkgwYlJwQ2lmQ3ZvQ3FGOHZxcVZ5T281WGl5YUI1RE83NExhSmxEOVM2UEpjakoxWDhhMkdFY205VjNycnZuSGVKTlhJcjFsTXpvblVWRnJVVmF0ankyQXFQY0NiNU13aVU1cks5WFZNS2x4clpxZ1VzRmVuWVhUSElHT1JqZV94MjMwcGpwaF9QamRXRWtKRE41T19yQnVRZzVsR292NUZTbFl0NjNsMzItS0N0QWlVQUoxc3dJeFJRSQ?oc=5",
-  "source": "Reuters World",
-  "category": "trending",
-  "published_at": "2026-11-29T10:49:25Z",
-  "summary": "Houthis threaten Saudi Red Sea ports as coalition mounts 'military response' Reuters",
-  "image_url": null
- },
- {
   "id": "e9cb15557799579a",
   "title": "Grand Theft Auto 6 took so long to make partly because of all the different ways Jason and Lucia can hold stuff: 'It was a massive pain'",
   "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-took-so-long-to-make-partly-because-of-all-the-different-ways-jason-and-lucia-can-hold-stuff-it-was-a-massive-pain/",
@@ -353,8 +503,8 @@
   "id": "65be3b53e5738187",
   "title": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says",
   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV21PbzhmclNPajRGeHd3Rk9BekIwOHMzREY2RERTT3V5d0JOZmdsM0NXVzM5YWljUXJvaHFLbG5Eck1hc1RjUUtrVGpWb3Fqei1RTmJ3RlgtR21zZFhaZUJhR01oRVBSVUNCXzZwQkd6MFhnWTRkbXdqNUlWS3ppVjdLQmZTZHFRcF90bDBNaXlHMU5SeTZnUkU4M25aT3RKWE9Wc3RrdlE1anVNUU9fMEFaaElnRWR5NFRLYWJNcG9QeFNRWUR1dDNMMA?oc=5",
-  "source": "Reuters World",
-  "category": "trending",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
   "published_at": "2026-11-29T10:44:12Z",
   "summary": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says Reuters",
   "image_url": null
@@ -380,63 +530,13 @@
   "image_url": null
  },
  {
-  "id": "81e25172f6bf1ee1",
-  "title": "United Kingdom",
-  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB1S1E0YzFJODBqN1ZPb0tyeFlzUW5JVTBXSHZDMjlBUk1CWlFMYzktUk53YTVVREc5MkxNSVFLcC0yc3JHY19QXzVlTFVNdw?oc=5",
+  "id": "18d9031b39df14c4",
+  "title": "Cricket",
+  "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBfY1ozNUxwdEpqZFVSUXZlNG5IM3FGMzFJVUg2ZjIwVXpxWmMxNmppaUJDbTNWQS0zR1NPbW5pZTJzTGY3?oc=5",
   "source": "AP Top Stories",
   "category": "trending",
   "published_at": "2026-11-29T10:41:01Z",
-  "summary": "United Kingdom AP News",
-  "image_url": null
- },
- {
-  "id": "c4c46d852d142562",
-  "title": "Baseball",
-  "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1zNldiT1p2dkhWMnhBcGJxUkZ6bXVZaTVOckNJX1ZZbE1rNUd1VkFLek9fS216ck84NVpYdXJ6emJpQ1ZHQ2c?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
-  "published_at": "2026-11-29T10:39:20Z",
-  "summary": "Baseball AP News",
-  "image_url": null
- },
- {
-  "id": "24b03252c383e1c8",
-  "title": "Women’s college basketball",
-  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzZ2ZYNFdBalV2VzdCaUhOS2Y1RXRzQjRmTmpRcmltVjJxOUdaVmtXUm5QSUx3ckJCcm11Z2NRdUljRVpvQmlRNF9QMUlRTHBBTDRFXzNvMDNGUEFZ?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
-  "published_at": "2026-11-29T10:39:18Z",
-  "summary": "Women’s college basketball AP News",
-  "image_url": null
- },
- {
-  "id": "7f104a9c7ba4096c",
-  "title": "Tennessee",
-  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5oTF9ybnpkOUF1YjVDdnBKbGoxdFBtSHNUejlCLU5YeE9ZY1c2UUs2eFd6NXNZN2FYWVZ1UzlPQWVsNS1UVDZN?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
-  "published_at": "2026-11-29T10:39:18Z",
-  "summary": "Tennessee AP News",
-  "image_url": null
- },
- {
-  "id": "8f824a52ffe936fa",
-  "title": "Women’s sports",
-  "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA5YWFlRTZQZWZiQ0FncVlhNVNoT3JkTmhvby1tY3ZIVC16SkU3TGpMenZyRjZPLXI3R1pBWjJMdWRGaU1MdjR5Z202akg?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
-  "published_at": "2026-11-29T10:39:17Z",
-  "summary": "Women’s sports AP News",
-  "image_url": null
- },
- {
-  "id": "c92eda8ed01b8683",
-  "title": "New York City",
-  "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1aUE95RnBsNG43aExLc2FpVnVpRDlBdi1RWE9ISWxnNUdlbzNUajk2c04yMVlrTHEtOEV0NEFOVlZwMUNWeWNsZDJZOUI?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
-  "published_at": "2026-11-29T10:39:17Z",
-  "summary": "New York City AP News",
+  "summary": "Cricket AP News",
   "image_url": null
  },
  {
@@ -460,33 +560,43 @@
   "image_url": null
  },
  {
-  "id": "5b58a7a369a0545a",
-  "title": "My Fan Picks",
-  "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBRbWM5ZDY2WmNLMDRDdmxqcUZCcWxreWJkUF84bmpCU2NTSHRjWHhCeDZHWE5LTGQ1Z3RneS02N2t4Sjdh?oc=5",
+  "id": "57f682f19155a711",
+  "title": "Artificial intelligence",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4Qi1oeTk1Z21hMnphRDg4Q3FlR1NuQmd0RUpidzBDU3A4YVRlVlZoMnZDbFVNSXA5bWVtUU55UkFqaXBVR1JqY29Sd0Q4NUZOOWtSNFJEWmVZUQ?oc=5",
   "source": "AP Technology",
   "category": "tech-ai",
-  "published_at": "2026-11-29T10:04:30Z",
-  "summary": "My Fan Picks AP News",
+  "published_at": "2026-11-29T10:12:25Z",
+  "summary": "Artificial intelligence AP News",
   "image_url": null
  },
  {
-  "id": "c76a876c8db9bdf2",
-  "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today",
-  "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBwMFNyak8wbjBIcmRoX2hyLUNMU3o2NzFoa3UtTFl4UUFQU18tWnVzUWxhZGsxRS1IRXFWdWhoVQ?oc=5",
-  "source": "AP Technology",
-  "category": "tech-ai",
-  "published_at": "2026-11-29T10:00:31Z",
-  "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today AP News",
+  "id": "bc5e6b7919c4c784",
+  "title": "Iowa",
+  "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5jSUQ3cXJIb1gtaUVuTjVUcGpiQUpQQmc4MHhNblZhY2tPeU9HaHl2TFdzYUxqcnloc2RFM3FrYzk?oc=5",
+  "source": "AP Top Stories",
+  "category": "trending",
+  "published_at": "2026-11-29T10:04:28Z",
+  "summary": "Iowa AP News",
   "image_url": null
  },
  {
-  "id": "d17fb8af45bfdca9",
-  "title": "NHL Scores, News & Stats | Latest NHL News",
-  "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE95bFRBdmVKUk5rWWVXSkN6WVgzRzA2S3RDQ1o3eDYxWFBISC1MSXdadkNXMy1LdU5yTEYtbDZ4SQ?oc=5",
+  "id": "56e67e26affc098b",
+  "title": "Spaniards vote in an election dominated by housing issues and potential far-right gains",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSFBjanZhMmg5aS1PUmdub0NFWWNCSTh5MlRzMjdNTUYwMW5uRTVONUVwVDFXbE9tZUtBNWE1cHVIajlzdlI0Sy1aN0plQWM3TnBSRThBeHNpMjMyNEJqSGROV3pxc3JOSllhaTRKcUczM2dFRGdHX3g5UXlUNHRkWndFd3NtTjRna3lRaGJYN1Z3OS1mSE5kZ0otb2FqVU1kMS1zamNnNA?oc=5",
   "source": "AP Technology",
   "category": "tech-ai",
-  "published_at": "2026-11-29T10:00:29Z",
-  "summary": "NHL Scores, News & Stats | Latest NHL News AP News",
+  "published_at": "2026-11-29T10:03:00Z",
+  "summary": "Spaniards vote in an election dominated by housing issues and potential far-right gains AP News",
+  "image_url": null
+ },
+ {
+  "id": "ebe5161bb2f42101",
+  "title": "Chicago Bears",
+  "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9TQXJ4TXBndldXTnVpTmdqWmpING5za3hxNEZkMWZ0RDZ5QVF0cko4djRUaEhvRmlYQzRkSl9CUVo2djNPMDQ5a0RPSjc?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-29T10:02:24Z",
+  "summary": "Chicago Bears AP News",
   "image_url": null
  },
  {
@@ -520,16 +630,6 @@
   "image_url": null
  },
  {
-  "id": "20db709705bd7a53",
-  "title": "Latest news",
-  "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5VTmszLTZ2Z0NXaUtTRlVld2thUHQ0OXRaYXV0cGlMNGE1b1EyN3JoajJfeWR6ZEVESG5sLWd1dFpjZXZiUzlqb0ln?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
-  "published_at": "2026-11-29T09:43:41Z",
-  "summary": "Latest news AP News",
-  "image_url": null
- },
- {
   "id": "43bd6a7db9da98c6",
   "title": "The incredible HP OmniBook Ultra 16 with RTX Spark is $500 off for Cyber Monday",
   "url": "https://www.windowscentral.com/hardware/hp/this-incredible-rtx-spark-laptop-from-hp-is-already-usd500-off-for-cyber-monday-just-weeks-after-it-first-launched",
@@ -543,8 +643,8 @@
   "id": "19ccde866ad9e956",
   "title": "Fresno State squares off against South Dakota State",
   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMWJpY1R4WTVYVW1FNjdWbzNaRzBlNmtfbVVCT1hlMldLVms3WTRILXpta1RGUkJPVHN1NXpHMlgwLWlZaFRTRk5pV3FlQlZyV1lhQXpyQzZrRndLZENrOTdIWFdJZFF5UjNoV3d2MU1ubC1KVXctb2dQa2QxUklBMEI4UGhsU29XbTZkUFNMRm1mYTc1YTNlelB6RDNXekhaUVNaTDJLX1R2aDl6ZkJ3TVBsTURoMGkycWJpVER6TFBOUWdCaFhVRFUzdzBmT0lKc21vZUdB?oc=5",
-  "source": "AP Technology",
-  "category": "tech-ai",
+  "source": "AP Business",
+  "category": "trending",
   "published_at": "2026-11-29T09:42:00Z",
   "summary": "Fresno State squares off against South Dakota State AP News",
   "image_url": null
@@ -553,8 +653,8 @@
   "id": "9189263947ef9eba",
   "title": "Marquardt leads Eastern Washington against Wyoming after 21-point game",
   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdWs5aDJiVDBOYWJZeWJtS3piY3ZDekQ5eS1GNENJbXJIVEFzbnpma3c4ZU82cnlBQ1lzN2t0MzRJTnZWRmFGNUpTME9meFZaLVBvcXNuckxuZkRzYVc1eHdWZ19meEZIdG1Zd0xYZDFkZFNfckRZekJ0Y1VhVkVSR1lrZ1h1UTJ2Y19CYnBlV2dnazV1MUNBLUpZaWZSNlpsc2gxcWxKQ0k3M1E0Tk9waDVvSXpIU09uTDc0MWV3ZnFXaXh6Qi1La19mWU8wRzNMR21jYlRjaUY5UkNESXNjWlhhNA?oc=5",
-  "source": "AP Technology",
-  "category": "tech-ai",
+  "source": "AP Business",
+  "category": "trending",
   "published_at": "2026-11-29T09:42:00Z",
   "summary": "Marquardt leads Eastern Washington against Wyoming after 21-point game AP News",
   "image_url": null
@@ -620,6 +720,126 @@
   "image_url": null
  },
  {
+  "id": "98b4317452ac8b4d",
+  "title": "Nicholls State plays Texas State following Dent’s 21-point performance",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWW0xdzgwaUNNa0FxRUtqS2cySkpjSTVUWUR3Z3N4NS0xRVE2OEJVaHloVFgzTUdaRFNiWHNDNzFNTmt4U1dIUWMwdXNJYVpFaG1nN0ozc3ZVeGxyYlkyRmVKQVV4RXp5OU9Mel9yMGhseXRiVlJzQ0ZRMUZCRTRLV1pfbmRwc2RHOW4yZXFVcG84QTFZbW1VRTh6Q0JKZ19DR0tMRlg2cXVralhNM3p1WW1IanNMQ09sWUhTWlNwX0hqTWlCcnYwT1dyWXg2NXBld3RR?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-29T09:42:00Z",
+  "summary": "Nicholls State plays Texas State following Dent’s 21-point performance AP News",
+  "image_url": null
+ },
+ {
+  "id": "f09e444262ab1159",
+  "title": "Dayton Flyers play the No. 24 Memphis Tigers",
+  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQ0FOOXBfTjhRRmNZUV93RU8xaE5iZW95OXV6WlRRTjRNTDU5WmJjbDUzOEN5N2pXUWRLaUltV05meGdnTDY2bWdCTjIwQ183eS14LWdTQ0hQT3ZZMk9lRFh5NWtFd0U5LTA0dEZidUdJaUpkSmo0blhaZGt6QXUycHpOR283SXZSNUt6a0tONnRkTFQ2VHBKWUFRYjFMWV9sQmJ5R0NxSGtEUHppbHAyVS03UU50V2hETG40X29JdU5PSkoxS25Db2lJUDhTYk5CSmkyNFIySEc2Tkc3cUZr?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-29T09:42:00Z",
+  "summary": "Dayton Flyers play the No. 24 Memphis Tigers AP News",
+  "image_url": null
+ },
+ {
+  "id": "d9a26555487781a6",
+  "title": "American takes on Hampton after Collins’ 20-point game",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYVBTeU5PUF9HY2dVcUJZQjlpc05EZUs2a0c1NHUwMnJPUkx5a3pQb1M4V0JKOXB2RnhXR1ljOWxhTzAzN3RQalI0Y3VWRmlIUGpnSDV0Rm8zTTVUUnN6Z2N1ZGY0SjVpYlBERnBQZ1V4NWJLQW1zRnp0WU1ya3pzN2dqSkcwTDFRRW5BTm1obTRDTnJjdXU3cW1xWVJyY1NyU2xZZW4tUVFCMzllMnZoa19GRWJJcU4w?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-29T09:42:00Z",
+  "summary": "American takes on Hampton after Collins’ 20-point game AP News",
+  "image_url": null
+ },
+ {
+  "id": "e904d487974bb0bf",
+  "title": "James Madison hosts William & Mary after Lee’s 20-point showing",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQjhlRDdhMTZfX3NOeVZYcXQ4RjlQNWFNRlkyQVBOOTI4VEZRcUo1SDk2bVFjV0J0cDNRQmhHRGVES2xQaTR1Vm5ZRlZMc3c0bjl1RGJvUkxtZ3RwNmIyR3B1X1lZSkwwZjBEcnJBeWJ2V3d1S1NNYl95SXRMbnljNkE5M2JWcU9Fd25EWXJ3NnMxVzFWOTBXQUp6Qi1vT1ZhQVlidU0wUFk0RFR5SjhaOF9Wb2lnbDJwX1VfQk5lVFpDMF90dWFjRFB5SXdjZ1J6?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-29T09:42:00Z",
+  "summary": "James Madison hosts William & Mary after Lee’s 20-point showing AP News",
+  "image_url": null
+ },
+ {
+  "id": "ab6582837aefc66e",
+  "title": "North Texas squares off against Drake",
+  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNOFgyYzFGSVVLV0Vyc1lkSi1FR283LTUtamphdHdMbmhJVlk2SEV6WEtTWVAyOTN5cXh2aWFGSEUyTEVrSUFqQkpJYnR2M19ITE9ZQ2FaYmFod3piNVVMdE9zWnlyWHhLTEVkMjFZVDBRUjQwcThuNGZucGQ5blpycGpjYzMzVTVpXzNMV2wxT0VJbUdmTzJmZUE1aGJNYjh1U3J1N29yaXlfM3Y1OVc2b3AxNklYTHFuczMzbkJhYUl0RXdraW1aOHJsN01Jc0dxS1I4M2RJWjYtUDlybGUw?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-29T09:42:00Z",
+  "summary": "North Texas squares off against Drake AP News",
+  "image_url": null
+ },
+ {
+  "id": "68bec9e352e4ef88",
+  "title": "Frison and Wichita State host Southeast Missouri State",
+  "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQdjZ2SE5xUXdZWVhEeHZYZU94amk3dnROLTFpNmxUUlNyVF9aM3RlYWxqUmltcXdDM1lHdUdQVUhULWFaZDEzUE8tZ0VoMmtWT2g3TEVqQjg1dzJ4UnZzaTBodWw5dk9XbG9fMWk0WjAxc1hpbzV1RWRUUS1Cb3piRHUyTG5xUTBFblBOTXBpUk9Ma0tzNTlZOU1HUTVDNmVWVHVmRXlJTWUwWTNNMUVlR0t2cVA1VFFLNDgtbEpMVFVtSTNCekgweWctaGhJS2F1R1lmdXVSQ2pHRndHQmFDS3R0REh1OHZWcXJyZmRR?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-29T09:42:00Z",
+  "summary": "Frison and Wichita State host Southeast Missouri State AP News",
+  "image_url": null
+ },
+ {
+  "id": "a94da0b574bc05e9",
+  "title": "Vermont visits Hofstra on 3-game road slide",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZlBLSmhrLVNlcXpldWVIc3lMVDg4TXZRRExmNFIxeHlnNE1FcnM2OURuVU44MlRFQXluTFZXeS1VakpOUC1KSG13WlpMWEcwSno4ZWlpdzNnWnNJRHhLYXlSemlsQ3FULVRadkNDU0tBeWZrcHowNXJXU0VyeU9zOEZlMFMtVXBLYlUwcTl4NU5hVGluMlJmYjF3Z0gtTWxQM3AwaE5mZG9FRlY2bmc5VlJMN0J2MkpaVktHNURnUHFiQlU?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-29T09:42:00Z",
+  "summary": "Vermont visits Hofstra on 3-game road slide AP News",
+  "image_url": null
+ },
+ {
+  "id": "eb8ee84dbe454463",
+  "title": "Missouri State faces Lindenwood, seeks 6th straight home win",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWHhxSDY5NEJXVkF3MkxzallFM1hfN1BtTXFqMXRjQzA1bU1DVGx1VENlSU9HbDVlNm5ORUQ2SHZ6TUNsSFRqUklRU2ZoM3VoYm1oaEJfRnAzdmdnOFg3YXYwZm03SHZqak1JNkJzem1nMy0wMUhZZ3dsclg5bHF5Z2szN1RNNjE3TXFCZTRTd2NZU0o3ZEZaXzdlQTgxR3RDV0c0UUdJa2loZ0R0UExZdWZ2eDdKREtHMXhsR1l4WEVXU044MDhJZjhRQ0QyMnJBNDRPTA?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-29T09:42:00Z",
+  "summary": "Missouri State faces Lindenwood, seeks 6th straight home win AP News",
+  "image_url": null
+ },
+ {
+  "id": "3ad24eb3858ab6ba",
+  "title": "East Tennessee State hosts Morehead State after Parker’s 42-point game",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQanhiNl9rTjE3S1VSZXBrSVVEeXJGYnNGdDBqWW1pUVNtZklPTzJuOHFFeFVLeHlZZlVpNUdFTjdEWDN2UmtlQnV4WDR0VHplTHZMd2JmejMxUnBxbXJRRnRIVW5aMDJDLUxkOU5iaTl6R1UxYW5rUTMxdW1pa0lLdVNLdVk0N0ZWcVYtZ09rTVhqc3ZIRWRGVnZwMFRHbFRYN2duOXNWX3AydnVKWU1QLTExVURDMnlXUUkwMS0yV1FYaGlubWh5XzRoY1Q?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-29T09:42:00Z",
+  "summary": "East Tennessee State hosts Morehead State after Parker’s 42-point game AP News",
+  "image_url": null
+ },
+ {
+  "id": "ee6819bc938cee3e",
+  "title": "Boise State plays North Dakota State",
+  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTWdBOEJQcnJJdENZbUlTNEdHZzJydkU5cjZpMWszVlZKWjgzeTlVWDAwUWdQX2dBUWJORVR6eFhLVE9rWTJkbVVWamNiTkFZc0NDclVuaktUTmNyNFQ0b2I1ODRmTlNnRDhzbWtkb1Q3bUhYOEx3LUVIbnhralpfcFM0bDgzYmRVeVdGajFFbWlWa2VIa3kxVHBFYlYtTkdmR1pYcEhvZ1JhMWN4Unk3LU9NMTRSV1R1TzRQQUR0Sm5SZ3BCRGp6aGN1Z1pDVnlXWXJBX2dwb1BxN0VrTU93?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-29T09:42:00Z",
+  "summary": "Boise State plays North Dakota State AP News",
+  "image_url": null
+ },
+ {
+  "id": "dbf06332b3db4c15",
+  "title": "Ohio",
+  "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE8xOXluQWtwTGprc2dkRnBmUEJuU1BmWjlsNFNmb1pZRF9NYTJySnF0WTVnTDZDZEZETXZHQkpZdWU?oc=5",
+  "source": "AP Top Stories",
+  "category": "trending",
+  "published_at": "2026-11-29T09:41:25Z",
+  "summary": "Ohio AP News",
+  "image_url": null
+ },
+ {
+  "id": "c92eda8ed01b8683",
+  "title": "New York City",
+  "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1aUE95RnBsNG43aExLc2FpVnVpRDlBdi1RWE9ISWxnNUdlbzNUajk2c04yMVlrTHEtOEV0NEFOVlZwMUNWeWNsZDJZOUI?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-29T09:39:17Z",
+  "summary": "New York City AP News",
+  "image_url": null
+ },
+ {
   "id": "8d3613ff7b3bae07",
   "title": "Middle East News | Latest News From The Middle East Today",
   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE05b1dqSlZ2X2tIcTFyZ0NfdEQzaGpTQzBhWUV5Rk5tZkowNU95RWd5ZkJqQWRINDFkSGhCM19BazF6VndzclpBNHhB?oc=5",
@@ -653,8 +873,8 @@
   "id": "16304d8522abe94a",
   "title": "Iran war",
   "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBDN3lZVFNqZFYweXk0alB5QjFaRmRNM19UM1JnTjFMMWFlTmxWdENnb25wQ005aDZ2bGtNYTRsaTI?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
+  "source": "AP Technology",
+  "category": "tech-ai",
   "published_at": "2026-11-29T09:29:08Z",
   "summary": "Iran war AP News",
   "image_url": null
@@ -667,6 +887,36 @@
   "category": "trending",
   "published_at": "2026-11-29T09:26:04Z",
   "summary": "Automation, robots, AI: test your business creativity with Edition 260 of our weekly quiz!",
+  "image_url": null
+ },
+ {
+  "id": "20db709705bd7a53",
+  "title": "Latest news",
+  "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5VTmszLTZ2Z0NXaUtTRlVld2thUHQ0OXRaYXV0cGlMNGE1b1EyN3JoajJfeWR6ZEVESG5sLWd1dFpjZXZiUzlqb0ln?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-29T09:24:30Z",
+  "summary": "Latest news AP News",
+  "image_url": null
+ },
+ {
+  "id": "7129039b71518a1b",
+  "title": "NFL Scores, News & Stats | Latest Super Bowl News",
+  "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9fRi02OXd4bXBMeDZqWl9nMVZwbF9YY3QyQzluc1o4U2RIR1VWMGR6VjVzTjVuSlFtOVVpeWhRRQ?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-29T09:24:02Z",
+  "summary": "NFL Scores, News & Stats | Latest Super Bowl News AP News",
+  "image_url": null
+ },
+ {
+  "id": "098ecfa4a2775199",
+  "title": "CTRM.O",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9kN09HUThDakJpTW5qNWNELXBVMWViRDdTNVA1MnlYVDh1X1A1WXZ2LXlNLVlHUTNjV19welFPOFcwS3JRSG9DMUdERV9ERnZNWWVFVVF6NkJWaHRrb19IelNxRVhBMlpW?oc=5",
+  "source": "Reuters Markets",
+  "category": "trending",
+  "published_at": "2026-11-29T09:20:56Z",
+  "summary": "CTRM.O Reuters",
   "image_url": null
  },
  {
@@ -753,8 +1003,8 @@
   "id": "7124df792bbb33eb",
   "title": "Pakistan will send troops to Saudi Arabia to bolster defenses following Houthi attacks",
   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMFBIS1BJX2RQNUdTMTF3c3pzcGhzMHl1VWZ1Z0NXNVdKa2ZnMHlWVXd0bUpoU1VWSFE2UUZoRl84MHRLXzY2ckh5WURmVXhFM1FfV2VlcENXS3ZqZlFhd3FkbFNtOHpSZGNOT05PNW80UzRwUlIzbzdKSWdVa1FUc1BHTmhLb2hiRFJFWDhya05wMVhFLVQxM2tFR0xBUQ?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
+  "source": "AP Technology",
+  "category": "tech-ai",
   "published_at": "2026-11-29T08:51:00Z",
   "summary": "Pakistan will send troops to Saudi Arabia to bolster defenses following Houthi attacks AP News",
   "image_url": null
@@ -773,58 +1023,38 @@
   "id": "62131624316632bd",
   "title": "Patriots place WR A.J. Brown on IR",
   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSzdlNFI2SkhDU1djT3NrWjFMOVhpcDkwdHhrRFM4SG5WWEg0X0JveldyS3NzQ1ZmQ0M5T1RsNkp6OEw4T1dUYXU5eEpabVNoNzhZZHpwNVFqRTBQQ2xfbUNJWlFqN09sR1RRWnJ5QTZiczZDT3Q2Y3BMLUxYcndMWllVSQ?oc=5",
-  "source": "Reuters Technology",
+  "source": "Reuters Media",
   "category": "tech-ai",
   "published_at": "2026-11-29T08:40:55Z",
   "summary": "Patriots place WR A.J. Brown on IR Reuters",
   "image_url": null
  },
  {
-  "id": "18d9031b39df14c4",
-  "title": "Cricket",
-  "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBfY1ozNUxwdEpqZFVSUXZlNG5IM3FGMzFJVUg2ZjIwVXpxWmMxNmppaUJDbTNWQS0zR1NPbW5pZTJzTGY3?oc=5",
+  "id": "7f8763cd1be21905",
+  "title": "LeBron James",
+  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBuX19iS3NmRUxTOTI2MEdsQ0g1YUVkWmV3OTRpQ0dZNnYtcnlTWUhEOUdpYkxIUFFYOTFCejhmR255Z3pIZk4teHNvdw?oc=5",
   "source": "AP Top Stories",
   "category": "trending",
-  "published_at": "2026-11-29T08:40:44Z",
-  "summary": "Cricket AP News",
-  "image_url": null
- },
- {
-  "id": "56e67e26affc098b",
-  "title": "Spaniards vote in an election dominated by housing issues and potential far-right gains",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSFBjanZhMmg5aS1PUmdub0NFWWNCSTh5MlRzMjdNTUYwMW5uRTVONUVwVDFXbE9tZUtBNWE1cHVIajlzdlI0Sy1aN0plQWM3TnBSRThBeHNpMjMyNEJqSGROV3pxc3JOSllhaTRKcUczM2dFRGdHX3g5UXlUNHRkWndFd3NtTjRna3lRaGJYN1Z3OS1mSE5kZ0otb2FqVU1kMS1zamNnNA?oc=5",
-  "source": "AP Technology",
-  "category": "tech-ai",
-  "published_at": "2026-11-29T08:35:00Z",
-  "summary": "Spaniards vote in an election dominated by housing issues and potential far-right gains AP News",
+  "published_at": "2026-11-29T08:39:16Z",
+  "summary": "LeBron James AP News",
   "image_url": null
  },
  {
   "id": "ef3ae23f6dfcd086",
   "title": "Alex Marquez hospitalised with bronchospasm, out of Valencia GP",
   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTy1hN2NlNUFxLUxrTUxyNXMxLUhrWUs0SnJGZktLTFJEa1NUdGVmdXU1R0g5eDE3dGJmQlZfTzdpQzY4Q1o1VjRGX285NXJpMG1uX1ZoOHMyMHh6RTdZZFVBTlhNcDJPeGU1UTZmWVMwVXFPX2NIOXZicUVUOVd6ZlpSZVNmbGp5dFI0LWcwNFI2WkJ1UVQtTTd4eWkyeVF1Mm1seg?oc=5",
-  "source": "Reuters Technology",
-  "category": "tech-ai",
+  "source": "Reuters World",
+  "category": "trending",
   "published_at": "2026-11-29T08:31:43Z",
   "summary": "Alex Marquez hospitalised with bronchospasm, out of Valencia GP Reuters",
-  "image_url": null
- },
- {
-  "id": "7b88d293880177a1",
-  "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
-  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5",
-  "source": "Reuters Technology",
-  "category": "tech-ai",
-  "published_at": "2026-11-29T08:28:33Z",
-  "summary": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist Reuters",
   "image_url": null
  },
  {
   "id": "7534036f881fa15d",
   "title": "Voters in Switzerland consider easing weapons export rules in a test of country’s neutrality",
   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLXNxQktlQzBCUFNEMDUtamdtWmtQZTRxYk9ERWVoeWlqTHlaM0RmQkx0TmtpdGVXOXptZm9GUnRkSEpMOEp1Z3EtN2dyeGVqeFVtYTF3SDBoYUh3bmY0X08tUFo2N01LTk5PRFV4WXV3VHZEbWRZMHZkZ21IbmM2N1diZHBTUDhyUmVQV1V0S19WNk94SFB5ekxlRlNqem8?oc=5",
-  "source": "AP Business",
-  "category": "trending",
+  "source": "AP Technology",
+  "category": "tech-ai",
   "published_at": "2026-11-29T08:24:00Z",
   "summary": "Voters in Switzerland consider easing weapons export rules in a test of country’s neutrality AP News",
   "image_url": null
@@ -840,6 +1070,16 @@
   "image_url": null
  },
  {
+  "id": "0e9a543caa44e121",
+  "title": "Mike Love, co-founder of Beach Boys and lead singer of ‘California Girls,’ has died at 85",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRVVIZGZKRzY4R3FLaDk2M3NvSzhVM0RsX1FVQkhOMnl1XzVLZ3VvLXRUM1BTYk1va0VZT0wxM1h2bTU3ajFrM1NVRzFVOWY5d09YMjNMaW0yZXJFNldNMC0yc0pPWXBDMUNiWjgyMnItUEpoSmYyUXBiY1doVDVFaFFXbXlVQ1VralhGMmZob0ZrWXdaSHIxTUFB?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-29T08:15:00Z",
+  "summary": "Mike Love, co-founder of Beach Boys and lead singer of ‘California Girls,’ has died at 85 AP News",
+  "image_url": null
+ },
+ {
   "id": "7ec6bd7024307ba5",
   "title": "Spaniards vote in general election with PM Sanchez in tight race",
   "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
@@ -847,7 +1087,7 @@
   "category": "trending",
   "published_at": "2026-11-29T08:04:28Z",
   "summary": "Millions of Spaniards are set to vote in the snap election, which was called eight months early by the country's prime minister.",
-  "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb34/live/d5db0500-ebd8-11f1-a094-5fdc692f3e33.jpg"
+  "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5392/live/74032820-ebe8-11f1-99b6-a35a62fa4264.jpg"
  },
  {
   "id": "2a36218d224a116c",
@@ -880,33 +1120,23 @@
   "image_url": null
  },
  {
-  "id": "7129039b71518a1b",
-  "title": "NFL Scores, News & Stats | Latest Super Bowl News",
-  "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9fRi02OXd4bXBMeDZqWl9nMVZwbF9YY3QyQzluc1o4U2RIR1VWMGR6VjVzTjVuSlFtOVVpeWhRRQ?oc=5",
+  "id": "e49a3acd0605fab7",
+  "title": "Mexico’s Zapatistas head to Mexico City to meet with families of the disappeared",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdGxkUGNXNV9sZGR1Znd3TVpCcFgyVXc5eExNdFktNHpCMW9qcFdVb0lpd2l3Zm5iNURPWVVGcTFfNml4anZBS3pDZkhOdUJKXzd5RURZeE5HazhYcW41TUhBalhUQlNmZ3pReHk2dlJpR2p0dVpBWGRmQm9OQXFDNEwwQWFNU1RMWmlUT1doNjVPSkhjNHFMUlQzSFBRM1R6dk01R2o5d0JHbVpvVTZ1Qy1rdUpFdkFpUFJvRFktTWtIazJXc3oybkJlMEhRVk9ZN2kw?oc=5",
   "source": "AP Technology",
   "category": "tech-ai",
-  "published_at": "2026-11-29T07:59:44Z",
-  "summary": "NFL Scores, News & Stats | Latest Super Bowl News AP News",
+  "published_at": "2026-11-29T07:59:00Z",
+  "summary": "Mexico’s Zapatistas head to Mexico City to meet with families of the disappeared AP News",
   "image_url": null
  },
  {
   "id": "afd28b601d542d13",
   "title": "Von Dellingshausen overcomes late nerves to win Australian PGA Championship",
   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYk5ONlF2ZVZqcTFFRjdOQWZKUEhvMzVCZE1KS3ZZai11dE5uZlJfN01DX3dvbjZ6MWV2UGZxLW0zemRmOXdCS1c0cGxxT20weWtBODhkalZMQ2RkTlJLR0F4a0VXWHJiRGlDZ0FNRHhiZFliMDVJUTBla3U2TEN4bVd6eXROYk1EZjhDNFVta3pmcVBhZTBZbUZGMDFjd3RkbW5qblgzZGQ4V0F0TkJzazRKYlhaOHJpaFpyNw?oc=5",
-  "source": "Reuters Technology",
-  "category": "tech-ai",
+  "source": "Reuters World",
+  "category": "trending",
   "published_at": "2026-11-29T07:55:00Z",
   "summary": "Von Dellingshausen overcomes late nerves to win Australian PGA Championship Reuters",
-  "image_url": null
- },
- {
-  "id": "7f8763cd1be21905",
-  "title": "LeBron James",
-  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBuX19iS3NmRUxTOTI2MEdsQ0g1YUVkWmV3OTRpQ0dZNnYtcnlTWUhEOUdpYkxIUFFYOTFCejhmR255Z3pIZk4teHNvdw?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
-  "published_at": "2026-11-29T07:48:12Z",
-  "summary": "LeBron James AP News",
   "image_url": null
  },
  {
@@ -930,6 +1160,36 @@
   "image_url": "https://www.livemint.com/lm-img/img/2026/11/29/1600x900/logo/WhatsApp_web_cybercrime_AI-image_1795938217406_I5SG_1795938217532_GNHt_58068d19-6ff0-46c5-b58f-9fab35ae061e_HDql.jpg"
  },
  {
+  "id": "8fd471f4879a5a6b",
+  "title": "Israel",
+  "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9NOEllM0V6d2pNSU82SmxCRmNYRWxZaWJ0bC1XNFRZMUNlRFZIRC1rT2ZHUG12Mmw5dUg5ZHRxS3dHN1U?oc=5",
+  "source": "AP Top Stories",
+  "category": "trending",
+  "published_at": "2026-11-29T07:41:25Z",
+  "summary": "Israel AP News",
+  "image_url": null
+ },
+ {
+  "id": "f9f2aef502074a5e",
+  "title": "Philadelphia 76ers",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5IYi16Z1Jwd3A5UjJvMGZiaGN0OTNBWG5hUWh4V1hSRWhiVXFXaHU1SnJzODJjcVBORkVLTUUwU3QzS2ZkLUI3ZVBMRG44S3Zwcy13?oc=5",
+  "source": "AP Top Stories",
+  "category": "trending",
+  "published_at": "2026-11-29T07:39:08Z",
+  "summary": "Philadelphia 76ers AP News",
+  "image_url": null
+ },
+ {
+  "id": "a6d624c4552cfbc7",
+  "title": "The ICC came up short in vetting judicial candidates, AP reporting finds",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNzU3QXNvY1NrZ21oaU1aU2J3dzVvSldyZlhtdFRzcnpQeTlQMjRZMU52emprM0J1QWgwazdiMW11b0hDU1ozLVRPWHFiRnNNeUI2YUUwUGJpQ3pCX29La2dQMFFGRVZIeS1ZdExnOW1NODN3TWhsbnJLdmpGY00ydlN5RGQwR21TLTBWSG1nekc?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-29T07:38:00Z",
+  "summary": "The ICC came up short in vetting judicial candidates, AP reporting finds AP News",
+  "image_url": null
+ },
+ {
   "id": "447fec2d018bd0ad",
   "title": "Independent shops pin hopes on Christmas events",
   "url": "https://www.bbc.co.uk/news/articles/ckregvpv2de5o?at_medium=RSS&at_campaign=rss",
@@ -947,6 +1207,16 @@
   "category": "tech-ai",
   "published_at": "2026-11-29T07:29:00Z",
   "summary": "India says VW's claim rivals import car parts the same way is 'misleading' Reuters",
+  "image_url": null
+ },
+ {
+  "id": "8fb9d4d26cd877bd",
+  "title": "Northern Trust Disciplined Duration MBS ETF (MBSD.N) | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Jd0xLa3RjRWJwZks1STV1cWhoQ0FXdzNyWGhGMVFQWGdDSUxfOHR5Mkx4OXk3OGxCUXJxM3pheHQyRnhiSFlLSzBOVTVJZm5CbnplaTVURzU?oc=5",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-29T07:26:08Z",
+  "summary": "Northern Trust Disciplined Duration MBS ETF (MBSD.N) | Stock Price & Latest News Reuters",
   "image_url": null
  },
  {
@@ -983,8 +1253,8 @@
   "id": "23f7467d8d00a44c",
   "title": "No. 7 Tennessee beats Vanderbilt 26-12, closing in on hosting a CFP game at Neyland",
   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMjh3djM2U28zSnBmd0ZNaVhPbmc5N3lFUk1YdUJ4MFN1Y09ISGJNR2VxR3dyYzBBd1M4NmMyamM2T2h0R0phS1NWcnd5N25hRFFPZDJfSDZZZlNhR25vZUpRQUttNGVPYmtxRjBBZFlMWllUWC15T1BkbmFERm9WdzI3MHc4cGMydTZrMGFBOA?oc=5",
-  "source": "AP Technology",
-  "category": "tech-ai",
+  "source": "AP Business",
+  "category": "trending",
   "published_at": "2026-11-29T07:05:00Z",
   "summary": "No. 7 Tennessee beats Vanderbilt 26-12, closing in on hosting a CFP game at Neyland AP News",
   "image_url": null
@@ -1000,11 +1270,21 @@
   "image_url": null
  },
  {
+  "id": "2d9bf5cff12a23cf",
+  "title": "The ICC came up short in vetting judicial candidates, AP reporting finds",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa1Z3V1FjR0hvSk5vUWxxYlhxdktXQzJmWU5zYllqSHRITUF1al9GdndfUUhXTnU1V1VqdENFTEdmX3dPd3N0UjJOVTdtbUhFNzhLUUw4UGUwejJ1OXVrRU1kaUQ2djdCQzIxaUUtQWpaM0hqX3huRkVkYnotT2RIQ09xVVh3dGJ0Z1lhMWVHV3ZrN3ByQXlackswdUwxQTF0SEN3TUtLbGxUR21zVE9EbDcyakIwX2U3dGsxdnRJUko2eFhOTHlpWQ?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-29T07:03:00Z",
+  "summary": "The ICC came up short in vetting judicial candidates, AP reporting finds AP News",
+  "image_url": null
+ },
+ {
   "id": "4fa06d01d21673a5",
   "title": "Amazon.com Inc (AMZN.O) | Stock Price & Latest News",
   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0MURVMkxlMjB5YklKZmVtYnBLaWpob1QyZWdOaUlrSE5FZm9ZUjNJbkJTLThRYk9VWFpGYktlaENjVUxwSjdYaW8wcVV3MlJaUTFpQXJTakZFNDgyZ1E?oc=5",
-  "source": "Reuters Technology",
-  "category": "tech-ai",
+  "source": "Reuters India Tech",
+  "category": "trending",
   "published_at": "2026-11-29T07:01:07Z",
   "summary": "Amazon.com Inc (AMZN.O) | Stock Price & Latest News Reuters",
   "image_url": null
@@ -1017,6 +1297,16 @@
   "category": "tech-ai",
   "published_at": "2026-11-29T07:00:00Z",
   "summary": "QB Faizon Brandon rejoined Tennessee for trip home after hospital visit with injured knee AP News",
+  "image_url": null
+ },
+ {
+  "id": "b2ae056f78b42209",
+  "title": "College Basketball News: Rankings, Scores, Stats & More",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55MXM5MlpRTTFlUTBkcGw2VnpuTERsQWdubVBLNDBiNmNveU5WVE1VU2hFbXhpZWpDSlh5Ujllb0tnazQwRnAzc3BQWHBhcXRDanRJ?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-29T06:58:25Z",
+  "summary": "College Basketball News: Rankings, Scores, Stats & More AP News",
   "image_url": null
  },
  {
@@ -1040,6 +1330,26 @@
   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b4e/live/1cd3fdb0-ea7e-11f1-99b6-a35a62fa4264.jpg"
  },
  {
+  "id": "188d9669c311e8fd",
+  "title": "South Carolina Gamecocks",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52Y0pPZERucGlMeF9yLWZ0N1dLNDZIblMzQVdXejBHMENZbHpHLU45OS1JakhEQXNjRE1Cd1FaS3BEd3pDRTh6M3AtWGJRRzR6eW9sQmRvdVIyLUk?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-29T06:41:26Z",
+  "summary": "South Carolina Gamecocks AP News",
+  "image_url": null
+ },
+ {
+  "id": "318b0c6f057ce8cf",
+  "title": "Noah Fifita accounts for 4 TDs in home finale, No. 16 Arizona blows out rival Arizona State 42-21",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUkxrQmxmYldPak9lcUJVVlhkX3hMSEdjY1J0OC1ENXhncmJQdjhwazJtZ1ZPb3Q5clN1RHF6c0NLaDhlTjNjdnlMMF9NZDdOUU01c3ZQaDRqM2ZLVzg3di1Ka2R2ODZiMzJFNUNrcllkbGRhMUVqeVRwV3M5MzFfYVRQUjRnZThaUFk0RS1NenE?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-29T06:38:00Z",
+  "summary": "Noah Fifita accounts for 4 TDs in home finale, No. 16 Arizona blows out rival Arizona State 42-21 AP News",
+  "image_url": null
+ },
+ {
   "id": "bd40c5703c1c6fba",
   "title": "Ex-Philippine President Duterte faces ICC trial over drug war killings as families seek justice",
   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeHJTVjN5UTQ5UUVtVVB6Uml5aUVWeDNwQktGY2Niem5wRlpkbVE3RWhGbnNoa2I2VUlTTldsM0tldjdYNXpTOU10dHp5ZEYzb0RkYkhsWHVrREY4R2wwb2NYaFRiYS02S1d1bkZBdzJ5YnNBWGlpYkVIUkJ4eGpqQkxJOXU2VXhDUG55eDJPS1o2RlpDRDNYRFQzV2FvX0JLbnFxUHR1TnJSYXc?oc=5",
@@ -1060,6 +1370,26 @@
   "image_url": null
  },
  {
+  "id": "093aeb7fadbb20d4",
+  "title": "Myanmar opposition groups report more than 70 killed in military airstrikes",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUGNpMDNYWjRudUNDZGhkNVEtcFE1UHhZRmFnenJDLW44YU1aMWl5M29nb3RQQjB5LXBMckQ2eG80aEtveHFXX1VJaG1sOEdtUm5ySFVUNksxTnZpck45cWdPY2dCSld3bWhnYXdKMlIxdjNRUlJFdlQ0S05DTlpzQ0tFZXlfbHRmRGN3d09iMGViTzgycmxodVNGWEVWcmFPYk9RREFaQmZIQ3VxcGJNSUNn?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-29T06:31:00Z",
+  "summary": "Myanmar opposition groups report more than 70 killed in military airstrikes AP News",
+  "image_url": null
+ },
+ {
+  "id": "b3b09ac40dc7c937",
+  "title": "South Africa makes a last-ditch effort to save centuries-old baobab trees dug up for export",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORjlGSHppdjRVcWp5ckQwbVEwcTVCQVRMSkwyTzlQdmVUS04xTTYxVGxqU0NsOTVMT3hpUUNNcW9ONTJyNkQxUnliVGdtaVlyNU54bFdwSXdmUUZqUGFjMXh6amExRUUxcVJ6UFhJYmV0RmtZWWpEVWpNZ2sxTHhwak9nNGRnWWhrNXRNWWRsbG9lT1N2Yk5JVm9YUjItT2ZYemxNUDJSUQ?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-29T06:28:48Z",
+  "summary": "South Africa makes a last-ditch effort to save centuries-old baobab trees dug up for export AP News",
+  "image_url": null
+ },
+ {
   "id": "e3b824c0a2abebc3",
   "title": "Arsenal v Man City: The title showdown that probably doesn't matter",
   "url": "https://www.bbc.co.uk/sport/football/articles/ck9q8yj9893do?at_medium=RSS&at_campaign=rss",
@@ -1068,16 +1398,6 @@
   "published_at": "2026-11-29T06:25:57Z",
   "summary": "Arsenal and Manchester City face each other in a title showdown which may end up being meaningless.",
   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fd3/live/6ef6dfc0-ea67-11f1-a828-d384c0290f6b.jpg"
- },
- {
-  "id": "b3b09ac40dc7c937",
-  "title": "South Africa makes a last-ditch effort to save centuries-old baobab trees dug up for export",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORjlGSHppdjRVcWp5ckQwbVEwcTVCQVRMSkwyTzlQdmVUS04xTTYxVGxqU0NsOTVMT3hpUUNNcW9ONTJyNkQxUnliVGdtaVlyNU54bFdwSXdmUUZqUGFjMXh6amExRUUxcVJ6UFhJYmV0RmtZWWpEVWpNZ2sxTHhwak9nNGRnWWhrNXRNWWRsbG9lT1N2Yk5JVm9YUjItT2ZYemxNUDJSUQ?oc=5",
-  "source": "AP Technology",
-  "category": "tech-ai",
-  "published_at": "2026-11-29T06:18:00Z",
-  "summary": "South Africa makes a last-ditch effort to save centuries-old baobab trees dug up for export AP News",
-  "image_url": null
  },
  {
   "id": "c974271e572b559e",
@@ -1113,8 +1433,8 @@
   "id": "0599df066245835f",
   "title": "Auburn shakes up CFP picture by upsetting Alabama. Washington takedown of Oregon helps Indiana, UCLA",
   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVmJ5TThzY2U2c3RkV05HRVk3SlBsLWNWbWJlVE0wN1JaU29sU3NjY2FwaEJKYmh5SDNpSnZTQVo2OFVpYmw2Skx4cF9KX29ZU3JuaTc4RnBTYnVWRjJyQjJtQTRzMHJDeWdaeVhad0o5VDhHTDJabm96Yi15NjkwdWNVNXJiNWFvSVE?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
+  "source": "AP Technology",
+  "category": "tech-ai",
   "published_at": "2026-11-29T06:04:00Z",
   "summary": "Auburn shakes up CFP picture by upsetting Alabama. Washington takedown of Oregon helps Indiana, UCLA AP News",
   "image_url": null
@@ -1127,6 +1447,26 @@
   "category": "tech-ai",
   "published_at": "2026-11-29T06:03:00Z",
   "summary": "Five baobab trees rescued from being exported to Europe find a new home in South Africa AP News",
+  "image_url": null
+ },
+ {
+  "id": "10349e9b4ef62a67",
+  "title": "Men’s college basketball",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtNkNoaUZuSmkyb0o3VmM1UGJQbkRxS21KTmR3VWJnekJEUUpDWnk0VXQ1ZDVfY0VHYkdlZWl0UnJaRm5lNE1naG54TGVpTHZ0ejlWaXhqVWpmUQ?oc=5",
+  "source": "AP Top Stories",
+  "category": "trending",
+  "published_at": "2026-11-29T06:02:29Z",
+  "summary": "Men’s college basketball AP News",
+  "image_url": null
+ },
+ {
+  "id": "5d39bf2ffb9b5a55",
+  "title": "Washington beats No. 14 Oregon 33-27 in 2OT to leave Ducks out of Big Ten title game",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa3RVRmZXaXl4ZXduZEdFb3QyR19EZGhja0tYTWE0bTRkbmhrWlh6WW41MGpreHRlWjFhWWtuUl9WdmlMY21XeWpyUnVYRlBxamFUZEpiYjVwcFRwTFZQUzNQa1lISDFTMGdrQXYzaTFSel9RWUk2TWRoS0szb216VjNKcWwxck1VWFZn?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-29T06:02:00Z",
+  "summary": "Washington beats No. 14 Oregon 33-27 in 2OT to leave Ducks out of Big Ten title game AP News",
   "image_url": null
  },
  {
@@ -1150,26 +1490,6 @@
   "image_url": "https://www.livemint.com/lm-img/img/2026/11/29/1600x900/logo/Screenshot_2026-11-29_110233_1795930437635_MaIK_1795930470205_PXKp_e2a21871-42e0-4e5f-b3d7-23ea06937f82_SvrL.png"
  },
  {
-  "id": "318b0c6f057ce8cf",
-  "title": "Noah Fifita accounts for 4 TDs in home finale, No. 16 Arizona blows out rival Arizona State 42-21",
-  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUkxrQmxmYldPak9lcUJVVlhkX3hMSEdjY1J0OC1ENXhncmJQdjhwazJtZ1ZPb3Q5clN1RHF6c0NLaDhlTjNjdnlMMF9NZDdOUU01c3ZQaDRqM2ZLVzg3di1Ka2R2ODZiMzJFNUNrcllkbGRhMUVqeVRwV3M5MzFfYVRQUjRnZThaUFk0RS1NenE?oc=5",
-  "source": "AP Technology",
-  "category": "tech-ai",
-  "published_at": "2026-11-29T05:54:00Z",
-  "summary": "Noah Fifita accounts for 4 TDs in home finale, No. 16 Arizona blows out rival Arizona State 42-21 AP News",
-  "image_url": null
- },
- {
-  "id": "0168ed3636730575",
-  "title": "2026 World Cup schedule and results",
-  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hc09qa01yTFV1WkxHVWVNSVpCNTZkbkFOMkc5dTZSOE9vclo5YVpVZlgyR0lMeVpScWFXOWpPYkZjS0U2NVZkNXUzaURLQnpGRDNtZXY5WHZ4Zw?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
-  "published_at": "2026-11-29T05:52:30Z",
-  "summary": "2026 World Cup schedule and results AP News",
-  "image_url": null
- },
- {
   "id": "ecfa2312609e0ef4",
   "title": "Miami Heat",
   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5FeUR6SVFjUWJxZ2NNVjFjb2lwZS1ZaEVUdHc3Yl96Ukc2S0FhRU9QdTB6d2RPT1hkM1ZuU1ZtOTZfczd4bDEwbw?oc=5",
@@ -1190,16 +1510,6 @@
   "image_url": null
  },
  {
-  "id": "8fd471f4879a5a6b",
-  "title": "Israel",
-  "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9NOEllM0V6d2pNSU82SmxCRmNYRWxZaWJ0bC1XNFRZMUNlRFZIRC1rT2ZHUG12Mmw5dUg5ZHRxS3dHN1U?oc=5",
-  "source": "AP Technology",
-  "category": "tech-ai",
-  "published_at": "2026-11-29T05:31:37Z",
-  "summary": "Israel AP News",
-  "image_url": null
- },
- {
   "id": "2df2aa86e0abe045",
   "title": "Flipkart’s Losing Its Edge, And Walmart’s Patience",
   "url": "https://inc42.com/features/flipkarts-losing-its-edge-and-walmarts-patience/",
@@ -1208,16 +1518,6 @@
   "published_at": "2026-11-29T05:30:38Z",
   "summary": "Earlier this month, Kalyan Krishnamurthy flew from Bengaluru to Walmart’s headquarters in Bentonville in Arkansas for what should have been…",
   "image_url": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/11/Flipkart-Outline-ftr.jpg"
- },
- {
-  "id": "f9f2aef502074a5e",
-  "title": "Philadelphia 76ers",
-  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5IYi16Z1Jwd3A5UjJvMGZiaGN0OTNBWG5hUWh4V1hSRWhiVXFXaHU1SnJzODJjcVBORkVLTUUwU3QzS2ZkLUI3ZVBMRG44S3Zwcy13?oc=5",
-  "source": "AP Technology",
-  "category": "tech-ai",
-  "published_at": "2026-11-29T05:26:31Z",
-  "summary": "Philadelphia 76ers AP News",
-  "image_url": null
  },
  {
   "id": "522d884c7caca97d",
@@ -1240,6 +1540,26 @@
   "image_url": null
  },
  {
+  "id": "24d9676c63156218",
+  "title": "Kentucky",
+  "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE15QS1obUtTbmJ4UlFxSTdHdkg3U0R0SlhxcWJ4VjRsZTAtZlRvOWFpNG5wTGZYTHVSbmVWZkZrbkxKR2ZkRXc?oc=5",
+  "source": "AP Business",
+  "category": "trending",
+  "published_at": "2026-11-29T05:25:14Z",
+  "summary": "Kentucky AP News",
+  "image_url": null
+ },
+ {
+  "id": "b3a50d6ba35109b6",
+  "title": "Raya Holding for Financial Investment SAE",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeWViVDdhWjdHeWxySkhZSVdWTi1sV1gxU19CVmE4bmN1RlNveHRhY2xJcjNCN3lhcllMWWN4emJyUFBnQWNEU3dLX01YVE9NQVg1b0MwLW9qaG9rUHBfTTRQZTN4bjR0RUNsNXNxc0pfVUllMnZaQ3VEWjR1MHFaTmtpTUNpZw?oc=5",
+  "source": "Reuters Markets",
+  "category": "trending",
+  "published_at": "2026-11-29T05:23:34Z",
+  "summary": "Raya Holding for Financial Investment SAE Reuters",
+  "image_url": null
+ },
+ {
   "id": "4842934d32576fbb",
   "title": "Philippines challenges Chinese vessel over 'illegal' survey off northern province",
   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPR3JuNWstdHhZVzNnb3BoQ3JpYmk2YTRVUkYxUlBnMnVVOUV6S3k5Q2pzc1ZTd00zZzhqQlpDSl9LR0lIZjEtMFUtSFNuU3N6T1JzZzh3QVNBekloTzF3c0s4cTFTNXlPcHU0VGNuOEpTSlVUUDl5ZzNULTBWb0lqVENVRUJWNURGZ2Nfend4X256YTZicFVSUHhUV2NmVkdlUVVGX2JtRmJyTFc3bHBKS1J3bjNFMEw3UzVPSXVQWEQ0dHVnWXc?oc=5",
@@ -1247,6 +1567,16 @@
   "category": "tech-ai",
   "published_at": "2026-11-29T05:18:00Z",
   "summary": "Philippines challenges Chinese vessel over 'illegal' survey off northern province Reuters",
+  "image_url": null
+ },
+ {
+  "id": "89ba2162cec5c527",
+  "title": "Pittsburgh Steelers",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90YVBtTk1pTWtINDVLTXc1N0JyMDN0em5mUkpPaEtGcGpDNC1UaWstbUJOUW1XUVJzRlhrdVh1ak9IUFRfeTBYYWVDUkFfaks4dHpEag?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-29T05:17:26Z",
+  "summary": "Pittsburgh Steelers AP News",
   "image_url": null
  },
  {
@@ -1258,16 +1588,6 @@
   "published_at": "2026-11-29T05:15:00Z",
   "summary": "Both Amazon Prime and non-Prime members, new and previous subscribers are eligible.",
   "image_url": "https://assets-prd.ignimgs.com/2026/11/26/amazonaudible-1795688222253.jpg"
- },
- {
-  "id": "0e9a543caa44e121",
-  "title": "Mike Love, co-founder of Beach Boys and lead singer of ‘California Girls,’ has died at 85",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRVVIZGZKRzY4R3FLaDk2M3NvSzhVM0RsX1FVQkhOMnl1XzVLZ3VvLXRUM1BTYk1va0VZT0wxM1h2bTU3ajFrM1NVRzFVOWY5d09YMjNMaW0yZXJFNldNMC0yc0pPWXBDMUNiWjgyMnItUEpoSmYyUXBiY1doVDVFaFFXbXlVQ1VralhGMmZob0ZrWXdaSHIxTUFB?oc=5",
-  "source": "AP Technology",
-  "category": "tech-ai",
-  "published_at": "2026-11-29T05:13:00Z",
-  "summary": "Mike Love, co-founder of Beach Boys and lead singer of ‘California Girls,’ has died at 85 AP News",
-  "image_url": null
  },
  {
   "id": "5041084ec62a004f",
@@ -1290,6 +1610,16 @@
   "image_url": null
  },
  {
+  "id": "563cada85002b624",
+  "title": "Eason Technology Ltd (DXF.P) | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ETmZIczI1SWFWX3VpLWFJRWhPNXowYUpZTFl0WDhKcXdCNWgwRl81azhtVXdXVVZuYV9Mc3JZSmltSjZmeDY1WVR5TzFhM2FGeldLLWZQZTRGMzVyZXNteDMybG5nWGk4VzgzQg?oc=5",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-29T05:05:17Z",
+  "summary": "Eason Technology Ltd (DXF.P) | Stock Price & Latest News Reuters",
+  "image_url": null
+ },
+ {
   "id": "9ad854b42f57a142",
   "title": "8 Perfect Thriller Books That Hook You in the First 10 Pages",
   "url": "https://www.polygon.com/perfect-thriller-books-that-hook-you-in-the-first-10-pages/",
@@ -1303,8 +1633,8 @@
   "id": "8347fc79aa9a7991",
   "title": "イラン当局、公序良俗を乱したとして女性歌手にむち打ち刑執行 2年前の公演映像を理由に 体制強硬派の「焦り」を反映か",
   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWGZRYW9CYS1mQVdRY0VPQUhsME9kVWxPeDUtdXNFb0l3bnJ4LVVMcy1aX2dTLXlfcXdfSGhGVnd2Zi1DVVFGcFdiUmhodGYyaFRnWC13R3dsTE5USDFLLVJWdDZfWUsxN0JhS2Q4TVpiRXlrM0pIbURfMm1ITUp0UzhhWWE1Q29xNDdpMmdmWkR0TXc?oc=5",
-  "source": "Reuters Technology",
-  "category": "tech-ai",
+  "source": "Reuters Chips",
+  "category": "trending",
   "published_at": "2026-11-29T04:56:42Z",
   "summary": "イラン当局、公序良俗を乱したとして女性歌手にむち打ち刑執行 2年前の公演映像を理由に 体制強硬派の「焦り」を反映か Reuters",
   "image_url": null
@@ -1340,6 +1670,36 @@
   "image_url": null
  },
  {
+  "id": "9605bbef226d158f",
+  "title": "IHTL.NSf - | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONHhTbHZMSTNJZzNnX3V1Sml4MUJzYVRhRC1kTUVhX3p3VVZJdm5NSGpiTXpuWW51NGZDZkltT0N3LXQ4OWNvem81cEhBYUl2TEFWOElvS0tadVNUd3d3RlpCTndGUng2VzBmd2Z2RVZPbFdoQVMzNUg5WlpCdjdVVnpkMnhKRnM?oc=5",
+  "source": "Reuters Markets",
+  "category": "trending",
+  "published_at": "2026-11-29T04:35:53Z",
+  "summary": "IHTL.NSf - | Stock Price & Latest News Reuters",
+  "image_url": null
+ },
+ {
+  "id": "8af85160208772e1",
+  "title": "IHTL.NSf - | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBpaE9KY1pTZEpMaS1SZlNJYXEtb25nelpwZjVkRHROallRZS1RQzJzUS1YMGxwclBjeWJiV3RUYVJ5bVA3OFpwSHROeExJRHZ4OFV4d2gzZXYwcWprckZnR0NPVm5DN1dRLXl6OHp3Q2xMV0QxaVRNam9B?oc=5",
+  "source": "Reuters Markets",
+  "category": "trending",
+  "published_at": "2026-11-29T04:27:48Z",
+  "summary": "IHTL.NSf - | Stock Price & Latest News Reuters",
+  "image_url": null
+ },
+ {
+  "id": "3505dd9f79d10529",
+  "title": "Rugby",
+  "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBGdm1kT2tMRTRtU1BOOHN2U1otMVBuOEd1cEVKS1U0aUdGYXpwbzFmNzlMRHhHVFRFOE5fNVdnQ0xQUQ?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-29T04:26:02Z",
+  "summary": "Rugby AP News",
+  "image_url": null
+ },
+ {
   "id": "ff5e7d75198e7631",
   "title": "Beetaloo Energy Australia Ltd (BTL.AX) | Stock Price & Latest News",
   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1dUdaX3YyZ3RybDRIQTRKeTBBeGNNQkNWbEx6MnJBNl96WHh4SmhHakdXa1hyMk9hZFhqM2RyVHJUdHNQZkp2S0psOENEWmJ5X1gxNEVFaVMzS1lvSEwxTFpxdU9PVU1lQjFR?oc=5",
@@ -1353,17 +1713,47 @@
   "id": "7802bf045e29d0de",
   "title": "Taiwan votes to end ‘nuclear-free homeland’ policy and reopen door to nuclear power use",
   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa05lVFlxeDBHS1RVU2pNVjdyXzFxdl9sR0pyM0tKUU40eHRsMDJGTW40dTN4NFNBOXNCWXhvMFFUS292cHBCaDYzdXh3eWw1OHU5VEZTdzFlLXlERkRybk1EaW5VWEFxTDVQbWdrZzFES0gzX2hJaTdLNGxNY194cldQUVlFNERkRTEySzEzTTVWYzZUanhUcWFGNkRzVkVZSHRnd1RKV3FlYkE?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
+  "source": "AP Technology",
+  "category": "tech-ai",
   "published_at": "2026-11-29T04:13:00Z",
   "summary": "Taiwan votes to end ‘nuclear-free homeland’ policy and reopen door to nuclear power use AP News",
+  "image_url": null
+ },
+ {
+  "id": "c076f73b4d70e776",
+  "title": "Somali American Uber driver attacked near Minneapolis has died",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaGJ4bFJldTJmNHJNVlQxVExRaXFDMjA5REpuSHFRNGQ4RElfX0d5RUlHVGdNM29sSjQ3bWtwMGJZY0NrSTNOMVl0NUtwa1Q5NXVnTWhJWmtFVVd0LXI1SkptX2h2X05XcktGVzdBanFvT1NUMVVuamsyWmE5S3IzMk5xc0hXUWczZXMxV0RCRVVQMkE?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-29T04:11:00Z",
+  "summary": "Somali American Uber driver attacked near Minneapolis has died AP News",
+  "image_url": null
+ },
+ {
+  "id": "bb4405b640b785ac",
+  "title": "Russia-Ukraine | Breaking News & Live Updates",
+  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05dU5fdEx0UThlV1ZJRHRsY2dpalBXU0lPdkdndHY3QXBvUUhoWDhabS1PNzlOelV1UWhjdkNTZ19EWnVjcndORXl1WlFVZw?oc=5",
+  "source": "AP Top Stories",
+  "category": "trending",
+  "published_at": "2026-11-29T04:07:50Z",
+  "summary": "Russia-Ukraine | Breaking News & Live Updates AP News",
+  "image_url": null
+ },
+ {
+  "id": "69b70d4d10ce8ea6",
+  "title": "AUSTIN JOHNSON",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9lb3VIb3MyZTJldGNYNk9iWlF2QUhSYTBXQ3B0OW1kNWprRkpaMks5S3l2ZUtRdWlBNGJxSTZSLTg3a1hBNGVXVTIxbFVsdlMtS2c?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-29T04:04:19Z",
+  "summary": "AUSTIN JOHNSON AP News",
   "image_url": null
  },
  {
   "id": "9969434a6af7057a",
   "title": "Bulls come back from 17 down to top Pacers for third straight win",
   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcC1mclVoWWpjVmUxTThtdXRBVVg0a0x6QngyZW9uRTVoYlRjbzdHdHNPbHk4WXEzODhHVDJ0S3p2RUExUmxhd2lSaVB4QUtJTWY2TmZHZ29oLTJYLW9wNlFkTHltSnY3MEM3czNOZDN0TUhVUjdyOHpXdWl5NWVVM0dtWFh0cmZ1d1pmd1FMQVNQWjI3dDRVZ3FQQlp0LXR2WlNPcjMwcHkwNWMtYk14SURn?oc=5",
-  "source": "Reuters Technology",
+  "source": "Reuters Media",
   "category": "tech-ai",
   "published_at": "2026-11-29T04:02:00Z",
   "summary": "Bulls come back from 17 down to top Pacers for third straight win Reuters",
@@ -1397,6 +1787,36 @@
   "category": "tech-ai",
   "published_at": "2026-11-29T03:58:00Z",
   "summary": "Somali American Uber driver who was assaulted in Minnesota dies from injuries Reuters",
+  "image_url": null
+ },
+ {
+  "id": "5baa21454dc3ee68",
+  "title": "SMULF.PK%5EH09 - | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNS1JNDVxQTRMWS1jUmRrOS1jUGZOZ0o2SzV0R2ZadExYRVBhb1Jjay1MYnVrRnVBYlNVd3lTOVpqaDNubTlqN3V6MGJIeVJhUks5V2VpaExMaklVLWQ2ZVB2VUxSejV0OVp5bmlDSURiMFB2OXozUXBTSDVfSEo0T1R3?oc=5",
+  "source": "Reuters Markets",
+  "category": "trending",
+  "published_at": "2026-11-29T03:57:01Z",
+  "summary": "SMULF.PK%5EH09 - | Stock Price & Latest News Reuters",
+  "image_url": null
+ },
+ {
+  "id": "536ec703b1c77533",
+  "title": "Beetaloo Energy Australia Ltd (BTL.AX) | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCU0Y4djk2Zi1paUpreFc5eHctOVBYODRCcnlOdllVVWdpcHlySHZUSTBET3JGUmc3eTU5cUNNLXNuTjdtMUxHQkloMnZoUGVPNDNGd0F4RG02b0s0RXVYUFVtWE56emZNYzFIS3pB?oc=5",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-29T03:56:53Z",
+  "summary": "Beetaloo Energy Australia Ltd (BTL.AX) | Stock Price & Latest News Reuters",
+  "image_url": null
+ },
+ {
+  "id": "1363349f0376912b",
+  "title": "GISIf.BO%5EF18 - | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYbjhzaFFPTDJnSW11MmcteUFJWEExcktzT1ZueEhESjVVNzlGUndvSWhZSENibGJWbTNkOGY1cFFNVnBsYnZkX1I0TzRYVG9LS3FnUl90YWlqalJuODB4THQyYk8zSExUVzU0RXYyV2t6ZUtKQTZV?oc=5",
+  "source": "Reuters Markets",
+  "category": "trending",
+  "published_at": "2026-11-29T03:56:37Z",
+  "summary": "GISIf.BO%5EF18 - | Stock Price & Latest News Reuters",
   "image_url": null
  },
  {
@@ -1437,6 +1857,26 @@
   "category": "tech-ai",
   "published_at": "2026-11-29T03:40:00Z",
   "summary": "Cooper's career-high 24 points leads Cal past Minnesota 66-54 handing Golden Gophers 1st loss AP News",
+  "image_url": null
+ },
+ {
+  "id": "0168ed3636730575",
+  "title": "2026 World Cup schedule and results",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hc09qa01yTFV1WkxHVWVNSVpCNTZkbkFOMkc5dTZSOE9vclo5YVpVZlgyR0lMeVpScWFXOWpPYkZjS0U2NVZkNXUzaURLQnpGRDNtZXY5WHZ4Zw?oc=5",
+  "source": "AP Top Stories",
+  "category": "trending",
+  "published_at": "2026-11-29T03:39:55Z",
+  "summary": "2026 World Cup schedule and results AP News",
+  "image_url": null
+ },
+ {
+  "id": "fa5e9ea070967fc0",
+  "title": "Ukraine",
+  "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBoLUFxWVlhd0NHcHV5UjVHdVQtVjc0LUx3V08zeVNpdE5IS2Jtc3BFOUJnRktJVDdzczRIN1ZZaTNTbjd4?oc=5",
+  "source": "AP Top Stories",
+  "category": "trending",
+  "published_at": "2026-11-29T03:39:21Z",
+  "summary": "Ukraine AP News",
   "image_url": null
  },
  {
@@ -1500,13 +1940,13 @@
   "image_url": null
  },
  {
-  "id": "10349e9b4ef62a67",
-  "title": "Men’s college basketball",
-  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtNkNoaUZuSmkyb0o3VmM1UGJQbkRxS21KTmR3VWJnekJEUUpDWnk0VXQ1ZDVfY0VHYkdlZWl0UnJaRm5lNE1naG54TGVpTHZ0ejlWaXhqVWpmUQ?oc=5",
-  "source": "AP Top Stories",
+  "id": "944d377969d99fb6",
+  "title": "O367AO.T - | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5WaGRGS2pxblhyTXprajU5LTNNYkhzLVpwOE9CSkNsaXluN3JuWXBSVk5pd2FEZVdRaF9mWDBJSmYyemJQS1cySHAzMjRzNEZPdkIxRkNYVWxRUGEwd1pINTJJamJBWEpRbnpTSUQtNWJXWEFlb2t5dFN3?oc=5",
+  "source": "Reuters Markets",
   "category": "trending",
-  "published_at": "2026-11-29T03:26:20Z",
-  "summary": "Men’s college basketball AP News",
+  "published_at": "2026-11-29T03:24:37Z",
+  "summary": "O367AO.T - | Stock Price & Latest News Reuters",
   "image_url": null
  },
  {
@@ -1570,6 +2010,16 @@
   "image_url": null
  },
  {
+  "id": "dd7b3cb304a34c74",
+  "title": "Ukrainians mark Famine Memorial Day with ceremony in Kyiv",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVXJrWjBvRXZ1c1p4V21yc2RLZV9sazBlTHZLV0tPa3A1d0F6Mk1nbjE4OHl1dnVubTdzLVYyd3Y1dllHeWQ0VFRsWG94T252a2VBV2NWZ2RFMzdMMmc5REJnTF8waFI5NS1wbE1qLWVhQlRTRFZMOUdobExjQ3pCRzZLcmQzcFdzT2lkVDc1Q0pUbUhaUEZsaFZSNlRfQm9XcnF4YjU5VVE1b01LUE5vYmc5ZUhDQQ?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-29T03:07:00Z",
+  "summary": "Ukrainians mark Famine Memorial Day with ceremony in Kyiv AP News",
+  "image_url": null
+ },
+ {
   "id": "7207eb3ccb4bbc7e",
   "title": "Hendrix Lapierre scores in OT and the Penguins rally for a 3-2 win over the Maple Leafs",
   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdHVqdjFhQWtlaEthMnM4eFF1THhTZEljaGtvNzFxZTVuek91UllXSXZCM2ppTmtSZ3hibUlicWdPR1A3QlhGa3hNLWtLOG1uRzIzVzhYejJ6OXMydUZtU3FsWDVBT19xQ1dRSW9DOU5rNTBLQnBMNUxBck5fZUNMYTV6cTYzakg4eXJITVl1aw?oc=5",
@@ -1630,6 +2080,16 @@
   "image_url": null
  },
  {
+  "id": "0604608c87bad764",
+  "title": "- AP News",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOVhNNmh0NmFhWlJSWmVvZWE5VWstTDkteXhyVXBJMzRrZUtxTkk4aWtLT1dUZ0l1OXBLdXB2U2RuWi1UbWYzdHlDeWwwRUdLRGQtWlk2cjBteXI3dm1RZEpod1NIV2N4U1BQemI0Z1J3UmFLeGZQV05vcmtHMEJqYjZHZnJTZUZGRlQ4SXotTDl1bE4zT0ltVA?oc=5",
+  "source": "AP Business",
+  "category": "trending",
+  "published_at": "2026-11-29T02:48:04Z",
+  "summary": "AP News",
+  "image_url": null
+ },
+ {
   "id": "5f99fdf52a7041ac",
   "title": "Hellebuyck makes 30 saves against former team in Devils’ 2-1 win over Jets",
   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMjRZSDJnWUIxak9QZnFmV0pfZ3gzLUpJZDNsNmMzVVJLcEw4Vjl4OF93c3NCY2szeFhnV2pkOUxjX3VSY25fMVNpME1jSTB6YlZWZU9uMjZnV1lKRHRSVHJ4RUVCWFJDUHoya3RMVUNoVW1OZEdNaFF2TGZWV01vSDJQbw?oc=5",
@@ -1670,13 +2130,13 @@
   "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/03/wm_unit_66392_r.jpg"
  },
  {
-  "id": "fa5e9ea070967fc0",
-  "title": "Ukraine",
-  "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBoLUFxWVlhd0NHcHV5UjVHdVQtVjc0LUx3V08zeVNpdE5IS2Jtc3BFOUJnRktJVDdzczRIN1ZZaTNTbjd4?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
-  "published_at": "2026-11-29T02:39:10Z",
-  "summary": "Ukraine AP News",
+  "id": "1d09bd372cfaba1f",
+  "title": "Clashes erupt in Albania’s capital as protesters call for prime minister Edi Rama to resign",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbXBwSXk4WmFuZXdpZzM3SHJpS1FRajdYTXlPTTNPUFhXcC1hellQenhybTB6QUdvYmoxUnRUY2RQaXZQd25FYXBrWU1nMU1kbWEwU1J3cXB6dDdKYmVvaE9VUFozYzhwSWN6MUl6d2tHRnRWajQtSkU2b2JTZGJGR0g4NnJXNy01ZlhteDFZbnl6SUR4d2JPM2NjVmJ4MHNCam9kakdqdVd2Uk03Yy1hOWFURjFOVjFRM1BVeENtV29lNjByaXdtLUdPV3JTV2I4TUZHOXVzT2h1Y2xBSGRZdGRR?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-29T02:43:00Z",
+  "summary": "Clashes erupt in Albania’s capital as protesters call for prime minister Edi Rama to resign AP News",
   "image_url": null
  },
  {
@@ -1687,16 +2147,6 @@
   "category": "tech-ai",
   "published_at": "2026-11-29T02:24:00Z",
   "summary": "Zugic scores 13, Santa Clara downs Utah Tech 79-52 AP News",
-  "image_url": null
- },
- {
-  "id": "bb4405b640b785ac",
-  "title": "Russia-Ukraine | Breaking News & Live Updates",
-  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05dU5fdEx0UThlV1ZJRHRsY2dpalBXU0lPdkdndHY3QXBvUUhoWDhabS1PNzlOelV1UWhjdkNTZ19EWnVjcndORXl1WlFVZw?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
-  "published_at": "2026-11-29T02:19:44Z",
-  "summary": "Russia-Ukraine | Breaking News & Live Updates AP News",
   "image_url": null
  },
  {
@@ -1720,6 +2170,16 @@
   "image_url": null
  },
  {
+  "id": "823c29b045dbc539",
+  "title": "Photos show skiers and snowboarders hit the slopes north of Tehran",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN1FqM3JuaHJlbWZnZjNyXzRuWEYtd2FuXzVqWk5MREFyWGw2UmpZQlRlWlQzTU9ILXIydU9Jc3Z4ZVFZek5nWTRYZDM2Xy1SQ2lkcHY4dHNUSkJUYUUxc1hBb1I4RjFadjFSVEpjM2hNcU1jWG52ZjAzNHRZZlctckVpSjlWMzBzdm9ibUR3UjVrOEQ4WjUyeUV5TWdtcTllVGl2U205TDBHMENSa05jLW54OGpKYWxqS1AtZWRR?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-29T02:06:00Z",
+  "summary": "Photos show skiers and snowboarders hit the slopes north of Tehran AP News",
+  "image_url": null
+ },
+ {
   "id": "beb5f2dca4a23f7e",
   "title": "Nets jump ahead early, hold off Hornets to hand them 7th straight loss",
   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSlkzZUlULWVaZVVKYVlIdkZjZzRUaTZFTDUyU0V5N0h2ejQ4cGxLSkJPcWtwQ2ljbEh2czFJQXVPdzBTZDFWZmRrcEpFa1cxcVkxZmRLbHRIczhPX2NCZFdFRW1GaWJVaDVESWU2R2toQWxGeDN2Vk9JQ3RJWkdrLS1UMGJONS1xSDhFWklMRGdmZVpSTHhGaHBoNEU5azVoMjB5WUpBNUpBSDFITkR3Y0pwZUFCTU9EeWVIekV2akV3VUU?oc=5",
@@ -1733,8 +2193,8 @@
   "id": "b9be23ff19e36ce7",
   "title": "Red-hot Hawks take on Knicks after opposite NBA Cup outcomes",
   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRXJHbU9WN19xemVZQVlrbDRvaUlza3BpNWRrLVBUOUVJd3pxSHg1NGhyaGdCaF9jMTQ2TW02dHoyQ2hoQWV1VTZjMjlWRHpSLVp2enQzLW1aUFhlUFBUSGIyOHF0VWN2WHdUSGVVNGswUm42eEFNSk1LaGhVQ2lfN0hmMGJ2RWZtRjJ4WTBib1FDdk84THZndFgxdnUzdzN5eWp1NGFDQ3ZoVHZIcjlLamxubTYwWG8?oc=5",
-  "source": "Reuters Technology",
-  "category": "tech-ai",
+  "source": "Reuters India Tech",
+  "category": "trending",
   "published_at": "2026-11-29T02:01:00Z",
   "summary": "Red-hot Hawks take on Knicks after opposite NBA Cup outcomes Reuters",
   "image_url": null
@@ -1760,21 +2220,21 @@
   "image_url": null
  },
  {
-  "id": "995f948e5f07e137",
-  "title": "Italy",
-  "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5Td1hZN3hJaDVpNzlzZWo5M29pUmZ0T0hSazlGbS1rOVhHeVhhTjhsOGdVd1ZZRG03Y3cya3NWb1VIUQ?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
-  "published_at": "2026-11-29T01:55:15Z",
-  "summary": "Italy AP News",
+  "id": "7e90a2a169b2e08d",
+  "title": "Drake wins 82-70 against North Dakota State",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMlh5RWxqenFGQ01iTUhUTjc4ZkFQNldWTl9kV2xjSDRwTnRVVXBJX2tybzlWcUMwb0haa0JNanNJSEdJUms4MFhwbjRMdDN1MmF3RjBkRW9xOUJuemo0R293WVFXS0ZkZ0o0NDVvVDVrSG82ZjVrSXBCbXo3aFJELTNTR3ZONUxlS0NjWHFtN0VMbG5t?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-29T02:00:00Z",
+  "summary": "Drake wins 82-70 against North Dakota State AP News",
   "image_url": null
  },
  {
   "id": "8e0f6cf32bf11a1d",
   "title": "Taiwan’s opposition keeps control of Taipei in local elections closely watched by China",
   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSEJHN0tUWVBOd3BrNkpaTm1EaHlTeXp1aDZBZnJ1aUdEbkNVUUJJTXdJbFNXVHhLUWJwNUpRV3lUdEZTUl9Kbi1LWkhlWjBmRUdVRlNQQTVOb3JhWW5sb0pVUklXNXlndFJ2VXRNZnF1WENxMXJjTGN3RHJ4d0FreGRZdzN0ZWQ4WVE?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
+  "source": "AP Technology",
+  "category": "tech-ai",
   "published_at": "2026-11-29T01:53:00Z",
   "summary": "Taiwan’s opposition keeps control of Taipei in local elections closely watched by China AP News",
   "image_url": null
@@ -1830,6 +2290,16 @@
   "image_url": null
  },
  {
+  "id": "a6f0fb3081f20eae",
+  "title": "Spain",
+  "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5oXy1JdWhtQnFROUl1WTVsTTlGM0cxRmFBc1BSYWVJdlIzZVFGRXRaWERmbWVSb2czazliOXFjYmZ6QQ?oc=5",
+  "source": "AP Top Stories",
+  "category": "trending",
+  "published_at": "2026-11-29T01:39:06Z",
+  "summary": "Spain AP News",
+  "image_url": null
+ },
+ {
   "id": "c2056ec9fcc600ae",
   "title": "Siler scores 19, Middle Tennessee downs Toccoa Falls 91-56",
   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPN0Z5YUxuUVJDalpyV1J2YV9lc1JHbkktX2JxaURvREpCMkxtcDd4MVlWN3BNTkJJM1FJMkJBZ0loWU5Vckt4ZmthaFptaTZzSjNYelh3eFBfd0VyeDNHSkV2QnhISWFTN0MwS2RlbG5XOFF4TlozZ2NwZXRMalpXTFJkclRmcXFTTWtsNGhuTGNaTEJVX3ZlU3k5WQ?oc=5",
@@ -1860,21 +2330,51 @@
   "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22289302/P5S_Action_US_0_9_screenshot.png"
  },
  {
+  "id": "2d8a04c181af514e",
+  "title": "No. 25 Ohio State routs Michigan 45-0 as Jeremiah Smith sets Big Ten touchdown record",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNX2RtMEx3Q2lqT05rMkJCcFF2TkhXS1dqZWIxNE05Nkl4SUUyUFpKX3ZkM1pKVWNXTHpiRGRLaXlacEtwSTFxdkxHLTAwZ2xqYWZzaWc3YXViVjExWF80UUNGdnAwVHZzS1k1MGJaRlM4XzRfaENORVQyZGpWSURMODFpVWt2SU8wUTg4WFRFdkpEMlRxd1ppeXpn?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-29T01:31:00Z",
+  "summary": "No. 25 Ohio State routs Michigan 45-0 as Jeremiah Smith sets Big Ten touchdown record AP News",
+  "image_url": null
+ },
+ {
   "id": "b9faf7407d5b7c4b",
   "title": "TTKHol.M3 - | Stock Price & Latest News",
   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTkpaZC1WaXJkVF9XbWRyc0MyNFJqY0t1aGxMTmtRYW8tOVZ3MzNPNDNmbnBJX243ZTJvYnRrZ0dGRlg1VG9MNTZfRDhNaXk5Y3VfX1NjTEZSb1pYd25SVnE4ZUlqdmVhdkpsMDBxcC0zVWFBVVFNbzhPR2tLVmF4R252THRuYzRL?oc=5",
-  "source": "Reuters Business",
+  "source": "Reuters Markets",
   "category": "trending",
   "published_at": "2026-11-29T01:30:29Z",
   "summary": "TTKHol.M3 - | Stock Price & Latest News Reuters",
   "image_url": null
  },
  {
+  "id": "d6f2cf58e76d9cff",
+  "title": "HyOrc Corp (HYOR.PK) | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51YlRRYm5yVUFva3hLRzZMMm5zaElqVF9HLWM0aGtQSzJlclV6eDluUm9HZ3l2b2JvNGl0WDNTdzZaTk9BUEwyY2p5NUhDNTJuMkdLQUNMN1lnWHhETFF0R1JYdnlWenc?oc=5",
+  "source": "Reuters Markets",
+  "category": "trending",
+  "published_at": "2026-11-29T01:29:23Z",
+  "summary": "HyOrc Corp (HYOR.PK) | Stock Price & Latest News Reuters",
+  "image_url": null
+ },
+ {
+  "id": "ef442d5a69a37a87",
+  "title": "Roberts’ 16 lead Jacksonville past Trinity Baptist 96-60",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRDYzWFRrT1h3ckFCTGZveWFKMVVHRG0zWk16RGVTMXdWbWpLN3JELXIzYVFzdWxNemFlZlhfZHBTWlhTRUo3VjJXRkdrQ0wweTdMWDdOcVVrdlRDT0pneVZFZzdQbmM3bk1vUlh1MlZrdFpzWlhLSEZZRW14TDM1UTQzRmktaUZZN3RmQzMtNlhEZ04yeFhlR3NR?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-29T01:25:00Z",
+  "summary": "Roberts’ 16 lead Jacksonville past Trinity Baptist 96-60 AP News",
+  "image_url": null
+ },
+ {
   "id": "66e64c629867f5ba",
   "title": "Immigration",
   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBySVUtSnV5U1NPYXI2a2tlb1BidXFsSGNrOUdRUFo5b29xanY5RmtOYzZ6YXBDbk4yODJsTEd4ZC1kckdwLXdQa0h3?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
+  "source": "AP Technology",
+  "category": "tech-ai",
   "published_at": "2026-11-29T01:24:17Z",
   "summary": "Immigration AP News",
   "image_url": null
@@ -1917,6 +2417,16 @@
   "category": "tech-ai",
   "published_at": "2026-11-29T01:15:00Z",
   "summary": "China responds to Taiwan local elections with new call for 'reunification' Reuters",
+  "image_url": null
+ },
+ {
+  "id": "35c77199ef553789",
+  "title": "Cooper and UC Irvine win 83-80 in OT against Seattle U",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV3IzVi1OdElDbXJaQ2dMcEJyZDNRX1BXYkRteF9qelZFcGJPWTdFd1RPamRZYmJlb1RmMnRGV2pPaUdrcUJJcFdEdFdsWkxSZUgzSW5xcDBpa1lqNXMwTWU3bUhkUXBiRGdDTzFheU56Wm92WGIxTzZLdHdOU21jeXN0QWxtaGhHQ3dJ?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-29T01:11:00Z",
+  "summary": "Cooper and UC Irvine win 83-80 in OT against Seattle U AP News",
   "image_url": null
  },
  {
@@ -1970,6 +2480,16 @@
   "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/driving-rogue-1.jpg"
  },
  {
+  "id": "eefef194f1f9b01f",
+  "title": "AAL.N - | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52ZkRqMGxUR1pfVTFLek5GX25kWWRkWEZKSVZOTnp6WDBBYURwTm5XVWdTS1pSSWZBTUEwLUQ4QjducmR5b0tiZ3hkUktiVjREZTZzYVYteFVyNHc3am1oeXFUenhGSDE1UkMyeQ?oc=5",
+  "source": "Reuters Markets",
+  "category": "trending",
+  "published_at": "2026-11-29T00:59:01Z",
+  "summary": "AAL.N - | Stock Price & Latest News Reuters",
+  "image_url": null
+ },
+ {
   "id": "d441450c7f8bdb45",
   "title": "Quantgate Systems Inc (QGSI.PK) | Stock Price & Latest News",
   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JSDNzaURHNW42RjBnNXdNYklMZUxFS2R5b19nOUJ0azhZZ3ZDMmxPSUZCNDRzUHdNd1FHUnBtZ0RRZUNfV3R0WWs3VktLYmNQWkE3c2Y4S1BKVTFlOVQ4bnViUzhIcGhETlI3Rw?oc=5",
@@ -1980,10 +2500,20 @@
   "image_url": null
  },
  {
+  "id": "5785575ac22ee737",
+  "title": "Beonic Ltd (SFIIF.PK) | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94TEE3cll6NEcxcEFmUW1YQXRDeGpDQ1RGOF9PNlAzMDR2SUlpMDdoVHZ5ZHY2S1dMcTNtenNpSTNtelFSYy15V3l4LVpDaklMWUsySERGY1ZVSWJKNXExcEUzRjJlS1pX?oc=5",
+  "source": "Reuters Markets",
+  "category": "trending",
+  "published_at": "2026-11-29T00:58:33Z",
+  "summary": "Beonic Ltd (SFIIF.PK) | Stock Price & Latest News Reuters",
+  "image_url": null
+ },
+ {
   "id": "4c50056d4dc2c5f9",
   "title": "Magic roll over Wizards after losing previous two meetings",
   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOT2pDbG9HUmdoaElMZlNxSGhnWkI2R2xFVVFfVWpwbDMxSVJnT1VKczV1ZEJuazhuNl93VEo4X0tIeXFDa1V0cDJSV0szcHJfZWtXR1c3bGZGcWFwM2pBZElUaVJBWEI0UnkxUk1DMUFzUEhHQUdzblhWLW03N2xkSEdSWlc2NEhWbWdmc1o1U2podHdCU3F4YTF5UFI3S016eWpwVDFON0ttc3gzYjNjQ09tTHpfTkZB?oc=5",
-  "source": "Reuters Technology",
+  "source": "Reuters Media",
   "category": "tech-ai",
   "published_at": "2026-11-29T00:54:00Z",
   "summary": "Magic roll over Wizards after losing previous two meetings Reuters",
@@ -2050,6 +2580,16 @@
   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9987/live/5a161540-ea61-11f1-a094-5fdc692f3e33.jpg"
  },
  {
+  "id": "45c874ef0f724aed",
+  "title": "Pakistan",
+  "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE02TXFaNnp3NUxYdzNVamtWZlk3Y05uQng1ZHZDYldaTno1enBqY0hVN18zZ3BtUGx1LWhaU3NiSnByRGZVZEE?oc=5",
+  "source": "AP Top Stories",
+  "category": "trending",
+  "published_at": "2026-11-29T00:41:28Z",
+  "summary": "Pakistan AP News",
+  "image_url": null
+ },
+ {
   "id": "9064004e2230ebde",
   "title": "Dickens, Dimopoulos give Northern Illinois first win of season, 31-24 over UTEP",
   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQM0F3TE5EZkZpckYxeWZzcDNvWFpZXzM0MXFFSC1SZjdrcXN1MXZLcnJOTXM0TUljc0tHNzBGd3B0ZXRWYlEzN3ROdlYtRlo3QVItSDFpUVFKOF9YLTY3eDFkRmUtZXE0eWpSSFZxMlFfWnF1V0JqakItTjloRDU3eERPMjF6aVBKTDZVc3VTZ2JxakZNMGV1c1JWeEtHdw?oc=5",
@@ -2060,20 +2600,10 @@
   "image_url": null
  },
  {
-  "id": "a6f0fb3081f20eae",
-  "title": "Spain",
-  "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5oXy1JdWhtQnFROUl1WTVsTTlGM0cxRmFBc1BSYWVJdlIzZVFGRXRaWERmbWVSb2czazliOXFjYmZ6QQ?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
-  "published_at": "2026-11-29T00:39:19Z",
-  "summary": "Spain AP News",
-  "image_url": null
- },
- {
   "id": "e1c12728926e52e3",
   "title": "Reports: Mets, LHP Alex Vesia agree to 3-year deal",
   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWWxEUlZsQkRGbDVmOExCS0ZxVjVMNUg2NVBVcTFpa2FXcWlHRHZrNFZiRDdJVWV2WW9xTmNzcEkwSnhZZVhISE9fVTVVUGt5ZWFtdDYwXzVLbUxkSnFwczBGcDhtLW84TFVBOUZhQ3F6bGpJcGF6aThoQXg3cF9PZy1kVkpMZWZGMTJmdVJJcDBJUkxqVXp2Yw?oc=5",
-  "source": "Reuters Technology",
+  "source": "Reuters Media",
   "category": "tech-ai",
   "published_at": "2026-11-29T00:39:00Z",
   "summary": "Reports: Mets, LHP Alex Vesia agree to 3-year deal Reuters",
@@ -2091,13 +2621,13 @@
  },
  {
   "id": "82afb7ed2eeb4dc2",
-  "title": "The Christmas menu 2026 makeover - from picky bits to pistachio tiramisu",
+  "title": "The return of the vol-au-vent: Britain's biggest Christmas food trends",
   "url": "https://www.bbc.co.uk/food/articles/cxe89zqpepvvo?at_medium=RSS&at_campaign=rss",
   "source": "BBC News",
   "category": "trending",
   "published_at": "2026-11-29T00:33:05Z",
   "summary": "Vol-au-vents are back, tiramisu is rivalling trifle and lobster is no longer reserved for special occasions. From nostalgic party food to affordable luxury ingredients, these are the festive food trends shaping Christmas celebrations this year",
-  "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7458/live/37dfd2b0-ea73-11f1-a828-d384c0290f6b.jpg"
+  "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cea3/live/424b1440-ebe9-11f1-99b6-a35a62fa4264.jpg"
  },
  {
   "id": "9a6403afc4fa81ed",
@@ -2107,6 +2637,16 @@
   "category": "trending",
   "published_at": "2026-11-29T00:32:42Z",
   "summary": "‘20 Days in Mariupol’ AP News",
+  "image_url": null
+ },
+ {
+  "id": "5723b6a7fae43288",
+  "title": "- Reuters",
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE12MDkyWWw4aXNYbWxIR0Y0RXU1LTVxSUNsanRKQWdjU2NBNWpWbnZsWjhyVk9jQ3gwbk5VOXY5TVJqX0NXRkd6OV9OTVplUnF6Z2NXTmJzcmxFSGFyTkE?oc=5",
+  "source": "Reuters World",
+  "category": "trending",
+  "published_at": "2026-11-29T00:32:36Z",
+  "summary": "Reuters",
   "image_url": null
  },
  {
@@ -2120,6 +2660,16 @@
   "image_url": null
  },
  {
+  "id": "49de97f7ebbb4e6e",
+  "title": "Satria Antaran Prima Tbk PT (SAPX.JK) | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1RMGxETjQwZm9QRVllN3kwZk94Y1V5WU1VWmZyRXZxTElUdlZ5S3k4V2dxUnNucVpLdTY2S0Z3Y2t1cmhUR1h4RjRpRkxlaXZoalkwWW1TWkluNXZiSUVrTjVYNC1uNTJ3dDVjYlRrbw?oc=5",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-29T00:30:27Z",
+  "summary": "Satria Antaran Prima Tbk PT (SAPX.JK) | Stock Price & Latest News Reuters",
+  "image_url": null
+ },
+ {
   "id": "c79375125df192b3",
   "title": "Almost every great Black Friday deal is still available",
   "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
@@ -2127,6 +2677,16 @@
   "category": "tech-ai",
   "published_at": "2026-11-29T00:29:18Z",
   "summary": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning. True, expired deals you had your eye on are likely to return for Cyber Mon…",
+  "image_url": null
+ },
+ {
+  "id": "a56f0af23edf5abf",
+  "title": "Johnson’s 25 lead Idaho State past Azusa Pacific 102-59",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVEs2YktiVy04VzZrVnhFZkF0WFVtdmpSUXhCNTNyRGFxV1pNbjRjaktQYkNKOWFVRmxTOUNOZmR5ZkROWHRmOEhzZDh6WlJBMjFkY2dEX0planZxaWhwYldCMW91TE9VVm04R3F5TkJXRk92OWtkclVWSmlRbDBvNmRDeGxrUmE4ejJOanZBdzdRY2RSZ09ZNnZKNA?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-29T00:28:00Z",
+  "summary": "Johnson’s 25 lead Idaho State past Azusa Pacific 102-59 AP News",
   "image_url": null
  },
  {
@@ -2240,16 +2800,6 @@
   "image_url": null
  },
  {
-  "id": "c076f73b4d70e776",
-  "title": "Somali American Uber driver attacked near Minneapolis has died",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaGJ4bFJldTJmNHJNVlQxVExRaXFDMjA5REpuSHFRNGQ4RElfX0d5RUlHVGdNM29sSjQ3bWtwMGJZY0NrSTNOMVl0NUtwa1Q5NXVnTWhJWmtFVVd0LXI1SkptX2h2X05XcktGVzdBanFvT1NUMVVuamsyWmE5S3IzMk5xc0hXUWczZXMxV0RCRVVQMkE?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
-  "published_at": "2026-11-29T00:07:52Z",
-  "summary": "Somali American Uber driver attacked near Minneapolis has died AP News",
-  "image_url": null
- },
- {
   "id": "67b30e97cb907802",
   "title": "Coming off the pill: Why it's no longer the automatic choice when it comes to contraception",
   "url": "https://www.bbc.co.uk/news/articles/cm98x7ky84g7o?at_medium=RSS&at_campaign=rss",
@@ -2290,16 +2840,6 @@
   "image_url": null
  },
  {
-  "id": "45c874ef0f724aed",
-  "title": "Pakistan",
-  "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE02TXFaNnp3NUxYdzNVamtWZlk3Y05uQng1ZHZDYldaTno1enBqY0hVN18zZ3BtUGx1LWhaU3NiSnByRGZVZEE?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
-  "published_at": "2026-11-29T00:04:50Z",
-  "summary": "Pakistan AP News",
-  "image_url": null
- },
- {
   "id": "ac43cf7584819ba8",
   "title": "Southern beats Grambling in Bayou Classic to cap Marshall Faulk's 1st season as head coach",
   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONmJEdVVqNEpqaWxaaldzT0tsM2tqWGVmV3AycDhnNnVOSFNMb0R3bUZ6UmpWQTFPcHlab1BKQ2I2WFRZak5DeGp0LUtzWjh5cTZBTE8yZWU5UUZvclNfOElzVXZpTkZTNlJWend5LXNKbzc4NEktWmJibVRIQURvRkRTWXZSR1hGc0FrRw?oc=5",
@@ -2307,6 +2847,16 @@
   "category": "tech-ai",
   "published_at": "2026-11-29T00:04:00Z",
   "summary": "Southern beats Grambling in Bayou Classic to cap Marshall Faulk's 1st season as head coach AP News",
+  "image_url": null
+ },
+ {
+  "id": "ad37c465d6dbf275",
+  "title": "JGSN.M3",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOd2FWNXJZX0pDQ2xuSVNqUVY1Y29CeGMtTG9rVmk4SlJMVnpVYlAtbnZIQnFmd3BCQm1zRVVuaTdONllaVHRPT19YcGF0el8wZndHTnVLOF9rQTQ4dHlxeUhXWVh4THJBdk8tcTZwbkJBbDR0NUxMWnJUb3JJMVlXaTBXZEhHdw?oc=5",
+  "source": "Reuters Markets",
+  "category": "trending",
+  "published_at": "2026-11-29T00:03:54Z",
+  "summary": "JGSN.M3 Reuters",
   "image_url": null
  },
  {
@@ -2373,8 +2923,8 @@
   "id": "3aa3ed7b70699913",
   "title": "Moore scores 17 as McNeese defeats Ragin’ Cajuns 54-49",
   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTUMtaVV0OUJ4a1pZZGkxNmxhUFFhbExhaHhQMFVfbzB0NkxjakZQWERsbVl5eGZBWEg2dWZDU0wzQkdSMHc3Z2VSWnFzUXhCQ1RLWENHMF9JTzN2Q3VzQmdCNWNZQmNjYVlXZFJGNl9kOEpWWVc2NEdHM3ZqeW0xYVI3dHRfbXhmM3AydmU2X3JGZU9SOXEyV21B?oc=5",
-  "source": "AP Technology",
-  "category": "tech-ai",
+  "source": "AP Business",
+  "category": "trending",
   "published_at": "2026-11-28T23:47:00Z",
   "summary": "Moore scores 17 as McNeese defeats Ragin’ Cajuns 54-49 AP News",
   "image_url": null
@@ -2400,13 +2950,23 @@
   "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2025/05/Aston-Martin_Apple-CarPlay-Ultra_03.jpg?quality=82&strip=all&w=1600"
  },
  {
-  "id": "25aa1ae7b6e4ec01",
-  "title": "Donald Trump",
-  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9wVk5Dek1LUTk3V2t2cml3Q0lRWEhETXdYUzNTaUtrYW9ZYU5ybFVkbFduc3ZvV3VVTDVXMkl1NktRX3l6OU56M0h2MA?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
-  "published_at": "2026-11-28T23:37:51Z",
-  "summary": "Donald Trump AP News",
+  "id": "06a3ee7db3affc23",
+  "title": "UN expert Albanese arrives in Mexico after Costa Rica entry ban",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbmVFbFR2NWFvRTJ5TmNjNEdNZ1JOZ3VlUkJVbDJUVk1zbTlxSF92U1o2RGhzd0JvODJwSjBrOFhHblRIMW9aSjc1ZFJpcUNYQUwzUDFlaTd5cU13VmlSN0dLOVplYXdrcDNTcmIxNzV6ajFmQ19OaTRUYXBycXUtS2FZNlVEUGpJSWhzblFaNmJyQV9JS2E5VXBXOGllcHp6dUJMOEVTYTVUdFcwYmNfR0J2Rk9naXNlcjJLSjRR?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-28T23:41:00Z",
+  "summary": "UN expert Albanese arrives in Mexico after Costa Rica entry ban AP News",
+  "image_url": null
+ },
+ {
+  "id": "8a7abd87a2f84fab",
+  "title": "Roberto Tanchyn scores 16 off the bench, San Diego downs Northern Colorado 78-66",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSlhkRFhOVVdXMlQ2VlJoMS1aVWYzYzZ1ZV9HVGFOOXlQTHZRamFxN3dtNEF4MExYME96Nk95bEtBVU1ZOVNYY25ZYzdvbXJHZXd3VnRkQWVOcmgxT2x1VDhwb3VuY1pYUnJjOXUwOHc3UlB4ZVNLWWk1SEhrUFAwSTVGRnVOOTE3STl2SzB0TVN5b1ZJS0E0bA?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-28T23:37:00Z",
+  "summary": "Roberto Tanchyn scores 16 off the bench, San Diego downs Northern Colorado 78-66 AP News",
   "image_url": null
  },
  {
@@ -2433,10 +2993,20 @@
   "id": "992172c90fa5a508",
   "title": "Bitwise Physical Cardano ETP (RDAN.DE) | Stock Price & Latest News",
   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zdHg5ZzhlU2NRUzB5cVJ6QVc2WWlJY2hjUXh4bjlmSjRXZ2xseTFaQnFyNmRQMndDb2Rwc2s5ak56aG9Hbk5PRHlaQzFGMmF1ZzFCQlVjX3JFQQ?oc=5",
-  "source": "Reuters Business",
-  "category": "trending",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
   "published_at": "2026-11-28T23:29:13Z",
   "summary": "Bitwise Physical Cardano ETP (RDAN.DE) | Stock Price & Latest News Reuters",
+  "image_url": null
+ },
+ {
+  "id": "72164a2f4eb67966",
+  "title": "GZFKF.PK%5EH09 - | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZEc3V3M4ekVjdlNaU0NVQ2pZNkNybDZKT0VPUnF4YXJUamk5NGhEWkFIVzFVWUxreWxmNjlFeTlDYmFIYkJIVFNsWjhsQnRSWDhuYU51SE00enBKQW9SV3VrRG9qem9OWEl3eXk3QzFWNnBiakxCdUVHWG12NEVSZWpR?oc=5",
+  "source": "Reuters Markets",
+  "category": "trending",
+  "published_at": "2026-11-28T23:27:42Z",
+  "summary": "GZFKF.PK%5EH09 - | Stock Price & Latest News Reuters",
   "image_url": null
  },
  {
@@ -2450,13 +3020,33 @@
   "image_url": null
  },
  {
+  "id": "995f948e5f07e137",
+  "title": "Italy",
+  "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5Td1hZN3hJaDVpNzlzZWo5M29pUmZ0T0hSazlGbS1rOVhHeVhhTjhsOGdVd1ZZRG03Y3cya3NWb1VIUQ?oc=5",
+  "source": "AP Top Stories",
+  "category": "trending",
+  "published_at": "2026-11-28T23:24:19Z",
+  "summary": "Italy AP News",
+  "image_url": null
+ },
+ {
   "id": "f61a06c29b5e7321",
   "title": "No. 21 Liberty beats Missouri State 52-29 to clinch its second outright Conference USA championship",
   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZU5pWFdPU1UwSnpRRlhxc1VHVXIyQ2ZKUXZ5d19yMzJPRGR6RzFVcUt4SnJhTHNFU3FFMUhCa1NVRXZDLWV6TENFSnhydGI5ejZMMmVVa1RrcExZWG1ZX1l2SVd0OWtLOFV5dmRrX3VOSGxSWHZLSEpfRURkakpvRG1uREpHNTJlS25ORFZ6R0NySElnTWdhTTE4WQ?oc=5",
-  "source": "AP Technology",
-  "category": "tech-ai",
+  "source": "AP Business",
+  "category": "trending",
   "published_at": "2026-11-28T23:22:00Z",
   "summary": "No. 21 Liberty beats Missouri State 52-29 to clinch its second outright Conference USA championship AP News",
+  "image_url": null
+ },
+ {
+  "id": "973704e46e7cd386",
+  "title": "5858.JNX - | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qdFJUeHh1aXJkS05UNWROS2x4LWRMcUo2a2thMkhrZ2Z3bDZETjhxTlRoV2lsaFl3eTZHU0xPWkplbExsb2x6NURYWFc1bGpkc2ZCWlBEbDVuX1haVXVHMENyQUJ6Y2ZxV3Iw?oc=5",
+  "source": "Reuters Markets",
+  "category": "trending",
+  "published_at": "2026-11-28T23:21:56Z",
+  "summary": "5858.JNX - | Stock Price & Latest News Reuters",
   "image_url": null
  },
  {
@@ -2467,6 +3057,16 @@
   "category": "trending",
   "published_at": "2026-11-28T23:18:41Z",
   "summary": "AP News",
+  "image_url": null
+ },
+ {
+  "id": "1fc90ffed4e7e3d6",
+  "title": "Sam Houston secures 73-61 victory against Paul Quinn",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdVZUZGxZSWxDZjlzaWhsdmphTXRXT0swYnNRQ0NpZWRaZWhqdHhySFZOeDA0ZkRIQXMtRXhqUVpHSVRWX1lfLXZacU5fMG5EenhhMWVucHc3LU92cGFmYjBMNDNDTnhXVU1WZXRLd3hrRFJqemd2V1FlRFRFRFNwZ1B6RlNyUS1MOWdoVVlSdmxwZw?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-28T23:17:00Z",
+  "summary": "Sam Houston secures 73-61 victory against Paul Quinn AP News",
   "image_url": null
  },
  {
@@ -2510,11 +3110,21 @@
   "image_url": null
  },
  {
+  "id": "04cc1f4339d30796",
+  "title": "Roseborough’s 21 lead Towson over Buffalo 73-69",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONHFxM0pBeGdyZlRlb2ZmRENwUUY4WktoU0dtQi0wT1lNSnpfdU5Vd1JrMy1GTFRkMS1FVVpDc3Z4SXJTZENXd05sMmJFd2N4UUllUmFJaHpCeXpzYjM1U013RmRKb045NTN4V1RQY1ZycTNBZWJrVFd3VGNxaEVMaVJLZzF5Z0E?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-28T23:08:00Z",
+  "summary": "Roseborough’s 21 lead Towson over Buffalo 73-69 AP News",
+  "image_url": null
+ },
+ {
   "id": "4439ac32a956a151",
   "title": "Palmeiras beats Estudiantes 1-0 to extend Brazil’s reign in the Copa Libertadores final",
   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3pLZDlfRUJDQ0YwOWozSGZXaERfMmxGR1F2QWx6ZkVfQjdvR1MxV3JZZzhEbDNfQmFaRkd3WHZYeDRtbF9xblFseHhqYi1TNEZiSTZUYVp0UG1leVA5OHN1dHRoUFU4aHplRWNyTUlOUVVuSndqVFNZalhRS2hoeTg0eHBvQ2xUSWRYa2dnT2VIMTAyVzVwZEVLRzNKLVBJamRmNFp4dnZpWlFFSzk0?oc=5",
-  "source": "AP Technology",
-  "category": "tech-ai",
+  "source": "AP Business",
+  "category": "trending",
   "published_at": "2026-11-28T23:06:00Z",
   "summary": "Palmeiras beats Estudiantes 1-0 to extend Brazil’s reign in the Copa Libertadores final AP News",
   "image_url": null
@@ -2540,11 +3150,31 @@
   "image_url": null
  },
  {
+  "id": "b2947cf19b4bff7d",
+  "title": "Douglas’ 20 help Northern Illinois down Eastern Illinois 72-68",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUHdheE9NQnJqZWREd0FyYVlXY3puYlR6YmItellOc3EtU1BwN3Y3RzFJd1RFd2lwbmdnbkI0bHV0T29VcGdlUzFrSWs5czM2dDI0R3c4U3hJTFhhVGN6S19mZnRGTGdGd0kta2NJMklqdkszOTVlakFqOTRCRjZXbDhXZnNiX2xicy0tNDBFbEpVeWJ4R1c4ZHA5eG1rT3Zr?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-28T23:01:00Z",
+  "summary": "Douglas’ 20 help Northern Illinois down Eastern Illinois 72-68 AP News",
+  "image_url": null
+ },
+ {
+  "id": "25aa1ae7b6e4ec01",
+  "title": "Donald Trump",
+  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9wVk5Dek1LUTk3V2t2cml3Q0lRWEhETXdYUzNTaUtrYW9ZYU5ybFVkbFduc3ZvV3VVTDVXMkl1NktRX3l6OU56M0h2MA?oc=5",
+  "source": "AP Top Stories",
+  "category": "trending",
+  "published_at": "2026-11-28T22:59:05Z",
+  "summary": "Donald Trump AP News",
+  "image_url": null
+ },
+ {
   "id": "ded3e5aaac0642d1",
   "title": "Bitwise Physical Cardano ETP (RDAN.DE) | Stock Price & Latest News",
   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KYkZTOUdwSzZ1Qm5UZmVfZV9WTGIwN0h3a0E1b2VYekE2Wk0yMG80WVZDNm1GeEZuN0ZYTENNZExlLU0xaTlDaW1jaE5sWmlIVXZYcGtBNm85RmlTQVNB?oc=5",
-  "source": "Reuters Business",
-  "category": "trending",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
   "published_at": "2026-11-28T22:56:06Z",
   "summary": "Bitwise Physical Cardano ETP (RDAN.DE) | Stock Price & Latest News Reuters",
   "image_url": null
@@ -2577,6 +3207,16 @@
   "category": "tech-ai",
   "published_at": "2026-11-28T22:51:44Z",
   "summary": "Burning Rock Biotech Limited (6BU0y.SG) | Stock Price & Latest News Reuters",
+  "image_url": null
+ },
+ {
+  "id": "6ff9f94a6360f7d8",
+  "title": "Sanders scores 31 as Air Force downs Brown 83-72",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ2tmVmpYZHZDd1pWbkI4Vk95amRpd25RVnNGX1A3Qjh6SVpBZjRkUXFqRWhFQ0JIaE9ZZWtTOUJ0a3dQbFdtdmY3dFQtUmVwcnlZenhCTWNRT0thMUl1OHU1WGxVS2RyWFlXazZwSjF0d0pEa1hrT2N5TFpqQTdjeGpsVDU4LWM?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-28T22:50:00Z",
+  "summary": "Sanders scores 31 as Air Force downs Brown 83-72 AP News",
   "image_url": null
  },
  {
@@ -2643,8 +3283,8 @@
   "id": "bb641b2a1953eead",
   "title": "Sosa seals Palmeiras' fourth Libertadores crown with win over Estudiantes",
   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZlVEd0diZS00MEE4TWNNUDBqa2VtdWtjdUNBQTk5MEw1RXpiT0h3Um9DekN0UmNaNW9faURrQzc1eFo5UUxCUUJIRGw3QkRhcHFiMFpDZnlIZHBJVUo5UXdkU3dZZ1UtQ1h1M0pSelc2M01DcWh3MTVJZEFWRjFjOWxXa2pEY3FoUlVLMnhsUEE0cVQzQjUzeHd2UFRkbldicEUyYkRlUGhPSUpLbmdNSzZGUkNxUQ?oc=5",
-  "source": "Reuters World",
-  "category": "trending",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
   "published_at": "2026-11-28T22:38:50Z",
   "summary": "Sosa seals Palmeiras' fourth Libertadores crown with win over Estudiantes Reuters",
   "image_url": null
@@ -2658,6 +3298,16 @@
   "published_at": "2026-11-28T22:37:38Z",
   "summary": "If you just subscribed to the Disney+ and Hulu Black Friday deal or generally want to check in on whether you're getting your money’s worth, here’s everything being added to Disney+ and Hulu in December.",
   "image_url": "https://assets-prd.ignimgs.com/2026/11/28/disneyhuludecember-1795888490006.png"
+ },
+ {
+  "id": "d785c77e7692564e",
+  "title": "Chattanooga earns 80-62 victory against Troy",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUFM2UURNc0pSZi1SUjUwcGxZTW5BZFJLMGlZenQ2a2lvRDliSXpBUXFabXFSejNtX2QzdzBmUEdlYzZ1czlhQUVFQzFMSEhzSlhkNkp6Z3JwYUpQWm5ZemMyMlhxQmVKTXJleXdDNjR0Nk95V2wtMGxLZnk5bkZVV2hLd3k2eG02aFlUWVg0SQ?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-28T22:37:00Z",
+  "summary": "Chattanooga earns 80-62 victory against Troy AP News",
+  "image_url": null
  },
  {
   "id": "d20a0d89649ac64e",
@@ -2693,6 +3343,16 @@
   "id": "7c7d8fef5f3481ae",
   "title": "OneAscent International Equity ETF (OAIM.N) | Stock Price & Latest News",
   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAwajNiNkJsQ1RaazFOZUs5YjYwYmRtaHN4ZlcweE9pbVRjUnZCS3B6b2Y5eEFUeHhkUmhWV0pwNTIyU0JyTGJ6RlQ5b2ZPeTBPaG9NdFRBanQ?oc=5",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-28T22:33:16Z",
+  "summary": "OneAscent International Equity ETF (OAIM.N) | Stock Price & Latest News Reuters",
+  "image_url": null
+ },
+ {
+  "id": "4969d7fee078d19b",
+  "title": "OneAscent International Equity ETF (OAIM.N) | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmYkNXdzVwUmctRjB5aVJlM2gyQUVwQzFTVjdDeE1rWGZZNURPRWdFZ3c1b0NNbzJNemcwOEctU2lTYldpSTZFdVZiaXRtZVY1b3Vqc3VnM2pfM0FzamxUTzlyd0JSbjBxcWpSTGVR?oc=5",
   "source": "Reuters Technology",
   "category": "tech-ai",
   "published_at": "2026-11-28T22:33:16Z",
@@ -2760,13 +3420,33 @@
   "image_url": "https://kotaku.com/app/uploads/2026/11/ginuwineai-1280x840.jpg"
  },
  {
+  "id": "34d87a94a45015d9",
+  "title": "Marshall earns 88-59 win over East Texas A&M",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX0xwTVY3TUR6cmJNSW1wc1AtalFMYnFSVEw5QW5zaGdlUjQyVVoxRm04a2wtaDMyYVNGTjB6U2k5a2FtVjdCVEt4TURnUHA0Yl9QZDM1dkZVMkVQZFd5S1dVbmtUOC1kTVFDQjN6Ti1ydTFmcTA2R2JPUTlJd1ZuLThXRFVfMEs3RTl6QjlfdnY2QQ?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-28T22:24:00Z",
+  "summary": "Marshall earns 88-59 win over East Texas A&M AP News",
+  "image_url": null
+ },
+ {
   "id": "dbb02e970d52904f",
   "title": "OneAscent International Equity ETF (OAIM.N) | Stock Price & Latest News",
   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4xLTI5eG91cTluMVJ0NnRZamVUS1hEcGxSX3g2bVhiVHJ2VDRDdlF4bm9Ccks3dFpTREpfZVpkTm1VMkhMZmhDMkE5RWMxT3NfaHI4Wno5T2l3SFluQmxRYms2dlJPVklUUVZz?oc=5",
-  "source": "Reuters Business",
-  "category": "trending",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
   "published_at": "2026-11-28T22:22:57Z",
   "summary": "OneAscent International Equity ETF (OAIM.N) | Stock Price & Latest News Reuters",
+  "image_url": null
+ },
+ {
+  "id": "f54cca8a71d34519",
+  "title": "Stankovic scores 19 in Manhattan’s 86-60 victory over Morgan State",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVlhhS25XT3MzRUxTbU9DMm5ydXpuTklieG5wX0pwTHMyR2w2ZHpBb25ORFdWY3l1VkhUa2pxU0cySS1SQkxOSjAxNzhXMVFBamQtTVh2ZjVkaF8wNUlPakVzTl9FMEMxZUFTaHNpRDRHTy1fdnZQTkhES0tSUFZSb3g4b2NabDg5alZVeWRtMDg3UQ?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-28T22:21:00Z",
+  "summary": "Stankovic scores 19 in Manhattan’s 86-60 victory over Morgan State AP News",
   "image_url": null
  },
  {
@@ -2788,6 +3468,16 @@
   "published_at": "2026-11-28T22:18:21Z",
   "summary": "Tired of sifting through hundreds and hundreds of \"best Black Friday deals\"? You're in the right place. Just great deals, no time being wasted.",
   "image_url": "https://cdn.mos.cms.futurecdn.net/x39qqmZYytUUvDk6GSp55Q-1920-80.jpg"
+ },
+ {
+  "id": "aa405befce3ceddd",
+  "title": "Craig puts up 24, Purdue Fort Wayne downs Wofford 92-87",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQN3lJdEMtWEpBV0J3M1dzZ3ZvSmt2Y0xXcUdWTUpRQlJjWlJrMjJNdlhxN3lBbHE5YTZQUGphQUJkcnphc1RMNWR1YWJ0RUNxZ3l3aUZDTV84ZUJOT3BvelFVNDlvQVFQMkNmMGh0MmtCMm9faXg0aVBobU1mZ3JlTlBuREFtWFVXc3dBeHQtbzhESU82VlE?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-28T22:16:00Z",
+  "summary": "Craig puts up 24, Purdue Fort Wayne downs Wofford 92-87 AP News",
+  "image_url": null
  },
  {
   "id": "9697353d9eea191e",
@@ -2820,10 +3510,20 @@
   "image_url": null
  },
  {
+  "id": "88dc8095ac8635ac",
+  "title": "AP Top Stories November 28",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUk1SSjlZbkJIYy1vM0VXYjNiMjRkXzJRLUZyaW0wS2cxcWRJa0RzcFBkbVJDZ3hKaUJCMGRrRXo3NEpSeHl5N0YyUnUzb0s1VnpHX2lPYlZEMVQxeUxjR1hUYzRSQmtYREJvdi13b2JZNnhVSEJqYTZUSDBCN2dHa0FSVVRqN1N5NEg3OQ?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-28T22:04:00Z",
+  "summary": "AP Top Stories November 28 AP News",
+  "image_url": null
+ },
+ {
   "id": "e8a11bbc69989424",
   "title": "Orioles, OF Luis Robert Jr. agree to 1-year deal",
   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZTFaYl8xdWRsMXpLRHBwdTd1aVYwenpZang4RFlfcHdRTGRTOG5MZWZrZ2RQNFpWWjNlQVFMMHdhck9Cc0F0b0M3RGZVcGlBbjZELWhNcUZtYzVvVTRMcThpY0J1dDlndHQ2MXFzRGpweDBfaXdFRU1IMVhHQUhCZnQwOWl2ODk5UTNlajZROF9kdw?oc=5",
-  "source": "Reuters Technology",
+  "source": "Reuters Media",
   "category": "tech-ai",
   "published_at": "2026-11-28T22:01:20Z",
   "summary": "Orioles, OF Luis Robert Jr. agree to 1-year deal Reuters",
@@ -2950,11 +3650,21 @@
   "image_url": null
  },
  {
+  "id": "b81142e5af6f2cdf",
+  "title": "BGLXX.AX - | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8tX3F2QW9DQTBVTW1FUUpKSW5OUTVTSHJZd0Vka1BVQm1LQzM2bHhDLVpkX3pyNWdEeGxrQVRlcHFjZmc3RGpsQkhRZEVtRW1KSWdDaGtqcndmS1BzcXlZaE1pdktMQUcxRGRZaFg4M0U3T1FmdXZ0VDY4UQ?oc=5",
+  "source": "Reuters Markets",
+  "category": "trending",
+  "published_at": "2026-11-28T21:40:19Z",
+  "summary": "BGLXX.AX - | Stock Price & Latest News Reuters",
+  "image_url": null
+ },
+ {
   "id": "6756785f691e79c4",
   "title": "A magnitude 5 earthquake hits California, USGS says; no immediate reports of injuries",
   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTjc5dkM1TjZwRVJCbzF6c2lQU1BjSTQwU1JhUDhSaUswdC1IRmd5QTRjS3pCblZoVGNPcHlYYVVaaHZlVEctRVZuZjhiSlB0Q2FPYXpfeDZCekJva2lEeUVYaWx0cC1SR0lPNHJCZzdxMUdkUkdLR0VrQ0ZJbU40cklGTnVRZ0RseFFqdzRTaHh4SGVienpjb1JSZ0VDdw?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
+  "source": "AP Technology",
+  "category": "tech-ai",
   "published_at": "2026-11-28T21:35:00Z",
   "summary": "A magnitude 5 earthquake hits California, USGS says; no immediate reports of injuries AP News",
   "image_url": null
@@ -2963,7 +3673,7 @@
   "id": "2052afaa4fa9cac4",
   "title": "Iowa rolls past Prairie View to extend winning streak",
   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWHBjZ0oxcThyLUU0dWY1WGdKTk5kc0hXYk5EaTNKZzNJcjFWSFo3Vk1fYmZ1RDZvLXZRR0M0Wm12SFJXZC1FWTVyOGJ2NDBnSmV6R1NGR3FHMmNHZTVRVGl0UnZDb2p3NjF2UW1BajMxYm50THRPa0VDS3l6VDhacDBjX2hmbkNxQzljeUxUSW1tQ09oMkRxeXRKTllMRjZUM2tQeDRfMXpBaTFJYkE?oc=5",
-  "source": "Reuters Technology",
+  "source": "Reuters Media",
   "category": "tech-ai",
   "published_at": "2026-11-28T21:30:59Z",
   "summary": "Iowa rolls past Prairie View to extend winning streak Reuters",
@@ -3073,8 +3783,8 @@
   "id": "71fee0feee2a8c50",
   "title": "Philadelphia Eagles",
   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1naWdRYVRiMFlRZ0cwTjVFTEVLcldtTFZiRjFrTFgyNDFKSHFPVDJ0TXYtdlZiZU5uWUlZT2lHSENqc0dKNnZRRE5jcnRGeUJ3S3ZWWg?oc=5",
-  "source": "AP Technology",
-  "category": "tech-ai",
+  "source": "AP Top Stories",
+  "category": "trending",
   "published_at": "2026-11-28T21:14:49Z",
   "summary": "Philadelphia Eagles AP News",
   "image_url": null
@@ -3087,6 +3797,16 @@
   "category": "tech-ai",
   "published_at": "2026-11-28T21:14:00Z",
   "summary": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff, and other Mideast news AP News",
+  "image_url": null
+ },
+ {
+  "id": "550d889622449478",
+  "title": "SRFLt0.BO - | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWFYtUlV6Uy1NVFczbGR0YlJrTnBZSnh4VVd1ZmRrbTFZUHNXaGVGR3BVbGltckZIdkhNSlRlNnpzRTZ2VE5Qclo5Y3dJdFhVUnhSNzBZTjRqemdkNkpqUFZ1Y3E4U3I2Z2YwSjdZaWxkOGtiSGV6dGxReGQwaHB2RDd5cUxiZzQ?oc=5",
+  "source": "Reuters Markets",
+  "category": "trending",
+  "published_at": "2026-11-28T21:09:49Z",
+  "summary": "SRFLt0.BO - | Stock Price & Latest News Reuters",
   "image_url": null
  },
  {
@@ -3163,8 +3883,8 @@
   "id": "285ca4426ca3bfc5",
   "title": "Jobs and how consumers and businesses feel about the economy will be in focus this week",
   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMnV2T0N1ZW5iLXhhRUZUYXhtU0Ntc084eVZMbmdIUDFVci1qeHh1NjM2Vm9RQ0x2WnlVNzJhNVVwMm53WVdMcGxBdWRvZ2VMY2NRbWNlZnlFYjVJbHVrUE9MbURkZEk5RUM0eHJJWHR5RFhxbDlWU3dBWUt4M2laYWhvd2V3STRWM080QV9WTGRuMUtkbmU4NEkxVEZ6blRUb2VjMFk2V0l1cl9VckZPS1pXZ01LUFk?oc=5",
-  "source": "AP Business",
-  "category": "trending",
+  "source": "AP Technology",
+  "category": "tech-ai",
   "published_at": "2026-11-28T20:44:00Z",
   "summary": "Jobs and how consumers and businesses feel about the economy will be in focus this week AP News",
   "image_url": null
@@ -3193,7 +3913,7 @@
   "id": "1b388896770d793f",
   "title": "Toya Sarno",
   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kOVNEOW1NTlJyZlRNWGJqUVhEcXJRUHUydE1ldEhZRk1GVG1yck9HYmxDQnY5VkZ3X1RCLXJRX09YNXJIN2k1djI4U0NYT3hOM0tRUVJn?oc=5",
-  "source": "Reuters Business",
+  "source": "Reuters World",
   "category": "trending",
   "published_at": "2026-11-28T20:31:27Z",
   "summary": "Toya Sarno Reuters",
@@ -3360,16 +4080,6 @@
   "image_url": null
  },
  {
-  "id": "1e3fe08f2d8616b8",
-  "title": "Wisconsin",
-  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9kNWVXNWR0Yzdoay1BdVRkLXFNcktSU0RyWU9xR1pFWlJCc1V5bGpBUG1aWXMwTE1ERzlzZ0FBNlJGRjBwbGVN?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
-  "published_at": "2026-11-28T20:00:33Z",
-  "summary": "Wisconsin AP News",
-  "image_url": null
- },
- {
   "id": "6e5aaaa600cfb8d4",
   "title": "Pochettino's Man Utd in crisis after Brentford battering",
   "url": "https://www.bbc.co.uk/sport/football/videos/ckj05yl2lzgmo?at_medium=RSS&at_campaign=rss",
@@ -3483,8 +4193,8 @@
   "id": "929c20300399cc41",
   "title": "Mid-Atlantic Sportswatch Daily Listings",
   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBrQTZHUzF6MmQxb1h3djJWNUl3OThrNldmQ3VCWjJLYXFXOUxyYmY1OXRlUl91VHdyZTVyZU5YR3pacTh5dzU1aURTZEwxUGFEb0NyWm1Vci1HOE5mYUxkWUlKazJMcEtZaC1OWm96RGlnQlNNUVhZ?oc=5",
-  "source": "AP Technology",
-  "category": "tech-ai",
+  "source": "AP Business",
+  "category": "trending",
   "published_at": "2026-11-28T19:52:00Z",
   "summary": "Mid-Atlantic Sportswatch Daily Listings AP News",
   "image_url": null
@@ -3560,6 +4270,26 @@
   "image_url": null
  },
  {
+  "id": "296b5c18cef4e31c",
+  "title": "WKHS.B",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMkgwblNpMTJxNnlFbjljbkdqUmo4Q2JGQkhhM2FzbVRMcnJvdXpFaXNOQmJjT3JJM2lSTFRCTW45aFFCTWJzTC1CSDQ1UnFnYUJJYzFQTHluaHc0VlAyNVk0SjVFSE85dDI0MjRyZkphMVV3bGo5WER6aHJQTUZKN1JsUkI?oc=5",
+  "source": "Reuters Markets",
+  "category": "trending",
+  "published_at": "2026-11-28T19:40:26Z",
+  "summary": "WKHS.B Reuters",
+  "image_url": null
+ },
+ {
+  "id": "1ece836d11a48385",
+  "title": "R4Q.LAS - | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaEdLeGZ6bDVQT0kxTzFsb09kbHQ4MEN1MTZqcGl0Xzl6ZEg5Nm9sTWloYV9FMFpuVXpDSGdwaFlGS2g4NDdGaVFVQVlhRFVRcWlNUkdvSmt3ckM0Nm5IRkFQSElONGhOQWNxVHNCUXZSTXAySFF1cTF5ZHlsTWtFeDFHbFdUa2Jf?oc=5",
+  "source": "Reuters Markets",
+  "category": "trending",
+  "published_at": "2026-11-28T19:37:07Z",
+  "summary": "R4Q.LAS - | Stock Price & Latest News Reuters",
+  "image_url": null
+ },
+ {
   "id": "47fc283bcbdc7beb",
   "title": "A defence fit for relegation - no Man Utd honeymoon for Pochettino",
   "url": "https://www.bbc.co.uk/sport/football/articles/cq62pz0ew2kno?at_medium=RSS&at_campaign=rss",
@@ -3568,6 +4298,16 @@
   "published_at": "2026-11-28T19:36:59Z",
   "summary": "Mauricio Pochettino has suffered a nightmare start as Manchester United manager, conceding 10 goals in three matches. Is there a way out of this mess for the club?",
   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/335a/live/c5e0aaf0-eb5c-11f1-9cf7-135cfa88f02c.jpg"
+ },
+ {
+  "id": "694f5378ceb944e3",
+  "title": "GAGR.F",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVnY1czRYbHZnMFN4QXhrZ0ZTQnJoTFBZc3BWeDNVZzVua3FDYURoSjZBQmZQcXUtWnM3SzRZYXpHVEVDcnJrMmNnbVRoS3VXSy1xSXhrV1RiQ2FlVTNjMUFkekhXc2VYY0dOZE9UdF9lN1BuRUd5cmpKOVJnbFBlaE9hOA?oc=5",
+  "source": "Reuters Markets",
+  "category": "trending",
+  "published_at": "2026-11-28T19:36:08Z",
+  "summary": "GAGR.F Reuters",
+  "image_url": null
  },
  {
   "id": "472a101b71db7ff1",
@@ -3713,8 +4453,8 @@
   "id": "78757b949d1fb090",
   "title": "The inspiration behind Santa keeping the Christmas message alive",
   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MMmRNMjZnd2ZPWnFVZ3RjWFJSbXo1R19PUHdSVnNGbzZIU1pFLTVDU3FFSHZQSG05b1FYSTNIVkVOaXZwZzVSR2ZBWTc0ZzlFV2pJc1Vsczhrc2lzendZcDJDaUZkTnc?oc=5",
-  "source": "Reuters Technology",
-  "category": "tech-ai",
+  "source": "Reuters Chips",
+  "category": "trending",
   "published_at": "2026-11-28T19:16:45Z",
   "summary": "The inspiration behind Santa keeping the Christmas message alive Reuters",
   "image_url": null
@@ -3763,8 +4503,8 @@
   "id": "49f0ff7336aee1a1",
   "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSnhQVnFvNERQek5icjdmSl9rN01BRF9STFpBajdpMUhWZ2FhamNpMzdDNVc0RmZuUEtuX001OFB2LTYzaGhMTDZyc1BpbG1ZZ01QUnZDMHVBWXU1TG5jajVlQmVNSkhUMG5sblNaMldCcHE5TDQ0a2VYd0VzNnRGUjhacFdQZXk1cEVFUHBjbXBiMEUzRkxfa1NnRWJuYWQtUVZNOUc2MjRLY3hUN2JjRXY3TWZ2bFZ1d2t1MkROWkZtRVE?oc=5",
-  "source": "AP Business",
-  "category": "trending",
+  "source": "AP Technology",
+  "category": "tech-ai",
   "published_at": "2026-11-28T19:09:00Z",
   "summary": "An explosion at a school in eastern Afghanistan kills 10, wounds 110 AP News",
   "image_url": null
@@ -3823,7 +4563,7 @@
   "id": "c44b84b02789e4ee",
   "title": "Lakers' Luka Doncic involved in postgame altercation with fan",
   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcnozaXgxYkZyb1J2YjBQcnF0em9IYzhCOElRVzc0NmhyVEN5aFFIdnI3eS1GbWcyQWRjdl9UM3VwdVVKLUVJQnFScTFqZXc3TW9KaEZhbWVjVDMwYlRlWjdRUTZkV0J2azFqTWpld29pUUxoM0pFTXhNU2NmRXlLVlh3ZlFGWEctaFlyT3djdlVCM21xVDBrRTR2czhGVXowWFJNTWNLdXQ?oc=5",
-  "source": "Reuters Technology",
+  "source": "Reuters Media",
   "category": "tech-ai",
   "published_at": "2026-11-28T18:55:51Z",
   "summary": "Lakers' Luka Doncic involved in postgame altercation with fan Reuters",
@@ -3833,7 +4573,7 @@
   "id": "60dc9e11d5c40c70",
   "title": "Braves sign RHP Tyler Mahle to 2-year, $40M contract",
   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZ3B6a1Y5MmF1YXl4ZExBdlRvYzl3b1lubEx5aDd2Tnk2NnBITGcyaVpGOEkxVWdYUENka3R1UWZfYkx3bHB6REdCdTEyMXB2WGJQd0lmT3RtNGJQOTRBYy1SMU92MmF3Qy12dXlTMHkwTjc4U2dfR3JYS19MTHNnZWFkazAtbFg3WUFobTVMYUZsa1RpMkZNZEVlaw?oc=5",
-  "source": "Reuters Technology",
+  "source": "Reuters Media",
   "category": "tech-ai",
   "published_at": "2026-11-28T18:55:39Z",
   "summary": "Braves sign RHP Tyler Mahle to 2-year, $40M contract Reuters",
@@ -3933,10 +4673,20 @@
   "id": "acdb2c18682050ee",
   "title": "Postponed Macy's 100th Thanksgiving Day parade gets a do-over with 100 balloons and 1,000 clowns",
   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUG5tLUNaWWg1V09Vb2NTS3gtVTJhQWt3UVp5eWstZUthakxmX3ZlODNtTDM5WHhCYTZLaENJcks2bXFxSVhDek9mY2wxWUE1TF9feDJ3bGxzcGdsdGxsSzB2cTNyVTY1TVN1T0hqOWItaXJCZ3Z1Z29zTkRUNFVRTmxwUG1EWWE1SkNERXFUMDA2NFFUTFl0bUZn?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
+  "source": "AP Technology",
+  "category": "tech-ai",
   "published_at": "2026-11-28T18:40:00Z",
   "summary": "Postponed Macy's 100th Thanksgiving Day parade gets a do-over with 100 balloons and 1,000 clowns AP News",
+  "image_url": null
+ },
+ {
+  "id": "eb79f89bff51841e",
+  "title": "Saint-Gobain Sekurit India Ltd (SGSI.NS) | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5OeTJUcWY1YURTcTh3amU2NEJNXzJrWTdTdVRZRXJGajc2OE5rQ1BkQlY2dGZCTzhPRFNRcXN0VVNEcTh0cFRqNlQ0cndlNm9NQnE1NHZzTml6dDUwUjdiYkI4N0tBSEhxcjNvdHljU0lyaTg?oc=5",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-28T18:39:13Z",
+  "summary": "Saint-Gobain Sekurit India Ltd (SGSI.NS) | Stock Price & Latest News Reuters",
   "image_url": null
  },
  {
@@ -4068,6 +4818,16 @@
   "published_at": "2026-11-28T18:38:51Z",
   "summary": "Up against some wild conditions and a determined and canny All Blacks side, England looked one-dimensional in defeat.",
   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66d/live/de4ce520-eb6d-11f1-b7b2-5d07a31c3639.jpg"
+ },
+ {
+  "id": "6a32772cf46ff63f",
+  "title": "SGSI.NS",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9CMFFybFEtRE0xLWk3a0tVUnYwNGh2enhaZXo5RVVvLXZ1dnJmbnNFN0dBR1E0YzdncTg0bnJRXzFESGVSNVdka2VoaDQ1Q3ZRYTJVVm9sM0lfU0ZCTlBoemtURGtBSXV6UWN6MTZMZw?oc=5",
+  "source": "Reuters Markets",
+  "category": "trending",
+  "published_at": "2026-11-28T18:36:48Z",
+  "summary": "SGSI.NS Reuters",
+  "image_url": null
  },
  {
   "id": "b1a12f792286a678",
@@ -4203,8 +4963,8 @@
   "id": "287005342eb74c29",
   "title": "Applied Digital Corp (A1PL34.SA) | Stock Price & Latest News",
   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBYbDI1NVlYM2Z0Wi1SYjNIekJmSVlqRGRlNkFadXBXa3pUcGM3X1ktQ013S1pMdVcxdE9TX2t0Z2NtV3RvRnZQVjdRVnoycmV6ZzFkeUN6V2Y5NG9XUzBZRWZ3?oc=5",
-  "source": "Reuters Business",
-  "category": "trending",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
   "published_at": "2026-11-28T18:08:05Z",
   "summary": "Applied Digital Corp (A1PL34.SA) | Stock Price & Latest News Reuters",
   "image_url": null
@@ -4228,6 +4988,16 @@
   "published_at": "2026-11-28T18:03:53Z",
   "summary": "1996's Yaoi Junichi Gokuhi Project UFO Wotsuie!! is a collection of interactive alien footage from an illustrious TV personality, but believers now wonder if some of the material was stolen right under Uncle Sam's nose",
   "image_url": "https://kotaku.com/app/uploads/2026/11/catchtheUFO.jpg"
+ },
+ {
+  "id": "9a13978a62b50e78",
+  "title": "No Man's Sky's QSSR upgrade on PS5 is \"night and day\", says Hello Games developer",
+  "url": "https://www.eurogamer.net/no-mans-sky-qssr-ps5-upscaling-hello-games",
+  "source": "Eurogamer",
+  "category": "gaming",
+  "published_at": "2026-11-28T18:02:30Z",
+  "summary": "Hello Games has confirmed that its procedurally generated space sim, No Man's Sky, is getting a major visual upgrade on PS5 as it swaps its existing upscaling for Sony's new Quick Spectral Super Resolution (QSSR) tech. Read more",
+  "image_url": "https://assetsio.gnwcdn.com/Screenshot-2026-11-28-at-17.55.34.png?width=690&quality=85&format=jpg&auto=webp"
  },
  {
   "id": "bf98dd9659d15ab3",
@@ -4290,14 +5060,24 @@
   "image_url": null
  },
  {
+  "id": "37c269f2cd0b72a3",
+  "title": "Paris march links women’s safety to wider struggle for equality",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZTdTbnBQSXRwbDFvZW1qQ2lrNmNPb2dReXp4WF9lSm5BMGQ5eFc1LUViMnB4Nlh0WGFUaG81QnBUdTUwdGVlZ3BwZExWOVFzME5sa0hHU2kwQ0hVTmdscjl0WWhTcTlyNGNiVTVmWWQzQk1YeGlqM0JKNVo4MDBfaVNkSGJVbnVJYl9ZRjQyZ3RJYTktbTE4dklrelFub1REVGtiU29IbHU3amR0a0Ffc3gwd2UxWTlDeldjQg?oc=5",
+  "source": "AP Business",
+  "category": "trending",
+  "published_at": "2026-11-28T17:56:00Z",
+  "summary": "Paris march links women’s safety to wider struggle for equality AP News",
+  "image_url": null
+ },
+ {
   "id": "a8e1fec52ee96a6b",
-  "title": "Best GTA 6 accessory deals for Black Friday",
+  "title": "Best GTA 6 accessory deals for Cyber Monday",
   "url": "https://www.windowscentral.com/accessories/the-best-gta-6-gaming-upgrades-wed-actually-buy-black-friday-cyber-monday",
   "source": "Windows Central",
   "category": "tech-ai",
   "published_at": "2026-11-28T17:52:51Z",
-  "summary": "We’ve hand-picked GTA 6 gaming upgrades across controllers, headsets, and displays, focusing on products we’ve reviewed or recommend alongside Black Friday discounts that make them easier to buy.",
-  "image_url": "https://cdn.mos.cms.futurecdn.net/n3Nbde6CWgHtPgPkVbQzjG-1920-80.jpg"
+  "summary": "We’ve hand-picked GTA 6 gaming upgrades across controllers, headsets, and displays, focusing on products we’ve reviewed or recommend alongside Cyber Monday discounts that make them easier to buy.",
+  "image_url": "https://cdn.mos.cms.futurecdn.net/73Umhoy4eP545DT44KMmrN-1920-80.jpg"
  },
  {
   "id": "416bb7b25ad9d034",
@@ -4340,6 +5120,16 @@
   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9049/live/f46a1fb0-eb51-11f1-99a1-253766e7ad8b.jpg"
  },
  {
+  "id": "1f1cf8ca337399e5",
+  "title": "Snow in Bosnia brings joy to skiers, though drivers face difficult conditions",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMVRjYnFpTExsRncyT08yVHlNVG9MTmxqVGg0XzU4Mzc1a1JGU29KeHZlcjR1MTNZTjhHWGNGSmdDdnI1ZzFydy04Nms4dlZuMGdVc2dZUGNFUVVYUk41V2VuQ24yTjVZcXhvaXdvM1BLTkcyN3hGRlBoekpoNHpGMVZpQjBhOC1LNzRlYUtZZFRYQ3ZFSGduZzU2c2VPX1hwNWpZMl9NME4xcEhmODNoblRfNU03ZTdqeDduVHJpN0JRNk5heTIyNXJwNGdNcFE?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-28T17:42:00Z",
+  "summary": "Snow in Bosnia brings joy to skiers, though drivers face difficult conditions AP News",
+  "image_url": null
+ },
+ {
   "id": "42ad071bd0265bd6",
   "title": "- AP News",
   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcEJGNGN5YkRxa2JfWm9uN0pYYjREdDN1bzBiY2JXaFZocHRLSThkTW9wVXlfN1dwNV9aOGFLZHRPQy0ycXlDUTlGUGUxeW0yV3N4Zno0UHZqRVRVdF9YTG56TVBYVnRXWFpRRndlREhRaFFJbGxXdUlNS0o1aHlmZGt5X0NKSFRLNU10QWJfTk4zeXVzaXRfN1ZGSUV6SFBPRHk0VXpydw?oc=5",
@@ -4367,6 +5157,16 @@
   "category": "tech-ai",
   "published_at": "2026-11-28T17:41:00Z",
   "summary": "EU set to delay plug-in hybrid emissions rating update until 2030 Reuters",
+  "image_url": null
+ },
+ {
+  "id": "e109e29b475b74c2",
+  "title": "Rapid Synergy Bhd (RAPD.KL) | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pbTNJLTBjZnRMQi1RdEY0Z0VKb1FMZklscHlvSU83WXRNZFpNRE5PSEtmaVhwaHRISlEyY3VGQWxhTlhFYnhHUGU5bGRrVS05UEZsWGRaZnI3ODdzUkJoX3JIUnpXZWtrMEVuTw?oc=5",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-28T17:40:47Z",
+  "summary": "Rapid Synergy Bhd (RAPD.KL) | Stock Price & Latest News Reuters",
   "image_url": null
  },
  {
@@ -4450,6 +5250,16 @@
   "image_url": null
  },
  {
+  "id": "1e3fe08f2d8616b8",
+  "title": "Wisconsin",
+  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9kNWVXNWR0Yzdoay1BdVRkLXFNcktSU0RyWU9xR1pFWlJCc1V5bGpBUG1aWXMwTE1ERzlzZ0FBNlJGRjBwbGVN?oc=5",
+  "source": "AP Top Stories",
+  "category": "trending",
+  "published_at": "2026-11-28T17:26:08Z",
+  "summary": "Wisconsin AP News",
+  "image_url": null
+ },
+ {
   "id": "c325482d06aef964",
   "title": "Avalanche ride late uprising into showdown vs. Sharks",
   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLVdVN1lJZ1p5RWRWeTQwR0xBa25ZUG1JSncwVnp0YWt6T2FmT0RkNDh6Wld1TjJ6aEFUY1dGQjZJZ2xhcjg5SXlJaXJhUFJ4a3V4dlhvS2I3Zk1qRmN5X3dpeWNUNHEzTFpoXzd1WkhDVGk5aWY0ZmhkblFNZ0drdUY2OHk2SFVEN0JvdkdnOWItLXptMGxicDhxR2duWkZTSUt2X3lrbw?oc=5",
@@ -4503,8 +5313,8 @@
   "id": "b335fa5214fd60b4",
   "title": "The inspiration behind Santa keeping the Christmas message alive",
   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGMUI4R01RVDZGVE9nZ0dNdjNXM05ncGdUS2NSM1pCTlI3em95ZHpSbWxVREVvc2ZySW84VFdRR3poWkcwLWxYZGtoY0dXWG1wMlFpMzJKWEttRzV3VV9jS0FGZFNXZy1LcnhmaWlVd1Jld3RJNFJiSg?oc=5",
-  "source": "Reuters India Tech",
-  "category": "trending",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
   "published_at": "2026-11-28T17:19:38Z",
   "summary": "The inspiration behind Santa keeping the Christmas message alive Reuters",
   "image_url": null
@@ -4518,6 +5328,16 @@
   "published_at": "2026-11-28T17:18:44Z",
   "summary": "Beats 360, the long-awaited and customizable new Beats headphones from Apple, just received their first major discount since they released back in September. For Black Friday weekend, you can score a pair for just $249, a $100 discount from their $349 launch price. more…",
   "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/DSC02567.jpg?quality=82&strip=all&w=1500"
+ },
+ {
+  "id": "7911cb7aa2cdf208",
+  "title": "Gentherm Incorporated (THRM.O) | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxWkYxUzl0bnpLRlRSakEtYXhmdVdwTk1yanlrUHdsdUM4SmJpOVVIY2J4Sk0wellUVTFRX3hYZERfU09pTjBJVmpfX0thT0c0WkNjcm1fWHNXV051MWh3VHVNWEFZYmo3MzZJdWJ3?oc=5",
+  "source": "Reuters World",
+  "category": "trending",
+  "published_at": "2026-11-28T17:18:32Z",
+  "summary": "Gentherm Incorporated (THRM.O) | Stock Price & Latest News Reuters",
+  "image_url": null
  },
  {
   "id": "0a1ac3da435e4c6b",
@@ -4557,6 +5377,26 @@
   "category": "trending",
   "published_at": "2026-11-28T17:09:19Z",
   "summary": "Arkadian Strategic Metals PLC (ALBAF.PK) | Stock Price & Latest News Reuters",
+  "image_url": null
+ },
+ {
+  "id": "4ecedcb4e8735a2d",
+  "title": "TD Short Term Bond Fund - ETF Series (TSTB.TO) | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKc1lRWVZRQko3cVZmdWtlRGtSRU9SUGhPdFkxY0RsbkpLT25tR3pPVVh1NzVYcVAwYkdKUGh4MDFJaC1ZVllaQ2FuaHNpSUZCdGhiRG1hVFkxQ01CZmhja01wYUJsdGdzZTlJcA?oc=5",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-28T17:07:56Z",
+  "summary": "TD Short Term Bond Fund - ETF Series (TSTB.TO) | Stock Price & Latest News Reuters",
+  "image_url": null
+ },
+ {
+  "id": "079b7c82a8976bd4",
+  "title": "TZN.AX",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbkhlU3dYXzVDdjg1YlQwWkhibDUwbVpFYzlZSGh6c2ZjMnVDeTBrVDAySlB4VUdLcHZKSmNfcllvY0dPT2hZVkpNenZSWWxDczA0VGZZNmhrNnZSbWk5TVBfUVg3SU42c3FjaFo3WmF0dV9naUdDNFRPZHVwZ040eGNHelY?oc=5",
+  "source": "Reuters Markets",
+  "category": "trending",
+  "published_at": "2026-11-28T17:06:23Z",
+  "summary": "TZN.AX Reuters",
   "image_url": null
  },
  {
@@ -4648,6 +5488,26 @@
   "published_at": "2026-11-28T16:51:03Z",
   "summary": "November 28, 2026: CardPointers is on sale for Black Friday right now. That brings the annual subscription to $50 per year (Reg. $100) and the lifetime purchase to $150 (Reg. $300). I’ve covered CardPointers before at 9to5Mac, highlighting how helpful it is for maximizing credit card rewards and of…",
   "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/Screenshot-2026-09-21-at-12.00.09-PM.png?w=1600"
+ },
+ {
+  "id": "9c4a6d4629a5be46",
+  "title": "100th Macy's Thanksgiving Day Parade in Manhattan",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRFlaWUJXLWpOSzhBdkNNalFoSHFobVYyLWgzeG5iTDRULWxid1RDU1FOZzRMRTUwMUZlbF9YTzlob1ZpWkl3eGFuajhmLWJjdnltSE1fY3pBc0VTZGlLdWJkbEhIc2ZNeFFPaElheFVUYlBPZlFPaFd5QmNoUjdLU3czUHJhUHVXSEFuYlVTN0xuYmdWa1QzWVVqNnhHOXNDSTNaV0FNU3VMdWc3dk1sVDYzTmM5Zw?oc=5",
+  "source": "Reuters World",
+  "category": "trending",
+  "published_at": "2026-11-28T16:51:00Z",
+  "summary": "100th Macy's Thanksgiving Day Parade in Manhattan Reuters",
+  "image_url": null
+ },
+ {
+  "id": "18e96d8e534f8732",
+  "title": "MSI.DF",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVHl0Sk9NSE1fQ1dNdFRfZHR5a3A1aERTVUdPTVhxa0lxRkpmbmJ2UHZYSXB0am9VMEhDai1wMGItdEo2Z0tjbVU0VVZmX2tZZmZtOGJ2OFBEQUFHWVEyeDFrd3ZqOUhLLWp1YW1jQjFfVXJ0XzlFdnlLQVNKdWI4MDM5dzI3NjZ4OHMxejF4cw?oc=5",
+  "source": "Reuters Markets",
+  "category": "trending",
+  "published_at": "2026-11-28T16:49:23Z",
+  "summary": "MSI.DF Reuters",
+  "image_url": null
  },
  {
   "id": "3e42f8e8b450c5b1",
@@ -4763,6 +5623,16 @@
   "id": "20db35d87e383d6d",
   "title": "Goldman Sachs Alpha Enhanced World Equity Active UCITS - Class USD (Dist) ETF (GQDW.DE) | Stock Price & Latest News",
   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE83Z3hKMGhwNkR3MENrUjlrVThQY3lVQkJUcm5ObjczZTNWbEpGa0tmbllGdjNxOHZMcS1iT1JhSGVZNFlnbnN6b3dwdm95SlJxU1JpYXRhTkVaRFRuQ0hz?oc=5",
+  "source": "Reuters Business",
+  "category": "trending",
+  "published_at": "2026-11-28T16:40:20Z",
+  "summary": "Goldman Sachs Alpha Enhanced World Equity Active UCITS - Class USD (Dist) ETF (GQDW.DE) | Stock Price & Latest News Reuters",
+  "image_url": null
+ },
+ {
+  "id": "e61661602803ab56",
+  "title": "Goldman Sachs Alpha Enhanced World Equity Active UCITS - Class USD (Dist) ETF (GQDW.DE) | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80cld4NV9vd1l2QjdmQmQyUkwzb2FkNWxNczVrMUlZTklwZ0ttTE93Z1NRLXVDWlQyRE40UWZud3VEMTJvNUtmbXIyUGN6NXgwVmlnQ08wX2ozMlh0d0E?oc=5",
   "source": "Reuters World",
   "category": "trending",
   "published_at": "2026-11-28T16:40:20Z",
@@ -4800,6 +5670,16 @@
   "image_url": null
  },
  {
+  "id": "7c4cf8c4a494a7ea",
+  "title": "Call of Duty movie will \"probably\" feature Captain Price",
+  "url": "https://www.eurogamer.net/call-of-duty-movie-captain-price-peter-berg",
+  "source": "Eurogamer",
+  "category": "gaming",
+  "published_at": "2026-11-28T16:33:40Z",
+  "summary": "Captain Price will \"probably\" pop up in the upcoming Call of Duty film. Read more",
+  "image_url": "https://assetsio.gnwcdn.com/cod-modern-warfare-4-captain-price.jpg?width=690&quality=85&format=jpg&auto=webp"
+ },
+ {
   "id": "971fa7c9df273e00",
   "title": "Bezzecchi wins sprint, Marquez penalised after fire",
   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZmktVUxMMHFqTzkySUdpVFV3eXRWV3k3N2pmY0IyVG92UmdNZktiaTlQV1h6WjZTSGlwU3NtVktlVGVfQU9qY2NSV1RCMHJSTTE0dXRLU1h5OXZ4dm5kbmFJQ2JQcW40cmdfSnJFNXlWMmZmdzZWTGpqRHd3cDJva2l0MWZuTjg0bk91cWwxcWJkUkxLcFdkeHFqRm85MDR4?oc=5",
@@ -4813,7 +5693,7 @@
   "id": "849547dea4c87d3f",
   "title": "Forefront Tech Holdings Acquisition Corp (FTHAU.OQ) | Stock Price & Latest News",
   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SSmJqamFjV1g5bDVrbjB6ZjJ5WFpFUkdFTHUzUThZdzlNRElIZkF1RzkyUGU2eGVLZHlfRzgtZjF0N3h6MjBkc1drTUlVMldLVWk1YkF4eDE2TG1nMVZRckZTenVNUThpaENwOUJB?oc=5",
-  "source": "Reuters Business",
+  "source": "Reuters India Tech",
   "category": "trending",
   "published_at": "2026-11-28T16:29:06Z",
   "summary": "Forefront Tech Holdings Acquisition Corp (FTHAU.OQ) | Stock Price & Latest News Reuters",
@@ -4913,10 +5793,30 @@
   "id": "ea72dbe223f924fc",
   "title": "Forefront Tech Holdings Acquisition Corp (FTHAU.OQ) | Stock Price & Latest News",
   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Wbl9VN1luV1hJZkFLYW1lWVdCRElnLTlSY21zNmRrZnQ2Sm05MUdZOTJBWDIxVWRZWF90TndBaDV3elJIcVc2MnF2SWhnNWJ1eG5Nc3ktUVpUcEJ2WF9senl2TkhSelN1c2NrcVpZN2Y?oc=5",
-  "source": "Reuters India Tech",
-  "category": "trending",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
   "published_at": "2026-11-28T16:14:57Z",
   "summary": "Forefront Tech Holdings Acquisition Corp (FTHAU.OQ) | Stock Price & Latest News Reuters",
+  "image_url": null
+ },
+ {
+  "id": "1adc8f3f662f2e01",
+  "title": "285A.JSA - | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPN3d6X0lYQnNILUdYc2c4R1c1WVZyUHIwZi1wWk5KN3kzbGpSUFZndUF3UjBXSk44Z29iMHRiaWlHUWVUU0pzc2g3UGlkY2lrb28xSzdLUDNCYWgtOXNocFNmUVZ2UzJnWHFDREhRUjBNSXJUSVJqdlY4cXRVMzBNRVpoR2lPYW8?oc=5",
+  "source": "Reuters Markets",
+  "category": "trending",
+  "published_at": "2026-11-28T16:13:46Z",
+  "summary": "285A.JSA - | Stock Price & Latest News Reuters",
+  "image_url": null
+ },
+ {
+  "id": "1eecf45c4db0e7f8",
+  "title": "285A.JSA - | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbnFFS1lrUUY0N1VjZEgwTEcxa0NnZVVpSXQ4cEZnanpCelI5ZEpWT1lINl9ISllNbkRPUTZOMTdTWk50a3RkWFphX1VJcTV1UnlwVGhvSFZkVENTU195MnhtRVg5WElmbzBRd09tWDd0V2JYd2tqY3VVY3drb0VyNzRsUjZ6TDAzalE?oc=5",
+  "source": "Reuters Markets",
+  "category": "trending",
+  "published_at": "2026-11-28T16:11:40Z",
+  "summary": "285A.JSA - | Stock Price & Latest News Reuters",
   "image_url": null
  },
  {
@@ -4950,6 +5850,16 @@
   "image_url": null
  },
  {
+  "id": "14847f9f86964270",
+  "title": "Colony Bankcorp Inc (CBAN.A) | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9VY0VRRERlUmJ2ZEE5bjcyUzhKMGVPV29yT1ZSMS1NdjJJRHZGNkV4ZnNtVVRlazVkQmttQjBVRHFTalN4WG5Ea1RSbnMycC1hZk5pWlVlQ09FUmJocXl2VTUwZEVkb2FOUmpj?oc=5",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-28T16:07:12Z",
+  "summary": "Colony Bankcorp Inc (CBAN.A) | Stock Price & Latest News Reuters",
+  "image_url": null
+ },
+ {
   "id": "a50bf0a6ff6d3ce0",
   "title": "Police reportedly turn water cannons on protesters outside Meta offices in India",
   "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
@@ -4973,8 +5883,8 @@
   "id": "99a45bb5150418c2",
   "title": "Bulls' Matas Buzelis, Josh Giddey eager to take next step vs. Pacers",
   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSWxqdGVvUGo1eXFneDZRMFVTQjdZRFZtMV95MHRJaFpMTGlwSkxpUmRLa2cxNzQwd1VMeW9hbzJEUF8tT2VwZmM2eEdMeTh5RnlSSEU4V1VVTVRQX0p1T3BSSlhHRjZIcUYyQ1F5Rm05Tk1fck9TYU5RS3piTGhXUWtmX1FqclNBRm0zWHlISF9GakRzQ250T0RRa0t1YzVQMlVtaEVCTG56NUlUVERZWk9FLUstTV9JNXM0Xy13?oc=5",
-  "source": "Reuters Technology",
-  "category": "tech-ai",
+  "source": "Reuters India Tech",
+  "category": "trending",
   "published_at": "2026-11-28T16:01:03Z",
   "summary": "Bulls' Matas Buzelis, Josh Giddey eager to take next step vs. Pacers Reuters",
   "image_url": null
@@ -5043,8 +5953,8 @@
   "id": "f57ce031fffeff96",
   "title": "Antonelli completes practice sweep in Qatar",
   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWmFxcU9uMHk3eWswenhKY0JJX0Q5Y3MyMXhrMXVfR2dQaHZqTHRTRnpmYnl0QTFJSnhSX0xGQ3hWWnNRaHctRXVOek1UVWJscFFEa2hINFV0TXRUaS1tU0ZpR2syRFlVNlJheXp2NnVVdXlyYWI0TjlVZ0NxXzhSVjR2MXd3dEpsdGlsaWVON1QwLWlfVE44?oc=5",
-  "source": "Reuters Technology",
-  "category": "tech-ai",
+  "source": "Reuters Business",
+  "category": "trending",
   "published_at": "2026-11-28T15:41:43Z",
   "summary": "Antonelli completes practice sweep in Qatar Reuters",
   "image_url": null
@@ -5078,6 +5988,46 @@
   "published_at": "2026-11-28T15:38:38Z",
   "summary": "How to start the brainwashing Easter egg in GTA 6",
   "image_url": "https://www.videogameschronicle.com/files/2026/11/gta-6-brainwashing-secret-mission-18.jpg"
+ },
+ {
+  "id": "e9ea9f0b6c6ea747",
+  "title": "BCG.OQ",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9TWmhTQWxIVWFydzhZelBhVjdERzR0X0FINnBiT09BSkxLa1RMOU03T085X3FTUmdUUXQ1NlZHTVRNUFU4ekt2RHlGQ1U5UjRyYXZrV1NJdWI0LVFJcTlKbWttLW9wbGozU1RlcGthOEJhcU5GVmhR?oc=5",
+  "source": "Reuters Markets",
+  "category": "trending",
+  "published_at": "2026-11-28T15:37:06Z",
+  "summary": "BCG.OQ Reuters",
+  "image_url": null
+ },
+ {
+  "id": "b0d642da97ce7ba1",
+  "title": "MD.MW - | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZjZpZTlUa1VGT0JZT2c4M2FlVFdsSXhFSUxzSXNxYnlMcjlHa2FDSFdSZ2FEd04zcXhJMmdwMXNjbjVWbEpVbEhSUUswYWtzMzlUaHA1c2EwTjU4MEVUd3VMdzNjNll4QXhBOTRleEduUXB5VW5TX0xqMG5XV0dKcjY0dUZJY0Q5cUFYRkFn?oc=5",
+  "source": "Reuters Markets",
+  "category": "trending",
+  "published_at": "2026-11-28T15:36:42Z",
+  "summary": "MD.MW - | Stock Price & Latest News Reuters",
+  "image_url": null
+ },
+ {
+  "id": "bd66c88995cd87f2",
+  "title": "UTC.DG - | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4wNnRaMTBBRGJtNG5PVUZKamlUeWpaTXFyNS1OeElSUGxPaTdjV2dwWWQwYUdzV3Y0SFloaGxpLUlFRTdqRWM5cVZsZFhMVXhjX0FCUUJFY3dVUk83TS0wcWhfYXZETGZ4Y1RkVm1rcnAxUXJ6WVRFYw?oc=5",
+  "source": "Reuters Markets",
+  "category": "trending",
+  "published_at": "2026-11-28T15:36:42Z",
+  "summary": "UTC.DG - | Stock Price & Latest News Reuters",
+  "image_url": null
+ },
+ {
+  "id": "f3a2f557706e6bcd",
+  "title": "0464ta.HK - | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54Q0F1c0J4SERTcWRNRUhGX3NKMkprUE04NU4zS3Bkc1hsRUY0b1VDYi1XU20yR05XdEJLOFRmLUc0UVI3Tm9HZ2N3N3JNbGdhaGFic29WMXNVV0FZV0ROSDBkZFpwUkVTWnNfMUZadGFBMlhlX3JxTWVFZFhsRlE?oc=5",
+  "source": "Reuters Markets",
+  "category": "trending",
+  "published_at": "2026-11-28T15:34:21Z",
+  "summary": "0464ta.HK - | Stock Price & Latest News Reuters",
+  "image_url": null
  },
  {
   "id": "46b7d1ae070c3c5f",
@@ -5140,6 +6090,46 @@
   "image_url": null
  },
  {
+  "id": "5401f7e7edb2e68c",
+  "title": "0464ta.HK - | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE52VHhsT1Zzd0pxUGlIbFFGRzBFSzhKSnFfWF9NX2ZjYUZ3VExobFF1dzhtR2ZSZmVkUnZ4dWVobDlnTzZSMVM0Zms4RFlGVTQ2NExTV0pJeUotLVE1akl3ZXIyUDhiNDByenpZVFZVX0NmV1dyTWZXRExjbVo?oc=5",
+  "source": "Reuters Markets",
+  "category": "trending",
+  "published_at": "2026-11-28T15:12:13Z",
+  "summary": "0464ta.HK - | Stock Price & Latest News Reuters",
+  "image_url": null
+ },
+ {
+  "id": "7dedb108e7161fa0",
+  "title": "2915.JSF - | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MYVFray1IZjNqVVVhSk1XdlJHb3JTbW5JRUVyZW5ld181S2ZsSTFOWXJvMF84dUZ5MWtmVW1helM5WWdWMnhHdUV5eVJUTnRUXzdOLXlPZDBLSGgwaTRIZzNZN1NPYzdBSzZIYnVwRGE?oc=5",
+  "source": "Reuters Markets",
+  "category": "trending",
+  "published_at": "2026-11-28T15:11:50Z",
+  "summary": "2915.JSF - | Stock Price & Latest News Reuters",
+  "image_url": null
+ },
+ {
+  "id": "35e9ea9002070849",
+  "title": "PRI.B - | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSUZCNk0zbmYxaXctZU9fUnlFNzE0bHBYWnpZZTNuRDBwM1NGQUN3RzlTRXJmcXRUcU9URFpYLWROQjJaM182ZmZWRnlSSEJZQ3Y5em0zbW5ua2g0cXk5ZFh0NmlGZXZoc0dIdkJjbGFJZms4SU9TMUpSOW1jYy1xRmtYSEZzdw?oc=5",
+  "source": "Reuters Markets",
+  "category": "trending",
+  "published_at": "2026-11-28T15:11:08Z",
+  "summary": "PRI.B - | Stock Price & Latest News Reuters",
+  "image_url": null
+ },
+ {
+  "id": "2e4792d9dbdad24c",
+  "title": "GFCO.LNX - | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1oQzhKX0JtR2VxSEVPU24wdkJoN2JQVDBSTG5zXzZPNHB2ZU54LVFYNnAyanZVblo2WUpTRjdLdTZlbUg1QmNMV0tJVVlwd2UzNloySlNDRkJOWkZIRWhPZFhUUlRxaHhKeUE4RmtLYUlrMXl2SkNZRw?oc=5",
+  "source": "Reuters Markets",
+  "category": "trending",
+  "published_at": "2026-11-28T15:11:06Z",
+  "summary": "GFCO.LNX - | Stock Price & Latest News Reuters",
+  "image_url": null
+ },
+ {
   "id": "5cf44bd724635aa7",
   "title": "Today in Sports - Dan Marino becomes first player in NFL history to throw 400 career TD passes",
   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZTB2UzBwelh2OEt3eU14cXcwUUFPUm5qVFJlUWRjNlNBUVA1RmloNHRxWmcydTNnOUV6YWtrd2lQYlNzM3pHbUFNQVVfazRFVldjR0R6aVAxYUhhdDB4MDFuXzN6OV83MEFQcURkSzk1V1Q1WmVUMTF0UVhDaXd1RDB6dDZRZjJLOVZ6SmJjckxqcmk1VWZr?oc=5",
@@ -5177,6 +6167,16 @@
   "category": "tech-ai",
   "published_at": "2026-11-28T15:08:07Z",
   "summary": "Gazans mourn MSF staff killed in Israeli strike outside charity clinic Reuters",
+  "image_url": null
+ },
+ {
+  "id": "ab9a90878a5a7802",
+  "title": "PRI.B - | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Oa1pLckdIVEUya29FWllSVW0zYnpXRC05T0Fsal9WN1B4LUhSU01faElHaEstUHBpOHJpMjFzNFBUU01hZ2xPU2FCSm00Z2NldXVWUE9vV1lrQVlRNl9HazRxbEJaeUpzSXhrMmdPaG45TnpmY0E?oc=5",
+  "source": "Reuters Markets",
+  "category": "trending",
+  "published_at": "2026-11-28T15:07:08Z",
+  "summary": "PRI.B - | Stock Price & Latest News Reuters",
   "image_url": null
  },
  {
@@ -5290,6 +6290,16 @@
   "image_url": "https://cdn.mos.cms.futurecdn.net/TCToHXYxu8YWwm95ZEvVSd-1920-80.jpg"
  },
  {
+  "id": "52243133b893ed13",
+  "title": "Price and Volume",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSUR4RG94R2J0Vm9ta0NudjAxQThubzVDZ2VIcGgweENTY184SFplakpIYm13LWF5YkRjaE9NSXplbWh2YVJ3VGJCc2hDc053VWhZUU1CSFNHdHhsYnBoVXdiNXFJaXdNaW5HUk1XSFZmRDhPYWMyMUMtWUFLbTdoYnFUUWI5blN0?oc=5",
+  "source": "Reuters Markets",
+  "category": "trending",
+  "published_at": "2026-11-28T14:45:13Z",
+  "summary": "Price and Volume Reuters",
+  "image_url": null
+ },
+ {
   "id": "cab48b2893fb6495",
   "title": "AI-savvy shoppers, migrant deaths cloud Spain's vote and Alaska beer row hits Supreme Court",
   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNW9jQUF6amt5UnBVSHFhbFRxYm13V25MaExRamoxWmlJUFAtUUtya1k3YUlfajB4VGs1VnFPbzU2ZmpTbmF5SWpVcFlabmtPd2wtVjczZ2c2TGF0QXBoVmhJYTlUSzJENl9qcnpmRldpcEtKOENEZHFxdTRxT0dRaF9NSUVzUU9XdUNB?oc=5",
@@ -5303,10 +6313,20 @@
   "id": "e1f5b11c3e7286af",
   "title": "Polen 5Perspectives Large Growth ETF (PCLC.N) | Stock Price & Latest News",
   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12X1hvWTVUbzhPTi01dDBJR2l4ZGVDa0NDRU95endXbzBaUHo4d2dpWm9uY0FITC04MDVEa0dudDdNUnV5UF82aUJnVzJjbl9ZdHR6dnNsN0d3MnlrcS1lbjlqbE9penlKbjE3Ug?oc=5",
-  "source": "Reuters Business",
-  "category": "trending",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
   "published_at": "2026-11-28T14:43:03Z",
   "summary": "Polen 5Perspectives Large Growth ETF (PCLC.N) | Stock Price & Latest News Reuters",
+  "image_url": null
+ },
+ {
+  "id": "88b5ab769b95a7d5",
+  "title": "000656.SZh - | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbjJhN3lsOG1xQXpKS01BSGpjTzFQM3FJbHJKVzFMZXduSWNyWUZ5OW9XWWRldmM0RE9MVm1rbTdicmRNcWUzWHlRUkVRYjZPWjlNZnJ2Wk9TemdrSzQ4MGRfdHkwV09iaVRWRTAyaXhjTkVuX0pUZ0Z0N3YybEJJaXZXM3RpcmlGQjVz?oc=5",
+  "source": "Reuters Markets",
+  "category": "trending",
+  "published_at": "2026-11-28T14:42:59Z",
+  "summary": "000656.SZh - | Stock Price & Latest News Reuters",
   "image_url": null
  },
  {
@@ -5360,6 +6380,16 @@
   "image_url": null
  },
  {
+  "id": "2f13778fd5334f0d",
+  "title": "1431stat.HK - | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE15VTJYREttcmpoN3F6amdOMzJUdGlmSDNzUEd6c0c4dDZ6SDFiWXhpSzh1TDh1alAtTjRWUHBIZkVHSlRDS0lNdjdvRFV5eVYwaklLcW5ZSUNKeVlpTU5RSzJFWnhVb24zWHY2bmdiaUlMUVpwQmFHVmRKdG95dw?oc=5",
+  "source": "Reuters Markets",
+  "category": "trending",
+  "published_at": "2026-11-28T14:41:39Z",
+  "summary": "1431stat.HK - | Stock Price & Latest News Reuters",
+  "image_url": null
+ },
+ {
   "id": "3d87c5347fda62fc",
   "title": "Warning Labels To Put D2C Food Brands’ ‘Healthier’ Pitch To The Test",
   "url": "https://inc42.com/buzz/warning-labels-to-put-d2c-food-brands-healthier-pitch-to-the-test/",
@@ -5378,6 +6408,26 @@
   "published_at": "2026-11-28T14:40:57Z",
   "summary": "Messaging platform Telegram is sending out alerts to users running outdated versions of iOS, urging them to install the latest available software update. Here are the details. more…",
   "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2024/06/apple-hacked.jpg?quality=82&strip=all&w=1600"
+ },
+ {
+  "id": "101764ceb2453e00",
+  "title": "State Street SPDR S&P Transportation ETF (XTN) | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5oOVA1cTlHT1JQLVo4OTdFNE9fNlVnNzlWbkdHcGlVU2JMUVU5ZUNfb1F2VldFNUNtZTU0aFU1ZGpSUmNFVEZ1NUtBeVlHTDc1eVZKckdmTXhVS3FNNGFzeHdyY2xpazQ?oc=5",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-28T14:36:47Z",
+  "summary": "State Street SPDR S&P Transportation ETF (XTN) | Stock Price & Latest News Reuters",
+  "image_url": null
+ },
+ {
+  "id": "7bd100b83021ebd1",
+  "title": "ACME.BO - | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1OSEVWSk1XTWJvcWh0YWgyX2lsS1RDN0c3UUhvWXNpLVM1cWtqMnlpNi03TkR5d1lVRFdVdVBENXNHbEpDdzRRRVpBLUlpVFBBWGdmQmM2MUJiQ0NZeDlwSmxqOG5uVWF5VGFXcHQwTXhFS3Q0OF9MUi1R?oc=5",
+  "source": "Reuters Markets",
+  "category": "trending",
+  "published_at": "2026-11-28T14:35:52Z",
+  "summary": "ACME.BO - | Stock Price & Latest News Reuters",
+  "image_url": null
  },
  {
   "id": "0e0d18aefeb78fc9",
@@ -5423,7 +6473,7 @@
   "id": "e47afbdaedb33541",
   "title": "Division-leading Hurricanes, Senators clash in playoff rematch",
   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNUQtZlhneXB1NUgyT2RtV1NNOS02Mi1YVDQxMzd0RTFrdkdQZXZSN25wWHNhTWJvNE5DclI3RXlzV3Y1Ny1UeVpIRFByRDE4UGhhdXA2ZkhJcFN3cGgwSUF1ZTJkUHpYbzcyY1hkMjR0ZXR1MThHQTlfeS1WQTJRNWFwSmJBVkxnTVpMak82N1RFUWNfR09vU3BBTWpfZUhaVWd2S1AtUEpjSndEcVFV?oc=5",
-  "source": "Reuters Technology",
+  "source": "Reuters Media",
   "category": "tech-ai",
   "published_at": "2026-11-28T14:25:34Z",
   "summary": "Division-leading Hurricanes, Senators clash in playoff rematch Reuters",
@@ -5446,8 +6496,8 @@
   "source": "Windows Central",
   "category": "tech-ai",
   "published_at": "2026-11-28T14:19:24Z",
-  "summary": "Lenovo has the translucent Heart Breaker, Ice Breaker, and Deep Pink Xbox controllers in stock and up to 35% off for Black Friday.",
-  "image_url": "https://cdn.mos.cms.futurecdn.net/C34f2fhiA6QSyBdXkiJJqP-1920-80.jpg"
+  "summary": "Lenovo has the translucent Heart Breaker, Ice Breaker, and Deep Pink Xbox controllers in stock and up to 35% off for Cyber Monday.",
+  "image_url": "https://cdn.mos.cms.futurecdn.net/xTbdYzZcYc7Mm9posV7Qfa-1920-80.jpg"
  },
  {
   "id": "937c000d8e0fe1ab",
@@ -5477,6 +6527,16 @@
   "category": "trending",
   "published_at": "2026-11-28T14:11:54Z",
   "summary": "AP News",
+  "image_url": null
+ },
+ {
+  "id": "f1b5b4cd1aac60ee",
+  "title": "000656.SZh - | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaGtLNkFlNDNLaWIxU1g3eU10U3ktY3NQd2JMWVNDdE01UHhjWEJjV0RvcllnN0JHbVRXMnQxeFVndGJCWGhWX1JpdFdBWGRxWl9vQ2VLWWFwR2lsZi1ERUNuOEd0OG1QdF9QUTlsbW52UTVxbENCMll6QzhZb0FBbGZiTXlsR1duUVE?oc=5",
+  "source": "Reuters Markets",
+  "category": "trending",
+  "published_at": "2026-11-28T14:11:37Z",
+  "summary": "000656.SZh - | Stock Price & Latest News Reuters",
   "image_url": null
  },
  {
@@ -5530,6 +6590,16 @@
   "image_url": null
  },
  {
+  "id": "888de7eb3206e688",
+  "title": "600303.SS - | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IS0hQYTZzaTE5Y21LOURQMnFZTnNiVHotYWE2clRoWUdQa1ljZ3RJUm1CcDc2d01aRDVLX3NWWHBzdWJOVVVVVjBwd3hyYjJfNk10aTJUdTQyQVM5Ylk2SGh5Z1pJaTJJTDFWR1R5cGtOblhmTGtsdXVuSU9HOVE?oc=5",
+  "source": "Reuters Markets",
+  "category": "trending",
+  "published_at": "2026-11-28T14:03:59Z",
+  "summary": "600303.SS - | Stock Price & Latest News Reuters",
+  "image_url": null
+ },
+ {
   "id": "b6644adbf61a6d6a",
   "title": "Canadiens hope time spent in Las Vegas will power them past Golden Knights",
   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcGdza2EtdHRzdGNBZHYxTGp3dW9VaUM5RDVySnRlMk9HV1M4Q095YmhxSmpGWHJOUmxoUGZoUkZPWjFfN2xpY1lFenNDUW84OHNYVUJoUEhZWS13ZXAwQklyYzFxaGlVSVhQaDh6TVNvZERCeThkZDltUXhteVU5cER4WHFlVV8teklpY21xMXh1a20zblBIV05vUVAwWlRoWEtLSldVVGw0QlNxcE5ZZEJvMUp2Z0Y4STJVM0UtLVc?oc=5",
@@ -5570,6 +6640,16 @@
   "image_url": null
  },
  {
+  "id": "5c29ad3281c34068",
+  "title": "Intact Financial Corp (IFCZF.PK) | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkX3NHYjdSakNwVXlndU03LTRsTlc3Y3pEM0UzdTBiemtpSGFxdTFyWC15ajlrMlpnSDhUb3o2SmNRNlJKM1JtdDZmSkRNXzR5aVFLdFhCOUppam5sQzlWYWFTVVQ5V3JrU1ZlbWtB?oc=5",
+  "source": "Reuters Business",
+  "category": "trending",
+  "published_at": "2026-11-28T13:57:07Z",
+  "summary": "Intact Financial Corp (IFCZF.PK) | Stock Price & Latest News Reuters",
+  "image_url": null
+ },
+ {
   "id": "707e4cfb2185b330",
   "title": "Tesco appoints Andy Henley as CEO of Tesco Business Solutions, succeeding Sumit Mitra",
   "url": "https://yourstory.com/2026/11/andy-henley-ceo-tesco-business-solutions-succeeding-sumit-mitra",
@@ -5603,8 +6683,8 @@
   "id": "0f5899d15ce2b90a",
   "title": "NV Gold Corp (NVGLF.PK) | Stock Price & Latest News",
   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5UV3dZWEU0U3ZyVTVHYU9vUWU2TmVZLVBZbmR5dlVaRXR4azBORUpfZnRqZVBKa1psaWU0WktocUVib0FjTUVkU3NiMXZ6ak9VWHJqWTcyM2NhSGtMWm1jQWgxd1ZOZDdFa2h1VEtB?oc=5",
-  "source": "Reuters Business",
-  "category": "trending",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
   "published_at": "2026-11-28T13:46:24Z",
   "summary": "NV Gold Corp (NVGLF.PK) | Stock Price & Latest News Reuters",
   "image_url": null
@@ -5630,6 +6710,16 @@
   "image_url": null
  },
  {
+  "id": "386aa119e113cf77",
+  "title": "State Street SPDR Nuveen ICE Municipal Bond ETF (TFI.N) | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XbHNyaWZGYUtDSDRyRlZqRWpKRmtJeUE1ODZNbDV1blplOEE0UnJSMWtWNE9lcEU3akV6ZWh2OG5QQmZqMVhRR0lIOVRxeWR4N1Vaam0xa3hlOW1qQ0RNQ2V3MXRUZnRpOTctRA?oc=5",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-28T13:42:57Z",
+  "summary": "State Street SPDR Nuveen ICE Municipal Bond ETF (TFI.N) | Stock Price & Latest News Reuters",
+  "image_url": null
+ },
+ {
   "id": "07d2c958387c64c8",
   "title": "Afghan students are killed in a blast. Reports point to mining explosives.",
   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9NSHZBUzBRUW5MbFBrS0dLb2tac3VNdjNSWHMxQWhnWTk0MkJSYVczak9rZUNYRC1xNGlTazMxWEo2cXlnWF91ZFoyN3MzV29QUGlTb0ZNVDhhTF9sd21QdW9YeEE2cXBCdlk2RkJRUl9HcFhSUGNQUQ?oc=5",
@@ -5637,6 +6727,16 @@
   "category": "tech-ai",
   "published_at": "2026-11-28T13:42:31Z",
   "summary": "Afghan students are killed in a blast. Reports point to mining explosives. Reuters",
+  "image_url": null
+ },
+ {
+  "id": "04512033cf5ffa6d",
+  "title": "First Trust NASDAQ Cybersecurity ETF (CIBR.OQ) | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wQktOQUViUDBjQVd6R0VrTU52ZWd2NTlkOWxVNXVkOUFWbDN3LWFKMWxRNXg2YThaeWtNdkZkUVM3eVNIaWtvNEtKYmJUN2hkNkVXS1J1OElOcGo1RGNHd09ySWt5Qk1SSG9xdA?oc=5",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-28T13:41:26Z",
+  "summary": "First Trust NASDAQ Cybersecurity ETF (CIBR.OQ) | Stock Price & Latest News Reuters",
   "image_url": null
  },
  {
@@ -5657,6 +6757,16 @@
   "category": "tech-ai",
   "published_at": "2026-11-28T13:40:24Z",
   "summary": "Matvei Michkov to return as ascending Flyers host Islanders Reuters",
+  "image_url": null
+ },
+ {
+  "id": "29db49b5c4e52f26",
+  "title": "Invesco Treasury Portfolio;Institutional (TRPXX.O) | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZYmFnNWlFal9Xa1p5R3Z3bmZORkdpdVRIR21yeDlNalo4OTBIX290S3ZoeXZoMk5OVS1MY2VMN2cwNjA5VHNzMmxBdXdTc1ZSOUZBYllZUlhWdHNDeDJjVUN5cWRyMFIzVzJpWA?oc=5",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-28T13:37:48Z",
+  "summary": "Invesco Treasury Portfolio;Institutional (TRPXX.O) | Stock Price & Latest News Reuters",
   "image_url": null
  },
  {
@@ -5720,6 +6830,16 @@
   "image_url": null
  },
  {
+  "id": "63c1f264e4266ea2",
+  "title": "PETRs.KL%5EB09 - | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLWFfRmhKaHZtbEFzWklXN3lMcmgydzItWmh6UmdtcVdwYVVCZXZ2eW53aUNoRlFRZVJNVGg2UFNEUDl6b0dGQjN5eHp4NTR1Tnh4dHVhSDM5RnNCeU1NRWxHT2pJNWs2eGltUkN2VFBtMXdDYk1jMTNRTXl4QzE5THZzRXhUSk1xQUxBTA?oc=5",
+  "source": "Reuters Markets",
+  "category": "trending",
+  "published_at": "2026-11-28T13:13:19Z",
+  "summary": "PETRs.KL%5EB09 - | Stock Price & Latest News Reuters",
+  "image_url": null
+ },
+ {
   "id": "3dd1982e545471d0",
   "title": "Sichuan Dawn Precision Technology Co Ltd (300780.SZ) | Stock Price & Latest News",
   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5obTJkMzNKQm5oai1FNGNubmdiMzBXcm9Xa1RLSFJ1a1FPaWNiWWpXazRMeTVUVEEwZG4zSVFjRVVrOXFwT3F5aVBhc2V5Sm9VWTRNUlJQOEpzUzVMZDA1ai0xa1hkNzlvUjVXMHZrNA?oc=5",
@@ -5733,8 +6853,8 @@
   "id": "9f3c8bf5a8d82c3f",
   "title": "Sichuan Dawn Precision Technology Co Ltd (300780.SZ) | Stock Price & Latest News",
   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ITktzeFJpWGpFLUtfbVluaFZBX3NvZllMZjBENk16Vy1BVVRucy1GQ0tDWXdQY2ltS1REMlh5cjg3MFpPSnoteXhXMnAydVdRTWdubVI1N1lpRUlDSGh2UWQtaFppSkExSGxIaU54VEtxZw?oc=5",
-  "source": "Reuters Technology",
-  "category": "tech-ai",
+  "source": "Reuters India Tech",
+  "category": "trending",
   "published_at": "2026-11-28T13:12:37Z",
   "summary": "Sichuan Dawn Precision Technology Co Ltd (300780.SZ) | Stock Price & Latest News Reuters",
   "image_url": null
@@ -5761,7 +6881,7 @@
  },
  {
   "id": "a0ecd02f3eeaa174",
-  "title": "It looks like GTA 6's Jason and Mandy might have had a history after all",
+  "title": "An easy-to-miss GTA 6 scene sheds new light on Mandy and Jason",
   "url": "https://www.eurogamer.net/gta-6-jason-mandy-history-lucia-meditation-dialogue",
   "source": "Eurogamer",
   "category": "gaming",
@@ -5803,8 +6923,8 @@
   "id": "57041c5a4eff2d85",
   "title": "Bethlehem businesses hopeful tourism will return this Christmas",
   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUTJGUDZBN1FKT19XbUtYQ3kzdUhlajRodXFpU216SDJ4TE52UFk4eGpmMEpHbzBuV2cxQmtjRV91TkxIOERGZXc2d3RTRnlPM05qVGZ0SzEzeU1tTW9sekh3OVQ2TnRLanU3cE4xOFNEeE00LUl5LUFlb3lYSkZBSWtWOWlKZFk1ZEdlNWI5Si1oc0Z4REVuX3VHRE9qYmpQYXBDRWtIQThFM2RyQlBxOTgyVXkzNWQz?oc=5",
-  "source": "Reuters Technology",
-  "category": "tech-ai",
+  "source": "Reuters India Tech",
+  "category": "trending",
   "published_at": "2026-11-28T12:54:09Z",
   "summary": "Bethlehem businesses hopeful tourism will return this Christmas Reuters",
   "image_url": null
@@ -5840,11 +6960,21 @@
   "image_url": null
  },
  {
+  "id": "f5b069d89ad813a0",
+  "title": "002070F.KS - | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNN1ByYlRNbnBXQ3FOSzNER0ZyQkVKYzhXaFNFQXplOGJPc3NvcVJmYUNmMnlCdnZRbVlsYVR3Q1dxSm5NV0FXN3pPVmEwTEk5aDR6eVNtQVo0N1V1TzJHTGlGR3BGY0NQUFI2NWNTREU5bkNmcFI4UGMydzE1cGJYaTdWSnBpWjRzZXFXZThVQThpNklH?oc=5",
+  "source": "Reuters Markets",
+  "category": "trending",
+  "published_at": "2026-11-28T12:47:39Z",
+  "summary": "002070F.KS - | Stock Price & Latest News Reuters",
+  "image_url": null
+ },
+ {
   "id": "f6fe052d62dc6e55",
   "title": "Franklin New Jersey Municipal Income ETF (FTNJ.N) | Stock Price & Latest News",
   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mSmd6azJxWFgxWXRuNFYxak96SnZxV2hkaGV3RmlBd0pRU01JSUVseEZVU19xVXpQOHZkSjQ4R3BubXA4NXN1VXBiZzRmd2NXSG1nNzlrMk5WUjRqX1RjYmtBa2J0ZjVobmdGMQ?oc=5",
-  "source": "Reuters Business",
-  "category": "trending",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
   "published_at": "2026-11-28T12:45:00Z",
   "summary": "Franklin New Jersey Municipal Income ETF (FTNJ.N) | Stock Price & Latest News Reuters",
   "image_url": null
@@ -5853,18 +6983,28 @@
   "id": "e10d534b3663e15c",
   "title": "Franklin New Jersey Municipal Income ETF (FTNJ.N) | Stock Price & Latest News",
   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WenZNc1hCRUVsc2RURVFSVmtMVkFsbDRjWXl6SVIxSmtVN0NCWU5rYWtlY3BLWnJoZXcwb1loNE5ES2VUTUh4MTc0MGt3RUlVS2VHWVpaNU0?oc=5",
-  "source": "Reuters Business",
-  "category": "trending",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
   "published_at": "2026-11-28T12:42:40Z",
   "summary": "Franklin New Jersey Municipal Income ETF (FTNJ.N) | Stock Price & Latest News Reuters",
+  "image_url": null
+ },
+ {
+  "id": "039e1c4d6c57e681",
+  "title": "3682JPY.JPx",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZjZ0b0NHb3liRmlsUWpIUTExUGNJd3Z2OXRHUmpucV9Fck9yVGJpd0VHRVZFZlNpcUNQeGxLdW5fYjQ4NldYUlhTQkFyTFdIS2V1Y1dDdzRjUXZ1bXFIYkVvdjNMdzREblhUejlmeDV6THZfWTBGUGRuMFZ2NzNUY2FndWttZTZwWGc?oc=5",
+  "source": "Reuters Markets",
+  "category": "trending",
+  "published_at": "2026-11-28T12:41:45Z",
+  "summary": "3682JPY.JPx Reuters",
   "image_url": null
  },
  {
   "id": "e9f7bab1ae8a2a8e",
   "title": "BHM Capital Financial Services PSC (BHMCAPITAL.DU) | Stock Price & Latest News",
   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLV81TXZHSDNfZ0U1eUZnSlFJWlJwLTJSNGZaYTBRMC04SjBfMkZGenNmTG5yTzc5TU50ekU5VmUwc1dLd28xaDRyYW4yRVJtcVJEYUhGaFc2YWtpbHdvb1B6N00zZmNiNWJ3YlRHdXRxcFF4eGNEcjQzdjhvT1BqaGt1RFlUT083VXNRd2NRaWo3NkJpbzhMOUNGXzlyaFpfTHN3VUI1dm1KdEtZOHZ2X1BxUzZMZThCT2c?oc=5",
-  "source": "Reuters Business",
-  "category": "trending",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
   "published_at": "2026-11-28T12:41:33Z",
   "summary": "BHM Capital Financial Services PSC (BHMCAPITAL.DU) | Stock Price & Latest News Reuters",
   "image_url": null
@@ -5887,6 +7027,26 @@
   "category": "tech-ai",
   "published_at": "2026-11-28T12:38:41Z",
   "summary": "Information technology AP News",
+  "image_url": null
+ },
+ {
+  "id": "ea4cf15c562f55e9",
+  "title": "3682JPY.JPx",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUGhZUDd6SkJ3eWxTRkRKczRkZUxTdU8yWWk5SWFYM1NFcG5yVTBaMmlNSVN3SU1xV3E0V1ItN1NwMTlHMXRBck90RVZIbDZpVUg0N0ZzODRQa3JZQm5pQUowazNFOWc2WVF2b1NnS3NzRjZVZndBdnFpdWpGcGdiX0VB?oc=5",
+  "source": "Reuters Markets",
+  "category": "trending",
+  "published_at": "2026-11-28T12:38:38Z",
+  "summary": "3682JPY.JPx Reuters",
+  "image_url": null
+ },
+ {
+  "id": "b0dd23282e60d9e7",
+  "title": "Franklin New Jersey Municipal Income ETF (FTNJ.N) | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4clJSaWpjRzZKX0RMYm4xNUxjTGZzdHRUUS1rb1lYcE5wVlN3M18xQ0t5ZkctUzZrZjdtSmZHaVRmVmhKSW5VSEszb25BZHBwclhyXzIyeDNfUVdQUlVsV3Zfck5YS2NPcmZV?oc=5",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-28T12:37:45Z",
+  "summary": "Franklin New Jersey Municipal Income ETF (FTNJ.N) | Stock Price & Latest News Reuters",
   "image_url": null
  },
  {
@@ -5940,6 +7100,16 @@
   "image_url": "https://assets-prd.ignimgs.com/2026/11/28/monopoly-1795852240342.jpg"
  },
  {
+  "id": "97b1f2aeaa6aee1e",
+  "title": "Mobileye Global Inc (MBLY.N) | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QSlYwUk83Skd6YUpWS19xQ21SeThmQ0x4VXM2YWFOUHhsUGYtTGJMNzJSOVJ3UTZ3aW1uQVdtMG5fSngyeVhibTMwSy1tNzZWQURyUlNpRGphckxXMGpLMDhTaFhYeE1uRVdYazdR?oc=5",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
+  "published_at": "2026-11-28T12:11:49Z",
+  "summary": "Mobileye Global Inc (MBLY.N) | Stock Price & Latest News Reuters",
+  "image_url": null
+ },
+ {
   "id": "d2e8f545c2dc285f",
   "title": "Christmas market 'absolutely vital' for businesses",
   "url": "https://www.bbc.co.uk/news/videos/cx1l0evzj54qo?at_medium=RSS&at_campaign=rss",
@@ -5948,6 +7118,16 @@
   "published_at": "2026-11-28T12:09:09Z",
   "summary": "The Truro market began on 21 November.",
   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb0c/live/009afbc0-e9b7-11f1-8d2a-f5d2aabc11cb.jpg"
+ },
+ {
+  "id": "1ae18b1bb839a900",
+  "title": "FECl.BS%5EG21 - | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0ejJDVkczRWt6bkNOUWpWbXlXNUdmZ1VEdjM2c1BEZ2NJblhJUnVhbzhJN21tdEg1YTdLZU50VzlUZXhaR0VwMmVKbnZqTHliU09YUVI4YkJOTGhuVVZjWjZldGdZWFNTV2NOamdqLTJ2MEVQcWhhdWlEQW9tNW8?oc=5",
+  "source": "Reuters Markets",
+  "category": "trending",
+  "published_at": "2026-11-28T12:07:22Z",
+  "summary": "FECl.BS%5EG21 - | Stock Price & Latest News Reuters",
+  "image_url": null
  },
  {
   "id": "3a232bd3797c5ab0",
@@ -5963,8 +7143,8 @@
   "id": "2ba45f60bfaa1304",
   "title": "Iraq FA dismisses coach Arnold exit talk",
   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWFp6RUJwZ21zTEFXVlhfWGIxdnpTS1VYZWxpZmh1cFRWLVdIcGdnYzhTMzVPN1JWYUk3T1VHeEN4RW1TRWE3VTZFU2lZWERCMnI3Sm15aUdrU3dwOVhMV2R1YUdwZGVoR3ZFQWdiakozUGh5Zm5jRG5ERldjUlF2NzNzTFNiVmJuNjdBT2FQbE5FNGFU?oc=5",
-  "source": "Reuters World",
-  "category": "trending",
+  "source": "Reuters Media",
+  "category": "tech-ai",
   "published_at": "2026-11-28T12:05:45Z",
   "summary": "Iraq FA dismisses coach Arnold exit talk Reuters",
   "image_url": null
@@ -6017,286 +7197,6 @@
   "category": "tech-ai",
   "published_at": "2026-11-28T11:52:58Z",
   "summary": "California AP News",
-  "image_url": null
- },
- {
-  "id": "8adaa8c975b111c0",
-  "title": "Sanchez's gamble: Can Spain's left hold on to power?",
-  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zV08zRzRCRVBNbVAyb1YwQjIyZ2t3bERvQUhOcUt5SDhiOWJLQzczS0k3aWpFYldaYWZ0VGI0VTg4Q0l4eTZjT0ZxTUdyQ0R6M3daeWtkcGcwLXpK?oc=5",
-  "source": "Reuters Technology",
-  "category": "tech-ai",
-  "published_at": "2026-11-28T11:47:06Z",
-  "summary": "Sanchez's gamble: Can Spain's left hold on to power? Reuters",
-  "image_url": null
- },
- {
-  "id": "e58f10879976b7c6",
-  "title": "Synchrony Financial (SYF.Z) | Stock Price & Latest News",
-  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ieUhoOUVZWGk0TE5Ndk43Zm5hS05kTDZSYmdwc3dTRHR3YU96NWt1djBiQ1dSOVBpbm9PQkV6WlVqdDFpMzlyN2I4MTFFRkVoekIxbUowS2hEcHg5bWJ0RkFBcFJUSU11c0E?oc=5",
-  "source": "Reuters Technology",
-  "category": "tech-ai",
-  "published_at": "2026-11-28T11:42:51Z",
-  "summary": "Synchrony Financial (SYF.Z) | Stock Price & Latest News Reuters",
-  "image_url": null
- },
- {
-  "id": "4ce2cfa6671b3c0b",
-  "title": "REGI U S Inc (RGUS.PK) | Stock Price & Latest News",
-  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GZG1ORUJHN0wwSTVONzhpN0lmUHRmeEpFc2hMR3NxLU9DQlZiMURhdE92cjdzUnlEWEhSNTZFYUszT0FXaWVKenVsRkl0YXFqWnBIU3JFTkRUZzM5WWhXcERWZmV1bERCdVp2Sg?oc=5",
-  "source": "Reuters Technology",
-  "category": "tech-ai",
-  "published_at": "2026-11-28T11:42:27Z",
-  "summary": "REGI U S Inc (RGUS.PK) | Stock Price & Latest News Reuters",
-  "image_url": null
- },
- {
-  "id": "0dbe22ed1544fe4a",
-  "title": "Shenzhen Senior Technology Material Co Ltd (7SBq.F) | Stock Price & Latest News",
-  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3TVVKU3lLZWdTYWpHSllCZjJ1YXFqRFEwYTA0TWd3elNWaG1xc2VFOG4wMHRXS1VaUDU2ejVHSExhOXB3N0FHdUZta2RNQXR6UDJ3V090YTl3bkZJakczRnZLZjNKTU53NXZN?oc=5",
-  "source": "Reuters Technology",
-  "category": "tech-ai",
-  "published_at": "2026-11-28T11:37:43Z",
-  "summary": "Shenzhen Senior Technology Material Co Ltd (7SBq.F) | Stock Price & Latest News Reuters",
-  "image_url": null
- },
- {
-  "id": "a46296db5f2b9c2e",
-  "title": "Fan violence suspends a Europa League match between Turkish, Israeli clubs",
-  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pYlRoOG90S0xaQ1lORV9Ucmxzd1BJUzFsLTdVNHRUTGhZWTB1RWdNNmQ4dnQ0VV9tcGlJMFpXMDFiZm4zT3RDSkc3Yks5Mmw3VS12VlhMeDh5TFZkMHFkLWRmdUJvcFE?oc=5",
-  "source": "Reuters Technology",
-  "category": "tech-ai",
-  "published_at": "2026-11-28T11:37:30Z",
-  "summary": "Fan violence suspends a Europa League match between Turkish, Israeli clubs Reuters",
-  "image_url": null
- },
- {
-  "id": "8e2dcd8eac9632e3",
-  "title": "Synchrony Financial (SYF.Z) | Stock Price & Latest News",
-  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lb2JlclJYdEhTZkJLakVycEdqel85MEJkcVN2RmFrWmg3dHlEMnZFdmp1YndNMGN3TkZzME1tQmVIazVBcV8tOGRMaUFIRzA0NFNLakh0WnNhM3RzWkZkelVSTjYzRWtETWVmNQ?oc=5",
-  "source": "Reuters Technology",
-  "category": "tech-ai",
-  "published_at": "2026-11-28T11:37:04Z",
-  "summary": "Synchrony Financial (SYF.Z) | Stock Price & Latest News Reuters",
-  "image_url": null
- },
- {
-  "id": "83723fd30aef772f",
-  "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-  "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Technology",
-  "category": "tech-ai",
-  "published_at": "2026-11-28T11:35:34Z",
-  "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
-  "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea05/live/8d3ca800-eb36-11f1-9c9c-710a05f9c274.jpg"
- },
- {
-  "id": "45db8bb89daf0607",
-  "title": "Super League Enterprise Inc (SLE.O) | Stock Price & Latest News",
-  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85OFJDZGN5R1JjMXJtNmExUjZ6QUdtbU9ucW1ySzNiemRXb2lpUl80MEVsNzF1QkJTcFpfTEpSV0R1eDVWVGU3a0hmYWhjMEpUVkdGcjNHejI1Rmx5Ni0wMXE2WFJkcWxSS0E?oc=5",
-  "source": "Reuters Technology",
-  "category": "tech-ai",
-  "published_at": "2026-11-28T11:35:25Z",
-  "summary": "Super League Enterprise Inc (SLE.O) | Stock Price & Latest News Reuters",
-  "image_url": null
- },
- {
-  "id": "c0171c3205c3ce11",
-  "title": "No, It’s Not Just You: Black Friday Is Decidedly Less Exciting This Year For Gamers",
-  "url": "https://www.ign.com/articles/black-friday-is-decidedly-less-exciting-this-year-for-gamers",
-  "source": "IGN",
-  "category": "gaming",
-  "published_at": "2026-11-28T11:27:56Z",
-  "summary": "It's hard to get excited about Black Friday gaming deals this year, and here's why.",
-  "image_url": "https://assets-prd.ignimgs.com/2026/11/28/bf-is-mid-ign-1795864958918.png"
- },
- {
-  "id": "ce6d7cd3be6b796c",
-  "title": "Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More",
-  "url": "https://inc42.com/features/indian-listed-new-age-tech-company-tracker-market-cap-revenue-more/",
-  "source": "Inc42",
-  "category": "trending",
-  "published_at": "2026-11-28T11:21:59Z",
-  "summary": "For years, we at Inc42 have tracked the Indian tech startup ecosystem and seen it grow from a kid to…",
-  "image_url": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/10/New-age-tech-Ipo-Tracker_FTR-2.jpg"
- },
- {
-  "id": "3035bba0219da441",
-  "title": "Shenzhen Senior Technology Material Co Ltd (7SBq.F) | Stock Price & Latest News",
-  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kQmxhOTdxbXRacnVMeEhWZDRKQTRFSS1kSDdnMXRmSDZXMlpqbGZod04tVS0zNE5waG1kR2lpQ1pfM1U1WHZXVlVRNkRHdmM4OWg5Z0tMdFMtZ2xQeEtQMUdyMFA3WGJLdTczNg?oc=5",
-  "source": "Reuters Technology",
-  "category": "tech-ai",
-  "published_at": "2026-11-28T11:19:58Z",
-  "summary": "Shenzhen Senior Technology Material Co Ltd (7SBq.F) | Stock Price & Latest News Reuters",
-  "image_url": null
- },
- {
-  "id": "d8af1d5085969f07",
-  "title": "- Reuters",
-  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYnpfcDhZZU9yU3lCaDlxVVN3WUxnN240T1RyNThJUGRLOUU4dG9LRFNtdzJ2c0wtaVJPR21xNl8yMnQ2NGpGejhyLUUzUUVxZ0c3M2JKYlhNaFozODVUa3JPYkhzbEFHRUZ6b29PamtDX25tWVJkX1hkNjhKRklQTGVOX0VpRGhoSFZaRXlEOWR2anJ2TTRQWHo0VzByOU1h?oc=5",
-  "source": "Reuters Chips",
-  "category": "trending",
-  "published_at": "2026-11-28T11:19:15Z",
-  "summary": "Reuters",
-  "image_url": null
- },
- {
-  "id": "a7161e8354243ff4",
-  "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-  "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-  "source": "BBC News",
-  "category": "trending",
-  "published_at": "2026-11-28T11:18:37Z",
-  "summary": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
-  "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2bd9/live/19b5f490-eb1d-11f1-8743-3f686b14075c.jpg"
- },
- {
-  "id": "3dc29950ab8cca8b",
-  "title": "Black Friday Sales Are Stacked With Game Deals, Here Are Our 10 Favorites for $30 or Less",
-  "url": "https://www.ign.com/articles/black-friday-sales-are-stacked-with-game-deals-here-are-our-10-favorites-for-30-or-less",
-  "source": "IGN",
-  "category": "gaming",
-  "published_at": "2026-11-28T11:12:00Z",
-  "summary": "To help narrow down the search for good video game deals in Black Friday sales this year, we've gathered up 10 of our favorites on sale for $30 or less that are worth grabbing while they're still in stock.",
-  "image_url": "https://assets-prd.ignimgs.com/2026/11/27/black-friday-game-deals-under-30-1795796223160.jpg"
- },
- {
-  "id": "d1ba9959374589b8",
-  "title": "4198.JSA - | Stock Price & Latest News",
-  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbXgxQ2p1cTV0eHp6Y1V5MXJ6dWxjakpiZVB5QmZkWmRuVHlwUVhMeHdCMHZ5VnV0ajA3cXM5a3dUZlRucURrYUZkbTBxNnBmbWw2ODluUi02RTJmRzgtdzJiQlZwT01EMUJKTjhBdEJ2UngxZjlGa2oxbFhaSkp2ajRwSE9sTUhVb21LYV9Kdms?oc=5",
-  "source": "Reuters Business",
-  "category": "trending",
-  "published_at": "2026-11-28T11:10:54Z",
-  "summary": "4198.JSA - | Stock Price & Latest News Reuters",
-  "image_url": null
- },
- {
-  "id": "dfe2089002f08657",
-  "title": "Asia Pacific",
-  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1hYnJISVNvSkVKTlRfbE9YUFJGSWpTUmxIci1JaFBwSVpRVVdLZ091bWVBUld0VENhWDV4cXBVdFllSjI4YkgxWmFKVQ?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
-  "published_at": "2026-11-28T11:08:54Z",
-  "summary": "Asia Pacific AP News",
-  "image_url": null
- },
- {
-  "id": "16898d359f2fa593",
-  "title": "Bukele wins fans but few results a month into El Salvador's deployment to Haiti",
-  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVG5tNU9PTks4UTdSZzZyYmZxX1lvSE03STBBZ0NkRWJhSUdTY3lXUWJFdFdjZnFXc3BuOGw0cVUycXA4b29tbjFPel9FVDFjOE55bTJjXzZzdmk1OGd6VWxMaS1VY1RnZlo1cFNNS1FVTDVrb1k0cVNGa2dtZW5KdEtpWkJTWFQxemhHa0tsc3NXelhrcDJXN2dGdE5NZG5KSWhfNUdRTWswSE9nZi13TnZmc3IyWlBnWXBrOQ?oc=5",
-  "source": "Reuters Technology",
-  "category": "tech-ai",
-  "published_at": "2026-11-28T11:05:43Z",
-  "summary": "Bukele wins fans but few results a month into El Salvador's deployment to Haiti Reuters",
-  "image_url": null
- },
- {
-  "id": "a06d4798f797d762",
-  "title": "UK charity honoring WWII veteran who raised millions during pandemic to be disbanded",
-  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObVFvS2xpcXJWVGpPVXF6Ti1QTXkzWVhqNjF0Zy1NZVJ4bUhaRDVPbnB2NjBEcFF0WkwzQmhQMFZDaGtkNmJDandFYkFOUG56al9MQUhoaHdybXNvZ1dHZXhVeDVGaDdPdjlWd0N2OGNQaFhNU2ZoZmlfU1llVVRwY0FtTkhaMTlTUmhnMENnbWJYTGFsYmV6ZmNHNA?oc=5",
-  "source": "AP Technology",
-  "category": "tech-ai",
-  "published_at": "2026-11-28T11:03:00Z",
-  "summary": "UK charity honoring WWII veteran who raised millions during pandemic to be disbanded AP News",
-  "image_url": null
- },
- {
-  "id": "56b345880acc5639",
-  "title": "12 Years Later, Hbo's Near-Perfect Vampire Series Still Has an Unwatchable Ending",
-  "url": "https://www.polygon.com/true-blood-series-finale-look-back/",
-  "source": "Polygon",
-  "category": "gaming",
-  "published_at": "2026-11-28T11:00:17Z",
-  "summary": "Twelve years after HBO’s True Blood ended, we revisit why Bill’s death fell flat when the vampire series had already given Godric a perfect goodbye.",
-  "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/tcdtrbl_ec130.jpg"
- },
- {
-  "id": "f8444387ddba9ef4",
-  "title": "Upgrade your Windows 11 PC for just $50 with this Windows Hello-enabled webcam this Black Friday weekend",
-  "url": "https://www.windowscentral.com/accessories/upgrade-your-windows-11-pc-for-just-usd50-this-black-friday-weekend-with-a-webcam-with-blazing-fast-face-unlock-youll-wish-you-did-it-sooner",
-  "source": "Windows Central",
-  "category": "tech-ai",
-  "published_at": "2026-11-28T11:00:00Z",
-  "summary": "Looking for a quick way to improve your Windows 11 PC this Black Friday weekend? Grab yourself a new webcam with Windows Hello for just $50!",
-  "image_url": "https://cdn.mos.cms.futurecdn.net/MwoyJezEbghKEUMFV3kks9-1920-80.jpg"
- },
- {
-  "id": "cc417c23c026d47c",
-  "title": "Siemens AG (SIEGn.DE) | Stock Price & Latest News",
-  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yUlkxRGNmTDB2VnozenkwbTBtMVZsWUdXcVcxb0p5cjkyN21rcVZDemdjclFjR2xSVHZ3MUo4dzFRWGFwWXlZNzhmOHpYSkdjZ0JuckVaV0RHb2hpRDZ6cQ?oc=5",
-  "source": "Reuters Technology",
-  "category": "tech-ai",
-  "published_at": "2026-11-28T10:54:52Z",
-  "summary": "Siemens AG (SIEGn.DE) | Stock Price & Latest News Reuters",
-  "image_url": null
- },
- {
-  "id": "022e4c6ff26a72d4",
-  "title": "Lack of Italian players in Serie A forces Mancini to turn to youth",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOV0pIQmpwNTdTeUJFWDNlQ0NXNF9CdFlIQ0FObG9panJ3NXFRSm9oTHhnY19nQ1ZGc1NQUmtZa0NVVGVuMFh2dUxZSGk2c3lqV1hORi14LV8zM29wNkxBZHlzOW9jNVpLTTR3X1RLMU5INllESS05V2NKV0dlVGd2dXZrUkU3MDdIZi1JT2xGQmRhZlJlSTFSVXVIb2VjeWUwNW9KRw?oc=5",
-  "source": "Reuters Technology",
-  "category": "tech-ai",
-  "published_at": "2026-11-28T10:53:43Z",
-  "summary": "Lack of Italian players in Serie A forces Mancini to turn to youth Reuters",
-  "image_url": null
- },
- {
-  "id": "8a0dfe1cb676b190",
-  "title": "The cancelled Doom 4 was 'actually a fun game', according to a former id Software developer, but it had one big problem",
-  "url": "https://www.pcgamer.com/games/fps/the-cancelled-doom-4-was-actually-a-fun-game-according-to-a-former-id-software-developer-but-it-had-one-big-problem/",
-  "source": "PC Gamer",
-  "category": "gaming",
-  "published_at": "2026-11-28T10:52:25Z",
-  "summary": "\"The problem is always that it's not Doom.\"",
-  "image_url": "https://cdn.mos.cms.futurecdn.net/FeS6q43BnJJKoPdLipuD8J-1920-80.jpg"
- },
- {
-  "id": "d1ba580d80965a82",
-  "title": "California Attorney General Election Live Results 2026",
-  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQa0VMcFJYOTBRQjVsdWJkbWZlOEpSUjkzNDZ1UHA4c3ZzRHFfaF9VUXJEMURvNS1qTS1aaEpNSHdRWkJ3dUU0U0xPdmlCTEZSNC04TEtYb2lhRXNFR1FITGhncTR2NXlmUWdVZlNrWm90YVZoR3FxRUtleUEzcmY2Y3dlaUdYdw?oc=5",
-  "source": "AP Technology",
-  "category": "tech-ai",
-  "published_at": "2026-11-28T10:52:15Z",
-  "summary": "California Attorney General Election Live Results 2026 AP News",
-  "image_url": null
- },
- {
-  "id": "9cbd02bd4578fe1d",
-  "title": "ArcheAge Chronicles developer XL Games faces major layoffs and possible closure after disappointing sales",
-  "url": "https://www.eurogamer.net/archeage-chronicles-xl-games-restructuring-layoffs-closure",
-  "source": "Eurogamer",
-  "category": "gaming",
-  "published_at": "2026-11-28T10:44:50Z",
-  "summary": "XL Games, the South Korean studio behind ArcheAge Chronicles, is planning a major restructuring and has not ruled out closing altogether after the game failed to meet sales expectations. Read more",
-  "image_url": "https://assetsio.gnwcdn.com/ss_92e884b876577a333b3fb6d34775f2e793d58917.1920x1080.jpg?width=690&quality=85&format=jpg&auto=webp"
- },
- {
-  "id": "cd0a0ce6cff971de",
-  "title": "NHL roundup: Avs overcome 3-goal deficit, edge Wild in SO",
-  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZmFZeU9paG53cmt2NjVVZFI0Z19XRTd6MmU2c3ZvMnFmSmhtWXdmaVFqVGdvNmxfTTh2Y19RNzZ0X2JjRllGdkV3LUNDTWMwRktvQ0J6dnV4UkE0U3ZYN3c3dnJtYVBGRVFBSG1WbkJTTm1XWHRuanhtLUVRWF9zUEFuZHBuWWdmamRZeXhrNmg0TndEbnRWQ08tamsxRl9oVWc?oc=5",
-  "source": "Reuters Media",
-  "category": "tech-ai",
-  "published_at": "2026-11-28T10:42:21Z",
-  "summary": "NHL roundup: Avs overcome 3-goal deficit, edge Wild in SO Reuters",
-  "image_url": null
- },
- {
-  "id": "8310d666859de284",
-  "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-  "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-  "source": "BBC News",
-  "category": "trending",
-  "published_at": "2026-11-28T10:34:58Z",
-  "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
-  "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b215/live/7a8dcfc0-eacf-11f1-b107-c5fb3c6f82eb.jpg"
- },
- {
-  "id": "b3d948dfdefe2d4f",
-  "title": "2026 California Midterm Election Results",
-  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Ha0poay11emY4V2pvcHFiV3pLbXNXWFVvd1o2bkZWOHRKNHIwSFg1Z1RuQjRaNWhLeTIwZTF2Vmx4OHMtaER3bFJmWjZjMHhpT3VUQ0lvRzVBUjRodlBrOW40MEVxNkl0TkVZLWdGTQ?oc=5",
-  "source": "AP Technology",
-  "category": "tech-ai",
-  "published_at": "2026-11-28T10:34:56Z",
-  "summary": "2026 California Midterm Election Results AP News",
   "image_url": null
  }
 ]
