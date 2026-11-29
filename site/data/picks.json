@@ -4473,5 +4473,205 @@
    "thinking_tokens": 7210,
    "cost_usd_equiv": 0.014454
   }
+ },
+ {
+  "run_at": "2026-11-29T14:30:07Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "36d3a2fa7b7cc773",
+      "title": "Wife gets World of Warcraft players to repeatedly kill her husband so he’ll stop gaming",
+      "url": "https://www.dexerto.com/gaming/wife-gets-world-of-warcraft-players-to-repeatedly-kill-her-husband-so-hell-stop-gaming-3431939/",
+      "source": "Dexerto",
+      "published_at": "2026-11-28T19:42:26Z",
+      "post": "Former Nintendo of America president Doug Bowser blames a friend for an AI-generated Thanksgiving post.\n\nThe image drew criticism, and Bowser says it made him smile and wished \"the haters\" a happy Thanksgiving.",
+      "reason": "Nintendo name plus AI art backlash, with a former exec brushing off critics.",
+      "card_text": "\"It Made Me Smile\"",
+      "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2024/08/29/thrallwow.jpg?width=1080&quality=75&format=auto",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Doug Bowser"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Donkey Kong"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Doug Bowser's Thanksgiving AI post on X",
+       "url": "https://www.google.com/search?q=Doug+Bowser+AI+Thanksgiving+post"
+      },
+      "reply_idea": {
+       "text": "Bowser says a friend made the AI Thanksgiving image and that he enjoyed it. Fans are split on AI art from well-known gaming names, and this one drew heat for that reason.",
+       "accounts_url": "https://x.com/search?q=Doug+Bowser+AI+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Doug+Bowser+AI+Thanksgiving&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Doug_Bowser%2C_Nintendo_NYC_May_2023_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/41/Doug_Bowser%2C_Nintendo_NYC_May_2023_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Doug_Bowser,_Nintendo_NYC_May_2023_(cropped).jpg",
+        "source": "wikimedia",
+        "credit": "Joe Puopolo",
+        "license": "CC BY 3.0",
+        "query": "Doug Bowser",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Donkey_Kong_arcade.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/88/Donkey_Kong_arcade.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Donkey_Kong_arcade.jpg",
+        "source": "wikimedia",
+        "credit": "Joshua Driggs (ZapWizard) (take photo), bayo (remove the background)",
+        "license": "CC BY-SA 2.0",
+        "query": "Donkey Kong",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Doug_Bowser%2C_Nintendo_NYC_May_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Doug_Bowser%2C_Nintendo_NYC_May_2023.jpg/960px-Doug_Bowser%2C_Nintendo_NYC_May_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Doug_Bowser,_Nintendo_NYC_May_2023.jpg",
+        "source": "wikimedia",
+        "credit": "Joe Puopolo",
+        "license": "CC BY 3.0",
+        "query": "Doug Bowser",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Donkey_Kong_arcade_%28censored%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Donkey_Kong_arcade_%28censored%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Donkey_Kong_arcade_(censored).jpg",
+        "source": "wikimedia",
+        "credit": "Joshua Driggs (ZapWizard) (take photo), bayo (remove the background)",
+        "license": "CC BY-SA 2.0",
+        "query": "Donkey Kong",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 12636,
+     "cache_read_input_tokens": 3160,
+     "output_tokens": 4533,
+     "thinking_tokens": 4029,
+     "cost_usd_equiv": 0.0048255
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 12930,
+     "cache_read_input_tokens": 3246,
+     "output_tokens": 2297,
+     "thinking_tokens": 2155,
+     "cost_usd_equiv": 0.0037671600000000003
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "02d9e19a29388cb6",
+      "title": "Protesters are angry at Meta in India. They say they're being censored.",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81MlhlbDJTTkxZYVFqQ2dvVmtoWTI4dWdGU0JxeVlxQjVJQktXMjRHcjZNXzRKVDlsOHIzOVA4d0MwemtWWklkek55QjgzazlxMjdpem0ybkloUDVOX2RCYzdIcWUwQkk?oc=5",
+      "source": "Reuters India Tech",
+      "published_at": "2026-11-28T22:49:42Z",
+      "post": "Protesters in India say Meta is censoring them, and they are angry about it.\n\nMeta owns Facebook, Instagram and WhatsApp, which millions of people in India use every day.",
+      "reason": "Big brand, free speech tension, and everyday users of Meta's apps in India would take sides.",
+      "card_text": "\"They say they're being censored\"",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Meta Platforms"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Facebook logo"
+       }
+      ],
+      "screenshot_idea": null,
+      "reply_idea": {
+       "text": "Meta is facing accusations of censoring protesters in India. The argument is about whether a platform used by millions should be deciding what stays online.",
+       "accounts_url": "https://x.com/search?q=Meta+India+censorship+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=Meta+India+censorship+protesters&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Meta_Platforms_Headquarters_Menlo_Park_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Meta_Platforms_Headquarters_Menlo_Park_California.jpg/960px-Meta_Platforms_Headquarters_Menlo_Park_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Meta_Platforms_Headquarters_Menlo_Park_California.jpg",
+        "source": "wikimedia",
+        "credit": "LPS.1",
+        "license": "CC0",
+        "query": "Meta Platforms",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Screen_of_Facebook_%282%29.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Screen_of_Facebook_%282%29.PNG/960px-Screen_of_Facebook_%282%29.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Screen_of_Facebook_(2).PNG",
+        "source": "wikimedia",
+        "credit": "Facebook",
+        "license": "Public domain",
+        "query": "Facebook logo",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Meta_-_Facebook%2C_Instagram%2C_Whatsapp_-_Nein_Danke.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Meta_-_Facebook%2C_Instagram%2C_Whatsapp_-_Nein_Danke.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Meta_-_Facebook,_Instagram,_Whatsapp_-_Nein_Danke.png",
+        "source": "wikimedia",
+        "credit": "Fritzober",
+        "license": "CC0",
+        "query": "Meta Platforms",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/2019_Facebook_Logo_variants.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/2019_Facebook_Logo_variants.png/960px-2019_Facebook_Logo_variants.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:2019_Facebook_Logo_variants.png",
+        "source": "wikimedia",
+        "credit": "Facebook Inc.",
+        "license": "Public domain",
+        "query": "Facebook logo",
+        "score": 6
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 16564,
+     "cache_read_input_tokens": 3171,
+     "output_tokens": 2365,
+     "thinking_tokens": 2019,
+     "cost_usd_equiv": 0.004527209999999999
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 42130,
+   "cache_read_input_tokens": 9577,
+   "output_tokens": 9195,
+   "thinking_tokens": 8203,
+   "cost_usd_equiv": 0.01312
+  }
  }
 ]
