@@ -4791,5 +4791,222 @@
    "thinking_tokens": 3222,
    "cost_usd_equiv": 0.015461
   }
+ },
+ {
+  "run_at": "2026-11-30T06:35:03Z",
+  "categories": {
+   "gaming": {
+    "status": "curation_failed",
+    "error": "claude CLI error: Request timed out. If the API is slow to answer, or a proxy or gateway holds responses, set API_TIMEOUT_MS above the limit in force (600000 by default).",
+    "picks": [],
+    "usage": null
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "1686515cb44ee39e",
+      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+      "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published_at": "2026-11-30T06:02:15Z",
+      "post": "Nvidia CEO Jensen Huang is appearing before US lawmakers, but the session is closed to the public.\n\nHe is the reinstated boss of the AI chipmaker, and the questions he faces are not being aired publicly.",
+      "reason": "Famous AI CEO facing Congress behind closed doors; public wants to know what was said.",
+      "card_text": "Closed-door session with Congress",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1bac/live/df97e5f0-ea60-11f1-ad88-915444d789fa.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Jensen Huang"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Nvidia"
+       }
+      ],
+      "screenshot_idea": null,
+      "reply_idea": {
+       "text": "Closed-door hearings mean the public gets no direct answers from Jensen Huang. Nvidia's chips power much of today's AI, so people will want to know what lawmakers asked.",
+       "accounts_url": "https://x.com/search?q=Jensen+Huang+Congress+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Jensen+Huang+Congress+closed+door&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Jensen_Huang_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Jensen_Huang_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_(cropped).jpg",
+        "source": "wikimedia",
+        "credit": "Prime Minister's Office",
+        "license": "GODL-India",
+        "query": "Jensen Huang",
+        "score": null
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/NVIDIA_Headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/NVIDIA_Headquarters.jpg/960px-NVIDIA_Headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg",
+        "source": "wikimedia",
+        "credit": "Coolcaesar",
+        "license": "CC BY-SA 4.0",
+        "query": "Nvidia",
+        "score": null
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/960px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
+        "source": "wikimedia",
+        "credit": "Anderseidesvik",
+        "license": "CC BY-SA 4.0",
+        "query": "Jensen Huang",
+        "score": null
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Nvidia_SLI_GTX280.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Nvidia_SLI_GTX280.jpg/960px-Nvidia_SLI_GTX280.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Nvidia_SLI_GTX280.jpg",
+        "source": "wikimedia",
+        "credit": "Ростислав Александрович Луценко",
+        "license": "CC BY-SA 4.0",
+        "query": "Nvidia",
+        "score": null
+       }
+      ]
+     },
+     {
+      "article_id": "bffeba8e8f5bd0a8",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "source": "TechCrunch",
+      "published_at": "2026-11-29T21:29:31Z",
+      "post": "A hedge fund manager secretly recorded his dates while trying to optimize his romantic life.\n\nTechCrunch's headline sums it up: \"Whatever you do with AI, don't use it to secretly record your dates.\"",
+      "reason": "Privacy violation plus AI angle; people will take sides on secret recording of dates.",
+      "card_text": "Secretly recorded his dates",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "openverse",
+        "query": "smartphone recording"
+       }
+      ],
+      "screenshot_idea": null,
+      "reply_idea": {
+       "text": "Secretly recording someone on a date is a privacy problem, whether or not AI is involved. Consent should come before any recording, especially in a dating setting.",
+       "accounts_url": "https://x.com/search?q=AI+secretly+recorded+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=AI+secretly+recorded+dates+hedge+fund&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/ViVi%27s_smartphone_recording_video_at_Yuanshan_Park_20231125.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/ViVi%27s_smartphone_recording_video_at_Yuanshan_Park_20231125.jpg/960px-ViVi%27s_smartphone_recording_video_at_Yuanshan_Park_20231125.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=141378327",
+        "source": "openverse",
+        "credit": "ViVi's smartphone recording video at Yuanshan Park 20231125 by Solomon203 (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "smartphone recording",
+        "score": null
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/LG_V10.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/LG_V10.jpg/960px-LG_V10.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=43882556",
+        "source": "openverse",
+        "credit": "LG V10 by LG Electronics (wikimedia)",
+        "license": "CC BY 2.0",
+        "query": "smartphone recording",
+        "score": null
+       },
+       {
+        "url": "https://cdn.stocksnap.io/img-thumbs/960w/A4XAPP3ZTK.jpg",
+        "thumb": "https://cdn.stocksnap.io/img-thumbs/960w/A4XAPP3ZTK.jpg",
+        "page_url": "https://stocksnap.io/photo/office-work-A4XAPP3ZTK",
+        "source": "openverse",
+        "credit": "Office Work by Vilmos Vagyoczki (stocksnap)",
+        "license": "CC0",
+        "query": "smartphone recording",
+        "score": null
+       },
+       {
+        "url": "https://cdn.stocksnap.io/img-thumbs/960w/1FN7NK2P5B.jpg",
+        "thumb": "https://cdn.stocksnap.io/img-thumbs/960w/1FN7NK2P5B.jpg",
+        "page_url": "https://stocksnap.io/photo/iphone-mobile-1FN7NK2P5B",
+        "source": "openverse",
+        "credit": "Iphone Mobile by Wilfred Iven (stocksnap)",
+        "license": "CC0",
+        "query": "smartphone recording",
+        "score": null
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 40,
+     "cache_creation_input_tokens": 13560,
+     "cache_read_input_tokens": 278260,
+     "output_tokens": 2992,
+     "thinking_tokens": 2269,
+     "cost_usd_equiv": 0.014316099999999998
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "fbc062aafd67d57f",
+      "title": "773.F - | Stock Price & Latest News",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LN08wMmtZVUlRR0pvNjZRazk3NmROZTBZX2ZheGctd2tFMHdKWjBJdHRlZzhYelZNcXRJU29lNUZKbUJWeDVncGRPclRUNmJ1bmVVS0lrTEo3cjNXQTczdm5Vc1hZcWtrLUg2TlRB?oc=5",
+      "source": "Reuters Markets",
+      "published_at": "2026-11-29T13:52:01Z",
+      "post": "Translink is ending its 25% fare discount for journeys after 09:30.\n\nIt blames financial pressures, and the cut hits anyone travelling later in the morning.",
+      "reason": "Something taken away that people pay for every day; regional, but commuters will argue about it.",
+      "card_text": "No more 25% discount after 09:30",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Translink"
+       },
+       {
+        "source": "openverse",
+        "query": "bus stop"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Translink fares page showing the off-peak discount rules",
+       "url": "https://www.google.com/search?q=Translink+off-peak+fares"
+      },
+      "reply_idea": {
+       "text": "The 25% discount after 09:30 is being removed because of financial pressures. People travelling later in the morning will now pay the full fare.",
+       "accounts_url": "https://x.com/search?q=Translink+off-peak+discount+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=Translink+off-peak+discount&f=top"
+      },
+      "images": []
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 15041,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 2202,
+     "thinking_tokens": 1848,
+     "cost_usd_equiv": 0.00411971
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 42,
+   "cache_creation_input_tokens": 28601,
+   "cache_read_input_tokens": 279291,
+   "output_tokens": 5194,
+   "thinking_tokens": 4117,
+   "cost_usd_equiv": 0.018436
+  }
  }
 ]
