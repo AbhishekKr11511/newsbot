@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-11-29T14:30:07Z",
+ "last_run_at": "2026-11-29T18:32:43Z",
  "categories": [
   {
    "id": "gaming",
@@ -14,7 +14,21 @@
    "name": "Trending for everyone"
   }
  ],
- "feed_errors": [],
+ "feed_errors": [
+  "Reuters Technology: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+  "Windows Central: ChunkedEncodingError: ('Connection broken: IncompleteRead(0 bytes read, 146693 more expected)', IncompleteRead(0 bytes read, 146693 more expected))",
+  "9to5Mac: ChunkedEncodingError: ('Connection broken: IncompleteRead(7065 bytes read, 1127 more expected)', IncompleteRead(7065 bytes read, 1127 more expected))",
+  "VGC: ConnectTimeout: HTTPSConnectionPool(host='www.videogameschronicle.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.videogameschronicle.com', port=443) at 0x10d1d3140>, 'Connection to www.videogameschronicle.com timed out. (connect timeout=15)'))",
+  "IGN: ReadTimeout: HTTPSConnectionPool(host='feeds.feedburner.com', port=443): Read timed out. (read timeout=15)",
+  "GameSpot: ConnectionError: HTTPSConnectionPool(host='www.gamespot.com', port=443): Max retries exceeded with url: /feeds/news/ (Caused by NameResolutionError(\"HTTPSConnection(host='www.gamespot.com', port=443): Failed to resolve 'www.gamespot.com' ([Errno 8] nodename nor servname provided, or not known)\"))",
+  "Eurogamer: ConnectionError: HTTPSConnectionPool(host='www.eurogamer.net', port=443): Read timed out.",
+  "PC Gamer: ConnectionError: HTTPSConnectionPool(host='www.pcgamer.com', port=443): Read timed out.",
+  "Reuters India Tech: ReadTimeout: HTTPSConnectionPool(host='news.google.com', port=443): Read timed out. (read timeout=15)",
+  "Reuters Business: ConnectionError: ('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer'))",
+  "AP Top Stories: ReadTimeout: HTTPSConnectionPool(host='news.google.com', port=443): Read timed out. (read timeout=15)",
+  "AP Business: ChunkedEncodingError: Response ended prematurely",
+  "BBC Business: ReadTimeout: HTTPSConnectionPool(host='feeds.bbci.co.uk', port=443): Read timed out. (read timeout=15)"
+ ],
  "card": {
   "handle": "@nomicsexpress",
   "tagline": ""

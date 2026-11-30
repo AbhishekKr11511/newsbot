@@ -4673,5 +4673,123 @@
    "thinking_tokens": 8203,
    "cost_usd_equiv": 0.01312
   }
+ },
+ {
+  "run_at": "2026-11-29T18:32:43Z",
+  "categories": {
+   "gaming": {
+    "status": "curation_failed",
+    "error": "claude CLI timed out after 300s",
+    "picks": [],
+    "usage": null
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 28,
+     "cache_creation_input_tokens": 15143,
+     "cache_read_input_tokens": 211293,
+     "output_tokens": 1633,
+     "thinking_tokens": 1502,
+     "cost_usd_equiv": 0.010947330000000002
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "9ff5b767d92aeaa3",
+      "title": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
+      "url": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published_at": "2026-11-29T18:32:43Z",
+      "post": "Customers are reportedly sending AI-generated photos of broken items to make refund claims against small businesses.\n\nExperts say it is difficult for businesses to call out suspected AI use.",
+      "reason": "Everyday AI-fraud story with a clear villain and a 'my blood was boiling' emotional hook.",
+      "card_text": "AI photos used to fake broken-item refunds",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ce06/live/2b0688f0-e7ed-11f1-8b26-c1adae33e7f2.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "openverse",
+        "query": "online shopping returns"
+       },
+       {
+        "source": "openverse",
+        "query": "broken smartphone screen"
+       }
+      ],
+      "screenshot_idea": null,
+      "reply_idea": {
+       "text": "Experts say it is hard for businesses to call out suspected AI use in refund claims. Small shops are the ones being targeted, and they have to decide whether to challenge it.",
+       "accounts_url": "https://x.com/search?q=AI+refund+claims+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=AI+refund+claims+photos&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Image_from_page_441_of_%22Baltimore_and_Ohio_employees_magazine%22_%281912%29.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Image_from_page_441_of_%22Baltimore_and_Ohio_employees_magazine%22_%281912%29.jpg/960px-Image_from_page_441_of_%22Baltimore_and_Ohio_employees_magazine%22_%281912%29.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=159804095",
+        "source": "openverse",
+        "credit": "Image from page 441 of 'Baltimore and Ohio employees magazine' (1912) by Internet Archive Book Images (wikimedia)",
+        "license": "CC0",
+        "query": "online shopping returns",
+        "score": 9
+       },
+       {
+        "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHg4MzMxNzMtaW1hZ2Uta3d5b2NveHIuanBn.jpg",
+        "thumb": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHg4MzMxNzMtaW1hZ2Uta3d5b2NveHIuanBn.jpg",
+        "page_url": "https://www.rawpixel.com/image/5943719/free-public-domain-cc0-photo",
+        "source": "openverse",
+        "credit": "Untitled by unknown (rawpixel)",
+        "license": "CC0",
+        "query": "broken smartphone screen",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Image_from_page_164_of_%22Railway_mechanical_engineer%22_%281916%29.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Image_from_page_164_of_%22Railway_mechanical_engineer%22_%281916%29.jpg/960px-Image_from_page_164_of_%22Railway_mechanical_engineer%22_%281916%29.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=160847769",
+        "source": "openverse",
+        "credit": "Image from page 164 of 'Railway mechanical engineer' (1916) by Internet Archive Book Images (wikimedia)",
+        "license": "CC0",
+        "query": "online shopping returns",
+        "score": 9
+       },
+       {
+        "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHg4MzMxNzUtaW1hZ2Uta3d5b2JpZDMuanBn.jpg",
+        "thumb": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHg4MzMxNzUtaW1hZ2Uta3d5b2JpZDMuanBn.jpg",
+        "page_url": "https://www.rawpixel.com/image/5943490/free-public-domain-cc0-photo",
+        "source": "openverse",
+        "credit": "Untitled by unknown (rawpixel)",
+        "license": "CC0",
+        "query": "broken smartphone screen",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 17313,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 2082,
+     "thinking_tokens": 1720,
+     "cost_usd_equiv": 0.00451411
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 30,
+   "cache_creation_input_tokens": 32456,
+   "cache_read_input_tokens": 212324,
+   "output_tokens": 3715,
+   "thinking_tokens": 3222,
+   "cost_usd_equiv": 0.015461
+  }
  }
 ]
