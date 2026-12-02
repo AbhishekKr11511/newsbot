@@ -5850,5 +5850,489 @@
    "thinking_tokens": 9278,
    "cost_usd_equiv": 0.01869
   }
+ },
+ {
+  "run_at": "2026-12-02T14:30:06Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "542472c50f5c2286",
+      "title": "Rockstar Co-Founder Announces New Satirical Open-World Adventure Game",
+      "url": "https://www.polygon.com/rockstar-games-dan-houser-new-open-world-game-absurdaverse/",
+      "source": "Polygon",
+      "published_at": "2026-12-02T14:00:18Z",
+      "post": "Dan Houser, co-founder of Rockstar Games, has announced a new AAA open-world game.\n\nIt's a satirical adventure packed with unhinged characters, and fans will inevitably compare it to GTA 6.",
+      "reason": "Famous GTA co-founder; fans will argue whether he can match GTA.",
+      "card_text": "Satirical open-world, packed with unhinged characters",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/01/ABSURDAVERSE_Characters.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Dan Houser"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Rockstar Games"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Dan Houser's announcement post or article",
+       "url": "https://www.google.com/search?q=Dan+Houser+new+satirical+open+world+game"
+      },
+      "reply_idea": {
+       "text": "Dan Houser co-founded Rockstar and helped write the GTA series. Fans will want to see how much of that satire carries over to his new game.",
+       "accounts_url": "https://x.com/search?q=Dan+Houser+new+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Dan+Houser+new+game&f=top"
+      },
+      "images": []
+     },
+     {
+      "article_id": "cbcc42c56329a0e6",
+      "title": "Unofficial GTA 6 PC port braces for legal takedown after dev maxes out their company’s Claude subscription",
+      "url": "https://www.dexerto.com/gta/unofficial-gta-6-pc-port-braces-for-legal-takedown-after-dev-maxes-out-their-companys-claude-subscription-3433190/",
+      "source": "Dexerto",
+      "published_at": "2026-12-01T21:21:23Z",
+      "post": "Take-Two is targeting projects linked to an unofficial PC port of GTA 6, and the fan port is bracing for a legal takedown.\n\nGTA 6 is console-only, and fans have been building a PC version anyway.",
+      "reason": "Big GTA name, fans vs publisher, and PC players locked out of the game.",
+      "card_text": "Console-only GTA 6, fan PC port faces takedown",
+      "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/01/jason-lucia-gta-6-pc-port.jpg?width=1080&quality=75&format=auto",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Grand Theft Auto"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Take-Two Interactive"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Coverage of the Take-Two action against the fan port",
+       "url": "https://www.google.com/search?q=GTA+6+PC+port+takedown+Take-Two"
+      },
+      "reply_idea": {
+       "text": "GTA 6 is console-only, so fans built an unofficial PC port. Take-Two going after it raises the question of how far publishers should go against fan projects.",
+       "accounts_url": "https://x.com/search?q=GTA+6+PC+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=GTA+6+PC+port+takedown&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+        "page_url": "https://store.steampowered.com/app/3240220/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Grand Theft Auto",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/44th_St_6th_Av_td_26_-_1133_Avenue_of_the_Americas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/44th_St_6th_Av_td_26_-_1133_Avenue_of_the_Americas.jpg/960px-44th_St_6th_Av_td_26_-_1133_Avenue_of_the_Americas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:44th_St_6th_Av_td_26_-_1133_Avenue_of_the_Americas.jpg",
+        "source": "wikimedia",
+        "credit": "Tdorante10",
+        "license": "CC BY-SA 4.0",
+        "query": "Take-Two Interactive",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/d61184a98c1cf2db2b08b2999c04b0519e3615bb/ss_d61184a98c1cf2db2b08b2999c04b0519e3615bb.1920x1080.jpg?t=1781187782",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/d61184a98c1cf2db2b08b2999c04b0519e3615bb/ss_d61184a98c1cf2db2b08b2999c04b0519e3615bb.600x338.jpg?t=1781187782",
+        "page_url": "https://store.steampowered.com/app/3240220/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Grand Theft Auto",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Volkswagen_T2_electric_%281972%29_Classic-Days_2022_IMG_7043.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Volkswagen_T2_electric_%281972%29_Classic-Days_2022_IMG_7043.jpg/960px-Volkswagen_T2_electric_%281972%29_Classic-Days_2022_IMG_7043.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Volkswagen_T2_electric_(1972)_Classic-Days_2022_IMG_7043.jpg",
+        "source": "wikimedia",
+        "credit": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "query": "Take-Two Interactive",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "64ba38c835d32bce",
+      "title": "61% of Steam users reckon Valve has a \"monopoly\", but most don't really care because the user experience is so good",
+      "url": "https://www.eurogamer.net/steam-monopoly-player-survey-platform-features",
+      "source": "Eurogamer",
+      "published_at": "2026-12-01T16:14:40Z",
+      "post": "New research finds 61% of Steam users think Valve has a monopoly over PC games.\n\nMost don't really care, because the store's user experience is so good. Developers and industry watchers have long made the same monopoly claim.",
+      "reason": "Players split between Valve's dominance and the convenience they get from it.",
+      "card_text": "61% of Steam users say Valve has a monopoly",
+      "image_url": "https://assetsio.gnwcdn.com/steam_share_image.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Valve Corporation"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Steam (service)"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Eurogamer article with the 61% monopoly figure",
+       "url": "https://www.google.com/search?q=61%25+of+Steam+users+monopoly+Valve+research"
+      },
+      "reply_idea": {
+       "text": "Developers and industry watchers have called Steam a functional monopoly for years. This research suggests most players agree, but don't mind.",
+       "accounts_url": "https://x.com/search?q=Steam+monopoly+Valve+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Steam+monopoly+Valve+research&f=top"
+      },
+      "images": []
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 22939,
+     "cache_read_input_tokens": 0,
+     "output_tokens": 6510,
+     "thinking_tokens": 5469,
+     "cost_usd_equiv": 0.007843000000000001
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "d748a819b2e5ea70",
+      "title": "Universal Credit back online six days after cyber attack hit DWP",
+      "url": "https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published_at": "2026-12-02T13:10:16Z",
+      "post": "Universal Credit is back online six days after a cyber attack hit the Department for Work and Pensions.\n\nMillions of people lost access to online services during the outage.",
+      "reason": "Millions locked out of a benefit system for nearly a week; people feel this directly.",
+      "card_text": "Six days offline after cyber attack",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1be0/live/10be76d0-ee53-11f1-99a1-253766e7ad8b.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Universal Credit"
+       },
+       {
+        "source": "openverse",
+        "query": "cyber attack"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "GOV.UK Universal Credit service status page",
+       "url": "https://www.google.com/search?q=gov.uk+Universal+Credit+online+service+outage"
+      },
+      "reply_idea": {
+       "text": "Millions of people lost online access to Universal Credit for six days after the cyber attack on the DWP. Many rely on these payments, so the outage hit hard.",
+       "accounts_url": "https://x.com/search?q=Universal+Credit+cyber+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Universal+Credit+cyber+attack+DWP&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/The_Unified_Kill_Chain.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/The_Unified_Kill_Chain.png/960px-The_Unified_Kill_Chain.png",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=73793339",
+        "source": "openverse",
+        "credit": "The Unified Kill Chain by Fox-IT (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "cyber attack",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Quad9_Ukraine_cyber-attack_ratios%2C_March_2022.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Quad9_Ukraine_cyber-attack_ratios%2C_March_2022.png/960px-Quad9_Ukraine_cyber-attack_ratios%2C_March_2022.png",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=116016543",
+        "source": "openverse",
+        "credit": "Quad9 Ukraine cyber-attack ratios, March 2022 by Bill Woodcock (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "cyber attack",
+        "score": 6
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/175th_Cyber_Operations%2C_Maryland_Air_National_Guard%2C_monitors_cyber_attacks_during_Exercise_Southern_Strike_at_Camp_Shelby%2C_Mississippi%2C_April_21%2C_2023_-_1.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/175th_Cyber_Operations%2C_Maryland_Air_National_Guard%2C_monitors_cyber_attacks_during_Exercise_Southern_Strike_at_Camp_Shelby%2C_Mississippi%2C_April_21%2C_2023_-_1.jpg/960px-175th_Cyber_Operations%2C_Maryland_Air_National_Guard%2C_monitors_cyber_attacks_during_Exercise_Southern_Strike_at_Camp_Shelby%2C_Mississippi%2C_April_21%2C_2023_-_1.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=151278614",
+        "source": "openverse",
+        "credit": "175th Cyber Operations, Maryland Air National Guard, monitors cyber attacks during Exercise Southern Strike at Camp Shelby, Mississippi, April 21, 2023 - 1 by The National Guard (wikimedia)",
+        "license": "CC BY 2.0",
+        "query": "cyber attack",
+        "score": 6
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Iranian_Airstrikes_on_the_Israeli_Military_Intelligence_School_during_Operation_True_Promise_III.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Iranian_Airstrikes_on_the_Israeli_Military_Intelligence_School_during_Operation_True_Promise_III.png/960px-Iranian_Airstrikes_on_the_Israeli_Military_Intelligence_School_during_Operation_True_Promise_III.png",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=168068418",
+        "source": "openverse",
+        "credit": "Iranian Airstrikes on the Israeli Military Intelligence School during Operation True Promise III by WeatherWriter (wikimedia)",
+        "license": "CC BY-SA 2.0",
+        "query": "cyber attack",
+        "score": 6
+       }
+      ]
+     },
+     {
+      "article_id": "4bf7fccf283ba4cb",
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "source": "TechCrunch",
+      "published_at": "2026-12-01T21:31:12Z",
+      "post": "SpaceX reportedly wants to power its Starmind data center with more than 13,000 Bloom fuel cells, while skirting major air pollution rules.\n\nThe plan could still be stopped by those same regulations.",
+      "reason": "Elon Musk, data centers and pollution rules make a clear side-picking fight.",
+      "card_text": "13,000+ Bloom fuel cells, pollution rules",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "SpaceX Starship"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Elon Musk"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Coverage of SpaceX Starmind Bloom fuel cell plan",
+       "url": "https://www.google.com/search?q=SpaceX+Starmind+Bloom+fuel+cells+air+pollution"
+      },
+      "reply_idea": {
+       "text": "SpaceX plans to use more than 13,000 Bloom fuel cells for its Starmind data center. Air pollution rules for major sources could block it, so the fight is over whether it can avoid them.",
+       "accounts_url": "https://x.com/search?q=SpaceX+Starmind+pollution+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=SpaceX+Starmind+pollution&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Starship_SN16.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Starship_SN16.jpeg/960px-Starship_SN16.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Starship_SN16.jpeg",
+        "source": "wikimedia",
+        "credit": "Lars Plougmann from United States",
+        "license": "CC BY-SA 2.0",
+        "query": "SpaceX Starship",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Elon_Musk_Colorado_2022_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/99/Elon_Musk_Colorado_2022_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Elon_Musk_Colorado_2022_(cropped2).jpg",
+        "source": "wikimedia",
+        "credit": "U.S. Air Force / Trevor Cokley",
+        "license": "Public domain",
+        "query": "Elon Musk",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/SpaceX_Starship_ignition_during_IFT-5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/SpaceX_Starship_ignition_during_IFT-5.jpg/960px-SpaceX_Starship_ignition_during_IFT-5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:SpaceX_Starship_ignition_during_IFT-5.jpg",
+        "source": "wikimedia",
+        "credit": "Steve Jurvetson",
+        "license": "CC BY 2.0",
+        "query": "SpaceX Starship",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Elon_Musk_Royal_Society_%28crop2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Elon_Musk_Royal_Society_%28crop2%29.jpg/960px-Elon_Musk_Royal_Society_%28crop2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Elon_Musk_Royal_Society_(crop2).jpg",
+        "source": "wikimedia",
+        "credit": "Debbie Rowe",
+        "license": "CC BY-SA 3.0",
+        "query": "Elon Musk",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "99845ba2bd2dfc57",
+      "title": "Halo fans are questioning AI's involvement in the series after LinkedIn hints",
+      "url": "https://www.windowscentral.com/gaming/halo/former-halo-studios-employee-worked-on-ai-tools",
+      "source": "Windows Central",
+      "published_at": "2026-12-01T14:59:02Z",
+      "post": "Halo fans are questioning AI's role in the series after a developer's LinkedIn profile hinted at it.\n\nThere is still no proof AI was used in the final game, but the debate is restarting.",
+      "reason": "AI in a beloved franchise splits fans and reignites an old argument.",
+      "card_text": "No proof AI was used in final game",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/DVAR8w4vGKxHWdowEyTL2V-1920-80.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Halo Infinite"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Halo franchise"
+       }
+      ],
+      "screenshot_idea": null,
+      "reply_idea": {
+       "text": "A developer's LinkedIn profile has Halo fans asking whether AI was involved in the series. There is still no proof it was used in the final game, so fans are split on what to believe.",
+       "accounts_url": "https://x.com/search?q=Halo+AI+LinkedIn+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Halo+AI+LinkedIn&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1240440/2262ffb4f1659df1c1cbf2c70af40560b4fa12e4/header.jpg?t=1774464322",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1240440/2262ffb4f1659df1c1cbf2c70af40560b4fa12e4/header.jpg?t=1774464322",
+        "page_url": "https://store.steampowered.com/app/1240440/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Halo Infinite",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Halo_Key-art.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Halo_Key-art.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Halo_Key-art.png",
+        "source": "wikimedia",
+        "credit": "Xbox México",
+        "license": "CC BY 3.0",
+        "query": "Halo franchise",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1240440/8f26ccb1035f6244fa8207a95435666d57e9c77f/ss_8f26ccb1035f6244fa8207a95435666d57e9c77f.1920x1080.jpg?t=1774464322",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1240440/8f26ccb1035f6244fa8207a95435666d57e9c77f/ss_8f26ccb1035f6244fa8207a95435666d57e9c77f.600x338.jpg?t=1774464322",
+        "page_url": "https://store.steampowered.com/app/1240440/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Halo Infinite",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/RTX_2014_-_Halo_competition_%2814580261894%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/RTX_2014_-_Halo_competition_%2814580261894%29.jpg/960px-RTX_2014_-_Halo_competition_%2814580261894%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:RTX_2014_-_Halo_competition_(14580261894).jpg",
+        "source": "wikimedia",
+        "credit": "Daniel Benavides from Austin, TX",
+        "license": "CC BY 2.0",
+        "query": "Halo franchise",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 18185,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 4825,
+     "thinking_tokens": 3773,
+     "cost_usd_equiv": 0.00606001
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "600be74aef275072",
+      "title": "WhatsApp to log out iPhone users running outdated iOS versions amid growing malware threat",
+      "url": "https://www.livemint.com/technology/apps/whatsapp-to-log-out-iphone-users-running-outdated-ios-versions-amid-growing-malware-threat-11796209222530.html",
+      "source": "Mint Technology",
+      "published_at": "2026-12-02T11:29:47Z",
+      "post": "WhatsApp will log out iPhone users running outdated iOS versions, and they must update before signing back in.\n\nIt follows malware attacks that can infect phones through malicious websites.",
+      "reason": "Forces millions of everyday iPhone users to act now, mixing a security fix with real inconvenience.",
+      "card_text": "Update iOS before signing back in",
+      "image_url": "https://www.livemint.com/lm-img/img/2026/12/02/1600x900/logo/WhatsApp_Telegram_1796209646440_Y2B1_1796209646589_QrcO_a89eae34-8bf6-4a87-a588-5b18745e794d_05jR.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "WhatsApp"
+       },
+       {
+        "source": "openverse",
+        "query": "iPhone software update"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Apple security releases page listing the latest iOS updates",
+       "url": "https://www.google.com/search?q=Apple+security+releases+iOS"
+      },
+      "reply_idea": {
+       "text": "WhatsApp is making iPhone users update iOS before they can log back in, after malware that spreads through malicious websites. The forced logout is blunt, but the security risk is the reason given.",
+       "accounts_url": "https://x.com/search?q=WhatsApp+iPhone+logout+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=WhatsApp+iPhone+logout+iOS&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/WhatsApp_-_27476653873.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/WhatsApp_-_27476653873.jpg/960px-WhatsApp_-_27476653873.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:WhatsApp_-_27476653873.jpg",
+        "source": "wikimedia",
+        "credit": "microsiervos",
+        "license": "CC BY 2.0",
+        "query": "WhatsApp",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Bienvenidos_a_WhatsApp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Bienvenidos_a_WhatsApp.jpg/960px-Bienvenidos_a_WhatsApp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Bienvenidos_a_WhatsApp.jpg",
+        "source": "wikimedia",
+        "credit": "microsiervos",
+        "license": "CC BY 2.0",
+        "query": "WhatsApp",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/WhatsApp_icon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d9/WhatsApp_icon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:WhatsApp_icon.jpg",
+        "source": "wikimedia",
+        "credit": "microsiervos",
+        "license": "CC BY 2.0",
+        "query": "WhatsApp",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Message_apps.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/32/Message_apps.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Message_apps.jpg",
+        "source": "wikimedia",
+        "credit": "microsiervos",
+        "license": "CC BY 2.0",
+        "query": "WhatsApp",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 25154,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 3288,
+     "thinking_tokens": 2901,
+     "cost_usd_equiv": 0.00668531
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 66278,
+   "cache_read_input_tokens": 2062,
+   "output_tokens": 14623,
+   "thinking_tokens": 12143,
+   "cost_usd_equiv": 0.020588
+  }
  }
 ]
