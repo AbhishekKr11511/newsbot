@@ -5281,5 +5281,574 @@
    "thinking_tokens": 5039,
    "cost_usd_equiv": 0.04752
   }
+ },
+ {
+  "run_at": "2026-12-02T10:30:06Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "558a00ee09d013a2",
+      "title": "Steam has just recorded its first-ever November revenue drop, and it looks like GTA 6 is to blame",
+      "url": "https://www.eurogamer.net/steam-november-revenue-dip-gta-6",
+      "source": "Eurogamer",
+      "published_at": "2026-12-02T10:29:50Z",
+      "post": "Steam's revenue fell in November 2026 compared with the same month a year earlier, the first time Valve has recorded that drop, according to Alinea Analytics.\n\nEstimated income was $1.59 billion, down 2.7%. The analyst firm links the dip to GTA 6's console launch.",
+      "reason": "Valve versus GTA 6 with a first-ever record; PC players will pick sides.",
+      "card_text": "$1.59B in November, down 2.7%",
+      "image_url": "https://assetsio.gnwcdn.com/steam-chart-down.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Valve Corporation"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Steam (service)"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Alinea Analytics report on Steam November revenue",
+       "url": "https://www.google.com/search?q=Alinea+Analytics+Steam+November+revenue"
+      },
+      "reply_idea": {
+       "text": "First year-on-year November revenue drop for Steam, per Alinea Analytics. GTA 6 is console-only and sold 32.5m copies by Rockstar's count, so the PC storefront took the hit.",
+       "accounts_url": "https://x.com/search?q=Steam+November+revenue+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Steam+November+revenue+drop+GTA+6&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Valve_Lobby_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Valve_Lobby_2016.jpg/960px-Valve_Lobby_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Valve_Lobby_2016.jpg",
+        "source": "wikimedia",
+        "credit": "Tim Eulitz",
+        "license": "CC BY 4.0",
+        "query": "Valve Corporation",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Krupp_0-8-0T_Industrial_steam_engine_%28No_1751%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Krupp_0-8-0T_Industrial_steam_engine_%28No_1751%29.jpg/960px-Krupp_0-8-0T_Industrial_steam_engine_%28No_1751%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Krupp_0-8-0T_Industrial_steam_engine_(No_1751).jpg",
+        "source": "wikimedia",
+        "credit": "Martinvl",
+        "license": "CC BY-SA 4.0",
+        "query": "Steam (service)",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/In_Valve_office_%2812030878426%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/In_Valve_office_%2812030878426%29.jpg/960px-In_Valve_office_%2812030878426%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:In_Valve_office_(12030878426).jpg",
+        "source": "wikimedia",
+        "credit": "Sergey Galyonkin from Raleigh, USA",
+        "license": "CC BY-SA 2.0",
+        "query": "Valve Corporation",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Steam_locomotive_work.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Steam_locomotive_work.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Steam_locomotive_work.gif",
+        "source": "wikimedia",
+        "credit": "Panther",
+        "license": "CC BY-SA 3.0",
+        "query": "Steam (service)",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "f7718e991b6c6319",
+      "title": "The Deal To Save Arkane And Blade Keeps Sounding More Complicated And Uncertain",
+      "url": "https://kotaku.com/the-deal-to-save-arkane-and-blade-keeps-sounding-more-complicated-and-uncertain-2001002135",
+      "source": "Kotaku",
+      "published_at": "2026-12-01T18:16:22Z",
+      "post": "Xbox is reportedly close to a deal to sell Arkane Lyon, the Dishonored studio, and the deal could see Marvel's Blade launch in 2028.\n\nThe studio has been looking for a buyer to avoid being shut down by Microsoft.",
+      "reason": "Studio closure, a famous series at risk, and a delayed Marvel game all in one story.",
+      "card_text": "Blade could launch in 2028",
+      "image_url": "https://kotaku.com/app/uploads/2026/07/blade-1280x729.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Dishonored"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Arkane Studios"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "The Verge report on the Arkane Lyon sale",
+       "url": "https://www.google.com/search?q=The+Verge+Arkane+Lyon+Xbox+deal"
+      },
+      "reply_idea": {
+       "text": "Arkane Lyon made Dishonored. The studio has been looking for a buyer to avoid being shut down by Microsoft, and the deal being discussed could see Blade launch in 2028.",
+       "accounts_url": "https://x.com/search?q=Arkane+Lyon+Blade+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Arkane+Lyon+Blade+Xbox+deal&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/403640/header.jpg?t=1750785918",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/403640/header.jpg?t=1750785918",
+        "page_url": "https://store.steampowered.com/app/403640/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Dishonored",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/403640/ss_f2206b92cfde7e2c63a106e35ddc847700a2f7d8.1920x1080.jpg?t=1750785918",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/403640/ss_f2206b92cfde7e2c63a106e35ddc847700a2f7d8.600x338.jpg?t=1750785918",
+        "page_url": "https://store.steampowered.com/app/403640/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Dishonored",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Deathloop_logo.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Deathloop_logo.webp/960px-Deathloop_logo.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Deathloop_logo.webp",
+        "source": "wikimedia",
+        "credit": "Bethesda Softworks",
+        "license": "CC0",
+        "query": "Arkane Studios",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Arkane_Studios_Logo_2020.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Arkane_Studios_Logo_2020.png/960px-Arkane_Studios_Logo_2020.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Arkane_Studios_Logo_2020.png",
+        "source": "wikimedia",
+        "credit": "ZeniMax Media Inc; Arkane Studios SASU",
+        "license": "Public domain",
+        "query": "Arkane Studios",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "0d4d9a0bd6afe18a",
+      "title": "A PvE DMZ playlist finally arrives in Call of Duty: Modern Warfare 4, meaning you probably won't have to worry about other players",
+      "url": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-dmz-pve-rules-season-1-reloaded",
+      "source": "Eurogamer",
+      "published_at": "2026-12-02T09:35:40Z",
+      "post": "Call of Duty: Modern Warfare 4 now has a PvE playlist for DMZ, so players can avoid other players.\n\nFans asked for it since the game was unveiled, but Infinity Ward refused for months.",
+      "reason": "Fans asked for months and got refused; PvE versus PvP splits shooter players.",
+      "card_text": "PvE DMZ after months of refusal",
+      "image_url": "https://assetsio.gnwcdn.com/modern-warfare-4-dmz-helicopter-1.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Call of Duty"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Infinity Ward"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Modern Warfare 4 DMZ PvE playlist in game menu",
+       "url": "https://www.google.com/search?q=Modern+Warfare+4+DMZ+PvE+playlist"
+      },
+      "reply_idea": {
+       "text": "Players wanted a PvE version of DMZ since Modern Warfare 4 was unveiled. Infinity Ward held out for months before adding it in Season 1 Reloaded.",
+       "accounts_url": "https://x.com/search?q=Modern+Warfare+4+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Modern+Warfare+4+DMZ+PvE&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1938090/23af6cf41e2d09620caa07700a4cb3288dbcbaa8/header.jpg?t=1794591176",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1938090/23af6cf41e2d09620caa07700a4cb3288dbcbaa8/header.jpg?t=1794591176",
+        "page_url": "https://store.steampowered.com/app/1938090/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Call of Duty",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1938090/ee5f6b6aebe4dc9e86b49c4e309d361b132df308/ss_ee5f6b6aebe4dc9e86b49c4e309d361b132df308.1920x1080.jpg?t=1794591176",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1938090/ee5f6b6aebe4dc9e86b49c4e309d361b132df308/ss_ee5f6b6aebe4dc9e86b49c4e309d361b132df308.600x338.jpg?t=1794591176",
+        "page_url": "https://store.steampowered.com/app/1938090/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Call of Duty",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Jason-West-Vince-Zampella-Modern-Warfare-2-E3-2009_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Jason-West-Vince-Zampella-Modern-Warfare-2-E3-2009_%284%29.jpg/960px-Jason-West-Vince-Zampella-Modern-Warfare-2-E3-2009_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Jason-West-Vince-Zampella-Modern-Warfare-2-E3-2009_(4).jpg",
+        "source": "wikimedia",
+        "credit": "Microsoft Corporation",
+        "license": "CC BY-SA 4.0",
+        "query": "Infinity Ward",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Jason-West-Vince-Zampella-Modern-Warfare-2-E3-2009_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Jason-West-Vince-Zampella-Modern-Warfare-2-E3-2009_%285%29.jpg/960px-Jason-West-Vince-Zampella-Modern-Warfare-2-E3-2009_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Jason-West-Vince-Zampella-Modern-Warfare-2-E3-2009_(5).jpg",
+        "source": "wikimedia",
+        "credit": "Microsoft Corporation",
+        "license": "CC BY-SA 4.0",
+        "query": "Infinity Ward",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 22409,
+     "cache_read_input_tokens": 0,
+     "output_tokens": 5569,
+     "thinking_tokens": 4412,
+     "cost_usd_equiv": 0.0072665
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "5a6d3676b4c60458",
+      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published_at": "2026-12-02T04:40:45Z",
+      "post": "Nvidia CEO Jensen Huang told US Congress he doesn't believe he gave sensitive information to an alleged China spy.\n\nRepublican lawmakers say he was evasive and showed \"wilful blindness\" after about 12 hours of questioning.",
+      "reason": "Famous CEO, a spy scandal, and a direct fight between him and lawmakers.",
+      "card_text": "About 12 hours of questioning",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7abe/live/8f4db840-eda8-11f1-99b6-a35a62fa4264.png",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Jensen Huang"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Nvidia"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "BBC article on Huang's congressional testimony",
+       "url": "https://www.google.com/search?q=Jensen+Huang+Congress+testimony+China+spy"
+      },
+      "reply_idea": {
+       "text": "Huang was questioned for about 12 hours across two congressional committees over the events that led to his temporary exit from Nvidia. Republicans say he was evasive.",
+       "accounts_url": "https://x.com/search?q=Jensen+Huang+Congress+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Jensen+Huang+Congress+testimony&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Jensen_Huang_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Jensen_Huang_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_(cropped).jpg",
+        "source": "wikimedia",
+        "credit": "Prime Minister's Office",
+        "license": "GODL-India",
+        "query": "Jensen Huang",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/NVIDIA_Headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/NVIDIA_Headquarters.jpg/960px-NVIDIA_Headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg",
+        "source": "wikimedia",
+        "credit": "Coolcaesar",
+        "license": "CC BY-SA 4.0",
+        "query": "Nvidia",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/960px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
+        "source": "wikimedia",
+        "credit": "Anderseidesvik",
+        "license": "CC BY-SA 4.0",
+        "query": "Jensen Huang",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Jensen_huang_stanford_2026-04-30_011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Jensen_huang_stanford_2026-04-30_011.jpg/960px-Jensen_huang_stanford_2026-04-30_011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_011.jpg",
+        "source": "wikimedia",
+        "credit": "Anders Eidesvik",
+        "license": "CC BY 4.0",
+        "query": "Jensen Huang",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "a5f58c414f4a31fa",
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "source": "TechCrunch",
+      "published_at": "2026-12-01T21:21:29Z",
+      "post": "Bankrupt Character.AI is set to sell user data for $10 million to an anonymous bidder.\n\nForty-two state attorneys general are trying to block the deal, arguing the buyer would not have to honour the chatbot's privacy policy.",
+      "reason": "Privacy fear, a once-$1B company, and 42 states fighting the sale.",
+      "card_text": "$10M sale of user data",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Character.AI"
+       },
+       {
+        "source": "openverse",
+        "query": "smartphone privacy"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "News coverage of the attorneys general challenge to the data sale",
+       "url": "https://www.google.com/search?q=Character.AI+data+sale+attorneys+general"
+      },
+      "reply_idea": {
+       "text": "Character.AI was once worth over $1 billion. Now 42 state attorneys general say the buyer should have to honour the chatbot's privacy policy.",
+       "accounts_url": "https://x.com/search?q=Character.AI+user+data+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Character.AI+user+data+sale&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Character.ai_Wikipe-tan_convo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/70/Character.ai_Wikipe-tan_convo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Character.ai_Wikipe-tan_convo.png",
+        "source": "wikimedia",
+        "credit": "SelfCloak",
+        "license": "CC BY-SA 4.0",
+        "query": "Character.AI",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Wittgenstein_dialogue_at_character.ai.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Wittgenstein_dialogue_at_character.ai.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Wittgenstein_dialogue_at_character.ai.png",
+        "source": "wikimedia",
+        "credit": "Wittengenstein dialogue by character.ai, Guest dialogue uploader's own.",
+        "license": "Public domain",
+        "query": "Character.AI",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Dual_SIM_on_modern_smartphone.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Dual_SIM_on_modern_smartphone.png/960px-Dual_SIM_on_modern_smartphone.png",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=134756831",
+        "source": "openverse",
+        "credit": "Dual SIM on modern smartphone by Paowee (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "smartphone privacy",
+        "score": 6
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Character.ai_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Character.ai_logo.png/960px-Character.ai_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Character.ai_logo.png",
+        "source": "wikimedia",
+        "credit": "Character.ai",
+        "license": "Public domain",
+        "query": "Character.AI",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "ec929b59765655d2",
+      "title": "Google will allow you to opt out of AI training without losing your search history",
+      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "source": "The Verge",
+      "published_at": "2026-12-01T22:15:33Z",
+      "post": "Google is letting users block its AI models from training on their search activity without losing their search history.\n\nIt reverses a policy change from earlier this year that forced a choice between the two.",
+      "reason": "Privacy, a forced policy reversed, and a Google setting people use daily.",
+      "card_text": "Opt out without losing search history",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Google Search"
+       },
+       {
+        "source": "openverse",
+        "query": "search engine screen"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Google's Search Services History privacy setting",
+       "url": "https://www.google.com/search?q=Google+Search+history+AI+training+opt+out"
+      },
+      "reply_idea": {
+       "text": "This reverses a policy change from earlier this year. Users can now block Google's AI training on their activity without turning off search history.",
+       "accounts_url": "https://x.com/search?q=Google+AI+training+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Google+AI+training+opt+out+search+history&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/A_screenshot_of_suggestions_by_Google_Search_when_%22wikip%22_is_typed.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8c/A_screenshot_of_suggestions_by_Google_Search_when_%22wikip%22_is_typed.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:A_screenshot_of_suggestions_by_Google_Search_when_%22wikip%22_is_typed.png",
+        "source": "wikimedia",
+        "credit": "Integer123",
+        "license": "CC BY-SA 4.0",
+        "query": "Google Search",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Google_search_for_coronavirus_pandemic_New_York-2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Google_search_for_coronavirus_pandemic_New_York-2.png/960px-Google_search_for_coronavirus_pandemic_New_York-2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Google_search_for_coronavirus_pandemic_New_York-2.png",
+        "source": "wikimedia",
+        "credit": "various including Google and Wikipedia editors",
+        "license": "Public domain",
+        "query": "Google Search",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Search_Engine_Results_Page_%28SERP%29_Graphic_Illustration.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Search_Engine_Results_Page_%28SERP%29_Graphic_Illustration.png/960px-Search_Engine_Results_Page_%28SERP%29_Graphic_Illustration.png",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=112804623",
+        "source": "openverse",
+        "credit": "Search Engine Results Page (SERP) Graphic Illustration by Muhammad Rafizeldi (wikimedia)",
+        "license": "CC BY 4.0",
+        "query": "search engine screen",
+        "score": 9
+       },
+       {
+        "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHgxMDI4NTEwLWltYWdlLWt6MmR6dGlkLmpwZw.jpg",
+        "thumb": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHgxMDI4NTEwLWltYWdlLWt6MmR6dGlkLmpwZw.jpg",
+        "page_url": "https://www.rawpixel.com/image/6111713/photo-image-public-domain-logo-technology",
+        "source": "openverse",
+        "credit": "Google search Samsung tablet screen by unknown (rawpixel)",
+        "license": "CC0",
+        "query": "search engine screen",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 18285,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 4360,
+     "thinking_tokens": 3349,
+     "cost_usd_equiv": 0.00584751
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "5f6ac45c0f130979",
+      "title": "Ford to end car production in Germany after more than 100 years",
+      "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "published_at": "2026-12-01T13:54:09Z",
+      "post": "Ford will end car production at its Cologne factory in Germany, after more than 100 years.\n\nThe carmaker says it cannot see a way to make the site profitable.",
+      "reason": "Famous brand closing a century-old factory, with jobs and a loss of local history at stake.",
+      "card_text": "No way to make site profitable",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa40/live/110a85f0-ed8d-11f1-97fd-45a1fb62e199.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Ford Motor Company"
+       },
+       {
+        "source": "openverse",
+        "query": "car factory assembly line"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Ford's official news page on the Cologne plant decision",
+       "url": "https://www.google.com/search?q=Ford+Cologne+plant+end+car+production"
+      },
+      "reply_idea": {
+       "text": "Ford's Cologne site has been making cars for over 100 years, so this closure is a big loss for the city. Ford says it cannot see a way to make the site profitable.",
+       "accounts_url": "https://x.com/search?q=Ford+Cologne+plant+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=Ford+Cologne+plant+closure&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/1928_Model_A_Ford.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/1928_Model_A_Ford.jpg/960px-1928_Model_A_Ford.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:1928_Model_A_Ford.jpg",
+        "source": "wikimedia",
+        "credit": "Richard Smith",
+        "license": "CC BY 2.0",
+        "query": "Ford Motor Company",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/001_Car_factory_assembly_line_-_Opel_factory_in_Gliwice%2C_Poland.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/001_Car_factory_assembly_line_-_Opel_factory_in_Gliwice%2C_Poland.jpg/960px-001_Car_factory_assembly_line_-_Opel_factory_in_Gliwice%2C_Poland.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=116381354",
+        "source": "openverse",
+        "credit": "001 Car factory assembly line - Opel factory in Gliwice, Poland by Marek Ślusarczyk (Tupungato) Photo portfolio (wikimedia)",
+        "license": "CC BY 3.0",
+        "query": "car factory assembly line",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Ford_Motor_Company_Worldwide_Presence.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Ford_Motor_Company_Worldwide_Presence.png/960px-Ford_Motor_Company_Worldwide_Presence.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Ford_Motor_Company_Worldwide_Presence.png",
+        "source": "wikimedia",
+        "credit": "The Wikipeadian guy",
+        "license": "CC BY-SA 4.0",
+        "query": "Ford Motor Company",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Hyundai_car_assembly_line.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Hyundai_car_assembly_line.jpg/960px-Hyundai_car_assembly_line.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=1987247",
+        "source": "openverse",
+        "credit": "Hyundai car assembly line by User: Anonyme (wikimedia)",
+        "license": "CC BY 2.5",
+        "query": "car factory assembly line",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 23097,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 1892,
+     "thinking_tokens": 1517,
+     "cost_usd_equiv": 0.00557591
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 63791,
+   "cache_read_input_tokens": 2062,
+   "output_tokens": 11821,
+   "thinking_tokens": 9278,
+   "cost_usd_equiv": 0.01869
+  }
  }
 ]
