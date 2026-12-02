@@ -5055,5 +5055,231 @@
    "thinking_tokens": 569,
    "cost_usd_equiv": 0.003143
   }
+ },
+ {
+  "run_at": "2026-12-01T18:33:43Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "660bd93dccec07b3",
+      "title": "MindsEye studio reportedly sues YouTuber for nearly $200 million over sabotage allegations",
+      "url": "https://www.pcgamer.com/games/action/mindseye-studio-reportedly-sues-youtuber-for-nearly-usd200-million-over-sabotage-allegations/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-01T18:33:43Z",
+      "post": "The studio behind MindsEye reportedly sued a YouTuber for nearly $200 million over sabotage allegations.\n\nThe YouTuber, Cyber Boi, says defending himself could cost him \"hundreds of thousands\" of pounds, regardless of the outcome.",
+      "reason": "Huge lawsuit number against one creator, with a clear David vs Goliath angle.",
+      "card_text": "Nearly $200 million lawsuit vs one YouTuber",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/wVNDmKCJ4JNVAVdzfHU5Gd-1920-80.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "MindsEye"
+       },
+       {
+        "source": "openverse",
+        "query": "courtroom gavel"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "MindsEye Steam store page",
+       "url": "https://www.google.com/search?q=MindsEye+steam+store+page"
+      },
+      "reply_idea": {
+       "text": "Cyber Boi says defending himself could cost hundreds of thousands of pounds whatever the outcome. Suing one YouTuber for nearly $200 million is a huge power gap.",
+       "accounts_url": "https://x.com/search?q=MindsEye+lawsuit+YouTuber+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=MindsEye+lawsuit+YouTuber&f=top"
+      },
+      "images": []
+     },
+     {
+      "article_id": "7393ab27f44fa226",
+      "title": "The Latest Kirby Is On A Game-Key Card, And Players Have Some Thoughts",
+      "url": "https://www.gamespot.com/articles/the-latest-kirby-is-on-a-game-key-card-and-players-have-some-thoughts/",
+      "source": "GameSpot",
+      "published_at": "2026-12-01T16:11:49Z",
+      "post": "Kirby and the World Beyond is up for preorder, but its physical copies are Game-Key Cards.\n\nThe rare format for a Nintendo-published game has some fans unhappy. The Switch 2 game launches March 4, 2027.",
+      "reason": "Physical-format grievance on a big Nintendo name; buyers will argue over owning discs.",
+      "card_text": "Physical copies are Game-Key Cards",
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/NS2_KirbyandtheWorldBeyond_scrn_08_d8ae96.jpg?w=300",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Nintendo Switch 2"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Nintendo"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Kirby and the World Beyond preorder listing showing Game-Key Card",
+       "url": "https://www.google.com/search?q=Kirby+and+the+World+Beyond+preorder+Game-Key+Card"
+      },
+      "reply_idea": {
+       "text": "A Game-Key Card is a physical card that needs a download to play. For a game this big, many buyers expected a full disc. Launch is March 4, 2027 on Switch 2.",
+       "accounts_url": "https://x.com/search?q=Kirby+Game-Key+Card+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Kirby+Game-Key+Card&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Nintendo-3DS-AquaOpen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Nintendo-3DS-AquaOpen.jpg/960px-Nintendo-3DS-AquaOpen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Nintendo-3DS-AquaOpen.jpg",
+        "source": "wikimedia",
+        "credit": "Evan-Amos",
+        "license": "Public domain",
+        "query": "Nintendo",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Nintendo_Headquarters_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Nintendo_Headquarters_-_panoramio.jpg/960px-Nintendo_Headquarters_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Headquarters_-_panoramio.jpg",
+        "source": "wikimedia",
+        "credit": "DVMG",
+        "license": "CC BY 3.0",
+        "query": "Nintendo",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Nintendo-Switch-Console-Docked-wJoyConRB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Nintendo-Switch-Console-Docked-wJoyConRB.jpg/960px-Nintendo-Switch-Console-Docked-wJoyConRB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Console-Docked-wJoyConRB.jpg",
+        "source": "wikimedia",
+        "credit": "Evan-Amos",
+        "license": "Public domain",
+        "query": "Nintendo",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Nintendo-DS-Fat-Blue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Nintendo-DS-Fat-Blue.jpg/960px-Nintendo-DS-Fat-Blue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Nintendo-DS-Fat-Blue.jpg",
+        "source": "wikimedia",
+        "credit": "Evan-Amos",
+        "license": "Public domain",
+        "query": "Nintendo",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "aa2c6c536dbcf654",
+      "title": "February’s Steam Next Fest Canceled After Recent Dumpster Fire",
+      "url": "https://www.gamespot.com/articles/februarys-steam-next-fest-canceled-after-recent-dumpster-fire/",
+      "source": "GameSpot",
+      "published_at": "2026-11-30T21:33:37Z",
+      "post": "Valve has cancelled the February 2027 Steam Next Fest, its event for free game demos.\n\nIt cites review delays from a flood of submissions, without mentioning the AI slop that clogged the last edition.",
+      "reason": "Valve, AI slop and indie developers losing a key showcase make it a sharp argument.",
+      "card_text": "Feb 2027 Steam Next Fest cancelled",
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/Next-Fest-main.webp?w=300",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Valve Corporation"
+       },
+       {
+        "source": "openverse",
+        "query": "video game demo screen"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Valve's announcement cancelling Steam Next Fest",
+       "url": "https://www.google.com/search?q=Steam+Next+Fest+February+2027+cancelled+Valve"
+      },
+      "reply_idea": {
+       "text": "Valve blames review delays from a flood of submissions but does not mention AI. Next Fest demos are how many small games get noticed, so this hits indies hard.",
+       "accounts_url": "https://x.com/search?q=Steam+Next+Fest+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Steam+Next+Fest+cancelled+AI&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Valve_Lobby_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Valve_Lobby_2016.jpg/960px-Valve_Lobby_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Valve_Lobby_2016.jpg",
+        "source": "wikimedia",
+        "credit": "Tim Eulitz",
+        "license": "CC BY 4.0",
+        "query": "Valve Corporation",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/In_Valve_office_%2812030878426%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/In_Valve_office_%2812030878426%29.jpg/960px-In_Valve_office_%2812030878426%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:In_Valve_office_(12030878426).jpg",
+        "source": "wikimedia",
+        "credit": "Sergey Galyonkin from Raleigh, USA",
+        "license": "CC BY-SA 2.0",
+        "query": "Valve Corporation",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Valve_valve_%283081454798%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Valve_valve_%283081454798%29.jpg/960px-Valve_valve_%283081454798%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Valve_valve_(3081454798).jpg",
+        "source": "wikimedia",
+        "credit": "Long Zheng from Melbourne, Australia",
+        "license": "CC BY-SA 2.0",
+        "query": "Valve Corporation",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Valve_Software_%283080615755%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Valve_Software_%283080615755%29.jpg/960px-Valve_Software_%283080615755%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Valve_Software_(3080615755).jpg",
+        "source": "wikimedia",
+        "credit": "Long Zheng from Melbourne, Australia",
+        "license": "CC BY-SA 2.0",
+        "query": "Valve Corporation",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 50,
+     "cache_creation_input_tokens": 45292,
+     "cache_read_input_tokens": 384548,
+     "output_tokens": 5031,
+     "thinking_tokens": 3802,
+     "cost_usd_equiv": 0.030282879999999998
+    }
+   },
+   "tech-ai": {
+    "status": "curation_failed",
+    "error": "claude CLI error: Request timed out. If the API is slow to answer, or a proxy or gateway holds responses, set API_TIMEOUT_MS above the limit in force (600000 by default).",
+    "picks": [],
+    "usage": null
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 18,
+     "cache_creation_input_tokens": 55135,
+     "cache_read_input_tokens": 132324,
+     "output_tokens": 1418,
+     "thinking_tokens": 1237,
+     "cost_usd_equiv": 0.01723754
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 68,
+   "cache_creation_input_tokens": 100427,
+   "cache_read_input_tokens": 516872,
+   "output_tokens": 6449,
+   "thinking_tokens": 5039,
+   "cost_usd_equiv": 0.04752
+  }
  }
 ]
