@@ -6334,5 +6334,305 @@
    "thinking_tokens": 12143,
    "cost_usd_equiv": 0.020588
   }
+ },
+ {
+  "run_at": "2026-12-02T18:34:56Z",
+  "categories": {
+   "gaming": {
+    "status": "curation_failed",
+    "error": "claude CLI error: Request timed out. If the API is slow to answer, or a proxy or gateway holds responses, set API_TIMEOUT_MS above the limit in force (600000 by default).",
+    "picks": [],
+    "usage": null
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "d34106b09ab5a0bd",
+      "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "source": "The Verge",
+      "published_at": "2026-12-02T16:00:00Z",
+      "post": "Instagram will stop recommending realistic AI-generated images that aren't clearly labeled, Meta says.\n\nThe rule also applies to Facebook, and covers images that could pass for real.",
+      "reason": "AI fakes and whether labels work will split users.",
+      "card_text": "Unlabeled realistic AI content",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Instagram"
+       },
+       {
+        "source": "openverse",
+        "query": "AI generated image"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Instagram or Meta announcement on AI labeling rules",
+       "url": "https://www.google.com/search?q=Instagram+unlabeled+realistic+AI+content+recommendations"
+      },
+      "reply_idea": {
+       "text": "Meta's rule covers realistic AI images, and it depends on labels being applied. Creators' disclosure is the key test here.",
+       "accounts_url": "https://x.com/search?q=Instagram+AI+labels+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Instagram+AI+labels+recommendations&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Instagram_verifed.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Instagram_verifed.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Instagram_verifed.png",
+        "source": "wikimedia",
+        "credit": "Ahmedmustafa 74",
+        "license": "CC BY-SA 4.0",
+        "query": "Instagram",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/FAKE_-_AI_generated_images_of_Isis_terrorist.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/FAKE_-_AI_generated_images_of_Isis_terrorist.png/960px-FAKE_-_AI_generated_images_of_Isis_terrorist.png",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=139735259",
+        "source": "openverse",
+        "credit": "FAKE - AI generated images of Isis terrorist by Encik Tekateki (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "AI generated image",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Instagram_versione_%28santa_fiora%2C_peschiera%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Instagram_versione_%28santa_fiora%2C_peschiera%29.jpg/960px-Instagram_versione_%28santa_fiora%2C_peschiera%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Instagram_versione_(santa_fiora,_peschiera).jpg",
+        "source": "wikimedia",
+        "credit": "sailko",
+        "license": "CC BY-SA 3.0",
+        "query": "Instagram",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/AI-generated_image_of_a_girl_studying.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/AI-generated_image_of_a_girl_studying.png/960px-AI-generated_image_of_a_girl_studying.png",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=175665086",
+        "source": "openverse",
+        "credit": "AI-generated image of a girl studying by Khanaklashkari (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "AI generated image",
+        "score": 6
+       }
+      ]
+     },
+     {
+      "article_id": "14f1a08a332cc1d2",
+      "title": "Cheap PCs are getting squeezed out of the market",
+      "url": "https://www.windowscentral.com/hardware/idc-analyst-forecast-global-pc-sales-2027-2028",
+      "source": "Windows Central",
+      "published_at": "2026-12-02T19:31:59Z",
+      "post": "IDC expects global PC shipments to fall 11.2% in 2027, from 255 million to 227 million.\n\nSoaring memory costs are squeezing manufacturers, and the cheapest PCs are being hit hardest. No supply relief is expected before the second half of 2028.",
+      "reason": "Higher PC prices and fewer cheap machines hit everyday buyers.",
+      "card_text": "255M to 227M PCs: down 11.2%",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/QeCU88aWUuRNTjH8diDP3f-1920-80.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Personal computer"
+       },
+       {
+        "source": "openverse",
+        "query": "computer memory chips"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "IDC forecast page on 2027 PC shipments",
+       "url": "https://www.google.com/search?q=IDC+PC+shipments+forecast+2027"
+      },
+      "reply_idea": {
+       "text": "The forecast says the affordable end of the PC market is hollowing out, with no supply relief before the second half of 2028.",
+       "accounts_url": "https://x.com/search?q=PC+shipments+2027+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=PC+shipments+2027+memory+costs&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Apple_II_at_Mus%C3%A9e_Bolo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Apple_II_at_Mus%C3%A9e_Bolo.jpg/960px-Apple_II_at_Mus%C3%A9e_Bolo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Apple_II_at_Mus%C3%A9e_Bolo.jpg",
+        "source": "wikimedia",
+        "credit": "Rama & Musée Bolo",
+        "license": "CC BY-SA 2.0 fr",
+        "query": "Personal computer",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/IBM_PC_5150.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/IBM_PC_5150.jpg/960px-IBM_PC_5150.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:IBM_PC_5150.jpg",
+        "source": "wikimedia",
+        "credit": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "query": "Personal computer",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Scientist_working_with_personal_computer%2C_2013_%28Dell_Precision_T3500_Workstation%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Scientist_working_with_personal_computer%2C_2013_%28Dell_Precision_T3500_Workstation%29.jpeg/960px-Scientist_working_with_personal_computer%2C_2013_%28Dell_Precision_T3500_Workstation%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Scientist_working_with_personal_computer,_2013_(Dell_Precision_T3500_Workstation).jpeg",
+        "source": "wikimedia",
+        "credit": "Flickr user ipasadelaide (artist: Jennie Groom)",
+        "license": "CC BY 2.0",
+        "query": "Personal computer",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/IBM_PC_XT_color.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/IBM_PC_XT_color.jpg/960px-IBM_PC_XT_color.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:IBM_PC_XT_color.jpg",
+        "source": "wikimedia",
+        "credit": "Ruben de Rijcke - http://dendmedia.com/vintage/",
+        "license": "CC BY 3.0",
+        "query": "Personal computer",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "b8d920698c57f338",
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "source": "TechCrunch",
+      "published_at": "2026-12-02T14:00:00Z",
+      "post": "Business Insider is cutting around 25% of its staff, Reuters reports.\n\nThe cuts come as AI upends web traffic. Newsroom jobs are now on the line as AI reshapes how readers find stories.",
+      "reason": "AI taking jobs hits a nerve, and newsrooms feel it first.",
+      "card_text": "Around 25% of staff cut",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Business Insider"
+       },
+       {
+        "source": "openverse",
+        "query": "newsroom office"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Reuters report on Business Insider job cuts",
+       "url": "https://www.google.com/search?q=Business+Insider+to+cut+25%25+of+staff+AI+web+traffic"
+      },
+      "reply_idea": {
+       "text": "Business Insider is cutting around 25% of staff as AI upends web traffic. Any site that relies on search clicks faces the same shift.",
+       "accounts_url": "https://x.com/search?q=Business+Insider+layoffs+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Business+Insider+layoffs+AI+traffic&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Business_Insider_Polska.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Business_Insider_Polska.png/960px-Business_Insider_Polska.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Business_Insider_Polska.png",
+        "source": "wikimedia",
+        "credit": "Insider Inc.",
+        "license": "Public domain",
+        "query": "Business Insider",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/The_Washington_Afro-American_Newspaper_Office_Building.JPG",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/The_Washington_Afro-American_Newspaper_Office_Building.JPG/960px-The_Washington_Afro-American_Newspaper_Office_Building.JPG",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=9141237",
+        "source": "openverse",
+        "credit": "The Washington Afro-American Newspaper Office Building by AgnosticPreachersKid (wikimedia)",
+        "license": "CC BY-SA 3.0",
+        "query": "newsroom office",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Business_Insider_Polska.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Business_Insider_Polska.jpg/960px-Business_Insider_Polska.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Business_Insider_Polska.jpg",
+        "source": "wikimedia",
+        "credit": "Liczydło",
+        "license": "CC BY-SA 4.0",
+        "query": "Business Insider",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Stray_Ferret_James_Street_%2812%29.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Stray_Ferret_James_Street_%2812%29.jpg/960px-Stray_Ferret_James_Street_%2812%29.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=162263099",
+        "source": "openverse",
+        "credit": "Stray Ferret James Street (12) by Storye book (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "newsroom office",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 22,
+     "cache_creation_input_tokens": 17976,
+     "cache_read_input_tokens": 191101,
+     "output_tokens": 4700,
+     "thinking_tokens": 3633,
+     "cost_usd_equiv": 0.013581909999999999
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "16cad8012ae6af91",
+      "title": "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks",
+      "url": "https://www.bbc.co.uk/news/articles/cq98x906k86go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "published_at": "2026-12-02T18:34:56Z",
+      "post": "Ford is recalling more than 700,000 cars over potential carbon monoxide leaks.\n\nFord says owners \"can continue to drive their vehicles\", but should stay alert for issues including the smell of exhaust fumes.",
+      "reason": "Mass recall of 700k+ cars with a safety risk, and the 'keep driving' advice invites argument.",
+      "card_text": "700,000+ cars recalled over CO leaks",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2190/live/e4b733c0-ee97-11f1-84ef-d165e8353ef2.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Ford Motor Company"
+       },
+       {
+        "source": "openverse",
+        "query": "car exhaust fumes"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "NHTSA recall listing for Ford carbon monoxide leak",
+       "url": "https://www.google.com/search?q=Ford+recall+carbon+monoxide+NHTSA"
+      },
+      "reply_idea": {
+       "text": "Ford says owners can keep driving, but should watch for issues including the smell of exhaust fumes. The recall covers more than 700,000 cars. Fair warning or not enough?",
+       "accounts_url": "https://x.com/search?q=Ford+recall+carbon+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=Ford+recall+carbon+monoxide%2C+Ford+700%2C000+cars&f=top"
+      },
+      "images": []
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 6,
+     "cache_creation_input_tokens": 25745,
+     "cache_read_input_tokens": 54583,
+     "output_tokens": 1953,
+     "thinking_tokens": 1507,
+     "cost_usd_equiv": 0.007092930000000001
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 28,
+   "cache_creation_input_tokens": 43721,
+   "cache_read_input_tokens": 245684,
+   "output_tokens": 6653,
+   "thinking_tokens": 5140,
+   "cost_usd_equiv": 0.020675
+  }
  }
 ]
