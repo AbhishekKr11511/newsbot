@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-02T18:34:56Z",
+ "last_run_at": "2026-12-03T10:30:07Z",
  "categories": [
   {
    "id": "gaming",
@@ -15,10 +15,7 @@
   }
  ],
  "feed_errors": [
-  "Reuters Media: ReadTimeout: HTTPSConnectionPool(host='news.google.com', port=443): Read timed out. (read timeout=15)",
-  "TechCrunch Startups: TimeoutError: feed download took too long",
-  "Insider Gaming: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-  "Kotaku: ReadTimeout: HTTPSConnectionPool(host='kotaku.com', port=443): Read timed out. (read timeout=15)"
+  "AP Technology: HTTPError: 404 Client Error: Not Found for url: https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=site:apnews.com+technology+when:1d"
  ],
  "card": {
   "handle": "@nomicsexpress",

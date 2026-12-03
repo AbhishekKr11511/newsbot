@@ -6634,5 +6634,550 @@
    "thinking_tokens": 5140,
    "cost_usd_equiv": 0.020675
   }
+ },
+ {
+  "run_at": "2026-12-03T10:30:07Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "ca5a472d94eb9a36",
+      "title": "GameStop is selling Game Informer’s entire vault of nearly 15,000 items and its former editor is angry",
+      "url": "https://www.videogameschronicle.com/news/gamestop-is-selling-game-informers-entire-vault-of-nearly-15000-items-and-its-former-editor-is-angry/",
+      "source": "VGC",
+      "published_at": "2026-12-03T10:01:17Z",
+      "post": "GameStop is auctioning off Game Informer's entire vault of nearly 15,000 items, including games, hardware and promotional items.\n\nBidding has reached $100 million, and the magazine's former editor is angry about the sale.",
+      "reason": "Meme-stock GameStop selling a beloved magazine's archive, with a $100M bid, will split nostalgia fans.",
+      "card_text": "$100 million bids for 15,000 items",
+      "image_url": "https://www.videogameschronicle.com/files/2026/12/game-informer-vault.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "GameStop"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Game Informer"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Auction listing for the Game Informer Vault",
+       "url": "https://www.google.com/search?q=Game+Informer+vault+GameStop+auction"
+      },
+      "reply_idea": {
+       "text": "The vault was put in storage before GameStop cut ties with Game Informer. Bidding has reached $100 million for the games, hardware and promo items.",
+       "accounts_url": "https://x.com/search?q=Game+Informer+vault+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Game+Informer+vault+auction&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/GameStop_interior_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/GameStop_interior_2019.jpg/960px-GameStop_interior_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:GameStop_interior_2019.jpg",
+        "source": "wikimedia",
+        "credit": "Dan Keck",
+        "license": "CC0",
+        "query": "GameStop",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Game_Informer_logo_%282009-2021%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Game_Informer_logo_%282009-2021%29.png/960px-Game_Informer_logo_%282009-2021%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Game_Informer_logo_(2009-2021).png",
+        "source": "wikimedia",
+        "credit": "Game Informer Magazine",
+        "license": "Public domain",
+        "query": "Game Informer",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/GameStop_Bayside_Miami.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/GameStop_Bayside_Miami.jpg/960px-GameStop_Bayside_Miami.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:GameStop_Bayside_Miami.jpg",
+        "source": "wikimedia",
+        "credit": "Phillip Pessar",
+        "license": "CC BY 2.0",
+        "query": "GameStop",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Logo_of_Game_Informer_%282000-2009%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Logo_of_Game_Informer_%282000-2009%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Logo_of_Game_Informer_(2000-2009).png",
+        "source": "wikimedia",
+        "credit": "Game Informer Magazine",
+        "license": "Public domain",
+        "query": "Game Informer",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "816064584adfec08",
+      "title": "Rockstar Employees Overwhelmingly Voted Down Union Due To Internal Discord, Anti-Union Sentiment, And Worries About GTA 6 Bonuses",
+      "url": "https://kotaku.com/rockstar-employees-overwhelmingly-voted-down-union-due-to-internal-discord-anti-union-sentiment-and-worries-about-gta-6-bonuses-2001002728",
+      "source": "Kotaku",
+      "published_at": "2026-12-02T21:45:33Z",
+      "post": "Rockstar employees have overwhelmingly voted down a union, according to reports.\n\nMany saw it as a choice between union recognition and individual GTA 6 bonuses.",
+      "reason": "Labour fight at GTA's studio tied to big GTA 6 bonuses; workers and fans will argue sides.",
+      "card_text": "Union recognition vs individual bonuses",
+      "image_url": "https://kotaku.com/app/uploads/2026/11/GTA-6-city-1280x720.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Grand Theft Auto"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Rockstar Games"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Report on the Rockstar union vote result",
+       "url": "https://www.google.com/search?q=Rockstar+union+vote+result+GTA+6+bonuses"
+      },
+      "reply_idea": {
+       "text": "Per reports, concerns over expected GTA 6 bonuses were one factor in the union vote failing, alongside the timing of the vote.",
+       "accounts_url": "https://x.com/search?q=Rockstar+union+vote+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Rockstar+union+vote&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+        "page_url": "https://store.steampowered.com/app/3240220/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Grand Theft Auto",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Rockstar_Games_buses_at_E3_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Rockstar_Games_buses_at_E3_2005.jpg/960px-Rockstar_Games_buses_at_E3_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Rockstar_Games_buses_at_E3_2005.jpg",
+        "source": "wikimedia",
+        "credit": "Cian Ginty",
+        "license": "Attribution",
+        "query": "Rockstar Games",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/d61184a98c1cf2db2b08b2999c04b0519e3615bb/ss_d61184a98c1cf2db2b08b2999c04b0519e3615bb.1920x1080.jpg?t=1781187782",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/d61184a98c1cf2db2b08b2999c04b0519e3615bb/ss_d61184a98c1cf2db2b08b2999c04b0519e3615bb.600x338.jpg?t=1781187782",
+        "page_url": "https://store.steampowered.com/app/3240220/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Grand Theft Auto",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Biggest_Rockstar_Games_fan_ever_-_Flickr_-_Sergey_Galyonkin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Biggest_Rockstar_Games_fan_ever_-_Flickr_-_Sergey_Galyonkin.jpg/960px-Biggest_Rockstar_Games_fan_ever_-_Flickr_-_Sergey_Galyonkin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Biggest_Rockstar_Games_fan_ever_-_Flickr_-_Sergey_Galyonkin.jpg",
+        "source": "wikimedia",
+        "credit": "Sergey Galyonkin from Kyiv, Ukraine",
+        "license": "CC BY-SA 2.0",
+        "query": "Rockstar Games",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "a3bd23b595c64fa3",
+      "title": "\"Our studio is now facing more than $80k in debt\": Food Devils devs detail consequences of Steam's approval backlog delaying its launch",
+      "url": "https://www.rockpapershotgun.com/our-studio-is-now-facing-more-than-80k-in-debt-food-devils-devs-detail-consequences-of-steams-approval-backlog-delaying-its-launch",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-02T17:00:10Z",
+      "post": "Food Devils developer Studio Daimon says it is now more than $80,000 in debt after Steam's approval backlog delayed its launch.\n\nValve has cancelled February 2027's Steam Next Fest while it works through a surge in game submissions.",
+      "reason": "Concrete $80k debt from Valve's backlog hits indie devs and anyone buying on Steam.",
+      "card_text": "$80k+ in debt from Steam backlog",
+      "image_url": "https://assetsio.gnwcdn.com/food-devils-open-letter.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Food Devils"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Valve Corporation"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Steam store page for Food Devils",
+       "url": "https://www.google.com/search?q=Food+Devils+Steam+store+page"
+      },
+      "reply_idea": {
+       "text": "Food Devils was given an indefinite delay last month because of Steam's approval backlog, the developer says. Valve has cancelled Steam Next Fest for February 2027.",
+       "accounts_url": "https://x.com/search?q=Food+Devils+Steam+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Food+Devils+Steam+backlog&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2861730/047b5361528274bedb4b427ae70d26cfff624671/header.jpg?t=1795614937",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2861730/047b5361528274bedb4b427ae70d26cfff624671/header.jpg?t=1795614937",
+        "page_url": "https://store.steampowered.com/app/2861730/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Food Devils",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Valve_Lobby_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Valve_Lobby_2016.jpg/960px-Valve_Lobby_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Valve_Lobby_2016.jpg",
+        "source": "wikimedia",
+        "credit": "Tim Eulitz",
+        "license": "CC BY 4.0",
+        "query": "Valve Corporation",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2861730/52129a3a02d639f315c3456c27cfa9fa0f9dc56a/ss_52129a3a02d639f315c3456c27cfa9fa0f9dc56a.1920x1080.jpg?t=1795614937",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2861730/52129a3a02d639f315c3456c27cfa9fa0f9dc56a/ss_52129a3a02d639f315c3456c27cfa9fa0f9dc56a.600x338.jpg?t=1795614937",
+        "page_url": "https://store.steampowered.com/app/2861730/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Food Devils",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Valve_Software_%283080615755%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Valve_Software_%283080615755%29.jpg/960px-Valve_Software_%283080615755%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Valve_Software_(3080615755).jpg",
+        "source": "wikimedia",
+        "credit": "Long Zheng from Melbourne, Australia",
+        "license": "CC BY-SA 2.0",
+        "query": "Valve Corporation",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 23705,
+     "cache_read_input_tokens": 0,
+     "output_tokens": 6984,
+     "thinking_tokens": 5935,
+     "cost_usd_equiv": 0.0082332
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "fce7468df11d28b5",
+      "title": "Nvidia’s head lawyer just made Jensen Huang look even worse",
+      "url": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
+      "source": "The Verge",
+      "published_at": "2026-12-03T02:27:25Z",
+      "post": "Senator Bernie Sanders says AI should be treated as a \"national emergency\" and is calling on Congress to act.\n\nHe warns lawmakers need to \"prevent a catastrophe for humanity.\" His statement comes as Nvidia CEO Jensen Huang testifies on Capitol Hill.",
+      "reason": "Famous senator, sweeping AI fear, and a live Nvidia CEO hearing make it a split-the-room story.",
+      "card_text": "\"National emergency\" over AI",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Bernie Sanders"
+       },
+       {
+        "source": "openverse",
+        "query": "artificial intelligence robot"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Sanders' AI statement on his official X account or website",
+       "url": "https://www.google.com/search?q=Bernie+Sanders+AI+national+emergency"
+      },
+      "reply_idea": {
+       "text": "Sanders wants Congress to treat AI as a national emergency, the same week Nvidia's Jensen Huang is facing lawmakers. Is AI a real emergency or a hype problem?",
+       "accounts_url": "https://x.com/search?q=Bernie+Sanders+AI+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Bernie+Sanders+AI+emergency&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Poughkeepsie_Savings_Bank_entrance_with_Bernie_Sanders_sign.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Poughkeepsie_Savings_Bank_entrance_with_Bernie_Sanders_sign.jpg/960px-Poughkeepsie_Savings_Bank_entrance_with_Bernie_Sanders_sign.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Poughkeepsie_Savings_Bank_entrance_with_Bernie_Sanders_sign.jpg",
+        "source": "wikimedia",
+        "credit": "Daniel Case",
+        "license": "CC BY-SA 3.0",
+        "query": "Bernie Sanders",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Bernie_Sanders_at_the_2016_Memorial_Day_Ceremony%2C_Presidio_of_San_Francisco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Bernie_Sanders_at_the_2016_Memorial_Day_Ceremony%2C_Presidio_of_San_Francisco.jpg/960px-Bernie_Sanders_at_the_2016_Memorial_Day_Ceremony%2C_Presidio_of_San_Francisco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Bernie_Sanders_at_the_2016_Memorial_Day_Ceremony,_Presidio_of_San_Francisco.jpg",
+        "source": "wikimedia",
+        "credit": "Frank Schulenburg",
+        "license": "CC BY-SA 4.0",
+        "query": "Bernie Sanders",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/K-9_the_Robot_Dog_%28408727662%29.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/K-9_the_Robot_Dog_%28408727662%29.jpg/960px-K-9_the_Robot_Dog_%28408727662%29.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=3301252",
+        "source": "openverse",
+        "credit": "K-9 the Robot Dog (408727662) by Michael Surran (wikimedia)",
+        "license": "CC BY-SA 2.0",
+        "query": "artificial intelligence robot",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Bernie_Sanders_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Bernie_Sanders_2023.jpg/960px-Bernie_Sanders_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Bernie_Sanders_2023.jpg",
+        "source": "wikimedia",
+        "credit": "Palácio do Planalto from Brasilia, Brasil",
+        "license": "CC BY 2.0",
+        "query": "Bernie Sanders",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "80810c7686519c65",
+      "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+      "url": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published_at": "2026-12-03T00:31:07Z",
+      "post": "Republicans say Nvidia CEO Jensen Huang was evasive in testimony and showed \"wilful blindness\" in a China spy scandal.\n\nHuang is set to face a livestreamed public hearing with US lawmakers on Thursday.",
+      "reason": "A famous CEO, a spy scandal and open accusations of evasion from lawmakers from one party.",
+      "card_text": "\"Wilful blindness\" claim",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6332/live/6ef63660-eeef-11f1-99b6-a35a62fa4264.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Jensen Huang"
+       },
+       {
+        "source": "openverse",
+        "query": "congress hearing room"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Livestream or committee page for Huang's public hearing",
+       "url": "https://www.google.com/search?q=Jensen+Huang+public+hearing+livestream"
+      },
+      "reply_idea": {
+       "text": "Republicans say Huang was evasive and showed 'wilful blindness' over a China spy case. The livestreamed hearing on Thursday will be the next test. Who should be held accountable?",
+       "accounts_url": "https://x.com/search?q=Jensen+Huang+hearing+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Jensen+Huang+hearing+China&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Jensen_Huang_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Jensen_Huang_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_(cropped).jpg",
+        "source": "wikimedia",
+        "credit": "Prime Minister's Office",
+        "license": "GODL-India",
+        "query": "Jensen Huang",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/960px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
+        "source": "wikimedia",
+        "credit": "Anderseidesvik",
+        "license": "CC BY-SA 4.0",
+        "query": "Jensen Huang",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Jensen_huang_stanford_2026-04-30_011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Jensen_huang_stanford_2026-04-30_011.jpg/960px-Jensen_huang_stanford_2026-04-30_011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_011.jpg",
+        "source": "wikimedia",
+        "credit": "Anders Eidesvik",
+        "license": "CC BY 4.0",
+        "query": "Jensen Huang",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Jensen_huang_stanford_2026-04-30_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Jensen_huang_stanford_2026-04-30_005.jpg/960px-Jensen_huang_stanford_2026-04-30_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_005.jpg",
+        "source": "wikimedia",
+        "credit": "Anders Eidesvik",
+        "license": "CC BY 4.0",
+        "query": "Jensen Huang",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "68921bea606db884",
+      "title": "The iPhone Duo might have more hinge issues",
+      "url": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
+      "source": "The Verge",
+      "published_at": "2026-12-02T23:04:30Z",
+      "post": "Some early buyers of Apple's $1,999 iPhone Duo report cracks in the inner screen, which Apple has acknowledged as an \"issue.\"\n\nApple is recommending affected users get a replacement, but stores are reportedly short of replacement screens.",
+      "reason": "A famous brand, a $1,999 phone, and owners with cracked screens hit people's wallets directly.",
+      "card_text": "$1,999 foldable, cracked inner screens",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Apple Inc."
+       },
+       {
+        "source": "openverse",
+        "query": "foldable smartphone"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Apple support page on the iPhone Duo inner display issue",
+       "url": "https://www.google.com/search?q=iPhone+Duo+inner+display+issue+Apple+support"
+      },
+      "reply_idea": {
+       "text": "The iPhone Duo starts at $1,999. Apple is recommending replacements for affected inner displays, but reports say retail stores are short of replacement screens.",
+       "accounts_url": "https://x.com/search?q=iPhone+Duo+cracked+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=iPhone+Duo+cracked+screen&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Apple_Headquarters_in_Cupertino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Apple_Headquarters_in_Cupertino.jpg/960px-Apple_Headquarters_in_Cupertino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Apple_Headquarters_in_Cupertino.jpg",
+        "source": "wikimedia",
+        "credit": "Joe Ravi ( Shutterstock iStock Dreamstime)",
+        "license": "CC BY-SA 3.0",
+        "query": "Apple Inc.",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Foldable_Smartphones.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Foldable_Smartphones.jpg/960px-Foldable_Smartphones.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=112715299",
+        "source": "openverse",
+        "credit": "Foldable Smartphones by Ka Kit Pang (wikimedia)",
+        "license": "CC BY 3.0",
+        "query": "foldable smartphone",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Aerial_view_of_Apple_Park_dllu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Aerial_view_of_Apple_Park_dllu.jpg/960px-Aerial_view_of_Apple_Park_dllu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Apple_Park_dllu.jpg",
+        "source": "wikimedia",
+        "credit": "Daniel L. Lu (user:dllu)",
+        "license": "CC BY-SA 4.0",
+        "query": "Apple Inc.",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Foldable_smartphone_%28Android_OS%29.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Foldable_smartphone_%28Android_OS%29.jpg/960px-Foldable_smartphone_%28Android_OS%29.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=112975666",
+        "source": "openverse",
+        "credit": "Foldable smartphone (Android OS) by The photo: Own work The logos: Google LLC (wikimedia)",
+        "license": "CC BY 3.0",
+        "query": "foldable smartphone",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 16659,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 5053,
+     "thinking_tokens": 3901,
+     "cost_usd_equiv": 0.00586881
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "9300133d4ff0de9f",
+      "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
+      "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published_at": "2026-12-03T07:12:58Z",
+      "post": "Petrol and diesel prices fell 16p in November, the biggest monthly drop on record.\n\nThey still cost much more than before the US-Israel conflict with Iran.",
+      "reason": "A price everyone pays dropped by a record amount, but it is still far above pre-conflict levels.",
+      "card_text": "-16p in November, biggest monthly drop on record",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4597/live/facb5ae0-eead-11f1-b6e0-4d13b04cbf05.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "openverse",
+        "query": "petrol pump"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "UK government weekly road fuel prices statistics page",
+       "url": "https://www.google.com/search?q=gov.uk+weekly+road+fuel+prices"
+      },
+      "reply_idea": {
+       "text": "Petrol and diesel are still much more expensive than before the US-Israel conflict with Iran, even after this record monthly fall.",
+       "accounts_url": "https://x.com/search?q=petrol+prices+fall+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=petrol+prices+fall+record+November&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/RELIANCE_PETROL_PUMP_-_panoramio.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/RELIANCE_PETROL_PUMP_-_panoramio.jpg/960px-RELIANCE_PETROL_PUMP_-_panoramio.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=53131924",
+        "source": "openverse",
+        "credit": "File:RELIANCE PETROL PUMP - panoramio.jpg by sushanta mohanta sin… (wikimedia)",
+        "license": "CC BY 3.0",
+        "query": "petrol pump",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Ancient_Petrol_Pump._-_geograph.org.uk_-_217517.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Ancient_Petrol_Pump._-_geograph.org.uk_-_217517.jpg/960px-Ancient_Petrol_Pump._-_geograph.org.uk_-_217517.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=7639663",
+        "source": "openverse",
+        "credit": "Ancient Petrol Pump. - geograph.org.uk - 217517 by Steve Partridge (wikimedia)",
+        "license": "CC BY-SA 2.0",
+        "query": "petrol pump",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 25343,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 4041,
+     "thinking_tokens": 3694,
+     "cost_usd_equiv": 0.007099610000000001
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 65707,
+   "cache_read_input_tokens": 2062,
+   "output_tokens": 16078,
+   "thinking_tokens": 13530,
+   "cost_usd_equiv": 0.021202
+  }
  }
 ]
