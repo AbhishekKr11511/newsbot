@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-03T10:30:07Z",
+ "last_run_at": "2026-12-03T14:33:46Z",
  "categories": [
   {
    "id": "gaming",
@@ -15,7 +15,8 @@
   }
  ],
  "feed_errors": [
-  "AP Technology: HTTPError: 404 Client Error: Not Found for url: https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=site:apnews.com+technology+when:1d"
+  "Dexerto: ReadTimeout: HTTPSConnectionPool(host='www.dexerto.com', port=443): Read timed out. (read timeout=15)",
+  "AP Business: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
  ],
  "card": {
   "handle": "@nomicsexpress",
