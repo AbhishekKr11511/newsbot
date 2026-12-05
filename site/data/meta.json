@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-05T02:43:51Z",
+ "last_run_at": "2026-12-05T10:30:20Z",
  "categories": [
   {
    "id": "gaming",
@@ -14,9 +14,7 @@
    "name": "Trending for everyone"
   }
  ],
- "feed_errors": [
-  "IGN: ReadTimeout: HTTPSConnectionPool(host='feeds.feedburner.com', port=443): Read timed out. (read timeout=15)"
- ],
+ "feed_errors": [],
  "card": {
   "handle": "@nomicsexpress",
   "tagline": ""

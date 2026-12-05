@@ -7849,5 +7849,576 @@
    "thinking_tokens": 4817,
    "cost_usd_equiv": 0.013384
   }
+ },
+ {
+  "run_at": "2026-12-05T10:30:20Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "c093fdc55c8d8528",
+      "title": "eBay Will Pull GameStop’s $100 Million Game Informer Vault Auction Over Policy Violation",
+      "url": "https://kotaku.com/ebay-will-pull-gamestops-100-million-game-informer-vault-auction-over-policy-violation-2001004251",
+      "source": "Kotaku",
+      "published_at": "2026-12-04T20:12:43Z",
+      "post": "eBay will pull GameStop's $100 million auction of the Game Informer vault over a policy violation.\n\nThe listing was pulled after many people called for the collection to be donated instead of sold.",
+      "reason": "Nostalgia for a beloved magazine plus a corporate sell-off and a $100M price tag.",
+      "card_text": "$100 Million Game Informer Vault",
+      "image_url": "https://kotaku.com/app/uploads/2026/12/ebay-gamestop-1280x705.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "GameStop"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Game Informer"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "eBay listing notice for the Game Informer vault auction",
+       "url": "https://www.google.com/search?q=Game+Informer+vault+eBay+auction"
+      },
+      "reply_idea": {
+       "text": "Game Informer has called selling its contents 'sacrilege'. Many readers wanted the collection donated to a museum or archive instead of auctioned off.",
+       "accounts_url": "https://x.com/search?q=Game+Informer+vault+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Game+Informer+vault+eBay&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/GameStop_interior_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/GameStop_interior_2019.jpg/960px-GameStop_interior_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:GameStop_interior_2019.jpg",
+        "source": "wikimedia",
+        "credit": "Dan Keck",
+        "license": "CC0",
+        "query": "GameStop",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Game_Informer_logo_%282009-2021%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Game_Informer_logo_%282009-2021%29.png/960px-Game_Informer_logo_%282009-2021%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Game_Informer_logo_(2009-2021).png",
+        "source": "wikimedia",
+        "credit": "Game Informer Magazine",
+        "license": "Public domain",
+        "query": "Game Informer",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/GameStop_Bayside_Miami.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/GameStop_Bayside_Miami.jpg/960px-GameStop_Bayside_Miami.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:GameStop_Bayside_Miami.jpg",
+        "source": "wikimedia",
+        "credit": "Phillip Pessar",
+        "license": "CC BY 2.0",
+        "query": "GameStop",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Logo_of_Game_Informer_%282000-2009%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Logo_of_Game_Informer_%282000-2009%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Logo_of_Game_Informer_(2000-2009).png",
+        "source": "wikimedia",
+        "credit": "Game Informer Magazine",
+        "license": "Public domain",
+        "query": "Game Informer",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "3fc28949225e1c82",
+      "title": "Crusader Kings 3 game director admits he used AI to help write new scenes that \"did not meet our quality standards\"",
+      "url": "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes",
+      "source": "Eurogamer",
+      "published_at": "2026-12-04T20:08:50Z",
+      "post": "Crusader Kings 3 director Alexander Oltner says he used AI to help write new scenes in the Silk and Silver update.\n\nHe admits they did not meet the game's quality standards, and they are being removed after player backlash.",
+      "reason": "AI-written game content, a director admitting it, and a loyal fanbase that is already angry.",
+      "card_text": "\"did not meet our quality standards\"",
+      "image_url": "https://assetsio.gnwcdn.com/Crusader-Kings-3.png?width=690&quality=85&format=jpg&auto=webp",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Crusader Kings III"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Crusader Kings III"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Crusader Kings 3 Silk and Silver patch notes on Steam",
+       "url": "https://www.google.com/search?q=Crusader+Kings+3+Silk+and+Silver+patch+notes"
+      },
+      "reply_idea": {
+       "text": "The director says the AI-assisted scenes did not meet quality standards and are being removed. Players will be watching how much AI went into the rest of the update.",
+       "accounts_url": "https://x.com/search?q=Crusader+Kings+3+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Crusader+Kings+3+AI+Silk+and+Silver&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158310/8a7e814d13f8e73c0d40471f585ece908f9be282/header.jpg?t=1796026637",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158310/8a7e814d13f8e73c0d40471f585ece908f9be282/header.jpg?t=1796026637",
+        "page_url": "https://store.steampowered.com/app/1158310/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Crusader Kings III",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158310/5a5cc7c6cb732c954fb004bc13f5f82d99653825/ss_5a5cc7c6cb732c954fb004bc13f5f82d99653825.1920x1080.jpg?t=1796026637",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158310/5a5cc7c6cb732c954fb004bc13f5f82d99653825/ss_5a5cc7c6cb732c954fb004bc13f5f82d99653825.600x338.jpg?t=1796026637",
+        "page_url": "https://store.steampowered.com/app/1158310/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Crusader Kings III",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/CK_3_kalemegdan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/CK_3_kalemegdan.jpg/960px-CK_3_kalemegdan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:CK_3_kalemegdan.jpg",
+        "source": "wikimedia",
+        "credit": "Marinko Uzelac",
+        "license": "CC BY-SA 3.0",
+        "query": "Crusader Kings III",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Soulfingers_Ck_3_0708.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Soulfingers_Ck_3_0708.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Soulfingers_Ck_3_0708.jpg",
+        "source": "wikimedia",
+        "credit": "Roberta F.",
+        "license": "CC BY-SA 3.0",
+        "query": "Crusader Kings III",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "bb8d9744641a3aed",
+      "title": "Sony Selling Preorders For Refurbished PS5 Consoles Is Proof We Live In Hell",
+      "url": "https://www.gamespot.com/articles/sony-selling-preorders-for-refurbished-ps5-consoles-is-proof-we-live-in-hell/",
+      "source": "GameSpot",
+      "published_at": "2026-12-04T12:24:11Z",
+      "post": "Sony is taking preorders on refurbished PS5 consoles because new ones are completely sold out.\n\nThe stock situation is so tight that Sony is now offering preorders on used hardware.",
+      "reason": "PS5 scarcity at the holidays hits every buyer's wallet and frustration.",
+      "card_text": "Preorders open on refurbished PS5s",
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/08/4540889-9441912227-ps5-p.webp?w=300",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "PlayStation 5"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Sony"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Sony PlayStation Direct page offering refurbished PS5 preorders",
+       "url": "https://www.google.com/search?q=PlayStation+Direct+refurbished+PS5+preorder"
+      },
+      "reply_idea": {
+       "text": "New PS5 consoles are sold out, so Sony is taking preorders on refurbished units for the holidays. Buyers should check stock on Sony's own store before paying.",
+       "accounts_url": "https://x.com/search?q=PS5+sold+out+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=PS5+sold+out+refurbished+preorder&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/PlayStation_5_and_DualSense_with_transparent_background.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/PlayStation_5_and_DualSense_with_transparent_background.png/960px-PlayStation_5_and_DualSense_with_transparent_background.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:PlayStation_5_and_DualSense_with_transparent_background.png",
+        "source": "wikimedia",
+        "credit": "Soberian (this retouched file) Osh33m (original photograph)",
+        "license": "CC BY-SA 4.0",
+        "query": "PlayStation 5",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Sony_A77.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Sony_A77.jpg/960px-Sony_A77.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Sony_A77.jpg",
+        "source": "wikimedia",
+        "credit": "SkywalkerPL",
+        "license": "CC BY 3.0",
+        "query": "Sony",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/PlayStation_5_and_DualSense.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/PlayStation_5_and_DualSense.jpg/960px-PlayStation_5_and_DualSense.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:PlayStation_5_and_DualSense.jpg",
+        "source": "wikimedia",
+        "credit": "Osh33m",
+        "license": "CC BY-SA 4.0",
+        "query": "PlayStation 5",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Sony_headquaters_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Sony_headquaters_1.jpg/960px-Sony_headquaters_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Sony_headquaters_1.jpg",
+        "source": "wikimedia",
+        "credit": "Akonnchiroll",
+        "license": "CC BY-SA 4.0",
+        "query": "Sony",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 22534,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 4943,
+     "thinking_tokens": 3873,
+     "cost_usd_equiv": 0.00698881
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "015b76a64ee3d963",
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published_at": "2026-12-05T06:57:02Z",
+      "post": "Billionaire Jaan Tallinn, a Skype co-founder and Anthropic investor, tells the BBC he expects \"human extinction in the next few years\" if governments don't act on AI.\n\nHe says governments are not braced for the true impact of AI and must take steps to regulate it.",
+      "reason": "Extinction warning from an AI-industry investor, with a clear timeframe that people will argue over.",
+      "card_text": "\"human extinction in the next few years\"",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Jaan Tallinn"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Anthropic"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "BBC article: Keep AI under human control or risk extinction",
+       "url": "https://www.google.com/search?q=Keep+AI+under+human+control+or+risk+extinction+BBC"
+      },
+      "reply_idea": {
+       "text": "Tallinn co-founded Skype and invests in Anthropic, so this warning comes from someone inside the AI money. He wants governments to regulate AI before it is too late.",
+       "accounts_url": "https://x.com/search?q=Jaan+Tallinn+AI+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Jaan+Tallinn+AI+extinction&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Jaan_Tallinn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Jaan_Tallinn.jpg/960px-Jaan_Tallinn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Jaan_Tallinn.jpg",
+        "source": "wikimedia",
+        "credit": "Stimqdrmtmob",
+        "license": "CC BY-SA 3.0",
+        "query": "Jaan Tallinn",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Jaan_Tallinn_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Jaan_Tallinn_2014.jpg/960px-Jaan_Tallinn_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Jaan_Tallinn_2014.jpg",
+        "source": "wikimedia",
+        "credit": "Christopher Michel from San Francisco, USA",
+        "license": "CC BY 2.0",
+        "query": "Jaan Tallinn",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854098999333%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854098999333%29.jpg/960px-Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854098999333%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._(54098999333).jpg",
+        "source": "wikimedia",
+        "credit": "Department for Science, Innovation and Technology",
+        "license": "CC BY 2.0",
+        "query": "Anthropic",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Seminar-_A_digital_presidency_-_takeaways_from_Estonia%27s_programme_for_a_digital_Europe_%2838420428534%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Seminar-_A_digital_presidency_-_takeaways_from_Estonia%27s_programme_for_a_digital_Europe_%2838420428534%29.jpg/960px-Seminar-_A_digital_presidency_-_takeaways_from_Estonia%27s_programme_for_a_digital_Europe_%2838420428534%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Seminar-_A_digital_presidency_-_takeaways_from_Estonia%27s_programme_for_a_digital_Europe_(38420428534).jpg",
+        "source": "wikimedia",
+        "credit": "EU2017EE Estonian Presidency",
+        "license": "CC BY 2.0",
+        "query": "Jaan Tallinn",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "b60826091ad0e17e",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "source": "TechCrunch",
+      "published_at": "2026-12-05T01:29:08Z",
+      "post": "Nvidia has delayed its quarterly report to the SEC and says its own bosses are partly to blame.\n\nThe filing points to a problem with the \"tone at the top\" as the probe into CEO Jensen Huang continues.",
+      "reason": "Company blaming its own leadership while its CEO faces a probe; people will pick sides on Huang.",
+      "card_text": "Problem with the \"tone at the top\"",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Nvidia"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Jensen Huang"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Nvidia's SEC filings page on EDGAR",
+       "url": "https://www.google.com/search?q=Nvidia+SEC+filings+EDGAR+10-Q"
+      },
+      "reply_idea": {
+       "text": "Nvidia's own filing blames a \"tone at the top\" problem for the late report. Lawmakers have also pressed Huang over claims that AI chips were smuggled into China.",
+       "accounts_url": "https://x.com/search?q=Nvidia+10-Q+late+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Nvidia+10-Q+late+tone+at+the+top&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/NVIDIA_Headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/NVIDIA_Headquarters.jpg/960px-NVIDIA_Headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg",
+        "source": "wikimedia",
+        "credit": "Coolcaesar",
+        "license": "CC BY-SA 4.0",
+        "query": "Nvidia",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Jensen_Huang_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Jensen_Huang_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_(cropped).jpg",
+        "source": "wikimedia",
+        "credit": "Prime Minister's Office",
+        "license": "GODL-India",
+        "query": "Jensen Huang",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Nvidia_SLI_GTX280.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Nvidia_SLI_GTX280.jpg/960px-Nvidia_SLI_GTX280.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Nvidia_SLI_GTX280.jpg",
+        "source": "wikimedia",
+        "credit": "Ростислав Александрович Луценко",
+        "license": "CC BY-SA 4.0",
+        "query": "Nvidia",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/960px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
+        "source": "wikimedia",
+        "credit": "Anderseidesvik",
+        "license": "CC BY-SA 4.0",
+        "query": "Jensen Huang",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "d6a00e91db12732b",
+      "title": "Grok Bot adding Apple Health integration in latest update",
+      "url": "https://9to5mac.com/2026/12/04/grok-bot-adding-apple-health-integration-in-latest-update/",
+      "source": "9to5Mac",
+      "published_at": "2026-12-04T20:47:51Z",
+      "post": "Grok Bot is gaining the ability to connect to Apple Health on iPhone.\n\nIts AI agents will be able to answer questions using health and fitness data you allow it to read. Users choose what it can see, but health data is among the most personal information on a phone.",
+      "reason": "AI chatbot getting access to personal health data is a privacy debate people have strong views on.",
+      "card_text": "You choose what it can read",
+      "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/grokbot.webp?w=1600",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "iPhone"
+       },
+       {
+        "source": "openverse",
+        "query": "smartphone health app"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Apple Health sharing settings for third-party apps on iPhone",
+       "url": "https://www.google.com/search?q=Apple+Health+share+data+with+apps+iPhone+settings"
+      },
+      "reply_idea": {
+       "text": "The Apple Health link only covers the data you allow Grok to read, so the permission screen matters. Health data is one of the most sensitive things on a phone.",
+       "accounts_url": "https://x.com/search?q=Grok+Apple+Health+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Grok+Apple+Health&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Compare_iPhone_16_Pro_with_the_iPhone_15_Pro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Compare_iPhone_16_Pro_with_the_iPhone_15_Pro.jpg/960px-Compare_iPhone_16_Pro_with_the_iPhone_15_Pro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Compare_iPhone_16_Pro_with_the_iPhone_15_Pro.jpg",
+        "source": "wikimedia",
+        "credit": "Hannerdy",
+        "license": "CC BY-SA 4.0",
+        "query": "iPhone",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Personal_Health_Apps_for_Smartphones.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Personal_Health_Apps_for_Smartphones.jpg/960px-Personal_Health_Apps_for_Smartphones.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=27997773",
+        "source": "openverse",
+        "credit": "File:Personal Health Apps for Smartphones.jpg by Intel Free Press (wikimedia)",
+        "license": "CC BY 2.0",
+        "query": "smartphone health app",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/IPhone_models.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/IPhone_models.jpg/960px-IPhone_models.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:IPhone_models.jpg",
+        "source": "wikimedia",
+        "credit": "Ka Kit Pang",
+        "license": "CC BY-SA 4.0",
+        "query": "iPhone",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Wireframe_of_Nicolas_Garden_mobile_app.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Wireframe_of_Nicolas_Garden_mobile_app.jpg/960px-Wireframe_of_Nicolas_Garden_mobile_app.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=27917003",
+        "source": "openverse",
+        "credit": "Wireframe of Nicolas Garden mobile app by Intel Free Press (wikimedia)",
+        "license": "CC BY-SA 2.0",
+        "query": "smartphone health app",
+        "score": 6
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 13414,
+     "cache_read_input_tokens": 3246,
+     "output_tokens": 4006,
+     "thinking_tokens": 2888,
+     "cost_usd_equiv": 0.004718460000000001
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "9ac4da03281fca8b",
+      "title": "DoorDash data breach: Hackers use AI tools to steal customer names, phone numbers and delivery addresses",
+      "url": "https://www.livemint.com/technology/tech-news/doordash-data-breach-hackers-use-ai-tools-to-steal-customer-names-phone-numbers-and-delivery-addresses-11796381271576.html",
+      "source": "Mint Technology",
+      "published_at": "2026-12-04T10:52:24Z",
+      "post": "DoorDash has confirmed a data breach in which hackers allegedly used AI tools to steal customer names, phone numbers and delivery addresses.\n\nCustomers in the US, Canada, Australia and New Zealand are affected.",
+      "reason": "Household delivery brand, AI-powered hacking, and home addresses exposed: people will argue about AI risk and their own data.",
+      "card_text": "Names, phone numbers, delivery addresses",
+      "image_url": "https://www.livemint.com/lm-img/img/2026/12/04/1600x900/logo/DASH-FORWARD-32_1796381438197_ovfc_1796381449332_jOVG_b3af18a7-e74f-4e53-82fa-388109db4d45_NlCk.jpg",
+      "flags": [
+       "reply_too_long"
+      ],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "DoorDash"
+       },
+       {
+        "source": "openverse",
+        "query": "food delivery app"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "DoorDash official statement on the data breach",
+       "url": "https://www.google.com/search?q=DoorDash+data+breach+statement"
+      },
+      "reply_idea": {
+       "text": "DoorDash says hackers used AI tools to get customer names, phone numbers and delivery addresses in four countries. Delivery addresses show where people live, which makes this more personal than a leaked email.",
+       "accounts_url": "https://x.com/search?q=DoorDash+data+breach+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=DoorDash+data+breach+AI&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Food_delivery_driver_in_Qingdao.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Food_delivery_driver_in_Qingdao.jpg/960px-Food_delivery_driver_in_Qingdao.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=167042710",
+        "source": "openverse",
+        "credit": "Food delivery driver in Qingdao by Benlisquare (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "food delivery app",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/2023_DoorDash_250_-_Sarah_Stierch_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/2023_DoorDash_250_-_Sarah_Stierch_01.jpg/960px-2023_DoorDash_250_-_Sarah_Stierch_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:2023_DoorDash_250_-_Sarah_Stierch_01.jpg",
+        "source": "wikimedia",
+        "credit": "Missvain",
+        "license": "CC BY 4.0",
+        "query": "DoorDash",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/NHAM24_-_Cambodia%E2%80%99s_Super_App.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/NHAM24_-_Cambodia%E2%80%99s_Super_App.jpg/960px-NHAM24_-_Cambodia%E2%80%99s_Super_App.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=120888544",
+        "source": "openverse",
+        "credit": "NHAM24 - Cambodia’s Super App by nham24 (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "food delivery app",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/2022_DoorDash_250_Pace_Truck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/2022_DoorDash_250_Pace_Truck.jpg/960px-2022_DoorDash_250_Pace_Truck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:2022_DoorDash_250_Pace_Truck.jpg",
+        "source": "wikimedia",
+        "credit": "TaurusEmerald",
+        "license": "CC BY-SA 4.0",
+        "query": "DoorDash",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 14589,
+     "cache_read_input_tokens": 3171,
+     "output_tokens": 3353,
+     "thinking_tokens": 2949,
+     "cost_usd_equiv": 0.0046262099999999995
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 50537,
+   "cache_read_input_tokens": 7448,
+   "output_tokens": 12302,
+   "thinking_tokens": 9710,
+   "cost_usd_equiv": 0.016333
+  }
  }
 ]
