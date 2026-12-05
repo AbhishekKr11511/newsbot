@@ -8420,5 +8420,566 @@
    "thinking_tokens": 9710,
    "cost_usd_equiv": 0.016333
   }
+ },
+ {
+  "run_at": "2026-12-05T14:30:06Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "b658f987c65bed2d",
+      "title": "Twitch's new CEO donated more than $160,000 to MAGA-aligned politicians and PACs over the past 4 years",
+      "url": "https://www.pcgamer.com/hardware/streaming/twitchs-new-ceo-donated-more-than-usd160-000-to-maga-aligned-politicians-and-pacs-over-the-past-4-years/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-04T23:38:18Z",
+      "post": "Twitch's new CEO, Stephen Gillett, donated more than $160,000 to MAGA-aligned politicians and PACs over the past four years.\n\nHe takes over the platform in January, and some users are worried about where the company is headed.",
+      "reason": "Politics plus a platform streamers and viewers depend on; people will pick sides on the donations.",
+      "card_text": "$160,000+ to MAGA-aligned politicians and PACs",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/DYqApreeSKHmwkcjR5QU47-1920-80.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Twitch"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Twitch logo"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Stephen Gillett FEC donation records",
+       "url": "https://www.google.com/search?q=Stephen+Gillett+political+donations+FEC"
+      },
+      "reply_idea": {
+       "text": "Stephen Gillett takes over Twitch in January after donating more than $160,000 to MAGA-aligned politicians and PACs over four years. Streamers and viewers will judge the platform by who runs it.",
+       "accounts_url": "https://x.com/search?q=Twitch+new+CEO+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Twitch+new+CEO+donations&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Twitch_headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Twitch_headquarters.jpg/960px-Twitch_headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Twitch_headquarters.jpg",
+        "source": "wikimedia",
+        "credit": "9yz",
+        "license": "CC BY-SA 4.0",
+        "query": "Twitch",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Twitch_Rivals_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Twitch_Rivals_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Twitch_Rivals_logo.png",
+        "source": "wikimedia",
+        "credit": "twitch.tv",
+        "license": "Public domain",
+        "query": "Twitch logo",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/2021_Twitch_Data_Leak_BitTorrent.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a2/2021_Twitch_Data_Leak_BitTorrent.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:2021_Twitch_Data_Leak_BitTorrent.png",
+        "source": "wikimedia",
+        "credit": "WikiLinuz",
+        "license": "CC BY-SA 4.0",
+        "query": "Twitch",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Twitch_and_Amazon_logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/24/Twitch_and_Amazon_logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Twitch_and_Amazon_logo.jpg",
+        "source": "wikimedia",
+        "credit": "Roja Directa",
+        "license": "Public domain",
+        "query": "Twitch logo",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "5cf9237f10840d61",
+      "title": "Level 5 Boss Promises to Relax Professor Layton and the New World of Steam Streaming Restrictions Over Time Amid Backlash",
+      "url": "https://www.ign.com/articles/level-5-boss-promises-to-relax-professor-layton-and-the-new-world-of-steam-streaming-restrictions-over-time-amid-backlash",
+      "source": "IGN",
+      "published_at": "2026-12-05T00:15:44Z",
+      "post": "Level-5 has set strict spoiler rules for Professor Layton and The New World of Steam.\n\nIts boss now says the restrictions will relax over time, after fans pushed back.",
+      "reason": "A studio restricting what fans can post, then backtracking under pressure; easy to take a side on.",
+      "card_text": "Spoiler rules will relax over time",
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/05/professorlaytonandthenewworldofsteam-gben-02-1796429714612.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Professor Layton and the New World of Steam"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Level-5"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Level-5 statement on Professor Layton spoiler rules",
+       "url": "https://www.google.com/search?q=Level-5+Professor+Layton+spoiler+guidelines+boss+response"
+      },
+      "reply_idea": {
+       "text": "Level-5's boss says the strict spoiler rules for Professor Layton and The New World of Steam will relax over time. Fans are asking whether a gradual change is enough after the backlash.",
+       "accounts_url": "https://x.com/search?q=Professor+Layton+spoiler+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Professor+Layton+spoiler+rules&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/7ca8815e48a947c0b2890a56fb115f03d1cf02c9/header.jpg?t=1796208543",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/7ca8815e48a947c0b2890a56fb115f03d1cf02c9/header.jpg?t=1796208543",
+        "page_url": "https://store.steampowered.com/app/3384600/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Professor Layton and the New World of Steam",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/LEVEL-5_booth%2C_Tokyo_Game_Show_20100917.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/LEVEL-5_booth%2C_Tokyo_Game_Show_20100917.jpg/960px-LEVEL-5_booth%2C_Tokyo_Game_Show_20100917.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:LEVEL-5_booth,_Tokyo_Game_Show_20100917.jpg",
+        "source": "wikimedia",
+        "credit": "Rob Fahey",
+        "license": "CC BY-SA 2.0",
+        "query": "Level-5",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/LEVEL-5_promotional_model_at_Tokyo_Game_Show_20081011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/LEVEL-5_promotional_model_at_Tokyo_Game_Show_20081011.jpg/960px-LEVEL-5_promotional_model_at_Tokyo_Game_Show_20081011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:LEVEL-5_promotional_model_at_Tokyo_Game_Show_20081011.jpg",
+        "source": "wikimedia",
+        "credit": "SteFou!",
+        "license": "CC BY 2.0",
+        "query": "Level-5",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/fbcc354766866314c13b429b3d14aabfda4ec3ef/ss_fbcc354766866314c13b429b3d14aabfda4ec3ef.1920x1080.jpg?t=1796208543",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/fbcc354766866314c13b429b3d14aabfda4ec3ef/ss_fbcc354766866314c13b429b3d14aabfda4ec3ef.600x338.jpg?t=1796208543",
+        "page_url": "https://store.steampowered.com/app/3384600/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Professor Layton and the New World of Steam",
+        "score": 6
+       }
+      ]
+     },
+     {
+      "article_id": "641f85305ceb71eb",
+      "title": "Marvel’s Wolverine’s New Permadeath Mode Is A Particularly Cruel Joke",
+      "url": "https://www.gamespot.com/articles/marvel-wolverine-new-permadeath-mode-is-a-particularly-cruel-joke/",
+      "source": "GameSpot",
+      "published_at": "2026-12-04T16:54:34Z",
+      "post": "Insomniac has added a permadeath mode to Marvel's Wolverine in a free December update.\n\nThe game's launch reaction was lukewarm and often divisive.",
+      "reason": "A divisive game gets a free update that adds a harsh mode; fans will split on whether it helps.",
+      "card_text": "Free update adds permadeath mode",
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/06/Wolverine_2b5e53.jpg?w=300",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Wolverine Marvel"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Insomniac Games"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Marvel's Wolverine Metacritic user score page",
+       "url": "https://www.google.com/search?q=Marvel%27s+Wolverine+metacritic+user+score"
+      },
+      "reply_idea": {
+       "text": "The free update adds permadeath, four Nightmare Trials, a boss rush and new combat moves. The game's launch reaction was lukewarm and often divisive.",
+       "accounts_url": "https://x.com/search?q=Marvel%27s+Wolverine+permadeath+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Marvel%27s+Wolverine+permadeath+update&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Hugh_Jackman_as_Wolverine.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Hugh_Jackman_as_Wolverine.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Hugh_Jackman_as_Wolverine.png",
+        "source": "wikimedia",
+        "credit": "The Wolverine",
+        "license": "CC BY 3.0",
+        "query": "Wolverine Marvel",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Insomniac_Games_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/51/Insomniac_Games_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Insomniac_Games_logo.png",
+        "source": "wikimedia",
+        "credit": "Insomniac Games",
+        "license": "Public domain",
+        "query": "Insomniac Games",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Ted_Price%2C_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Ted_Price%2C_2013.jpg/960px-Ted_Price%2C_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Ted_Price,_2013.jpg",
+        "source": "wikimedia",
+        "credit": "Michael Foertsch",
+        "license": "CC BY-SA 3.0",
+        "query": "Insomniac Games",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Cosplay_of_Wolverine_and_the_Wasp_from_Marvel_Comics_at_Made_in_Asia_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Cosplay_of_Wolverine_and_the_Wasp_from_Marvel_Comics_at_Made_in_Asia_2023.jpg/960px-Cosplay_of_Wolverine_and_the_Wasp_from_Marvel_Comics_at_Made_in_Asia_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Cosplay_of_Wolverine_and_the_Wasp_from_Marvel_Comics_at_Made_in_Asia_2023.jpg",
+        "source": "wikimedia",
+        "credit": "Miguel Discart",
+        "license": "CC BY-SA 2.0",
+        "query": "Wolverine Marvel",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 21055,
+     "cache_read_input_tokens": 0,
+     "output_tokens": 3993,
+     "thinking_tokens": 2876,
+     "cost_usd_equiv": 0.0062077
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "122795d85a671b5a",
+      "title": "US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONF9sZVVzTlktMDRmdWc2OTYteFh1Ui1ubG53bUpHRmFsbkJzTUt2bW1BdXNtaTF3OGg1VWhaQ1U0SmlfZ1dmbEtsdHVEVmNSaDFJT0dFZmtlUWZUOWhXVU93bkhUNVpZaHpsX1hUNFVISkZscXFmY0RicDdSSU1UcjNBdkladmEtOHlFUmRzRkJQVFVCbkMtd1FIWnlaazNjT3VYei1lbDU3UWkzcUstblRfV0FzX3p5Um52Q29fQjI5NDJSQjd4N0RPNXNLRWRvUTNJWDZ5Y0xGanJy?oc=5",
+      "source": "Reuters Technology",
+      "published_at": "2026-12-05T12:34:09Z",
+      "post": "US regulators have rejected a petition seeking a recall of 2.2 million Tesla vehicles over acceleration claims.\n\nThe petition asked for the recall, and the request was turned down.",
+      "reason": "Tesla plus 2.2 million cars and a safety question about how they accelerate.",
+      "card_text": "2.2 million Teslas, no recall",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Tesla Model 3"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Tesla Inc"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "NHTSA page for the Tesla acceleration recall petition",
+       "url": "https://www.google.com/search?q=NHTSA+Tesla+acceleration+recall+petition+denied"
+      },
+      "reply_idea": {
+       "text": "Regulators turned down a request to recall 2.2 million Teslas over acceleration claims. Owners who have reported sudden acceleration will want to know what evidence was reviewed.",
+       "accounts_url": "https://x.com/search?q=Tesla+recall+petition+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Tesla+recall+petition+acceleration&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Tesla_Model_3_%282023%29_Autofr%C3%BChling_Ulm_IMG_9282.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Tesla_Model_3_%282023%29_Autofr%C3%BChling_Ulm_IMG_9282.jpg/960px-Tesla_Model_3_%282023%29_Autofr%C3%BChling_Ulm_IMG_9282.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Tesla_Model_3_(2023)_Autofr%C3%BChling_Ulm_IMG_9282.jpg",
+        "source": "wikimedia",
+        "credit": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "query": "Tesla Model 3",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Tesla_Model_Y_Classic-Days_2022_DSC_0118.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Tesla_Model_Y_Classic-Days_2022_DSC_0118.jpg/960px-Tesla_Model_Y_Classic-Days_2022_DSC_0118.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Tesla_Model_Y_Classic-Days_2022_DSC_0118.jpg",
+        "source": "wikimedia",
+        "credit": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "query": "Tesla Inc",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Tesla_Model_3%2C_EMS_2024%2C_Essen_%28P1032260%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Tesla_Model_3%2C_EMS_2024%2C_Essen_%28P1032260%29.jpg/960px-Tesla_Model_3%2C_EMS_2024%2C_Essen_%28P1032260%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Tesla_Model_3,_EMS_2024,_Essen_(P1032260).jpg",
+        "source": "wikimedia",
+        "credit": "Matti Blume",
+        "license": "CC BY-SA 4.0",
+        "query": "Tesla Model 3",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Nikola_Tesla%2C_with_his_equipment_EDIT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Nikola_Tesla%2C_with_his_equipment_EDIT.jpg/960px-Nikola_Tesla%2C_with_his_equipment_EDIT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Nikola_Tesla,_with_his_equipment_EDIT.jpg",
+        "source": "wikimedia",
+        "credit": "Photographer: Dickenson V. Alley Restored by Lošmi",
+        "license": "Public domain",
+        "query": "Tesla Inc",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "db1c620e61d9a5dd",
+      "title": "Nvidia's Huang to appear before US House intelligence panel on December 10",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbzVFMmp3QTJtanFhWTA1V0hyam9weGVwQUdfNGVpV0Nhc0dZOEo4OEt6UEpReGtFYi15LTNHeV9JVDcwR1VZR2dyTGNhSkFqM3NBZXE1LVZfcWFRTmlRRjFBRTNQUG9BeGRLelNKMVFrVDVmQVp2UWRmUDdTcDBtREdZN1J0cXFQMlNpUkV1TF8tQ012TEd2S1RObXpEME0wMHQ5OGhEdnhPcEZWM2NtajVpODY?oc=5",
+      "source": "Reuters Technology",
+      "published_at": "2026-12-05T10:16:22Z",
+      "post": "Nvidia CEO Jensen Huang will appear before a US House intelligence panel on December 10.\n\nIt comes after lawmakers pressed him for hours in the Senate over smuggled AI chips and an alleged affair with a Chinese spy.",
+      "reason": "Huang is the week's biggest tech controversy, and this adds another hearing.",
+      "card_text": "Huang before House panel, Dec 10",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Jensen Huang"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Nvidia"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "House Intelligence Committee hearing schedule page",
+       "url": "https://www.google.com/search?q=House+Intelligence+Committee+hearing+December+10+Nvidia"
+      },
+      "reply_idea": {
+       "text": "Huang has now faced lawmakers in the Senate and will face the House intelligence panel on December 10. Nvidia's chips are at the centre of both hearings.",
+       "accounts_url": "https://x.com/search?q=Jensen+Huang+House+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Jensen+Huang+House+hearing&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Jensen_Huang_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Jensen_Huang_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_(cropped).jpg",
+        "source": "wikimedia",
+        "credit": "Prime Minister's Office",
+        "license": "GODL-India",
+        "query": "Jensen Huang",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/NVIDIA_Headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/NVIDIA_Headquarters.jpg/960px-NVIDIA_Headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg",
+        "source": "wikimedia",
+        "credit": "Coolcaesar",
+        "license": "CC BY-SA 4.0",
+        "query": "Nvidia",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/960px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
+        "source": "wikimedia",
+        "credit": "Anderseidesvik",
+        "license": "CC BY-SA 4.0",
+        "query": "Jensen Huang",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Nvidia_SLI_GTX280.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Nvidia_SLI_GTX280.jpg/960px-Nvidia_SLI_GTX280.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Nvidia_SLI_GTX280.jpg",
+        "source": "wikimedia",
+        "credit": "Ростислав Александрович Луценко",
+        "license": "CC BY-SA 4.0",
+        "query": "Nvidia",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "67e493ee14a89d91",
+      "title": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR?oc=5",
+      "source": "Reuters Technology",
+      "published_at": "2026-12-05T11:17:04Z",
+      "post": "China-linked hackers used AI in breaches at US government agencies, according to a New York Times report.\n\nThe story adds to growing worry about how AI tools are being used to break into government systems.",
+      "reason": "AI plus China plus government hacking hits security fears people already have.",
+      "card_text": "AI-powered hacks on US agencies",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "openverse",
+        "query": "cyber attack data"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Artificial intelligence"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "NYT report on China-linked hackers and AI",
+       "url": "https://www.google.com/search?q=New+York+Times+China-linked+hackers+AI+US+agencies"
+      },
+      "reply_idea": {
+       "text": "According to the New York Times, China-linked hackers used AI to power breaches at US agencies. Governments are now fighting AI-driven attacks with the same tools.",
+       "accounts_url": "https://x.com/search?q=China+hackers+AI+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=China+hackers+AI+US+agencies&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Dall-e_3_%28jan_%2724%29_artificial_intelligence_icon.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/64/Dall-e_3_%28jan_%2724%29_artificial_intelligence_icon.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Dall-e_3_(jan_%2724)_artificial_intelligence_icon.png",
+        "source": "wikimedia",
+        "credit": "JPxG",
+        "license": "Public domain",
+        "query": "Artificial intelligence",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Artificial_Intelligence_relation_to_Generative_Models_subset%2C_Venn_diagram.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/83/Artificial_Intelligence_relation_to_Generative_Models_subset%2C_Venn_diagram.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Artificial_Intelligence_relation_to_Generative_Models_subset,_Venn_diagram.png",
+        "source": "wikimedia",
+        "credit": "The Original Benny C",
+        "license": "CC BY-SA 4.0",
+        "query": "Artificial intelligence",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Artificial_Intelligence_Scale.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Artificial_Intelligence_Scale.png/960px-Artificial_Intelligence_Scale.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Artificial_Intelligence_Scale.png",
+        "source": "wikimedia",
+        "credit": "Cyrilht",
+        "license": "CC BY-SA 4.0",
+        "query": "Artificial intelligence",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Artificial_intelligence_prompt_completion_by_dalle_mini.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Artificial_intelligence_prompt_completion_by_dalle_mini.jpg/960px-Artificial_intelligence_prompt_completion_by_dalle_mini.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Artificial_intelligence_prompt_completion_by_dalle_mini.jpg",
+        "source": "wikimedia",
+        "credit": "Prompt by JPxG, model by Boris Dayma, upscaler by Xintao Wang, Liangbin Xie et al.",
+        "license": "Public domain",
+        "query": "Artificial intelligence",
+        "score": 6
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 15805,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 3967,
+     "thinking_tokens": 2914,
+     "cost_usd_equiv": 0.00515501
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "7442b3124e9cde88",
+      "title": "State pension and child maintenance sites back online after cyber-attack",
+      "url": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "published_at": "2026-12-04T19:29:18Z",
+      "post": "State pension and child maintenance services are back online after a cyber-attack.\n\nMillions were affected when the sites were pulled offline, and officials are still slowly restoring systems.",
+      "reason": "Millions of people rely on these payments, and a cyber-attack that cut access to them hits everyday life.",
+      "card_text": "Millions affected by offline services",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e9/live/19bca950-f015-11f1-99a1-253766e7ad8b.jpg",
+      "flags": [
+       "reply_too_long"
+      ],
+      "image_searches": [
+       {
+        "source": "openverse",
+        "query": "cyber attack laptop"
+       },
+       {
+        "source": "wikimedia",
+        "query": "State Pension United Kingdom"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "GOV.UK page for the State Pension online service",
+       "url": "https://www.google.com/search?q=gov.uk+check+state+pension+online"
+      },
+      "reply_idea": {
+       "text": "Millions were affected when state pension and child maintenance services were pulled offline. Officials are still slowly restoring systems, so the question is how well public services protect people's data and access.",
+       "accounts_url": "https://x.com/search?q=state+pension+cyber+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=state+pension+cyber+attack&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/The_United_Kingdom%27s_Secretary_of_State_%28Cabinet_Minister%29_for_Energy_and_Climate_Change%2C_Ms._Amber_Rudd_calling_on_the_Minister_of_State_for_Development_of_North_Eastern_Region_%28IC%29%2C_Prime_Minister%E2%80%99s_Office%2C_Personnel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/The_United_Kingdom%27s_Secretary_of_State_%28Cabinet_Minister%29_for_Energy_and_Climate_Change%2C_Ms._Amber_Rudd_calling_on_the_Minister_of_State_for_Development_of_North_Eastern_Region_%28IC%29%2C_Prime_Minister%E2%80%99s_Office%2C_Personnel.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:The_United_Kingdom%27s_Secretary_of_State_(Cabinet_Minister)_for_Energy_and_Climate_Change,_Ms._Amber_Rudd_calling_on_the_Minister_of_State_for_Development_of_North_Eastern_Region_(IC),_Prime_Minister%E2%80%99s_Office,_Personnel.jpg",
+        "source": "wikimedia",
+        "credit": "Ministry of Personnel, Public Grievances and Pensions",
+        "license": "GODL-India",
+        "query": "State Pension United Kingdom",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Poster-_%22Pensions_must_be_restored%21_Vote_Labor%22_%2827891683362%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Poster-_%22Pensions_must_be_restored%21_Vote_Labor%22_%2827891683362%29.jpg/960px-Poster-_%22Pensions_must_be_restored%21_Vote_Labor%22_%2827891683362%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Poster-_%22Pensions_must_be_restored!_Vote_Labor%22_(27891683362).jpg",
+        "source": "wikimedia",
+        "credit": "State Library of New South Wales from Australia",
+        "license": "No restrictions",
+        "query": "State Pension United Kingdom",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/BASA-600K-1-1865-1-Pension_Schloss_hotel_auf_dem_Schloss_Heidelberg.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/BASA-600K-1-1865-1-Pension_Schloss_hotel_auf_dem_Schloss_Heidelberg.jpeg/960px-BASA-600K-1-1865-1-Pension_Schloss_hotel_auf_dem_Schloss_Heidelberg.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:BASA-600K-1-1865-1-Pension_Schloss_hotel_auf_dem_Schloss_Heidelberg.jpeg",
+        "source": "wikimedia",
+        "credit": "Unknown author Unknown author",
+        "license": "Public domain",
+        "query": "State Pension United Kingdom",
+        "score": 6
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 15218,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 1593,
+     "thinking_tokens": 1214,
+     "cost_usd_equiv": 0.0038506100000000004
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 52078,
+   "cache_read_input_tokens": 2062,
+   "output_tokens": 9553,
+   "thinking_tokens": 7004,
+   "cost_usd_equiv": 0.015213
+  }
  }
 ]
