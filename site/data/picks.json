@@ -7511,5 +7511,343 @@
    "thinking_tokens": 717,
    "cost_usd_equiv": 0.001443
   }
+ },
+ {
+  "run_at": "2026-12-05T02:43:51Z",
+  "categories": {
+   "gaming": {
+    "status": "curation_failed",
+    "error": "claude CLI timed out after 300s",
+    "picks": [],
+    "usage": null
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "91357d3317b1727c",
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published_at": "2026-12-04T12:41:08Z",
+      "post": "Nvidia CEO Jensen Huang says AI chips were smuggled into China, during a bruising Senate hearing.\n\nLawmakers also pressed him on his alleged affair with a Chinese spy.",
+      "reason": "Famous CEO, national security, a spy story and a hearing that went badly. People will take sides fast.",
+      "card_text": "Huang says AI chips were smuggled into China",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51aa/live/76e34c10-efb6-11f1-a094-5fdc692f3e33.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Jensen Huang"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Nvidia"
+       }
+      ],
+      "screenshot_idea": null,
+      "reply_idea": {
+       "text": "Nvidia's board is also probing Huang and its export-control practices, and the quarterly filing is now late. The Verge said his testimony did not seem to appease lawmakers.",
+       "accounts_url": "https://x.com/search?q=Jensen+Huang+smuggling+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Jensen+Huang+smuggling+chips&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Jensen_Huang_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Jensen_Huang_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_(cropped).jpg",
+        "source": "wikimedia",
+        "credit": "Prime Minister's Office",
+        "license": "GODL-India",
+        "query": "Jensen Huang",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/NVIDIA_Headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/NVIDIA_Headquarters.jpg/960px-NVIDIA_Headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg",
+        "source": "wikimedia",
+        "credit": "Coolcaesar",
+        "license": "CC BY-SA 4.0",
+        "query": "Nvidia",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/960px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
+        "source": "wikimedia",
+        "credit": "Anderseidesvik",
+        "license": "CC BY-SA 4.0",
+        "query": "Jensen Huang",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Nvidia_SLI_GTX280.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Nvidia_SLI_GTX280.jpg/960px-Nvidia_SLI_GTX280.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Nvidia_SLI_GTX280.jpg",
+        "source": "wikimedia",
+        "credit": "Ростислав Александрович Луценко",
+        "license": "CC BY-SA 4.0",
+        "query": "Nvidia",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "175b0aa52e145114",
+      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+      "source": "The Verge",
+      "published_at": "2026-12-04T23:32:35Z",
+      "post": "Chamberlain, the company behind most US garage door openers including LiftMaster and MyQ, is giving itself a permanent license to your data.\n\nIt may use what its devices see in your home to train AI. The overhaul starts January 6, 2027.",
+      "reason": "Everyday devices in homes, a permanent data grab, and AI training. Most people own a garage door opener.",
+      "card_text": "Permanent license to your data",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Chamberlain Group"
+       },
+       {
+        "source": "openverse",
+        "query": "garage door opener"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Chamberlain MyQ privacy policy page showing the new data terms",
+       "url": "https://www.google.com/search?q=Chamberlain+MyQ+privacy+policy"
+      },
+      "reply_idea": {
+       "text": "Many people buy these openers for the convenience of using a phone app, and may not expect their home activity to be used to train AI. The new terms start January 6, 2027.",
+       "accounts_url": "https://x.com/search?q=Chamberlain+MyQ+data+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Chamberlain+MyQ+data+AI&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Chamberlain_Group_global_headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Chamberlain_Group_global_headquarters.jpg/960px-Chamberlain_Group_global_headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Chamberlain_Group_global_headquarters.jpg",
+        "source": "wikimedia",
+        "credit": "Chamberlain Group",
+        "license": "CC BY-SA 4.0",
+        "query": "Chamberlain Group",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Electric_eye_for_garage_door_opener.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Electric_eye_for_garage_door_opener.jpg/960px-Electric_eye_for_garage_door_opener.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=89266842",
+        "source": "openverse",
+        "credit": "Electric eye for garage door opener by Jud McCranie (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "garage door opener",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Labeled_group_photo_of_Joseph_Chamberlain_%281836%E2%80%931914%29%2C_the_Marquis_of_Lorne%2C_John_Maclure_%281835%E2%80%931901%29_and_their_families.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Labeled_group_photo_of_Joseph_Chamberlain_%281836%E2%80%931914%29%2C_the_Marquis_of_Lorne%2C_John_Maclure_%281835%E2%80%931901%29_and_their_families.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Labeled_group_photo_of_Joseph_Chamberlain_(1836%E2%80%931914),_the_Marquis_of_Lorne,_John_Maclure_(1835%E2%80%931901)_and_their_families.png",
+        "source": "wikimedia",
+        "credit": "Brown, Barnes, and Bell, Manchester (no individual credited)",
+        "license": "Public domain",
+        "query": "Chamberlain Group",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Mount_Dennis_Garage_Doors_Open_Toronto_2010.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Mount_Dennis_Garage_Doors_Open_Toronto_2010.jpg/960px-Mount_Dennis_Garage_Doors_Open_Toronto_2010.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=10499983",
+        "source": "openverse",
+        "credit": "Mount Dennis Garage Doors Open Toronto 2010 by Loozrboy from Toronto, Canada (wikimedia)",
+        "license": "CC BY-SA 2.0",
+        "query": "garage door opener",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "e288ead76589abb1",
+      "title": "AppleCare+ for Mac gets multiple price hikes, but some plans are getting cheaper",
+      "url": "https://9to5mac.com/2026/12/04/applecare-for-mac-gets-multiple-price-hikes-but-some-plans-are-getting-cheaper/",
+      "source": "9to5Mac",
+      "published_at": "2026-12-04T22:54:59Z",
+      "post": "Apple has raised monthly and annual AppleCare+ prices for several Mac models, by up to $5.\n\nSome fixed-term plans for the same Macs are now cheaper.",
+      "reason": "Direct price increase on Macs people pay for, with a confusing mix of cheaper plans alongside.",
+      "card_text": "Up to $5 more for some Mac plans",
+      "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/m6-mac-mini-lifestyle.jpg?quality=82&strip=all&w=1600",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "AppleCare"
+       },
+       {
+        "source": "wikimedia",
+        "query": "MacBook Air"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Apple's AppleCare+ for Mac pricing page",
+       "url": "https://www.google.com/search?q=AppleCare%2B+for+Mac+price"
+      },
+      "reply_idea": {
+       "text": "AppleCare+ prices for several Mac models went up by up to $5, while some fixed-term plans got cheaper. Check the price for your exact model before you buy.",
+       "accounts_url": "https://x.com/search?q=AppleCare+Mac+price+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=AppleCare+Mac+price+increase&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Apple_IIC_case_inside.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Apple_IIC_case_inside.jpg/960px-Apple_IIC_case_inside.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Apple_IIC_case_inside.jpg",
+        "source": "wikimedia",
+        "credit": "Iscubaman",
+        "license": "CC BY-SA 4.0",
+        "query": "AppleCare",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/MacBook_Air_keyboard_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/MacBook_Air_keyboard_1.jpg/960px-MacBook_Air_keyboard_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:MacBook_Air_keyboard_1.jpg",
+        "source": "wikimedia",
+        "credit": "TheumasNL",
+        "license": "CC BY-SA 4.0",
+        "query": "MacBook Air",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Apple_Harvest_Season_in_Himachal_Pradesh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Apple_Harvest_Season_in_Himachal_Pradesh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Apple_Harvest_Season_in_Himachal_Pradesh.jpg",
+        "source": "wikimedia",
+        "credit": "Rajani Gairshail",
+        "license": "CC BY-SA 4.0",
+        "query": "AppleCare",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/MacBook_Air_keyboard_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/MacBook_Air_keyboard_2.jpg/960px-MacBook_Air_keyboard_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:MacBook_Air_keyboard_2.jpg",
+        "source": "wikimedia",
+        "credit": "TheumasNL",
+        "license": "CC BY-SA 4.0",
+        "query": "MacBook Air",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 12,
+     "cache_creation_input_tokens": 15424,
+     "cache_read_input_tokens": 83306,
+     "output_tokens": 4468,
+     "thinking_tokens": 3412,
+     "cost_usd_equiv": 0.00854206
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "c388779c1236a0df",
+      "title": "14 million Australians affected by Woolworths cyberattack, Everyday Rewards app access restricted",
+      "url": "https://www.livemint.com/technology/tech-news/14-million-australians-affected-by-woolworths-cyberattack-everyday-rewards-app-access-restricted-11796382403659.html",
+      "source": "Mint Technology",
+      "published_at": "2026-12-04T11:11:05Z",
+      "post": "Woolworths has confirmed a data breach affecting around 14 million Australian customers.\n\nHackers accessed names, addresses, phone numbers and email IDs, and access to the Everyday Rewards app has been restricted.",
+      "reason": "Huge everyday-customer data leak at a household supermarket brand; people will react to their own details being exposed.",
+      "card_text": "14 million Australian customers",
+      "image_url": "https://www.livemint.com/lm-img/img/2026/12/04/1600x900/logo/WOOLWORTHS-GROUP-CYBER--0_1796382512739_ASUL_1796382526032_RmpG_96461c7e-5c58-4095-a9c0-4a26c68ca685_w4Mt.JPG",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Woolworths Group"
+       },
+       {
+        "source": "openverse",
+        "query": "data security padlock"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Woolworths official statement on the data breach",
+       "url": "https://www.google.com/search?q=Woolworths+data+breach+statement+14+million+customers"
+      },
+      "reply_idea": {
+       "text": "Names, addresses, phone numbers and email IDs for around 14 million customers were accessed. A court also found Woolworths misled consumers over discounts. Trust is the issue here.",
+       "accounts_url": "https://x.com/search?q=Woolworths+data+breach+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=Woolworths+data+breach+14+million&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Woolworths_Camberwell_-_2004_-_Exterior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/20/Woolworths_Camberwell_-_2004_-_Exterior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Woolworths_Camberwell_-_2004_-_Exterior.jpg",
+        "source": "wikimedia",
+        "credit": "The original uploader was Secretlondon at English Wikipedia.",
+        "license": "CC BY-SA 3.0",
+        "query": "Woolworths Group",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Padlock_unlocked_%284141457002%29.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Padlock_unlocked_%284141457002%29.jpg/960px-Padlock_unlocked_%284141457002%29.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=97855985",
+        "source": "openverse",
+        "credit": "Padlock unlocked (4141457002) by Lee Haywood from Wollaton, Nottingham, England (wikimedia)",
+        "license": "CC BY-SA 2.0",
+        "query": "data security padlock",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Woolworths_-_geograph.org.uk_-_340749.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Woolworths_-_geograph.org.uk_-_340749.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Woolworths_-_geograph.org.uk_-_340749.jpg",
+        "source": "wikimedia",
+        "credit": "Paul McIlroy",
+        "license": "CC BY-SA 2.0",
+        "query": "Woolworths Group",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Caltex_Woolworths_Petrol_Station_From_Curb-side_in_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Caltex_Woolworths_Petrol_Station_From_Curb-side_in_2020.jpg/960px-Caltex_Woolworths_Petrol_Station_From_Curb-side_in_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Caltex_Woolworths_Petrol_Station_From_Curb-side_in_2020.jpg",
+        "source": "wikimedia",
+        "credit": "Printpost",
+        "license": "CC BY-SA 4.0",
+        "query": "Woolworths Group",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 19644,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 1806,
+     "thinking_tokens": 1405,
+     "cost_usd_equiv": 0.00484231
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 14,
+   "cache_creation_input_tokens": 35068,
+   "cache_read_input_tokens": 84337,
+   "output_tokens": 6274,
+   "thinking_tokens": 4817,
+   "cost_usd_equiv": 0.013384
+  }
  }
 ]
