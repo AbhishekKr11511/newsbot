@@ -7472,5 +7472,44 @@
    "thinking_tokens": 4345,
    "cost_usd_equiv": 0.011039
   }
+ },
+ {
+  "run_at": "2026-12-04T18:33:10Z",
+  "categories": {
+   "gaming": {
+    "status": "curation_failed",
+    "error": "claude CLI error: Request timed out. If the API is slow to answer, or a proxy or gateway holds responses, set API_TIMEOUT_MS above the limit in force (600000 by default).",
+    "picks": [],
+    "usage": null
+   },
+   "tech-ai": {
+    "status": "curation_failed",
+    "error": "claude CLI error: Request timed out. If the API is slow to answer, or a proxy or gateway holds responses, set API_TIMEOUT_MS above the limit in force (600000 by default).",
+    "picks": [],
+    "usage": null
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 5233,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 771,
+     "thinking_tokens": 717,
+     "cost_usd_equiv": 0.00144261
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 5233,
+   "cache_read_input_tokens": 1031,
+   "output_tokens": 771,
+   "thinking_tokens": 717,
+   "cost_usd_equiv": 0.001443
+  }
  }
 ]
