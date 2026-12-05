@@ -8981,5 +8981,455 @@
    "thinking_tokens": 7004,
    "cost_usd_equiv": 0.015213
   }
+ },
+ {
+  "run_at": "2026-12-05T18:31:57Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "a9f0793214cd568f",
+      "title": "PUBG creator's studio quietly filed for bankruptcy and ceased operations in August",
+      "url": "https://www.pcgamer.com/games/survival-crafting/pubg-creators-studio-quietly-filed-for-bankruptcy-and-ceased-operations-in-august/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-04T22:13:26Z",
+      "post": "PUBG creator's studio has quietly filed for bankruptcy and stopped operating, according to a government filing.\n\nThe studio, PlayerUnknown Productions, shut down in August after failing to find new financial backers since early 2025.",
+      "reason": "Famous PUBG name, hidden shutdown revealed months later, fans will debate the silence.",
+      "card_text": "Quietly ceased operations in August",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/vjmTQpWCeYZQM25d8J6P7C-1920-80.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "PUBG: BATTLEGROUNDS"
+       },
+       {
+        "source": "wikimedia",
+        "query": "PlayerUnknown's Battlegrounds"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Government filing record for PlayerUnknown Productions",
+       "url": "https://www.google.com/search?q=PlayerUnknown+Productions+bankruptcy+filing"
+      },
+      "reply_idea": {
+       "text": "The filing says the studio had been looking for new financial backers since early 2025 and found none. It shut down in August, and the news only came out now.",
+       "accounts_url": "https://x.com/search?q=PlayerUnknown+Productions+bankruptcy+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=PlayerUnknown+Productions+bankruptcy&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Cosplay_of_PlayerUnknown%27s_Battlegrounds_at_Cosplay_Battleground_and_Toys_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Cosplay_of_PlayerUnknown%27s_Battlegrounds_at_Cosplay_Battleground_and_Toys_2021.jpg/960px-Cosplay_of_PlayerUnknown%27s_Battlegrounds_at_Cosplay_Battleground_and_Toys_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Cosplay_of_PlayerUnknown%27s_Battlegrounds_at_Cosplay_Battleground_and_Toys_2021.jpg",
+        "source": "wikimedia",
+        "credit": "Chongkian",
+        "license": "CC BY-SA 4.0",
+        "query": "PlayerUnknown's Battlegrounds",
+        "score": null
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/PlayerUnknown%27s_Battlegrounds_trial_play_ticket_from_SIET_20190126_T1250.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/6b/PlayerUnknown%27s_Battlegrounds_trial_play_ticket_from_SIET_20190126_T1250.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:PlayerUnknown%27s_Battlegrounds_trial_play_ticket_from_SIET_20190126_T1250.jpg",
+        "source": "wikimedia",
+        "credit": "Solomon203",
+        "license": "CC BY-SA 4.0",
+        "query": "PlayerUnknown's Battlegrounds",
+        "score": null
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Blackpink_PUBG_Mobile.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Blackpink_PUBG_Mobile.png/960px-Blackpink_PUBG_Mobile.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Blackpink_PUBG_Mobile.png",
+        "source": "wikimedia",
+        "credit": "PUBG MOBILE:絕地求生M",
+        "license": "CC BY 3.0",
+        "query": "PlayerUnknown's Battlegrounds",
+        "score": null
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/PUBG_Mobile_booth_20210130a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/PUBG_Mobile_booth_20210130a.jpg/960px-PUBG_Mobile_booth_20210130a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:PUBG_Mobile_booth_20210130a.jpg",
+        "source": "wikimedia",
+        "credit": "Solomon205",
+        "license": "CC BY-SA 4.0",
+        "query": "PlayerUnknown's Battlegrounds",
+        "score": null
+       }
+      ]
+     },
+     {
+      "article_id": "d8d7089b2008f42e",
+      "title": "Power Rangers fighting game Battle for the Grid is being pulled from Steam, while online services will end later this month",
+      "url": "https://www.pcgamer.com/games/fighting/power-rangers-fighting-game-battle-for-the-grid-is-being-pulled-from-steam-while-online-services-will-end-later-this-month/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-05T15:36:54Z",
+      "post": "Power Rangers: Battle for the Grid is being pulled from Steam, and its online services end later this month.\n\nOffline modes will still be playable for owners. The fighter launched in 2019 and got updates for years.",
+      "reason": "Players lose a game they can still buy today, with online play ending this month; a clear something-taken-away story.",
+      "card_text": "Online services end this month",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/t43eSnrHrgRvHFB4yn3WvK-1920-80.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Power Rangers: Battle for the Grid"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Power Rangers"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Steam store page for Power Rangers: Battle for the Grid",
+       "url": "https://www.google.com/search?q=Power+Rangers+Battle+for+the+Grid+Steam+store"
+      },
+      "reply_idea": {
+       "text": "Offline modes stay playable for current owners, but online services end this month. The game came out in 2019 and got updates for years before this.",
+       "accounts_url": "https://x.com/search?q=Battle+for+the+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Battle+for+the+Grid+Steam+delisted&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1110100/header.jpg?t=1621987614",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1110100/header.jpg?t=1621987614",
+        "page_url": "https://store.steampowered.com/app/1110100/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Power Rangers: Battle for the Grid",
+        "score": null
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Power_Rangers_new_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Power_Rangers_new_logo.png/960px-Power_Rangers_new_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Power_Rangers_new_logo.png",
+        "source": "wikimedia",
+        "credit": "Արման Հովհաննիսյան 444",
+        "license": "CC BY-SA 4.0",
+        "query": "Power Rangers",
+        "score": null
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1110100/ss_d61bfcb38daff7dc54bcf5bc2a44a024343331ee.1920x1080.jpg?t=1621987614",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1110100/ss_d61bfcb38daff7dc54bcf5bc2a44a024343331ee.600x338.jpg?t=1621987614",
+        "page_url": "https://store.steampowered.com/app/1110100/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Power Rangers: Battle for the Grid",
+        "score": null
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/San_Diego_Comic-Con_2011_-_Power_Rangers_pose_with_kids_%28Nickelodeon_booth%29_%285977353568%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/San_Diego_Comic-Con_2011_-_Power_Rangers_pose_with_kids_%28Nickelodeon_booth%29_%285977353568%29.jpg/960px-San_Diego_Comic-Con_2011_-_Power_Rangers_pose_with_kids_%28Nickelodeon_booth%29_%285977353568%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:San_Diego_Comic-Con_2011_-_Power_Rangers_pose_with_kids_(Nickelodeon_booth)_(5977353568).jpg",
+        "source": "wikimedia",
+        "credit": "The Conmunity - Pop Culture Geek from Los Angeles, CA, USA",
+        "license": "CC BY 2.0",
+        "query": "Power Rangers",
+        "score": null
+       }
+      ]
+     },
+     {
+      "article_id": "0af266ac68147f8d",
+      "title": "Marvel's Iron Man Was Reportedly Removed From The Game Awards Following Gameplay Leak",
+      "url": "https://www.ign.com/articles/marvels-iron-man-was-reportedly-removed-from-the-game-awards-following-gameplay-leak",
+      "source": "IGN",
+      "published_at": "2026-12-04T21:34:32Z",
+      "post": "According to a Bloomberg report, EA's Iron Man trailer was pulled from The Game Awards after a gameplay leak.\n\nIt was set to debut at the show next week, but the leak surfaced in August. Leaks can cost a game its big reveal.",
+      "reason": "Big names (Marvel, EA, Game Awards) and a leak punishing a reveal; fans and leakers will argue.",
+      "card_text": "Trailer cut after August gameplay leak",
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/02/iron-man-1796229948938.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Iron Man"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Electronic Arts"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "The Game Awards 2026 official lineup page",
+       "url": "https://www.google.com/search?q=The+Game+Awards+2026+lineup"
+      },
+      "reply_idea": {
+       "text": "The Game Awards is next Thursday, December 10. Bloomberg says the trailer was removed from the programme after the August gameplay leak.",
+       "accounts_url": "https://x.com/search?q=Iron+Man+EA+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Iron+Man+EA+Game+Awards+leak&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Iron_Man_transparent_background.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Iron_Man_transparent_background.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Iron_Man_transparent_background.png",
+        "source": "wikimedia",
+        "credit": "David Blaikie from Hampshire, UK",
+        "license": "CC BY 2.0",
+        "query": "Iron Man",
+        "score": null
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/E3_XBox_Press_Briefing_Celebrity_Green_Room_26_MS_05_2004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/E3_XBox_Press_Briefing_Celebrity_Green_Room_26_MS_05_2004.jpg/960px-E3_XBox_Press_Briefing_Celebrity_Green_Room_26_MS_05_2004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:E3_XBox_Press_Briefing_Celebrity_Green_Room_26_MS_05_2004.jpg",
+        "source": "wikimedia",
+        "credit": "Microsoft",
+        "license": "CC BY-SA 4.0",
+        "query": "Electronic Arts",
+        "score": null
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Iron_Man_flying_render.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Iron_Man_flying_render.webp/960px-Iron_Man_flying_render.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Iron_Man_flying_render.webp",
+        "source": "wikimedia",
+        "credit": "Wikideas1",
+        "license": "CC0",
+        "query": "Iron Man",
+        "score": null
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/EA_Building_RedwoodShores.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/EA_Building_RedwoodShores.JPG/960px-EA_Building_RedwoodShores.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:EA_Building_RedwoodShores.JPG",
+        "source": "wikimedia",
+        "credit": "Eliot Lash",
+        "license": "CC BY-SA 3.0",
+        "query": "Electronic Arts",
+        "score": null
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 12,
+     "cache_creation_input_tokens": 18908,
+     "cache_read_input_tokens": 94540,
+     "output_tokens": 5123,
+     "thinking_tokens": 3923,
+     "cost_usd_equiv": 0.009876200000000002
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "ad0bab3d154fde9c",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "source": "TechCrunch",
+      "published_at": "2026-12-05T18:51:03Z",
+      "post": "YouTube says it is cutting off 'fully AI' music tracks from subscription payouts.\n\nIt stopped short of removing AI-generated music or fully demonetizing it, so where the line sits is still open.",
+      "reason": "Pits human musicians and creators against AI music, and YouTube's half-measure invites a fight over fairness.",
+      "card_text": "Fully AI tracks cut from payouts",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "YouTube"
+       },
+       {
+        "source": "openverse",
+        "query": "music headphones"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "YouTube Partner Program policy page on AI-generated content",
+       "url": "https://www.google.com/search?q=YouTube+partner+program+AI+generated+music+payouts"
+      },
+      "reply_idea": {
+       "text": "Stopping short of fully demonetizing AI music leaves human artists competing with tracks that cost almost nothing to make. Where should the line be?",
+       "accounts_url": "https://x.com/search?q=YouTube+AI+music+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=YouTube+AI+music+payouts&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Launch_of_Shenzhou_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Launch_of_Shenzhou_13.jpg/960px-Launch_of_Shenzhou_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Launch_of_Shenzhou_13.jpg",
+        "source": "wikimedia",
+        "credit": "Created by Forrest XYC, photoshopped by Ib",
+        "license": "CC BY-SA 4.0",
+        "query": "YouTube",
+        "score": null
+       },
+       {
+        "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvaXMxNTMzNC1pbWFnZS1rd3lzYzR0dC5qcGc.jpg",
+        "thumb": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvaXMxNTMzNC1pbWFnZS1rd3lzYzR0dC5qcGc.jpg",
+        "page_url": "https://www.rawpixel.com/image/5969462/music-headphone",
+        "source": "openverse",
+        "credit": "Music Headphone by unknown (rawpixel)",
+        "license": "CC0",
+        "query": "music headphones",
+        "score": null
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/YouTube_results_screenshot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/YouTube_results_screenshot.jpg/960px-YouTube_results_screenshot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:YouTube_results_screenshot.jpg",
+        "source": "wikimedia",
+        "credit": "Smile and Learn - English, Rockin Robin Cooks, Nicky's Kitchen",
+        "license": "Public domain",
+        "query": "YouTube",
+        "score": null
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Desk-music-headphones-earphones_%2824243083451%29.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Desk-music-headphones-earphones_%2824243083451%29.jpg/960px-Desk-music-headphones-earphones_%2824243083451%29.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=51440550",
+        "source": "openverse",
+        "credit": "File:Desk-music-headphones-earphones (24243083451).jpg by www.Pixel.la Free Stock Photos (wikimedia)",
+        "license": "CC0",
+        "query": "music headphones",
+        "score": null
+       }
+      ]
+     },
+     {
+      "article_id": "dfe69008c70f8977",
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published_at": "2026-12-04T21:14:42Z",
+      "post": "Grok Bot is adding Apple Health integration on iPhone.\n\nIts AI agents will be able to answer questions using health and fitness data you allow it to read. Users choose what it can see, but health data is among the most personal information on a phone.",
+      "reason": "Hands an AI chatbot access to health data, a privacy topic most iPhone users feel strongly about.",
+      "card_text": "\"Users choose what it can see\"",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Grok chatbot"
+       },
+       {
+        "source": "wikimedia",
+        "query": "iPhone"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Apple Health app privacy settings on iPhone",
+       "url": "https://www.google.com/search?q=Apple+Health+app+data+sharing+apps+settings"
+      },
+      "reply_idea": {
+       "text": "Health and fitness data is some of the most sensitive information on a phone. Giving an AI chatbot read access to it is a big step, even with user permission.",
+       "accounts_url": "https://x.com/search?q=Grok+Apple+Health+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Grok+Apple+Health&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Grok_chatbot_example_screenshot.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Grok_chatbot_example_screenshot.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Grok_chatbot_example_screenshot.webp",
+        "source": "wikimedia",
+        "credit": "Software: xAI Screenshot: VulcanSphere",
+        "license": "Public domain",
+        "query": "Grok chatbot",
+        "score": null
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Compare_iPhone_16_Pro_with_the_iPhone_15_Pro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Compare_iPhone_16_Pro_with_the_iPhone_15_Pro.jpg/960px-Compare_iPhone_16_Pro_with_the_iPhone_15_Pro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Compare_iPhone_16_Pro_with_the_iPhone_15_Pro.jpg",
+        "source": "wikimedia",
+        "credit": "Hannerdy",
+        "license": "CC BY-SA 4.0",
+        "query": "iPhone",
+        "score": null
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Grok_chatbot_describe_Wikipedia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Grok_chatbot_describe_Wikipedia.jpg/960px-Grok_chatbot_describe_Wikipedia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Grok_chatbot_describe_Wikipedia.jpg",
+        "source": "wikimedia",
+        "credit": "Autor: Grok",
+        "license": "Public domain",
+        "query": "Grok chatbot",
+        "score": null
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/IPhone_models.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/IPhone_models.jpg/960px-IPhone_models.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:IPhone_models.jpg",
+        "source": "wikimedia",
+        "credit": "Ka Kit Pang",
+        "license": "CC BY-SA 4.0",
+        "query": "iPhone",
+        "score": null
+       }
+      ]
+     },
+     {
+      "article_id": "79bc8884583fb74b",
+      "title": "Trump uses Reagan Library speech to defend a foreign policy that's caused him electoral headaches",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWmZFb2ZlVWZVbzkwUjEtLVBWRy1YWVhfa2JLQ3cxLWxqTmFDbWtYVl9ISnBEcmVoV09NRjRhbmxJR3l4QmVBYmFpMFkxMUY5MFl3a2ZnLUcxWHk4RUtITmtEQkNFNzNkcVJ2MVRKSFRvY3M3S0xWQXE0TkJhWElJTlhFTDhMX25GNTE0ZXc3Yk91ZDlvY3JnS3h3?oc=5",
+      "source": "AP Technology",
+      "published_at": "2026-12-05T17:31:00Z",
+      "post": "China-linked hackers used AI tools in breaches at US government agencies, according to a New York Times report.\n\nThe story adds to growing worry about how AI is being used to break into government systems.",
+      "reason": "Mixes AI, China and government security in one story that makes readers worry about who is safe.",
+      "card_text": "AI used in breaches at US agencies",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "openverse",
+        "query": "hacker laptop code"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "New York Times report on China-linked AI hacking of US agencies",
+       "url": "https://www.google.com/search?q=New+York+Times+China+hackers+AI+US+government+agencies"
+      },
+      "reply_idea": {
+       "text": "If AI tools are helping hackers break into government systems, public data about citizens is at more risk too. Agencies need to say what they are doing about it.",
+       "accounts_url": "https://x.com/search?q=China+hackers+AI+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=China+hackers+AI+US+agencies&f=top"
+      },
+      "images": []
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 30,
+     "cache_creation_input_tokens": 29526,
+     "cache_read_input_tokens": 223639,
+     "output_tokens": 2852,
+     "thinking_tokens": 1765,
+     "cost_usd_equiv": 0.01750759
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 17373,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 607,
+     "thinking_tokens": 553,
+     "cost_usd_equiv": 0.00378861
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 44,
+   "cache_creation_input_tokens": 65807,
+   "cache_read_input_tokens": 319210,
+   "output_tokens": 8582,
+   "thinking_tokens": 6241,
+   "cost_usd_equiv": 0.031172
+  }
  }
 ]
