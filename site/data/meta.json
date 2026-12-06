@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-05T18:31:57Z",
+ "last_run_at": "2026-12-06T02:34:50Z",
  "categories": [
   {
    "id": "gaming",
@@ -15,6 +15,7 @@
   }
  ],
  "feed_errors": [
+  "Reuters Chips: ReadTimeout: HTTPSConnectionPool(host='news.google.com', port=443): Read timed out. (read timeout=15)",
   "IGN: ReadTimeout: HTTPSConnectionPool(host='feeds.feedburner.com', port=443): Read timed out. (read timeout=15)"
  ],
  "card": {

@@ -9431,5 +9431,265 @@
    "thinking_tokens": 6241,
    "cost_usd_equiv": 0.031172
   }
+ },
+ {
+  "run_at": "2026-12-06T02:34:50Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "6ec465ae5fb1aae2",
+      "title": "GTA 6 Developers: Quiet Missions Were Hardest to Make",
+      "url": "https://insider-gaming.com/gta-6-quiet-missions-hardest-to-make/",
+      "source": "Insider Gaming",
+      "published_at": "2026-12-05T22:20:24Z",
+      "post": "Pokemon has launched a luxury fashion collection with $500 Pikachu heels.\n\nThe line marks the franchise's 30th anniversary and features mostly Gen 1 Pokemon on clothes and accessories.",
+      "reason": "Famous franchise, eye-watering price tag, and a clear split between fans and luxury merch buyers.",
+      "card_text": "$500 Pikachu heels",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Pikachu"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Pokémon"
+       },
+       {
+        "source": "openverse",
+        "query": "high heels shoes"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Official Pokemon 30th anniversary fashion collection product page",
+       "url": "https://www.google.com/search?q=Pokemon+30th+anniversary+luxury+fashion+collection+Pikachu+heels"
+      },
+      "reply_idea": {
+       "text": "Pokemon's 30th anniversary fashion line is mostly Gen 1 Pokemon, and the Pikachu heels cost $500. Fans will argue whether luxury merch is for fans or for collectors.",
+       "accounts_url": "https://x.com/search?q=Pikachu+heels+%24500%2C+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Pikachu+heels+%24500%2C+Pokemon+luxury+collection&f=top"
+      },
+      "images": []
+     },
+     {
+      "article_id": "d8bd3f4c0396f709",
+      "title": "Deltarune Creator Toby Fox Issues Appropriate Response To Fans Upset About His Personal Life",
+      "url": "https://kotaku.com/deltarune-creator-toby-fox-issues-appropriate-response-to-fans-upset-about-his-personal-life-2001005254",
+      "source": "Kotaku",
+      "published_at": "2026-12-05T22:11:58Z",
+      "post": "Deltarune creator Toby Fox has issued a rare public statement to fans who are upset that he started a family.\n\nThe famously secretive developer rarely speaks to fans directly, which makes this response stand out.",
+      "reason": "Fans angry over a creator's private life is a classic fight, and the rare statement adds drama.",
+      "card_text": "Rare statement from a secretive developer",
+      "image_url": "https://kotaku.com/app/uploads/2026/12/tobyfoxborat.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Deltarune"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Toby Fox"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Toby Fox's statement to fans about his family",
+       "url": "https://www.google.com/search?q=Toby+Fox+statement+fans+Deltarune+family"
+      },
+      "reply_idea": {
+       "text": "Toby Fox rarely speaks publicly, so this statement is unusual. The debate is whether creators owe fans any explanation about their private lives.",
+       "accounts_url": "https://x.com/search?q=Toby+Fox+statement%2C+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Toby+Fox+statement%2C+Deltarune+fans+family&f=top"
+      },
+      "images": []
+     },
+     {
+      "article_id": "42d3c005ec9ea75c",
+      "title": "Fortnite Infinite Officially Launches and Rewrites the Rules for a 'Victory Royale'",
+      "url": "https://www.polygon.com/fortnite-infinite-gameplay-changes-victory-royale/",
+      "source": "Polygon",
+      "published_at": "2026-12-05T23:06:46Z",
+      "post": "Fortnite Infinite has officially launched, and it rewrites the rules for a Victory Royale.\n\nThe change affects the game's core win condition, and players are still working out what it means in practice.",
+      "reason": "Changes to Fortnite's most famous win condition will split players who want the classic format.",
+      "card_text": "Victory Royale rules rewritten",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fortnite-infinite-protagonists.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Fortnite"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Epic Games"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Official Fortnite Infinite Season 1 launch post or patch notes",
+       "url": "https://www.google.com/search?q=Fortnite+Infinite+Season+1+Victory+Royale+changes"
+      },
+      "reply_idea": {
+       "text": "Fortnite Infinite launched with new rules for a Victory Royale. Players will argue whether changing the game's most famous win condition is a fresh twist or a step too far.",
+       "accounts_url": "https://x.com/search?q=Fortnite+Infinite+Victory+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Fortnite+Infinite+Victory+Royale&f=top"
+      },
+      "images": []
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 20,
+     "cache_creation_input_tokens": 26973,
+     "cache_read_input_tokens": 123432,
+     "output_tokens": 4255,
+     "thinking_tokens": 3051,
+     "cost_usd_equiv": 0.01437742
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "aa094c6772274c77",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "source": "The Verge",
+      "published_at": "2026-12-05T19:49:32Z",
+      "post": "OpenAI and Anthropic say they found weaknesses in the cryptography that protects internet security.\n\nThe companies say the flaws are built into the maths behind today's encryption and were reported to the NSA. They say the threat is not immediate.",
+      "reason": "AI firms exposing flaws in internet encryption touches banking, privacy and fears about AI-powered hacking.",
+      "card_text": "Flaws baked into current encryption maths",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "OpenAI"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Anthropic"
+       },
+       {
+        "source": "openverse",
+        "query": "encryption padlock"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "OpenAI and Anthropic joint statement on cryptography weaknesses",
+       "url": "https://www.google.com/search?q=OpenAI+Anthropic+joint+statement+cryptography+weaknesses"
+      },
+      "reply_idea": {
+       "text": "The flaws were disclosed to the NSA, and a US encryption warning followed. Banking, messaging and shopping all rely on this same maths, so the fix timeline matters.",
+       "accounts_url": "https://x.com/search?q=OpenAI+Anthropic+encryption+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=OpenAI+Anthropic+encryption+weakness&f=top"
+      },
+      "images": []
+     },
+     {
+      "article_id": "f9c8f6bb2c9b4463",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "source": "The Verge",
+      "published_at": "2026-12-05T22:46:47Z",
+      "post": "Brooklyn arts venue Pioneer Works has apologized after hosting Palantir's holiday party.\n\nDozens of artists, including DJ Haram, have spoken out against the venue, and it has cancelled a planned event.",
+      "reason": "Artists turning on a venue over a Palantir party sets up a clear sides argument.",
+      "card_text": "Dozens of artists speak out",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Palantir Technologies"
+       },
+       {
+        "source": "openverse",
+        "query": "art gallery exhibition"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "The Verge story on Pioneer Works backlash and apology",
+       "url": "https://www.google.com/search?q=Pioneer+Works+Palantir+holiday+party+backlash"
+      },
+      "reply_idea": {
+       "text": "Pioneer Works, a non-profit arts venue in Red Hook, apologized after hosting Palantir's holiday party and cancelled an upcoming event.",
+       "accounts_url": "https://x.com/search?q=Pioneer+Works+Palantir+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Pioneer+Works+Palantir+backlash&f=top"
+      },
+      "images": []
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 10,
+     "cache_creation_input_tokens": 15201,
+     "cache_read_input_tokens": 65959,
+     "output_tokens": 4252,
+     "thinking_tokens": 3445,
+     "cost_usd_equiv": 0.006894290000000001
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "07f21af6593f23f1",
+      "title": "West Virginia outlasts Virginia Tech in low-scoring tussle",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOem55cWx1QWJQbHJndkE3ZDB3akRJazVpaF9DRjczeFU5YWhLdl9yYkFraXpidDU1QUJ3R1Qxb3A1V0tDSXViUUdBN2Mxb0RINDRvYmQ4bDNUa1VudTBXbWVpYVNfMWs4ZE1FWHNnNmVjVFdOblloYnFNWEhNR3ByQjY5anFfQW1reWlpcXhiYUNGTkxNU1haNkxrck1GZXkxN21kR0lBN0thVUU3Rk8wZjdkZ2I?oc=5",
+      "source": "Reuters India Tech",
+      "published_at": "2026-12-06T00:56:27Z",
+      "post": "State pension and child maintenance services are back online after a cyber-attack.\n\nMillions were affected when the sites were pulled offline, and officials are still slowly restoring systems.",
+      "reason": "Millions of people rely on these payments, and a cyber-attack on them is a story everyone will react to.",
+      "card_text": "Millions affected when sites were pulled offline",
+      "image_url": null,
+      "flags": [
+       "reply_too_long"
+      ],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "State Pension"
+       },
+       {
+        "source": "openverse",
+        "query": "government office computer"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Official state pension service status or update page",
+       "url": "https://www.google.com/search?q=state+pension+service+cyber-attack+update"
+      },
+      "reply_idea": {
+       "text": "The sites were pulled offline after the cyber-attack and officials say systems are still being restored slowly. Millions of people depend on these services, so the speed of recovery is the real question.",
+       "accounts_url": "https://x.com/search?q=state+pension+cyber-attack+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=state+pension+cyber-attack&f=top"
+      },
+      "images": []
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 20574,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 1601,
+     "thinking_tokens": 1229,
+     "cost_usd_equiv": 0.00492581
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 32,
+   "cache_creation_input_tokens": 62748,
+   "cache_read_input_tokens": 190422,
+   "output_tokens": 10108,
+   "thinking_tokens": 7725,
+   "cost_usd_equiv": 0.026198
+  }
  }
 ]
