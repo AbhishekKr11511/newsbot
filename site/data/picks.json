@@ -10182,5 +10182,354 @@
    "thinking_tokens": 8271,
    "cost_usd_equiv": 0.015466
   }
+ },
+ {
+  "run_at": "2026-12-06T14:41:18Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "65f7f752775d2e6e",
+      "title": "Crusader Kings 3 Is At The Center Of One Of Gaming's Most Embarrassing AI Controversies Yet",
+      "url": "https://www.polygon.com/crusader-kings-3-ai-controversy/",
+      "source": "Polygon",
+      "published_at": "2026-12-06T14:41:18Z",
+      "post": "Crusader Kings 3's game director used generative AI to write events for the Silk & Silver DLC, according to Polygon.\n\nHis work was never double-checked by anyone else.",
+      "reason": "AI-written game content in a famous strategy series, with a clear failure to check it.",
+      "card_text": "Generative AI wrote the DLC's events",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/crusader-kings-3-silk-and-silver.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Crusader Kings III"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Crusader Kings III"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Crusader Kings III Silk & Silver DLC Steam store page",
+       "url": "https://www.google.com/search?q=Crusader+Kings+3+Silk+and+Silver+DLC"
+      },
+      "reply_idea": {
+       "text": "The game director used generative AI to write events for the Silk & Silver DLC, and the work was not double-checked. Players deserve to know when DLC text is written by AI.",
+       "accounts_url": "https://x.com/search?q=Crusader+Kings+3+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Crusader+Kings+3+AI+events&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158310/8a7e814d13f8e73c0d40471f585ece908f9be282/header.jpg?t=1796026637",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158310/8a7e814d13f8e73c0d40471f585ece908f9be282/header.jpg?t=1796026637",
+        "page_url": "https://store.steampowered.com/app/1158310/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Crusader Kings III",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158310/5a5cc7c6cb732c954fb004bc13f5f82d99653825/ss_5a5cc7c6cb732c954fb004bc13f5f82d99653825.1920x1080.jpg?t=1796026637",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158310/5a5cc7c6cb732c954fb004bc13f5f82d99653825/ss_5a5cc7c6cb732c954fb004bc13f5f82d99653825.600x338.jpg?t=1796026637",
+        "page_url": "https://store.steampowered.com/app/1158310/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Crusader Kings III",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/CK_3_kalemegdan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/CK_3_kalemegdan.jpg/960px-CK_3_kalemegdan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:CK_3_kalemegdan.jpg",
+        "source": "wikimedia",
+        "credit": "Marinko Uzelac",
+        "license": "CC BY-SA 3.0",
+        "query": "Crusader Kings III",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Soulfingers_Ck_3_0708.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Soulfingers_Ck_3_0708.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Soulfingers_Ck_3_0708.jpg",
+        "source": "wikimedia",
+        "credit": "Roberta F.",
+        "license": "CC BY-SA 3.0",
+        "query": "Crusader Kings III",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "b4ac134cf21fa88f",
+      "title": "Say Goodbye to the JRPG That Changed Everything Before It Leaves Xbox Game Pass",
+      "url": "https://www.polygon.com/final-fantasy-1-leaving-xbox-game-pass-december-2026/",
+      "source": "Polygon",
+      "published_at": "2026-12-06T15:00:17Z",
+      "post": "Square Enix's Pixel Remaster of the original Final Fantasy leaves Xbox Game Pass at the end of December.\n\nPolygon calls it the JRPG that changed everything, and it is being taken off the subscription.",
+      "reason": "A beloved classic being removed from Game Pass angers subscribers and fans of the series.",
+      "card_text": "Leaves Game Pass at end of December",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-02-at-2-30-19-pm.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Final Fantasy"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Square Enix"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Xbox Game Pass"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Xbox Game Pass page listing Final Fantasy Pixel Remaster",
+       "url": "https://www.google.com/search?q=Final+Fantasy+Pixel+Remaster+Game+Pass"
+      },
+      "reply_idea": {
+       "text": "Final Fantasy Pixel Remaster leaves Xbox Game Pass at the end of December. Once it is gone, players who want to keep playing will need to buy it.",
+       "accounts_url": "https://x.com/search?q=Final+Fantasy+Pixel+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Final+Fantasy+Pixel+Game+Pass&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/39210/header.jpg?t=1796009269",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/39210/header.jpg?t=1796009269",
+        "page_url": "https://store.steampowered.com/app/39210/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Final Fantasy",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Square_Enix_HQ_%28Shinjuku_Eastside_Square%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Square_Enix_HQ_%28Shinjuku_Eastside_Square%29.jpg/960px-Square_Enix_HQ_%28Shinjuku_Eastside_Square%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Square_Enix_HQ_(Shinjuku_Eastside_Square).jpg",
+        "source": "wikimedia",
+        "credit": "Wirtz",
+        "license": "CC BY-SA 3.0",
+        "query": "Square Enix",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Xbox_Game_Pass_availability_by_country.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Xbox_Game_Pass_availability_by_country.jpg/960px-Xbox_Game_Pass_availability_by_country.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Xbox_Game_Pass_availability_by_country.jpg",
+        "source": "wikimedia",
+        "credit": "map made using Mapchart.net GonzalezRio",
+        "license": "CC BY-SA 4.0",
+        "query": "Xbox Game Pass",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/39210/ss_a70cbc9141d47a6e97f03da381a05bda44ceb847.1920x1080.jpg?t=1796009269",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/39210/ss_a70cbc9141d47a6e97f03da381a05bda44ceb847.600x338.jpg?t=1796009269",
+        "page_url": "https://store.steampowered.com/app/39210/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Final Fantasy",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "621d42049e0dd3e1",
+      "title": "Tabletop Simulator creator declares the game uses 'zero AI assets', after its massive 2.0 update arouses suspicion from the community",
+      "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-creator-declares-the-game-uses-zero-ai-assets-after-its-massive-2-0-update-arouses-suspicion-from-the-community/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-06T13:03:57Z",
+      "post": "Tabletop Simulator's creator says the game uses 'zero AI assets' after its massive 2.0 update.\n\nThe statement comes after the community grew suspicious of the update.",
+      "reason": "AI accusations against a popular game split players over trust and transparency.",
+      "card_text": "\"Zero AI assets\" claim after 2.0 update",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/7BKKib2p2SM8ETKW58K4RX-1920-80.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Tabletop Simulator"
+       },
+       {
+        "source": "openverse",
+        "query": "board game pieces"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Tabletop Simulator 2.0 update patch notes",
+       "url": "https://www.google.com/search?q=Tabletop+Simulator+2.0+update"
+      },
+      "reply_idea": {
+       "text": "The creator says Tabletop Simulator's 2.0 update has zero AI assets, after community suspicion grew. Trust in that claim will depend on what players can verify.",
+       "accounts_url": "https://x.com/search?q=Tabletop+Simulator+AI+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Tabletop+Simulator+AI+assets&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286160/header.jpg?t=1772387518",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286160/header.jpg?t=1772387518",
+        "page_url": "https://store.steampowered.com/app/286160/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Tabletop Simulator",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Barca_Board_Game_Pieces_on_Board_512x451.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Barca_Board_Game_Pieces_on_Board_512x451.jpg/960px-Barca_Board_Game_Pieces_on_Board_512x451.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=17812068",
+        "source": "openverse",
+        "credit": "Barca Board Game Pieces on Board 512x451 by John M. Alvarado (wikimedia)",
+        "license": "CC BY-SA 3.0",
+        "query": "board game pieces",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286160/ss_203970c1dd0b8985f9f5c59767517bb7144fb6e9.1920x1080.jpg?t=1772387518",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286160/ss_203970c1dd0b8985f9f5c59767517bb7144fb6e9.600x338.jpg?t=1772387518",
+        "page_url": "https://store.steampowered.com/app/286160/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Tabletop Simulator",
+        "score": 9
+       },
+       {
+        "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4NzkyMDMyLWltYWdlLWt3dnYxdnk4LmpwZw.jpg",
+        "thumb": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4NzkyMDMyLWltYWdlLWt3dnYxdnk4LmpwZw.jpg",
+        "page_url": "https://www.rawpixel.com/image/5905808/photo-image-public-domain-free-game",
+        "source": "openverse",
+        "credit": "Free colorful board game pieces by unknown (rawpixel)",
+        "license": "CC0",
+        "query": "board game pieces",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 14624,
+     "cache_read_input_tokens": 0,
+     "output_tokens": 4510,
+     "thinking_tokens": 3414,
+     "cost_usd_equiv": 0.005180000000000001
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 13160,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 1410,
+     "thinking_tokens": 1356,
+     "cost_usd_equiv": 0.00334751
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "12f4b5e913a29915",
+      "title": "People going without heating due to 'diabolical' price of oil",
+      "url": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "published_at": "2026-12-06T00:04:01Z",
+      "post": "Consumer Council data puts 500 litres of home heating oil at £485.36 this week.\n\nThe BBC reports some people are going without heating because of the price.",
+      "reason": "Everyone pays for winter heat, and a concrete price plus people going cold will spark anger and argument.",
+      "card_text": "£485.36 for 500 litres of heating oil",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0d77/live/93250ba0-ef40-11f1-ac9e-c777e43aa98b.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "openverse",
+        "query": "heating oil tank"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Consumer Council weekly heating oil price figures",
+       "url": "https://www.google.com/search?q=Consumer+Council+heating+oil+price+this+week"
+      },
+      "reply_idea": {
+       "text": "£485.36 for 500 litres of heating oil this week, according to the Consumer Council. The BBC reports some people are going without heat because of the cost.",
+       "accounts_url": "https://x.com/search?q=heating+oil+price+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=heating+oil+price+UK%2C+going+without+heating&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/FHKW-Neudorf-Werndorf.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/FHKW-Neudorf-Werndorf.jpg/960px-FHKW-Neudorf-Werndorf.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=12240337",
+        "source": "openverse",
+        "credit": "FHKW-Neudorf-Werndorf by Regelzone (wikimedia)",
+        "license": "CC BY-SA 3.0",
+        "query": "heating oil tank",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Kingsbury_Oil_Depot_-_geograph.org.uk_-_70103.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Kingsbury_Oil_Depot_-_geograph.org.uk_-_70103.jpg/960px-Kingsbury_Oil_Depot_-_geograph.org.uk_-_70103.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=9167815",
+        "source": "openverse",
+        "credit": "Kingsbury Oil Depot - geograph.org.uk - 70103 by Angella Streluk (wikimedia)",
+        "license": "CC BY-SA 2.0",
+        "query": "heating oil tank",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Heizoelkeller.JPG",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Heizoelkeller.JPG/960px-Heizoelkeller.JPG",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=1725350",
+        "source": "openverse",
+        "credit": "Heizoelkeller by No machine-readable author provided. Flux Garden~commonswiki assumed (based on copyright claims). (wikimedia)",
+        "license": "CC BY-SA 2.5",
+        "query": "heating oil tank",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Heating_oil_storage_tank.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Heating_oil_storage_tank.png/960px-Heating_oil_storage_tank.png",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=37728445",
+        "source": "openverse",
+        "credit": "Heating oil storage tank by Centre Tank Ltd, UK (wikimedia)",
+        "license": "CC BY 3.0",
+        "query": "heating oil tank",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 19786,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 1706,
+     "thinking_tokens": 1353,
+     "cost_usd_equiv": 0.004820710000000001
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 47570,
+   "cache_read_input_tokens": 2062,
+   "output_tokens": 7626,
+   "thinking_tokens": 6123,
+   "cost_usd_equiv": 0.013348
+  }
  }
 ]

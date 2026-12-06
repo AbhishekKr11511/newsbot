@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-06T10:30:06Z",
+ "last_run_at": "2026-12-06T14:41:18Z",
  "categories": [
   {
    "id": "gaming",
@@ -14,7 +14,11 @@
    "name": "Trending for everyone"
   }
  ],
- "feed_errors": [],
+ "feed_errors": [
+  "Reuters Media: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=site:reuters.com+media+when:1d",
+  "Reuters Gaming: ReadTimeout: HTTPSConnectionPool(host='news.google.com', port=443): Read timed out. (read timeout=15)",
+  "IGN: ReadTimeout: HTTPSConnectionPool(host='feeds.feedburner.com', port=443): Read timed out. (read timeout=15)"
+ ],
  "card": {
   "handle": "@nomicsexpress",
   "tagline": ""
