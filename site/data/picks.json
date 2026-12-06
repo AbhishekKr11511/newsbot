@@ -9691,5 +9691,496 @@
    "thinking_tokens": 7725,
    "cost_usd_equiv": 0.026198
   }
+ },
+ {
+  "run_at": "2026-12-06T10:30:06Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "cab00098d4f50cfa",
+      "title": "Ninja announces end to regular streaming to focus on raising his daughter",
+      "url": "https://www.dexerto.com/twitch/ninja-announces-end-to-regular-streaming-to-focus-on-raising-his-daughter-3434275/",
+      "source": "Dexerto",
+      "published_at": "2026-12-06T10:03:43Z",
+      "post": "Ninja says he is ending regular streaming to focus on raising his daughter.\n\nFuture streams will be reserved for special occasions, but his weekly sports show continues.",
+      "reason": "Huge streamer name; a career change that fans will have mixed feelings about.",
+      "card_text": "Streams only for special occasions",
+      "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/04/10/ninja-announces-streaming-hiatus-arc-radiers-cheating.jpg?width=1080&quality=75&format=auto",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Tyler Blevins"
+       },
+       {
+        "source": "openverse",
+        "query": "gaming streamer setup"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Ninja's official post or Twitch channel page announcing the change",
+       "url": "https://www.google.com/search?q=Ninja+streaming+special+occasions+daughter"
+      },
+      "reply_idea": {
+       "text": "Ninja is keeping his weekly sports show and only dropping regular streams. For a creator built on live streaming, that is a big change for his audience.",
+       "accounts_url": "https://x.com/search?q=Ninja+stops+streaming+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Ninja+stops+streaming+daughter&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Ninja2019screenshot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/76/Ninja2019screenshot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Ninja2019screenshot.jpg",
+        "source": "wikimedia",
+        "credit": "Tyreek Hill",
+        "license": "CC BY 3.0",
+        "query": "Tyler Blevins",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Ninja_%2852900448126%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/be/Ninja_%2852900448126%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Ninja_(52900448126)_(cropped).jpg",
+        "source": "wikimedia",
+        "credit": "State Farm",
+        "license": "CC BY 2.0",
+        "query": "Tyler Blevins",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Ninja_%2852900448126%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Ninja_%2852900448126%29.jpg/960px-Ninja_%2852900448126%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Ninja_(52900448126).jpg",
+        "source": "wikimedia",
+        "credit": "State Farm",
+        "license": "CC BY 2.0",
+        "query": "Tyler Blevins",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Jess_and_Ninja_%2852900837145%29_%28cropped%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Jess_and_Ninja_%2852900837145%29_%28cropped%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Jess_and_Ninja_(52900837145)_(cropped)_(2).jpg",
+        "source": "wikimedia",
+        "credit": "State Farm",
+        "license": "CC BY 2.0",
+        "query": "Tyler Blevins",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "bd513d3567f7ab3e",
+      "title": "Fortnite Breaks World Record After More Than 19 Million Players Tune in to Drake's Out of Time Concert",
+      "url": "https://www.ign.com/articles/fortnite-breaks-world-record-after-more-than-18-million-players-tune-in-to-drakes-out-of-time-concert",
+      "source": "IGN",
+      "published_at": "2026-12-05T22:09:40Z",
+      "post": "Fortnite says 19 million players joined Drake's Out of Time concert, a new world record.\n\nThe event marked the start of the game's new Fortnite Infinite era.",
+      "reason": "A huge, surprising number tied to a famous rapper and a major game.",
+      "card_text": "19 million players joined one concert",
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/05/fortnite-drake-1796507961935.png",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Fortnite"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Drake musician"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "IGN article headline on the Fortnite world record",
+       "url": "https://www.google.com/search?q=Fortnite+Drake+Out+of+Time+world+record+19+million"
+      },
+      "reply_idea": {
+       "text": "Fortnite says 19 million players joined Drake's Out of Time concert, a new world record. It kicked off the game's Fortnite Infinite era, which launched the same day.",
+       "accounts_url": "https://x.com/search?q=Fortnite+Drake+19+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Fortnite+Drake+19+million+record&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Fortnite_cosplayers_at_Gamescom_2017_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Fortnite_cosplayers_at_Gamescom_2017_%283%29.jpg/960px-Fortnite_cosplayers_at_Gamescom_2017_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Fortnite_cosplayers_at_Gamescom_2017_(3).jpg",
+        "source": "wikimedia",
+        "credit": "Sergey Galyonkin from Berlin, Germany",
+        "license": "CC BY-SA 2.0",
+        "query": "Fortnite",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Drake_Madame_Tussauds_London_Wax_Figure.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Drake_Madame_Tussauds_London_Wax_Figure.jpg/960px-Drake_Madame_Tussauds_London_Wax_Figure.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Drake_Madame_Tussauds_London_Wax_Figure.jpg",
+        "source": "wikimedia",
+        "credit": "Hubert555",
+        "license": "CC BY-SA 4.0",
+        "query": "Drake musician",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Fortnite_F_lettermark_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Fortnite_F_lettermark_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Fortnite_F_lettermark_logo.png",
+        "source": "wikimedia",
+        "credit": "Epic Games",
+        "license": "Public domain",
+        "query": "Fortnite",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Drake_July_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/28/Drake_July_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Drake_July_2016.jpg",
+        "source": "wikimedia",
+        "credit": "The Come Up Show",
+        "license": "CC BY 2.0",
+        "query": "Drake musician",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "5daa13eff2ebde55",
+      "title": "Pokemon gets luxury fashion collection featuring $500 Pikachu heels",
+      "url": "https://www.dexerto.com/pokemon/pokemon-gets-luxury-fashion-collection-featuring-500-pikachu-heels-3434155/",
+      "source": "Dexerto",
+      "published_at": "2026-12-05T11:50:23Z",
+      "post": "A Polygon review says GTA 6's soundtrack falls short in one major way.\n\nIt has hundreds of licensed songs, but very few modern heavy bands and artists.",
+      "reason": "Big franchise and a clear debate: is the soundtrack missing modern rock and metal.",
+      "card_text": "Few modern heavy bands in GTA 6 soundtrack",
+      "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/05/gcds-pokemon.jpg?width=1080&quality=75&format=auto",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Grand Theft Auto"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Rockstar Games"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Polygon article on the GTA 6 soundtrack",
+       "url": "https://www.google.com/search?q=GTA+6+soundtrack+falls+short+Polygon"
+      },
+      "reply_idea": {
+       "text": "GTA 6 has hundreds of licensed songs, but the modern heavy bands are largely missing. Fans who love rock and metal in games will want to weigh in on that.",
+       "accounts_url": "https://x.com/search?q=GTA+6+soundtrack+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=GTA+6+soundtrack+heavy+bands&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+        "page_url": "https://store.steampowered.com/app/3240220/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Grand Theft Auto",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Rockstar_Games_buses_at_E3_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Rockstar_Games_buses_at_E3_2005.jpg/960px-Rockstar_Games_buses_at_E3_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Rockstar_Games_buses_at_E3_2005.jpg",
+        "source": "wikimedia",
+        "credit": "Cian Ginty",
+        "license": "Attribution",
+        "query": "Rockstar Games",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/d61184a98c1cf2db2b08b2999c04b0519e3615bb/ss_d61184a98c1cf2db2b08b2999c04b0519e3615bb.1920x1080.jpg?t=1781187782",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/d61184a98c1cf2db2b08b2999c04b0519e3615bb/ss_d61184a98c1cf2db2b08b2999c04b0519e3615bb.600x338.jpg?t=1781187782",
+        "page_url": "https://store.steampowered.com/app/3240220/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Grand Theft Auto",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/8340fd391012e12be7e4c02e65801a2648a6b60e/ss_8340fd391012e12be7e4c02e65801a2648a6b60e.1920x1080.jpg?t=1781187782",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/8340fd391012e12be7e4c02e65801a2648a6b60e/ss_8340fd391012e12be7e4c02e65801a2648a6b60e.600x338.jpg?t=1781187782",
+        "page_url": "https://store.steampowered.com/app/3240220/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Grand Theft Auto",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 15631,
+     "cache_read_input_tokens": 0,
+     "output_tokens": 4946,
+     "thinking_tokens": 3925,
+     "cost_usd_equiv": 0.0055994
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "cbe7d53b6216417c",
+      "title": "Meta says Australia social media ban hit 1.5 million teen accounts in first year",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc095NnlLdjFMSUJUN09ULVdlWTZkUUFpQVYyMW1VYXpONVNVNmV4TjY5UllTVUxrOGoxSi1GWHRONy1TTnNQcVh1cTNQbG5ULTlaTEcyUzRCNmc3UWxoaWVjNmxSelQta3RXeDhDU29tNmVDYlhhWXlYRWtmcHV5am4tR1lxZThDUmdlREtqQllzVGpoMXg3OWJLZU54bTNJYzh4aXJ1aTJkWVdTdjZzR0JUTmEtSnY0Rzl2LTEyZTFzZVNoQ2F4MA?oc=5",
+      "source": "Reuters Technology",
+      "published_at": "2026-12-06T07:08:39Z",
+      "post": "Meta says Australia's social media ban has hit 1.5 million teen accounts in its first year.\n\nThe figure puts a number on how far the ban reached, and the debate over whether it works is still open.",
+      "reason": "Big name, a clear law-versus-teens tension, and a concrete number people can argue over.",
+      "card_text": "1.5 million teen accounts in year one",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Meta Platforms"
+       },
+       {
+        "source": "openverse",
+        "query": "teenager smartphone"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Meta newsroom post on Australia teen accounts",
+       "url": "https://www.google.com/search?q=Meta+Australia+teen+accounts+1.5+million"
+      },
+      "reply_idea": {
+       "text": "The 1.5 million figure is Meta's own count of teen accounts hit in year one. Whether that shows the ban works is what people are arguing about.",
+       "accounts_url": "https://x.com/search?q=Australia+social+media+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Australia+social+media+ban+teens&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Meta_HQ_2023.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Meta_HQ_2023.png/960px-Meta_HQ_2023.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Meta_HQ_2023.png",
+        "source": "wikimedia",
+        "credit": "InvadingInvader",
+        "license": "CC BY-SA 4.0",
+        "query": "Meta Platforms",
+        "score": 9
+       },
+       {
+        "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHg2OTg5MjQtaW1hZ2Uta3d2eGg5NjkuanBn.jpg",
+        "thumb": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHg2OTg5MjQtaW1hZ2Uta3d2eGg5NjkuanBn.jpg",
+        "page_url": "https://www.rawpixel.com/image/5921379/photo-image-public-domain-student-woman",
+        "source": "openverse",
+        "credit": "Free woman using social media by unknown (rawpixel)",
+        "license": "CC0",
+        "query": "teenager smartphone",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Meta_Platforms_Headquarters_Menlo_Park_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Meta_Platforms_Headquarters_Menlo_Park_California.jpg/960px-Meta_Platforms_Headquarters_Menlo_Park_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Meta_Platforms_Headquarters_Menlo_Park_California.jpg",
+        "source": "wikimedia",
+        "credit": "LPS.1",
+        "license": "CC0",
+        "query": "Meta Platforms",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Keep_in_touch_%2835168590506%29.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Keep_in_touch_%2835168590506%29.jpg/960px-Keep_in_touch_%2835168590506%29.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=146218723",
+        "source": "openverse",
+        "credit": "Keep in touch (35168590506) by Gauthier DELECROIX - 郭天 from Qingdao, China (wikimedia)",
+        "license": "CC BY 2.0",
+        "query": "teenager smartphone",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "8925283b2a21f1ae",
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "source": "TechCrunch",
+      "published_at": "2026-12-05T16:45:11Z",
+      "post": "Nvidia CEO Jensen Huang said \"I do not recall\" 138 times during closed-door congressional testimony, according to TechCrunch.\n\nHe also said \"I don't know\" 122 times, as the probe into him continues.",
+      "reason": "Famous CEO, specific counts of evasive answers, and a live probe people already have opinions on.",
+      "card_text": "\"I do not recall\" 138 times",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Jensen Huang"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Nvidia"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "TechCrunch article on Huang's testimony answers",
+       "url": "https://www.google.com/search?q=TechCrunch+Jensen+Huang+does+not+recall"
+      },
+      "reply_idea": {
+       "text": "Huang's closed-door answers included \"I do not recall\" 138 times and \"I don't know\" 122 times. Lawmakers also pressed him for hours in the Senate.",
+       "accounts_url": "https://x.com/search?q=Jensen+Huang+do+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Jensen+Huang+do+not+recall+testimony&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Jensen_Huang_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Jensen_Huang_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_(cropped).jpg",
+        "source": "wikimedia",
+        "credit": "Prime Minister's Office",
+        "license": "GODL-India",
+        "query": "Jensen Huang",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/NVIDIA_Headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/NVIDIA_Headquarters.jpg/960px-NVIDIA_Headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg",
+        "source": "wikimedia",
+        "credit": "Coolcaesar",
+        "license": "CC BY-SA 4.0",
+        "query": "Nvidia",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/960px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
+        "source": "wikimedia",
+        "credit": "Anderseidesvik",
+        "license": "CC BY-SA 4.0",
+        "query": "Jensen Huang",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Nvidia_SLI_GTX280.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Nvidia_SLI_GTX280.jpg/960px-Nvidia_SLI_GTX280.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Nvidia_SLI_GTX280.jpg",
+        "source": "wikimedia",
+        "credit": "Ростислав Александрович Луценко",
+        "license": "CC BY-SA 4.0",
+        "query": "Nvidia",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "f0e6b1ec073e80fc",
+      "title": "Discuss: Is the 4GB laptop about to make a comeback?",
+      "url": "https://www.windowscentral.com/hardware/laptops/wc-discuss-4gb-laptops-ai-crisis",
+      "source": "Windows Central",
+      "published_at": "2026-12-05T17:00:00Z",
+      "post": "Windows Central asks whether 4GB laptops could make a comeback.\n\nExpert analysts forecast a deepening PC crisis in 2027, with low-end markets as they are now being wiped out.",
+      "reason": "Affects everyday buyers' wallets and PCs, and the 4GB question invites a clear side-taking debate.",
+      "card_text": "A deepening PC crisis in 2027",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/cFA3JdozFrKqNb3FtUwbae-1920-80.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "openverse",
+        "query": "laptop computer"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Windows Central reader discussion on 4GB laptops",
+       "url": "https://www.google.com/search?q=Windows+Central+4GB+laptop+comeback"
+      },
+      "reply_idea": {
+       "text": "Experts say low-end PC markets are being wiped out heading into 2027. Windows Central is asking readers whether 4GB laptops could return as the answer.",
+       "accounts_url": "https://x.com/search?q=4GB+laptop+comeback+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=4GB+laptop+comeback+PC+crisis&f=top"
+      },
+      "images": [
+       {
+        "url": "https://cdn.stocksnap.io/img-thumbs/960w/4O4FZUVSIU.jpg",
+        "thumb": "https://cdn.stocksnap.io/img-thumbs/960w/4O4FZUVSIU.jpg",
+        "page_url": "https://stocksnap.io/photo/laptop-computer-4O4FZUVSIU",
+        "source": "openverse",
+        "credit": "Laptop Computer by Startup Stock Photos (stocksnap)",
+        "license": "CC0",
+        "query": "laptop computer",
+        "score": 9
+       },
+       {
+        "url": "https://cdn.stocksnap.io/img-thumbs/960w/3H0L8CNXUO.jpg",
+        "thumb": "https://cdn.stocksnap.io/img-thumbs/960w/3H0L8CNXUO.jpg",
+        "page_url": "https://stocksnap.io/photo/laptop-computer-3H0L8CNXUO",
+        "source": "openverse",
+        "credit": "Laptop Computer by Marcin Milewski (stocksnap)",
+        "license": "CC0",
+        "query": "laptop computer",
+        "score": 9
+       },
+       {
+        "url": "https://cdn.stocksnap.io/img-thumbs/960w/S6L2DPGXUW.jpg",
+        "thumb": "https://cdn.stocksnap.io/img-thumbs/960w/S6L2DPGXUW.jpg",
+        "page_url": "https://stocksnap.io/photo/laptop-computer-S6L2DPGXUW",
+        "source": "openverse",
+        "credit": "Laptop Computer by Tomasz Bazylinski (stocksnap)",
+        "license": "CC0",
+        "query": "laptop computer",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Data_General_One_Laptop_Computer_Austin_Calhoon_Photograph.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Data_General_One_Laptop_Computer_Austin_Calhoon_Photograph.jpg/960px-Data_General_One_Laptop_Computer_Austin_Calhoon_Photograph.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=26598587",
+        "source": "openverse",
+        "credit": "Data General One Laptop Computer Austin Calhoon Photograph by Austin Calhoon (wikimedia)",
+        "license": "CC BY-SA 3.0",
+        "query": "laptop computer",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 14561,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 4555,
+     "thinking_tokens": 3506,
+     "cost_usd_equiv": 0.00520021
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 21044,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 894,
+     "thinking_tokens": 840,
+     "cost_usd_equiv": 0.004666310000000001
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 51236,
+   "cache_read_input_tokens": 2062,
+   "output_tokens": 10395,
+   "thinking_tokens": 8271,
+   "cost_usd_equiv": 0.015466
+  }
  }
 ]
