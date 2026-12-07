@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-06T18:37:12Z",
+ "last_run_at": "2026-12-07T14:44:25Z",
  "categories": [
   {
    "id": "gaming",
@@ -15,10 +15,8 @@
   }
  ],
  "feed_errors": [
-  "Windows Central: ReadTimeout: HTTPSConnectionPool(host='www.windowscentral.com', port=443): Read timed out. (read timeout=15)",
-  "Polygon: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-  "ET Tech: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-  "YourStory: TimeoutError: feed download took too long"
+  "BBC Technology: ConnectionError: HTTPSConnectionPool(host='feeds.bbci.co.uk', port=443): Max retries exceeded with url: /news/technology/rss.xml (Caused by NameResolutionError(\"HTTPSConnection(host='feeds.bbci.co.uk', port=443): Failed to resolve 'feeds.bbci.co.uk' ([Errno 8] nodename nor servname provided, or not known)\"))",
+  "Reuters Markets: ChunkedEncodingError: Response ended prematurely"
  ],
  "card": {
   "handle": "@nomicsexpress",

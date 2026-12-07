@@ -10779,5 +10779,574 @@
    "thinking_tokens": 8949,
    "cost_usd_equiv": 0.036211
   }
+ },
+ {
+  "run_at": "2026-12-07T14:44:25Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "f7e9c24174d7ad48",
+      "title": "PlayStation 5 console stock is seemingly so low that Sony is currently taking pre-orders on refurbished consoles",
+      "url": "https://www.eurogamer.net/playstation-5-refurbished-pre-orders-sony-direct-store",
+      "source": "Eurogamer",
+      "published_at": "2026-12-07T11:38:50Z",
+      "post": "Sony appears to have run out of new PlayStation 5 consoles on its official Direct store.\n\nAll new units are listed as 'currently unavailable', while refurbished consoles are open for pre-order.",
+      "reason": "Big console name, stock shortage, and buyers paying for refurbished hardware instead.",
+      "card_text": "New PS5s 'currently unavailable'",
+      "image_url": "https://assetsio.gnwcdn.com/refurb-ps5.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "PlayStation 5"
+       },
+       {
+        "source": "openverse",
+        "query": "game console"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "PlayStation Direct page showing new PS5 unavailable",
+       "url": "https://www.google.com/search?q=PlayStation+Direct+PS5+currently+unavailable"
+      },
+      "reply_idea": {
+       "text": "Sony's own store lists every new PS5 as unavailable while refurbished units take pre-orders. Buyers now have to decide whether a refurb is worth it.",
+       "accounts_url": "https://x.com/search?q=PS5+stock+refurbished+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=PS5+stock+refurbished+pre-order&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/PlayStation_5_and_DualSense_with_transparent_background.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/PlayStation_5_and_DualSense_with_transparent_background.png/960px-PlayStation_5_and_DualSense_with_transparent_background.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:PlayStation_5_and_DualSense_with_transparent_background.png",
+        "source": "wikimedia",
+        "credit": "Soberian (this retouched file) Osh33m (original photograph)",
+        "license": "CC BY-SA 4.0",
+        "query": "PlayStation 5",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/3D0_game_console.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/3D0_game_console.jpg/960px-3D0_game_console.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=483288",
+        "source": "openverse",
+        "credit": "3D0 game console by Bidou (take screenshot) ; NaSH (work on image) (wikimedia)",
+        "license": "CC BY-SA 3.0",
+        "query": "game console",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/PlayStation_5_and_DualSense.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/PlayStation_5_and_DualSense.jpg/960px-PlayStation_5_and_DualSense.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:PlayStation_5_and_DualSense.jpg",
+        "source": "wikimedia",
+        "credit": "Osh33m",
+        "license": "CC BY-SA 4.0",
+        "query": "PlayStation 5",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Dendy_Classic-2_Game_console.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Dendy_Classic-2_Game_console.jpg/960px-Dendy_Classic-2_Game_console.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=47737578",
+        "source": "openverse",
+        "credit": "Dendy Classic-2 Game console by Thngs (wikimedia)",
+        "license": "CC BY 2.0",
+        "query": "game console",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "92c0994eb555944a",
+      "title": "Epic Games Boss Doubles Down On AI Use In Fortnite Amid Growing Backlash And Record Player Numbers",
+      "url": "https://www.gamespot.com/articles/epic-games-boss-doubles-down-on-ai-use-in-fortnite-amid-growing-backlash-and-record-player-numbers/",
+      "source": "GameSpot",
+      "published_at": "2026-12-07T14:05:19Z",
+      "post": "Epic Games CEO Tim Sweeney says a rumor that Fortnite will change its pro-AI stance is 'not true whatsoever'.\n\nPlayers are angry over AI accusations against new Fortnite skins, yet the game is posting record player numbers.",
+      "reason": "Named CEO doubling down on AI amid backlash, with record numbers making it messier.",
+      "card_text": "\"Not true whatsoever\"",
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/fortnite-Large.jpeg?w=300",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Fortnite"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Tim Sweeney"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "GameSpot article with Tim Sweeney's AI comments",
+       "url": "https://www.google.com/search?q=Tim+Sweeney+Fortnite+AI+not+true+whatsoever"
+      },
+      "reply_idea": {
+       "text": "Epic's CEO has said the company is all in on AI, and the backlash is over new skins players say were made with it. Fortnite still reports record player numbers.",
+       "accounts_url": "https://x.com/search?q=Tim+Sweeney+AI+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Tim+Sweeney+AI+Fortnite+skins&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Fortnite_cosplayers_at_Gamescom_2017_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Fortnite_cosplayers_at_Gamescom_2017_%283%29.jpg/960px-Fortnite_cosplayers_at_Gamescom_2017_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Fortnite_cosplayers_at_Gamescom_2017_(3).jpg",
+        "source": "wikimedia",
+        "credit": "Sergey Galyonkin from Berlin, Germany",
+        "license": "CC BY-SA 2.0",
+        "query": "Fortnite",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Tim_Sweeney%2C_GDCA_2017_%28portrait_crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Tim_Sweeney%2C_GDCA_2017_%28portrait_crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Tim_Sweeney,_GDCA_2017_(portrait_crop).jpg",
+        "source": "wikimedia",
+        "credit": "Official GDC",
+        "license": "CC BY 2.0",
+        "query": "Tim Sweeney",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Fortnite_F_lettermark_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Fortnite_F_lettermark_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Fortnite_F_lettermark_logo.png",
+        "source": "wikimedia",
+        "credit": "Epic Games",
+        "license": "Public domain",
+        "query": "Fortnite",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Tim_sweeney_GDCA_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/37/Tim_sweeney_GDCA_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Tim_sweeney_GDCA_2017.jpg",
+        "source": "wikimedia",
+        "credit": "Official GDC",
+        "license": "CC BY 2.0",
+        "query": "Tim Sweeney",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "e6b9dc6fc96048bb",
+      "title": "Crusader Kings 3's director admits to using AI to help write its latest DLC and concludes that the main problem is the writing was bad, not how it was written",
+      "url": "https://www.rockpapershotgun.com/crusader-kings-3s-director-admits-to-using-ai-to-help-write-its-latest-dlc-and-concludes-that-the-main-problem-is-the-writing-was-bad-not-how-it-was-written",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-06T17:00:20Z",
+      "post": "Crusader Kings 3's director has admitted using AI to help write its latest DLC, Silk & Silver.\n\nHe says the real problem was that the writing was bad, not how it was written.",
+      "reason": "AI used in game writing, and the director argues the tool is not the problem.",
+      "card_text": "AI helped write Silk & Silver",
+      "image_url": "https://assetsio.gnwcdn.com/crusader-kings-3-silk-and-silver-release-date-01.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Crusader Kings III"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Paradox Interactive"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Silk & Silver DLC Steam store page",
+       "url": "https://www.google.com/search?q=Crusader+Kings+3+Silk+%26+Silver+Steam"
+      },
+      "reply_idea": {
+       "text": "Crusader Kings 3's director says AI helped write its Silk & Silver DLC. He blames the writing itself, so the debate is whether AI use should be disclosed at all.",
+       "accounts_url": "https://x.com/search?q=Crusader+Kings+3+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Crusader+Kings+3+AI+DLC+writing&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158310/8a7e814d13f8e73c0d40471f585ece908f9be282/header.jpg?t=1796026637",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158310/8a7e814d13f8e73c0d40471f585ece908f9be282/header.jpg?t=1796026637",
+        "page_url": "https://store.steampowered.com/app/1158310/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Crusader Kings III",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/E3_2011_-_Paradox_Interactive_booth_%285822671244%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/E3_2011_-_Paradox_Interactive_booth_%285822671244%29.jpg/960px-E3_2011_-_Paradox_Interactive_booth_%285822671244%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:E3_2011_-_Paradox_Interactive_booth_(5822671244).jpg",
+        "source": "wikimedia",
+        "credit": "The Conmunity - Pop Culture Geek from Los Angeles, CA, USA",
+        "license": "CC BY 2.0",
+        "query": "Paradox Interactive",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158310/5a5cc7c6cb732c954fb004bc13f5f82d99653825/ss_5a5cc7c6cb732c954fb004bc13f5f82d99653825.1920x1080.jpg?t=1796026637",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158310/5a5cc7c6cb732c954fb004bc13f5f82d99653825/ss_5a5cc7c6cb732c954fb004bc13f5f82d99653825.600x338.jpg?t=1796026637",
+        "page_url": "https://store.steampowered.com/app/1158310/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Crusader Kings III",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/E3_2011_-_Paradox_Interactive_booth_%285822671036%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/E3_2011_-_Paradox_Interactive_booth_%285822671036%29.jpg/960px-E3_2011_-_Paradox_Interactive_booth_%285822671036%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:E3_2011_-_Paradox_Interactive_booth_(5822671036).jpg",
+        "source": "wikimedia",
+        "credit": "The Conmunity - Pop Culture Geek from Los Angeles, CA, USA",
+        "license": "CC BY 2.0",
+        "query": "Paradox Interactive",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 4,
+     "cache_creation_input_tokens": 17120,
+     "cache_read_input_tokens": 17120,
+     "output_tokens": 5340,
+     "thinking_tokens": 4219,
+     "cost_usd_equiv": 0.0062886
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "2f20601620fdc37f",
+      "title": "DoorDash data breach leaks over 273M users’ addresses",
+      "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+      "source": "TechCrunch",
+      "published_at": "2026-12-07T14:33:53Z",
+      "post": "A data breach has leaked names, home addresses, email addresses and phone numbers for over 273 million DoorDash users.\n\nData breach notification service Have I Been Pwned received a copy of the stolen data.",
+      "reason": "Huge user count and home addresses exposed; privacy fears hit everyone who orders delivery.",
+      "card_text": "273M+ users' home addresses exposed",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "DoorDash"
+       },
+       {
+        "source": "openverse",
+        "query": "delivery bag"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Have I Been Pwned breach listing for DoorDash",
+       "url": "https://www.google.com/search?q=Have+I+Been+Pwned+DoorDash+breach"
+      },
+      "reply_idea": {
+       "text": "The 273M figure comes from a copy of the stolen data given to Have I Been Pwned. It includes names, home and email addresses and phone numbers.",
+       "accounts_url": "https://x.com/search?q=DoorDash+data+breach+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=DoorDash+data+breach+273M&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Bolt_Food_courier_with_delivery_bag.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Bolt_Food_courier_with_delivery_bag.jpg/960px-Bolt_Food_courier_with_delivery_bag.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=128552013",
+        "source": "openverse",
+        "credit": "Bolt Food courier with delivery bag by Alexander Corkhill (wikimedia)",
+        "license": "CC BY 2.0",
+        "query": "delivery bag",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Amazon_Prime_Now_delivery_bags.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Amazon_Prime_Now_delivery_bags.jpg/960px-Amazon_Prime_Now_delivery_bags.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=63567454",
+        "source": "openverse",
+        "credit": "Amazon Prime Now delivery bags by goblinbox_(queen_of_ad_hoc_bento) from Minneapolis, MN, US (wikimedia)",
+        "license": "CC BY 2.0",
+        "query": "delivery bag",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/2023_DoorDash_250_-_Sarah_Stierch_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/2023_DoorDash_250_-_Sarah_Stierch_01.jpg/960px-2023_DoorDash_250_-_Sarah_Stierch_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:2023_DoorDash_250_-_Sarah_Stierch_01.jpg",
+        "source": "wikimedia",
+        "credit": "Missvain",
+        "license": "CC BY 4.0",
+        "query": "DoorDash",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/2022_DoorDash_250_Pace_Truck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/2022_DoorDash_250_Pace_Truck.jpg/960px-2022_DoorDash_250_Pace_Truck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:2022_DoorDash_250_Pace_Truck.jpg",
+        "source": "wikimedia",
+        "credit": "TaurusEmerald",
+        "license": "CC BY-SA 4.0",
+        "query": "DoorDash",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "f2ab25699fe3d61a",
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "source": "TechCrunch",
+      "published_at": "2026-12-07T14:09:15Z",
+      "post": "Tesla and SpaceX have called off their merger talks after failing to agree on valuation.\n\nMusk had called the merger \"a good idea\", but admitted shareholder approval was \"a high hurdle\".",
+      "reason": "Elon Musk's two companies, a public promise that fell apart, and a fan split on the deal.",
+      "card_text": "\"A good idea\" – then called off",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Elon Musk"
+       },
+       {
+        "source": "wikimedia",
+        "query": "SpaceX Starship"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Tesla press or news page on the merger talks ending",
+       "url": "https://www.google.com/search?q=Tesla+SpaceX+merger+talks+called+off"
+      },
+      "reply_idea": {
+       "text": "Musk called the merger a good idea, then admitted shareholder approval was a high hurdle. Talks have now ended and the two companies stay separate.",
+       "accounts_url": "https://x.com/search?q=Tesla+SpaceX+merger+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Tesla+SpaceX+merger+called+off&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Elon_Musk_Colorado_2022_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/99/Elon_Musk_Colorado_2022_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Elon_Musk_Colorado_2022_(cropped2).jpg",
+        "source": "wikimedia",
+        "credit": "U.S. Air Force / Trevor Cokley",
+        "license": "Public domain",
+        "query": "Elon Musk",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Starship_SN16.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Starship_SN16.jpeg/960px-Starship_SN16.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Starship_SN16.jpeg",
+        "source": "wikimedia",
+        "credit": "Lars Plougmann from United States",
+        "license": "CC BY-SA 2.0",
+        "query": "SpaceX Starship",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Elon_Musk_Royal_Society_%28crop2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Elon_Musk_Royal_Society_%28crop2%29.jpg/960px-Elon_Musk_Royal_Society_%28crop2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Elon_Musk_Royal_Society_(crop2).jpg",
+        "source": "wikimedia",
+        "credit": "Debbie Rowe",
+        "license": "CC BY-SA 3.0",
+        "query": "Elon Musk",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/SpaceX_Starship_ignition_during_IFT-5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/SpaceX_Starship_ignition_during_IFT-5.jpg/960px-SpaceX_Starship_ignition_during_IFT-5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:SpaceX_Starship_ignition_during_IFT-5.jpg",
+        "source": "wikimedia",
+        "credit": "Steve Jurvetson",
+        "license": "CC BY 2.0",
+        "query": "SpaceX Starship",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "ab3860f6a0d5d819",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "source": "TechCrunch",
+      "published_at": "2026-12-06T20:29:22Z",
+      "post": "US Attorney General Todd Blanche says Nvidia has not committed any crimes, defending the chip giant on Sunday news shows.\n\nIt comes after Jensen Huang faced a bipartisan Senate hearing, which Saturday Night Live has now mocked.",
+      "reason": "Top government official defending Nvidia after a bruising Senate grilling; people pick sides on Big Tech power.",
+      "card_text": "Nvidia \"hasn't committed any crimes\"",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Jensen Huang"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Nvidia"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Nvidia news page or Senate hearing coverage",
+       "url": "https://www.google.com/search?q=Jensen+Huang+Senate+hearing+Nvidia"
+      },
+      "reply_idea": {
+       "text": "Jensen Huang faced a bipartisan Senate hearing, and now the US Attorney General is publicly defending Nvidia on Sunday news shows.",
+       "accounts_url": "https://x.com/search?q=Nvidia+Todd+Blanche+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Nvidia+Todd+Blanche+crimes&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Jensen_Huang_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Jensen_Huang_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_(cropped).jpg",
+        "source": "wikimedia",
+        "credit": "Prime Minister's Office",
+        "license": "GODL-India",
+        "query": "Jensen Huang",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/NVIDIA_Headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/NVIDIA_Headquarters.jpg/960px-NVIDIA_Headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg",
+        "source": "wikimedia",
+        "credit": "Coolcaesar",
+        "license": "CC BY-SA 4.0",
+        "query": "Nvidia",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Nvidia_SLI_GTX280.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Nvidia_SLI_GTX280.jpg/960px-Nvidia_SLI_GTX280.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Nvidia_SLI_GTX280.jpg",
+        "source": "wikimedia",
+        "credit": "Ростислав Александрович Луценко",
+        "license": "CC BY-SA 4.0",
+        "query": "Nvidia",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/CeBIT_2005_Nvidia_Stand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/CeBIT_2005_Nvidia_Stand.jpg/960px-CeBIT_2005_Nvidia_Stand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:CeBIT_2005_Nvidia_Stand.jpg",
+        "source": "wikimedia",
+        "credit": "Strubbl",
+        "license": "CC BY-SA 4.0",
+        "query": "Nvidia",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 13609,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 3896,
+     "thinking_tokens": 2809,
+     "cost_usd_equiv": 0.00468031
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "9acf0f38c2c7af9a",
+      "title": "YouTube TV raises monthly price to $89.99: What changes for subscribers from January 2027? How can you pay less?",
+      "url": "https://www.livemint.com/technology/youtube-tv-raises-monthly-price-to-89-99-what-changes-for-subscribers-from-january-2027-how-can-you-pay-less-11796639141125.html",
+      "source": "Mint Technology",
+      "published_at": "2026-12-07T10:58:25Z",
+      "post": "YouTube TV is raising the price of its main plan by $7 a month, to $89.99.\n\nNew members pay it straight away. Existing subscribers see the change from 6 January 2027, while cheaper genre-based plans stay the same.",
+      "reason": "A $7 monthly rise on a service many people pay for, with cheaper plans left alone.",
+      "card_text": "+$7 a month, now $89.99",
+      "image_url": "https://www.livemint.com/lm-img/img/2026/12/07/1600x900/logo/youtube_tv_1796640824782_zpkG_1796640824926_AhWf_004a5b41-e8cd-4a4e-871e-d225466c8f53_avXy.png",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "YouTube"
+       },
+       {
+        "source": "openverse",
+        "query": "streaming subscription"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "YouTube TV plans page showing the new $89.99 monthly price",
+       "url": "https://www.google.com/search?q=YouTube+TV+plans+price"
+      },
+      "reply_idea": {
+       "text": "Existing YouTube TV members see the change from 6 January 2027. The cheaper genre-based plans are not changing, so the rise only hits the main package.",
+       "accounts_url": "https://x.com/search?q=YouTube+TV+price+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=YouTube+TV+price+increase&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/YouTube_results_screenshot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/YouTube_results_screenshot.jpg/960px-YouTube_results_screenshot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:YouTube_results_screenshot.jpg",
+        "source": "wikimedia",
+        "credit": "Smile and Learn - English, Rockin Robin Cooks, Nicky's Kitchen",
+        "license": "Public domain",
+        "query": "YouTube",
+        "score": 9
+       },
+       {
+        "url": "https://s0.geograph.org.uk/geophotos/05/59/53/5595380_69751543.jpg",
+        "thumb": "https://s0.geograph.org.uk/geophotos/05/59/53/5595380_69751543.jpg",
+        "page_url": "https://www.geograph.org.uk/photo/5595380",
+        "source": "openverse",
+        "credit": "River Derwent at Slippery Stones by Marathon (geographorguk)",
+        "license": "CC BY-SA 2.0",
+        "query": "streaming subscription",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/YouTube_Availability_2021.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/YouTube_Availability_2021.png/960px-YouTube_Availability_2021.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:YouTube_Availability_2021.png",
+        "source": "wikimedia",
+        "credit": "Wikiperuvian",
+        "license": "CC BY-SA 4.0",
+        "query": "YouTube",
+        "score": 9
+       },
+       {
+        "url": "https://s0.geograph.org.uk/geophotos/05/59/53/5595386_627bedd8.jpg",
+        "thumb": "https://s0.geograph.org.uk/geophotos/05/59/53/5595386_627bedd8.jpg",
+        "page_url": "https://www.geograph.org.uk/photo/5595386",
+        "source": "openverse",
+        "credit": "River Derwent at Slippery Stones by Marathon (geographorguk)",
+        "license": "CC BY-SA 2.0",
+        "query": "streaming subscription",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 21425,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 1758,
+     "thinking_tokens": 1372,
+     "cost_usd_equiv": 0.00517451
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 8,
+   "cache_creation_input_tokens": 52154,
+   "cache_read_input_tokens": 19182,
+   "output_tokens": 10994,
+   "thinking_tokens": 8400,
+   "cost_usd_equiv": 0.016143
+  }
  }
 ]
