@@ -10531,5 +10531,253 @@
    "thinking_tokens": 6123,
    "cost_usd_equiv": 0.013348
   }
+ },
+ {
+  "run_at": "2026-12-06T18:37:12Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "c9c49e41790e6606",
+      "title": "PlayerUnknown Productions are seemingly no more, having filed for bankruptcy mere months after ending development on Prologue: Go Wayback",
+      "url": "https://www.rockpapershotgun.com/playerunknown-productions-are-seemingly-no-more-having-filed-for-bankruptcy-mere-months-after-ending-development-on-prologue-go-wayback",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-06T18:53:00Z",
+      "post": "PlayerUnknown Productions, the studio founded by PUBG creator Brendan Greene, has reportedly filed for bankruptcy.\n\nIt ended development on its early access game Prologue: Go Wayback earlier this year, after cutting staff.",
+      "reason": "PUBG creator's studio collapsing months after a game was cancelled is a big-name story fans will debate.",
+      "card_text": "Bankrupt months after ending Prologue development",
+      "image_url": "https://assetsio.gnwcdn.com/prologue-go-wayback_KBSoguq.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Prologue: Go Wayback"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Brendan Greene"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Steam store page for Prologue: Go Wayback",
+       "url": "https://www.google.com/search?q=Prologue+Go+Wayback+steam+page"
+      },
+      "reply_idea": {
+       "text": "Prologue: Go Wayback was in early access. Its studio cut staff and ended development earlier this year, and now it has reportedly filed for bankruptcy. What happens to the game's players?",
+       "accounts_url": "https://x.com/search?q=PlayerUnknown+Productions+bankruptcy+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=PlayerUnknown+Productions+bankruptcy+Prologue&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2943740/862230cce78633d19b0e89cf013e830d4f26bb52/header.jpg?t=1781718474",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2943740/862230cce78633d19b0e89cf013e830d4f26bb52/header.jpg?t=1781718474",
+        "page_url": "https://store.steampowered.com/app/2943740/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Prologue: Go Wayback",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "a7ff7d04da7a0483",
+      "title": "Power Rangers: Battle for the Grid Suddenly Delisting Across All Platforms",
+      "url": "https://www.ign.com/articles/power-rangers-battle-for-the-grid-suddenly-delisting-across-all-platforms",
+      "source": "IGN",
+      "published_at": "2026-12-06T17:03:42Z",
+      "post": "Power Rangers: Battle for the Grid is being delisted from all platforms, developer nWay has announced.\n\nOnline support for the 2019 fighting game ends later this month.",
+      "reason": "A game being pulled and losing online play is a 'something taken away' story fans react to.",
+      "card_text": "Online support ends later this month",
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/06/power-rangers-battle-for-the-grid-1796576566182.png",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Power Rangers: Battle for the Grid"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Power Rangers"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Steam store page for Power Rangers: Battle for the Grid",
+       "url": "https://www.google.com/search?q=Power+Rangers+Battle+for+the+Grid+steam"
+      },
+      "reply_idea": {
+       "text": "Online support for the 2019 fighting game ends later this month, and it is being delisted everywhere. Should bought games stay playable after delisting?",
+       "accounts_url": "https://x.com/search?q=Battle+for+the+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Battle+for+the+Grid+delisted&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Power_Rangers_new_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Power_Rangers_new_logo.png/960px-Power_Rangers_new_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Power_Rangers_new_logo.png",
+        "source": "wikimedia",
+        "credit": "Արման Հովհաննիսյան 444",
+        "license": "CC BY-SA 4.0",
+        "query": "Power Rangers",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "f2ca6190a357c6f2",
+      "title": "MrBeast contestant falls 43 seconds short of $166K in 100 hour GTA 6 challenge",
+      "url": "https://www.dexerto.com/uncategorized/mrbeast-contestant-falls-43-seconds-short-of-166k-in-100-hour-gta-6-challenge-3434354/",
+      "source": "Dexerto",
+      "published_at": "2026-12-06T17:02:49Z",
+      "post": "A MrBeast contestant fell 43 seconds short of $166,000 in a 100-hour GTA 6 challenge, according to Dexerto.\n\nThe money was for his mom's cake business, and a final police chase decided how much she would take home.",
+      "reason": "A near-miss with a huge prize, a MrBeast name and GTA 6 will split viewers.",
+      "card_text": "Missed $166K by 43 seconds",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Grand Theft Auto"
+       },
+       {
+        "source": "wikimedia",
+        "query": "MrBeast"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "MrBeast GTA 6 100 hour challenge video",
+       "url": "https://www.google.com/search?q=MrBeast+GTA+6+100+hour+challenge"
+      },
+      "reply_idea": {
+       "text": "The 100-hour GTA 6 challenge was for his mom's cake business, and a final police chase set how much she took home. Was a police chase a fair way to decide the prize?",
+       "accounts_url": "https://x.com/search?q=MrBeast+GTA+6+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=MrBeast+GTA+6+challenge+Darius&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+        "page_url": "https://store.steampowered.com/app/3240220/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Grand Theft Auto",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 42,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 295323,
+     "output_tokens": 5273,
+     "thinking_tokens": 4066,
+     "cost_usd_equiv": 0.015544430000000001
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "59c6f2f7c7dfd345",
+      "title": "YouTube is demonetizing AI music",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "source": "The Verge",
+      "published_at": "2026-12-06T16:21:15Z",
+      "post": "YouTube is stopping AI-generated music from earning money across its platforms.\n\nTidal and Deezer have already removed most fully AI-made music from their royalty pools. YouTube is also launching a tool to flag AI imitators of real artists.",
+      "reason": "AI music, creator money and artist likeness are all things people have strong views on.",
+      "card_text": "Tidal and Deezer already pulled AI music",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "YouTube"
+       },
+       {
+        "source": "openverse",
+        "query": "music headphones"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "YouTube Partner Program policies page on AI-generated content",
+       "url": "https://www.google.com/search?q=YouTube+partner+program+policy+AI+generated+content"
+      },
+      "reply_idea": {
+       "text": "Tidal and Deezer already removed most fully AI-made tracks from their royalty pools. YouTube's new likeness tool is aimed at AI copies of real artists, so the fight over who gets paid is growing.",
+       "accounts_url": "https://x.com/search?q=YouTube+AI+music+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=YouTube+AI+music+demonetized&f=top"
+      },
+      "images": []
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 30,
+     "cache_creation_input_tokens": 23732,
+     "cache_read_input_tokens": 186108,
+     "output_tokens": 2680,
+     "thinking_tokens": 2224,
+     "cost_usd_equiv": 0.014603979999999999
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "ccf6e226fd0870c6",
+      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+      "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published_at": "2026-12-06T16:45:42Z",
+      "post": "Iran says women can get motorcycle licences, but only if they wear a hijab.\n\nThe programme also comes with further conditions set by police.",
+      "reason": "Clear rights-versus-rules tension that ordinary people anywhere will want to argue about.",
+      "card_text": "Licences only if women wear a hijab",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/35ff/live/0ed2dac0-f185-11f1-b8ec-f71800d56289.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Tehran"
+       },
+       {
+        "source": "openverse",
+        "query": "motorcycle rider"
+       }
+      ],
+      "screenshot_idea": null,
+      "reply_idea": {
+       "text": "Tehran's programme lets women get motorcycle licences, but the hijab requirement and extra police conditions come with them. Whether that counts as progress is where people are split.",
+       "accounts_url": "https://x.com/search?q=Iran+women+motorcycle+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=Iran+women+motorcycle+licence+hijab&f=top"
+      },
+      "images": []
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 4,
+     "cache_creation_input_tokens": 19742,
+     "cache_read_input_tokens": 21804,
+     "output_tokens": 2996,
+     "thinking_tokens": 2659,
+     "cost_usd_equiv": 0.00606234
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 76,
+   "cache_creation_input_tokens": 43474,
+   "cache_read_input_tokens": 503235,
+   "output_tokens": 10949,
+   "thinking_tokens": 8949,
+   "cost_usd_equiv": 0.036211
+  }
  }
 ]

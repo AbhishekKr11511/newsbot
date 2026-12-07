@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-06T14:41:18Z",
+ "last_run_at": "2026-12-06T18:37:12Z",
  "categories": [
   {
    "id": "gaming",
@@ -15,9 +15,10 @@
   }
  ],
  "feed_errors": [
-  "Reuters Media: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=site:reuters.com+media+when:1d",
-  "Reuters Gaming: ReadTimeout: HTTPSConnectionPool(host='news.google.com', port=443): Read timed out. (read timeout=15)",
-  "IGN: ReadTimeout: HTTPSConnectionPool(host='feeds.feedburner.com', port=443): Read timed out. (read timeout=15)"
+  "Windows Central: ReadTimeout: HTTPSConnectionPool(host='www.windowscentral.com', port=443): Read timed out. (read timeout=15)",
+  "Polygon: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+  "ET Tech: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+  "YourStory: TimeoutError: feed download took too long"
  ],
  "card": {
   "handle": "@nomicsexpress",
