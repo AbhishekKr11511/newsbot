@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-08T10:30:06Z",
+ "last_run_at": "2026-12-08T14:32:15Z",
  "categories": [
   {
    "id": "gaming",
@@ -14,7 +14,9 @@
    "name": "Trending for everyone"
   }
  ],
- "feed_errors": [],
+ "feed_errors": [
+  "Polygon: ConnectionError: ('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer'))"
+ ],
  "card": {
   "handle": "@nomicsexpress",
   "tagline": ""

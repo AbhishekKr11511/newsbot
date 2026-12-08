@@ -13034,5 +13034,287 @@
    "thinking_tokens": 11332,
    "cost_usd_equiv": 0.018964
   }
+ },
+ {
+  "run_at": "2026-12-08T14:32:15Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "e42bc6a0b18fc4be",
+      "title": "GameStop’s Game Informer Vault auction hits $100 million for second time after eBay reversal",
+      "url": "https://www.dexerto.com/entertainment/gamestops-game-informer-vault-auction-hits-100-million-for-second-time-after-ebay-reversal-3434884/",
+      "source": "Dexerto",
+      "published_at": "2026-12-08T13:45:40Z",
+      "post": "GameStop has relisted its Game Informer Vault auction on eBay, and bidding has hit $100 million again.\n\nThe first listing was removed for breaking eBay's rules, and this is the second time bidding has reached $100 million.",
+      "reason": "Huge number plus a platform reversal; GameStop and eBay both draw strong opinions.",
+      "card_text": "$100 million, twice",
+      "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/08/game-informer-vault-gamestop.jpg?width=1080&quality=75&format=auto",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "GameStop"
+       },
+       {
+        "source": "wikimedia",
+        "query": "eBay"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "eBay listing for the Game Informer Vault auction",
+       "url": "https://www.google.com/search?q=Game+Informer+Vault+eBay+auction"
+      },
+      "reply_idea": {
+       "text": "The Game Informer Vault listing was pulled from eBay for policy violations, then relisted and hit $100 million again. Plenty of people will argue about what that bidding says about the market.",
+       "accounts_url": "https://x.com/search?q=Game+Informer+Vault+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Game+Informer+Vault+eBay&f=top"
+      },
+      "images": []
+     },
+     {
+      "article_id": "260a6bd8611c3de7",
+      "title": "Why is Persona 4 Revival's nearly \"impossible\" Switch 2 version shipping three months late? Because of \"a lot of Unreal Engine features\", apparently",
+      "url": "https://www.eurogamer.net/persona-4-revival-switch-2-late-port-unreal",
+      "source": "Eurogamer",
+      "published_at": "2026-12-08T13:04:40Z",
+      "post": "Persona 4 Revival's Switch 2 version is shipping three months after the Xbox, PlayStation and PC releases.\n\nThe reason given is \"a lot of Unreal Engine features\", and Switch 2 owners will wait the longest.",
+      "reason": "Switch 2 owners left waiting, a port called nearly impossible, and passionate Persona fans.",
+      "card_text": "Switch 2 version: three months late",
+      "image_url": "https://assetsio.gnwcdn.com/p4r-rise-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Persona 4 Revival"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Nintendo Switch 2"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Persona 4 Revival Steam store page",
+       "url": "https://www.google.com/search?q=Persona+4+Revival+Steam"
+      },
+      "reply_idea": {
+       "text": "Persona 4 Revival lands on Xbox, PlayStation and PC first, with the Switch 2 version three months later. The developers cite a lot of Unreal Engine features as the reason for the wait.",
+       "accounts_url": "https://x.com/search?q=Persona+4+Revival+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Persona+4+Revival+Switch+2&f=top"
+      },
+      "images": []
+     },
+     {
+      "article_id": "778722c08aa30051",
+      "title": "Leaked Star Wars KOTOR remake screenshots appear ahead of rumoured Game Awards reveal",
+      "url": "https://www.eurogamer.net/kotor-remake-screenshots-star-wars-rpg-saber-aspyr",
+      "source": "Eurogamer",
+      "published_at": "2026-12-08T12:19:50Z",
+      "post": "Screenshots allegedly from the Star Wars: Knights of the Old Republic remake have appeared online.\n\nThe leak comes ahead of the game's rumoured re-reveal at The Game Awards later this week.",
+      "reason": "Major franchise leak right before a rumoured Game Awards reveal.",
+      "card_text": "Leaked screens, rumoured Game Awards reveal",
+      "image_url": "https://assetsio.gnwcdn.com/kotor-remake-trailer-revan.png?width=690&quality=85&format=jpg&auto=webp",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Star Wars Knights of the Old Republic"
+       },
+       {
+        "source": "wikimedia",
+        "query": "The Game Awards"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Leaked KOTOR remake screenshots on Eurogamer",
+       "url": "https://www.google.com/search?q=Star+Wars+KOTOR+remake+leaked+screenshots"
+      },
+      "reply_idea": {
+       "text": "Screenshots allegedly from the KOTOR remake leaked before its rumoured re-reveal at The Game Awards this week. Fans will argue over whether leaks like this ruin the big reveal.",
+       "accounts_url": "https://x.com/search?q=KOTOR+remake+leak+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=KOTOR+remake+leak+screenshots&f=top"
+      },
+      "images": []
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 25157,
+     "cache_read_input_tokens": 0,
+     "output_tokens": 7042,
+     "thinking_tokens": 5927,
+     "cost_usd_equiv": 0.0085526
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "11e5e351eb845485",
+      "title": "Tesla, SpaceX suddenly end mega-merger talks over valuation deadlock",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTW1FcjQ2X05zd2t2bWJFTnBmNzRtYkFUcWVQeDEtaW5yNElTQlhZNjFjV29RR01pSFlTNEJ5VUVCRkotVk82aWlqOFN5a1FEeWhaNURibDhINEVITF9ZRnJvYVM2TEZLSDVzcDlMRlhHc1F0T1otNVhncDZpNGJ6QzhwdEctcTdEdFRUS256emhuQQ?oc=5",
+      "source": "Reuters Technology",
+      "published_at": "2026-12-08T12:17:19Z",
+      "post": "The New York Times is suing Elon Musk's SpaceX for copyright infringement over its AI chatbot Grok.\n\nThe paper says SpaceX used its news articles to train and run Grok, and promotes the chatbot as a news source.",
+      "reason": "Musk, a famous newspaper, and AI copying news articles: a clear fight over who owns the content.",
+      "card_text": "Filed in San Francisco federal court",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "SpaceX"
+       },
+       {
+        "source": "wikimedia",
+        "query": "The New York Times"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "New York Times lawsuit coverage page",
+       "url": "https://www.google.com/search?q=New+York+Times+sues+SpaceX+Grok+copyright"
+      },
+      "reply_idea": {
+       "text": "The lawsuit says Grok was trained and runs on Times articles, while SpaceX promotes it as a news source. It was filed in San Francisco federal court.",
+       "accounts_url": "https://x.com/search?q=NYT+SpaceX+Grok+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=NYT+SpaceX+Grok+lawsuit&f=top"
+      },
+      "images": []
+     },
+     {
+      "article_id": "ccb35e56def0e9c5",
+      "title": "Amazon’s testing delivery robots that will carry packages to your door",
+      "url": "https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr",
+      "source": "The Verge",
+      "published_at": "2026-12-08T14:30:34Z",
+      "post": "Australia Post says a hack has exposed the data of 5 million customers.\n\nWoolworths recently reported a breach of a database holding information on 14 million customers.",
+      "reason": "Millions of ordinary people's personal data exposed, plus a second Australian retailer breach in the news.",
+      "card_text": "Hack exposes 5 million customers",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Australia Post"
+       },
+       {
+        "source": "openverse",
+        "query": "data security padlock"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Australia Post statement on the hack",
+       "url": "https://www.google.com/search?q=Australia+Post+hack+5+million+customers+statement"
+      },
+      "reply_idea": {
+       "text": "Woolworths earlier reported a breach of a database holding information on 14 million customers. Now Australia Post says 5 million customers' data is exposed.",
+       "accounts_url": "https://x.com/search?q=Australia+Post+hack+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Australia+Post+hack&f=top"
+      },
+      "images": []
+     },
+     {
+      "article_id": "fcbd6e3363a53716",
+      "title": "Reddit expands teen protections and recommends Apple’s age verification",
+      "url": "https://9to5mac.com/2026/12/08/reddit-expands-teen-protections-and-recommends-apples-age-verification/",
+      "source": "9to5Mac",
+      "published_at": "2026-12-08T14:11:48Z",
+      "post": "According to 404 Media, New Hampshire's Justice Department is reviewing Apple Watch's new always-listening AI features.\n\nThe review is over recording consent, and Apple has been contacted about how the features fit state law.",
+      "reason": "Always-listening device plus recording consent worries: people feel strongly about being recorded without knowing.",
+      "card_text": "Always-listening AI under state review",
+      "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Reddit-expands-teen-protections-and-recommends-Apples-age-verification.webp?w=1500",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Apple Watch"
+       },
+       {
+        "source": "openverse",
+        "query": "smartwatch on wrist"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "404 Media report on Apple Watch recording review",
+       "url": "https://www.google.com/search?q=404+Media+New+Hampshire+Apple+Watch+recording+consent"
+      },
+      "reply_idea": {
+       "text": "The question is consent. If a watch is always listening, do the people nearby know they are being recorded? New Hampshire is asking Apple how this fits state law.",
+       "accounts_url": "https://x.com/search?q=Apple+Watch+always+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Apple+Watch+always+listening+New+Hampshire&f=top"
+      },
+      "images": []
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 8,
+     "cache_creation_input_tokens": 20514,
+     "cache_read_input_tokens": 65666,
+     "output_tokens": 5273,
+     "thinking_tokens": 4227,
+     "cost_usd_equiv": 0.011343259999999999
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "a12b65637def2410",
+      "title": "Household levy being considered for BBC funding, minister confirms",
+      "url": "https://www.bbc.co.uk/news/articles/cj93r6y2gkgyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published_at": "2026-12-08T12:39:40Z",
+      "post": "The culture secretary has confirmed a household levy is being considered to fund the BBC.\n\nFull-scale commercialisation and general taxation have been ruled out as funding options.",
+      "reason": "The BBC licence fee is a UK lightning rod, and every household has a stake in who pays.",
+      "card_text": "Household levy for BBC funding",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/95f4/live/f5ff5880-f30e-11f1-a094-5fdc692f3e33.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "BBC Broadcasting House"
+       },
+       {
+        "source": "openverse",
+        "query": "television set"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Official TV licence page showing the current fee",
+       "url": "https://www.google.com/search?q=TV+licence+cost+GOV.UK"
+      },
+      "reply_idea": {
+       "text": "Full-scale commercialisation and general taxation are the options ruled out, so a household levy is what is left being weighed. Who should pay for the BBC is the real fight here.",
+       "accounts_url": "https://x.com/search?q=BBC+household+levy+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=BBC+household+levy+funding&f=top"
+      },
+      "images": []
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 6,
+     "cache_creation_input_tokens": 24533,
+     "cache_read_input_tokens": 52159,
+     "output_tokens": 2254,
+     "thinking_tokens": 1872,
+     "cost_usd_equiv": 0.00737429
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 16,
+   "cache_creation_input_tokens": 70204,
+   "cache_read_input_tokens": 117825,
+   "output_tokens": 14569,
+   "thinking_tokens": 12026,
+   "cost_usd_equiv": 0.02727
+  }
  }
 ]
