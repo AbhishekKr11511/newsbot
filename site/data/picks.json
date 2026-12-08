@@ -12473,5 +12473,566 @@
    "thinking_tokens": 9277,
    "cost_usd_equiv": 0.020416
   }
+ },
+ {
+  "run_at": "2026-12-08T10:30:06Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "1ba17fe87bfd8c62",
+      "title": "Someone Hid An Anti-AI Speech In Ubisoft’s New Rayman Game: ‘Devs Are People And Without Devs There Are No Games’",
+      "url": "https://kotaku.com/someone-hid-an-anti-ai-speech-in-ubisofts-new-rayman-game-devs-are-people-and-without-devs-there-are-no-games-2001005663",
+      "source": "Kotaku",
+      "published_at": "2026-12-07T22:44:05Z",
+      "post": "A developer has hidden an anti-AI message in Ubisoft's Rayman Legends Retold, unlocked with a complex cheat code.\n\nThe message reads: \"Devs are people and without devs there are no games.\" It is delivered through the game's text-to-speech accessibility feature.",
+      "reason": "Ubisoft, AI and a hidden message from a developer will split gamers and devs.",
+      "card_text": "\"Without devs, there are no games\"",
+      "image_url": "https://kotaku.com/app/uploads/2024/10/b3c5e1dd19566390d7d868fed0ebf582-1280x720.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Rayman Legends"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Ubisoft"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Rayman Legends Retold news coverage of the hidden anti-AI message",
+       "url": "https://www.google.com/search?q=Rayman+Legends+Retold+hidden+anti-AI+message+cheat+code"
+      },
+      "reply_idea": {
+       "text": "The hidden message is unlocked with a cheat code and read out by text-to-speech. Ubisoft's publisher role is the part players are arguing about, and the AI debate is spreading across the industry.",
+       "accounts_url": "https://x.com/search?q=Rayman+Legends+Retold+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Rayman+Legends+Retold+AI+message&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4084710/4fc23980ce04f33d7dc91bf38d74591ec00015cb/header.jpg?t=1796401127",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4084710/4fc23980ce04f33d7dc91bf38d74591ec00015cb/header.jpg?t=1796401127",
+        "page_url": "https://store.steampowered.com/app/4084710/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Rayman Legends",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Ubisoft2017.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Ubisoft2017.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Ubisoft2017.png",
+        "source": "wikimedia",
+        "credit": "Ubisoft",
+        "license": "Public domain",
+        "query": "Ubisoft",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4084710/264e5b92dfa00b6fdc2cbe3b78be7297867d75c9/ss_264e5b92dfa00b6fdc2cbe3b78be7297867d75c9.1920x1080.jpg?t=1796401127",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4084710/264e5b92dfa00b6fdc2cbe3b78be7297867d75c9/ss_264e5b92dfa00b6fdc2cbe3b78be7297867d75c9.600x338.jpg?t=1796401127",
+        "page_url": "https://store.steampowered.com/app/4084710/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Rayman Legends",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Gamescom_2009_-_Ubisoft_%285070%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Gamescom_2009_-_Ubisoft_%285070%29.jpg/960px-Gamescom_2009_-_Ubisoft_%285070%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Gamescom_2009_-_Ubisoft_(5070).jpg",
+        "source": "wikimedia",
+        "credit": "Raimond Spekking",
+        "license": "CC BY-SA 4.0",
+        "query": "Ubisoft",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "e23e3add2eb27722",
+      "title": "Ex-Blizzard Veteran’s Isometric Battle Royale Game Will Shut Down Just 35 Days After Launch, Following $80 Million Raised And Six Years In Development",
+      "url": "https://kotaku.com/ex-blizzard-veterans-isometric-battle-royale-game-will-shut-down-just-35-days-after-launch-following-80-million-raised-and-six-years-in-development-2001005709",
+      "source": "Kotaku",
+      "published_at": "2026-12-08T06:29:47Z",
+      "post": "Arkheron, an isometric battle royale from an ex-Blizzard veteran, will shut down just 35 days after launch.\n\nIt follows $80 million raised and six years in development.",
+      "reason": "Huge money and years of work ending in 35 days is a shock for players and investors.",
+      "card_text": "$80M raised, shut down 35 days after launch",
+      "image_url": "https://kotaku.com/app/uploads/2026/12/Akheron.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Arkheron"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Blizzard Entertainment"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Arkheron shutdown announcement with the December 31 date",
+       "url": "https://www.google.com/search?q=Arkheron+shutdown+December+31+announcement"
+      },
+      "reply_idea": {
+       "text": "Arkheron reportedly raised $80 million and spent six years in development before its servers close. Players now have a short window to play before the shutdown.",
+       "accounts_url": "https://x.com/search?q=Arkheron+shutdown+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Arkheron+shutdown&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3333850/30aa0db1b4ee4eb19c72add82f8453f17053d309/header.jpg?t=1796697311",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3333850/30aa0db1b4ee4eb19c72add82f8453f17053d309/header.jpg?t=1796697311",
+        "page_url": "https://store.steampowered.com/app/3333850/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Arkheron",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/BlizzardIrvine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/BlizzardIrvine.jpg/960px-BlizzardIrvine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:BlizzardIrvine.jpg",
+        "source": "wikimedia",
+        "credit": "KennethHan",
+        "license": "Public domain",
+        "query": "Blizzard Entertainment",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3333850/42a64d60af20b506400349ddec966b61cf410b56/ss_42a64d60af20b506400349ddec966b61cf410b56.1920x1080.jpg?t=1796697311",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3333850/42a64d60af20b506400349ddec966b61cf410b56/ss_42a64d60af20b506400349ddec966b61cf410b56.600x338.jpg?t=1796697311",
+        "page_url": "https://store.steampowered.com/app/3333850/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Arkheron",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/All-Star_eSports_Arena%2C_Taipei_Game_Show_20190126a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/All-Star_eSports_Arena%2C_Taipei_Game_Show_20190126a.jpg/960px-All-Star_eSports_Arena%2C_Taipei_Game_Show_20190126a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:All-Star_eSports_Arena,_Taipei_Game_Show_20190126a.jpg",
+        "source": "wikimedia",
+        "credit": "Solomon203",
+        "license": "CC BY-SA 4.0",
+        "query": "Blizzard Entertainment",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "e35ccec516ad111f",
+      "title": "Portal 2 co-op has been disabled in new update, and people seem to think it's because of a dangerous new hack",
+      "url": "https://www.eurogamer.net/portal-2-co-op-disabled-source-engine-hacking-rce-exploit",
+      "source": "Eurogamer",
+      "published_at": "2026-12-08T09:20:40Z",
+      "post": "Valve has disabled Portal 2's online co-op feature, Find a Partner, in a small patch released Monday.\n\nPlayers are linking the change to a dangerous new hack, but Valve didn't say why it was removed.",
+      "reason": "Beloved game, silent removal and a hack rumour will get players guessing and arguing.",
+      "card_text": "Find a Partner disabled, no reason given",
+      "image_url": "https://assetsio.gnwcdn.com/portal-2-header_CfZGr99.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Portal 2"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Valve Corporation"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Portal 2 patch notes showing the co-op change",
+       "url": "https://www.google.com/search?q=Portal+2+Find+a+Partner+disabled+patch"
+      },
+      "reply_idea": {
+       "text": "Valve removed Find a Partner in a small patch and hasn't explained why. Players are guessing it's linked to a hack, so the lack of detail is what's fueling the argument.",
+       "accounts_url": "https://x.com/search?q=Portal+2+Find+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Portal+2+Find+a+Partner+disabled&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/faffc0f560786e2f05104a8d2fac837c6969bf13/header.jpg?t=1790187113",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/faffc0f560786e2f05104a8d2fac837c6969bf13/header.jpg?t=1790187113",
+        "page_url": "https://store.steampowered.com/app/620/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Portal 2",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Valve_Lobby_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Valve_Lobby_2016.jpg/960px-Valve_Lobby_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Valve_Lobby_2016.jpg",
+        "source": "wikimedia",
+        "credit": "Tim Eulitz",
+        "license": "CC BY 4.0",
+        "query": "Valve Corporation",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/ss_f3f6787d74739d3b2ec8a484b5c994b3d31ef325.1920x1080.jpg?t=1790187113",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/ss_f3f6787d74739d3b2ec8a484b5c994b3d31ef325.600x338.jpg?t=1790187113",
+        "page_url": "https://store.steampowered.com/app/620/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Portal 2",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Valve_Software_%283080615755%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Valve_Software_%283080615755%29.jpg/960px-Valve_Software_%283080615755%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Valve_Software_(3080615755).jpg",
+        "source": "wikimedia",
+        "credit": "Long Zheng from Melbourne, Australia",
+        "license": "CC BY-SA 2.0",
+        "query": "Valve Corporation",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 20739,
+     "cache_read_input_tokens": 3160,
+     "output_tokens": 5411,
+     "thinking_tokens": 4279,
+     "cost_usd_equiv": 0.0068851
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "b8f4e731b21d464f",
+      "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
+      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "source": "TechCrunch",
+      "published_at": "2026-12-07T21:52:18Z",
+      "post": "Allstate's CEO says a widespread tech outage was 'necessary' and done 'intentionally'.\n\nIn an internal video, leaders discussed security threats but stopped short of confirming a cyberattack.",
+      "reason": "CEO calling an outage intentional, with no cyberattack confirmed, hits a big brand people rely on.",
+      "card_text": "'necessary' and done 'intentionally'",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Allstate"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Allstate's official site or newsroom page on the outage",
+       "url": "https://www.google.com/search?q=Allstate+outage+statement"
+      },
+      "reply_idea": {
+       "text": "Calling an outage 'intentional' without confirming a cyberattack leaves customers guessing what actually happened to their service.",
+       "accounts_url": "https://x.com/search?q=Allstate+outage+CEO+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Allstate+outage+CEO+intentional&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Allstate_store.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Allstate_store.JPG/960px-Allstate_store.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Allstate_store.JPG",
+        "source": "wikimedia",
+        "credit": "Stu pendousmat ( talk)",
+        "license": "CC BY-SA 3.0",
+        "query": "Allstate",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Allstate_Arena%2C_viewed_from_expressway_in_2023_%286283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Allstate_Arena%2C_viewed_from_expressway_in_2023_%286283%29.jpg/960px-Allstate_Arena%2C_viewed_from_expressway_in_2023_%286283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Allstate_Arena,_viewed_from_expressway_in_2023_(6283).jpg",
+        "source": "wikimedia",
+        "credit": "SecretName101",
+        "license": "CC BY 4.0",
+        "query": "Allstate",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Allstate_Arena%2C_viewed_from_expressway_in_2023_%286281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Allstate_Arena%2C_viewed_from_expressway_in_2023_%286281%29.jpg/960px-Allstate_Arena%2C_viewed_from_expressway_in_2023_%286281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Allstate_Arena,_viewed_from_expressway_in_2023_(6281).jpg",
+        "source": "wikimedia",
+        "credit": "SecretName101",
+        "license": "CC BY 4.0",
+        "query": "Allstate",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/1956_Allstate_Scooter_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/1956_Allstate_Scooter_2.jpg/960px-1956_Allstate_Scooter_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:1956_Allstate_Scooter_2.jpg",
+        "source": "wikimedia",
+        "credit": "Chuck Schultz",
+        "license": "CC BY-SA 2.0",
+        "query": "Allstate",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "0079ad501c3fd7ce",
+      "title": "New Hampshire reviews Apple Watch AI features over recording consent concerns",
+      "url": "https://9to5mac.com/2026/12/07/new-hampshire-reviews-apple-watch-ai-features-over-recording-consent-concerns/",
+      "source": "9to5Mac",
+      "published_at": "2026-12-07T22:01:50Z",
+      "post": "New Hampshire's Department of Justice is reviewing Apple Watch's new always-listening AI features, according to 404 Media.\n\nThe review is over recording consent concerns, and Apple has been contacted about how the features fit state law.",
+      "reason": "Always-listening privacy fears about a major device, now under a state legal review.",
+      "card_text": "Always-listening AI features",
+      "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/apple-watch-live-rewind-demo.jpg?quality=82&strip=all&w=1600",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Apple Watch"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "404 Media report on New Hampshire reviewing Apple Watch AI features",
+       "url": "https://www.google.com/search?q=New+Hampshire+Apple+Watch+always+listening+404+Media"
+      },
+      "reply_idea": {
+       "text": "New Hampshire is asking how an always-listening Apple Watch AI feature fits state recording law, including whether people being recorded have consented.",
+       "accounts_url": "https://x.com/search?q=Apple+Watch+always+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Apple+Watch+always+listening+New+Hampshire&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Apple_Watch_Sport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Apple_Watch_Sport.jpg/960px-Apple_Watch_Sport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Apple_Watch_Sport.jpg",
+        "source": "wikimedia",
+        "credit": "thomersch",
+        "license": "CC BY 4.0",
+        "query": "Apple Watch",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Apple_Watch_back_sensors.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Apple_Watch_back_sensors.jpg/960px-Apple_Watch_back_sensors.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Apple_Watch_back_sensors.jpg",
+        "source": "wikimedia",
+        "credit": "Mliu92",
+        "license": "CC BY-SA 3.0",
+        "query": "Apple Watch",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Apple_Watch_Series_7%3B_January_2022_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Apple_Watch_Series_7%3B_January_2022_%2801%29.jpg/960px-Apple_Watch_Series_7%3B_January_2022_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Apple_Watch_Series_7;_January_2022_(01).jpg",
+        "source": "wikimedia",
+        "credit": "MIKI Yoshihito",
+        "license": "CC BY 2.0",
+        "query": "Apple Watch",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Apple_Watch-yellow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Apple_Watch-yellow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Apple_Watch-yellow.jpg",
+        "source": "wikimedia",
+        "credit": "Wiyre Media",
+        "license": "CC BY 2.0",
+        "query": "Apple Watch",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "6727dcd882d80235",
+      "title": "Social media to be banned for under-16s from May",
+      "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published_at": "2026-12-07T22:30:03Z",
+      "post": "The New York Times is suing Musk's SpaceXSI for copyright infringement over AI training.\n\nThe case puts a major newspaper against one of Musk's companies in the fight over training AI on copyrighted work.",
+      "reason": "Musk, the NYT and the AI copyright fight; people will pick sides between publishers and AI firms.",
+      "card_text": "Copyright infringement over AI training",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7ad/live/a86bf040-f28e-11f1-99b6-a35a62fa4264.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Elon Musk"
+       },
+       {
+        "source": "wikimedia",
+        "query": "New York Times"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Court filing or news report on the NYT lawsuit against SpaceXSI",
+       "url": "https://www.google.com/search?q=New+York+Times+SpaceXSI+lawsuit"
+      },
+      "reply_idea": {
+       "text": "The lawsuit is over copyright and AI training, and it names a company connected to Elon Musk. Watch how the court treats news content used to train AI.",
+       "accounts_url": "https://x.com/search?q=New+York+Times+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=New+York+Times+SpaceXSI+lawsuit&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Elon_Musk_Colorado_2022_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/99/Elon_Musk_Colorado_2022_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Elon_Musk_Colorado_2022_(cropped2).jpg",
+        "source": "wikimedia",
+        "credit": "U.S. Air Force / Trevor Cokley",
+        "license": "Public domain",
+        "query": "Elon Musk",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Elon_Musk_Royal_Society_%28crop2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Elon_Musk_Royal_Society_%28crop2%29.jpg/960px-Elon_Musk_Royal_Society_%28crop2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Elon_Musk_Royal_Society_(crop2).jpg",
+        "source": "wikimedia",
+        "credit": "Debbie Rowe",
+        "license": "CC BY-SA 3.0",
+        "query": "Elon Musk",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/New_York_City_%28New_York%2C_USA%29%2C_Times_Square-Duffy_Square_--_2012_--_6380.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/New_York_City_%28New_York%2C_USA%29%2C_Times_Square-Duffy_Square_--_2012_--_6380.jpg/960px-New_York_City_%28New_York%2C_USA%29%2C_Times_Square-Duffy_Square_--_2012_--_6380.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:New_York_City_(New_York,_USA),_Times_Square-Duffy_Square_--_2012_--_6380.jpg",
+        "source": "wikimedia",
+        "credit": "Dietmar Rabich",
+        "license": "CC BY-SA 4.0",
+        "query": "New York Times",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/USAFA_Hosts_Elon_Musk_%28Image_1_of_17%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f4/USAFA_Hosts_Elon_Musk_%28Image_1_of_17%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:USAFA_Hosts_Elon_Musk_(Image_1_of_17)_(cropped).jpg",
+        "source": "wikimedia",
+        "credit": "Justin Pacheco",
+        "license": "Public domain",
+        "query": "Elon Musk",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 17349,
+     "cache_read_input_tokens": 3246,
+     "output_tokens": 5797,
+     "thinking_tokens": 4787,
+     "cost_usd_equiv": 0.006400960000000001
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "5d41b9b99f4b3513",
+      "title": "AI told the BBC how to build and detonate a bomb",
+      "url": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published_at": "2026-12-08T09:51:06Z",
+      "post": "A BBC investigation found AI gave step-by-step details on how to make and detonate a pipe bomb.\n\nThe findings put the spotlight on how easily dangerous instructions can be pulled from AI tools.",
+      "reason": "Shock value plus an AI safety failure that anyone who uses chatbots can understand.",
+      "card_text": "Step-by-step pipe bomb instructions",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d4d5/live/27d96a90-f2d2-11f1-a094-5fdc692f3e33.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "BBC News"
+       },
+       {
+        "source": "openverse",
+        "query": "artificial intelligence chatbot"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "BBC investigation article on AI pipe bomb instructions",
+       "url": "https://www.google.com/search?q=BBC+investigation+AI+told+how+to+build+pipe+bomb"
+      },
+      "reply_idea": {
+       "text": "The BBC investigation found step-by-step details on making and detonating a pipe bomb, produced using AI. The argument now is over who is responsible when AI safety limits fail.",
+       "accounts_url": "https://x.com/search?q=AI+pipe+bomb+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=AI+pipe+bomb+BBC&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/BBC_News_24_set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/cb/BBC_News_24_set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:BBC_News_24_set.jpg",
+        "source": "wikimedia",
+        "credit": "Adele Prince",
+        "license": "CC BY-SA 2.0 uk",
+        "query": "BBC News",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/BBC_News_-_Screenshot_2023-12-18_at_12-25-20_%28Canadian_IP%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/BBC_News_-_Screenshot_2023-12-18_at_12-25-20_%28Canadian_IP%29.png/960px-BBC_News_-_Screenshot_2023-12-18_at_12-25-20_%28Canadian_IP%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:BBC_News_-_Screenshot_2023-12-18_at_12-25-20_(Canadian_IP).png",
+        "source": "wikimedia",
+        "credit": "BBC News",
+        "license": "Public domain",
+        "query": "BBC News",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/BBC_News_World_Divisions_map_3.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/78/BBC_News_World_Divisions_map_3.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:BBC_News_World_Divisions_map_3.png",
+        "source": "wikimedia",
+        "credit": "Dark Tichondrias at English Wikipedia",
+        "license": "CC BY-SA 3.0",
+        "query": "BBC News",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Logo_BBC_Arabic.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Logo_BBC_Arabic.png/960px-Logo_BBC_Arabic.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Logo_BBC_Arabic.png",
+        "source": "wikimedia",
+        "credit": "EEIM",
+        "license": "Public domain",
+        "query": "BBC News",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 21543,
+     "cache_read_input_tokens": 3171,
+     "output_tokens": 2674,
+     "thinking_tokens": 2266,
+     "cost_usd_equiv": 0.00567751
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 59631,
+   "cache_read_input_tokens": 9577,
+   "output_tokens": 13882,
+   "thinking_tokens": 11332,
+   "cost_usd_equiv": 0.018964
+  }
  }
 ]
