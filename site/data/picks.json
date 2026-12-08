@@ -11914,5 +11914,564 @@
    "thinking_tokens": 7493,
    "cost_usd_equiv": 0.045722
   }
+ },
+ {
+  "run_at": "2026-12-08T06:33:33Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "7582054f579d425a",
+      "title": "Gran Turismo Series Producer Says A New Entry Isn’t Coming While GT7 Player Numbers Continue to Grow",
+      "url": "https://kotaku.com/gran-turismo-series-producer-playstation-ps5-sony-first-party-racing-2001005467",
+      "source": "Kotaku",
+      "published_at": "2026-12-07T11:00:50Z",
+      "post": "Gran Turismo's series producer says a new entry isn't coming, even as Gran Turismo 7's player numbers keep growing.\n\nHe says updates since the 2022 launch have left GT7 '85 percent complete'.",
+      "reason": "Fans have waited years for a new Gran Turismo, and the producer's answer is no.",
+      "card_text": "85 percent complete",
+      "image_url": "https://kotaku.com/app/uploads/2026/12/Gran-Turismo-Mazda-RX.jpeg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Gran Turismo 7"
+       },
+       {
+        "source": "wikimedia",
+        "query": "PlayStation 5"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Gran Turismo 7 Steam or PlayStation Store page showing its current player numbers",
+       "url": "https://www.google.com/search?q=Gran+Turismo+7+player+numbers"
+      },
+      "reply_idea": {
+       "text": "Gran Turismo 7 keeps growing, and its producer says updates since 2022 have it at 85 percent complete. Fans still want a new main game. Is updating one game enough?",
+       "accounts_url": "https://x.com/search?q=Gran+Turismo+7+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Gran+Turismo+7+new+entry%2C+GT8&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/PlayStation_5_and_DualSense_with_transparent_background.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/PlayStation_5_and_DualSense_with_transparent_background.png/960px-PlayStation_5_and_DualSense_with_transparent_background.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:PlayStation_5_and_DualSense_with_transparent_background.png",
+        "source": "wikimedia",
+        "credit": "Soberian (this retouched file) Osh33m (original photograph)",
+        "license": "CC BY-SA 4.0",
+        "query": "PlayStation 5",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/PlayStation_5_and_DualSense.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/PlayStation_5_and_DualSense.jpg/960px-PlayStation_5_and_DualSense.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:PlayStation_5_and_DualSense.jpg",
+        "source": "wikimedia",
+        "credit": "Osh33m",
+        "license": "CC BY-SA 4.0",
+        "query": "PlayStation 5",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Black_and_white_Playstation_5_base_edition_with_controller.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Black_and_white_Playstation_5_base_edition_with_controller.png/960px-Black_and_white_Playstation_5_base_edition_with_controller.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Black_and_white_Playstation_5_base_edition_with_controller.png",
+        "source": "wikimedia",
+        "credit": "Howardcorn33",
+        "license": "CC0",
+        "query": "PlayStation 5",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/PlayStation_5_and_DualSense_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/PlayStation_5_and_DualSense_%282%29.jpg/960px-PlayStation_5_and_DualSense_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:PlayStation_5_and_DualSense_(2).jpg",
+        "source": "wikimedia",
+        "credit": "Osh33m",
+        "license": "CC BY-SA 4.0",
+        "query": "PlayStation 5",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "be0a554891875e68",
+      "title": "BlizzCon Will Skip 2027, But Franchise Showcases Will Return",
+      "url": "https://www.gamespot.com/articles/blizzcon-will-skip-2027-but-franchise-showcases-will-return/",
+      "source": "GameSpot",
+      "published_at": "2026-12-07T18:00:00Z",
+      "post": "Blizzard confirms there will be no BlizzCon in 2027, and the fan convention returns in 2028.\n\nFans will still get showcases next year for World of Warcraft, Diablo and Overwatch.",
+      "reason": "Fans lose their yearly convention, and the replacement is a set of showcases.",
+      "card_text": "No BlizzCon in 2027",
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/BlizzCon-Skips-2027.jpg?w=300",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "BlizzCon"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Blizzard Entertainment"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Blizzard's official year-end blog post announcing no BlizzCon in 2027",
+       "url": "https://www.google.com/search?q=Blizzard+year-end+blog+BlizzCon+2027+2028"
+      },
+      "reply_idea": {
+       "text": "BlizzCon 2027 is off, with the next one set for November 2028. Blizzard says WoW, Diablo and Overwatch showcases will fill the gap. Fans are split on whether that is enough.",
+       "accounts_url": "https://x.com/search?q=BlizzCon+2027+skip%2C+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=BlizzCon+2027+skip%2C+BlizzCon+2028&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/BlizzCon_opening_ceremony.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/BlizzCon_opening_ceremony.jpg/960px-BlizzCon_opening_ceremony.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:BlizzCon_opening_ceremony.jpg",
+        "source": "wikimedia",
+        "credit": "tinyfroglet",
+        "license": "CC BY 2.0",
+        "query": "BlizzCon",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/BlizzardIrvine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/BlizzardIrvine.jpg/960px-BlizzardIrvine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:BlizzardIrvine.jpg",
+        "source": "wikimedia",
+        "credit": "KennethHan",
+        "license": "Public domain",
+        "query": "Blizzard Entertainment",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/All-Star_eSports_Arena%2C_Taipei_Game_Show_20190126a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/All-Star_eSports_Arena%2C_Taipei_Game_Show_20190126a.jpg/960px-All-Star_eSports_Arena%2C_Taipei_Game_Show_20190126a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:All-Star_eSports_Arena,_Taipei_Game_Show_20190126a.jpg",
+        "source": "wikimedia",
+        "credit": "Solomon203",
+        "license": "CC BY-SA 4.0",
+        "query": "Blizzard Entertainment",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/BlizzCon_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/BlizzCon_2017.jpg/960px-BlizzCon_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:BlizzCon_2017.jpg",
+        "source": "wikimedia",
+        "credit": "tofuprod",
+        "license": "CC BY-SA 2.0",
+        "query": "BlizzCon",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "1123f059b74556b4",
+      "title": "Power Rangers: Battle for the Grid is being delisted at short notice, will go offline later this month",
+      "url": "https://www.videogameschronicle.com/news/power-rangers-battle-for-the-grid-is-being-delisted-at-short-notice-will-go-offline-later-this-month/",
+      "source": "VGC",
+      "published_at": "2026-12-07T11:21:44Z",
+      "post": "Power Rangers: Battle for the Grid is being delisted at short notice, and will go offline later this month.\n\nIt was due to be pulled at the weekend, but it is still available for now.",
+      "reason": "A game being pulled with little warning is a classic fan-versus-publisher flashpoint.",
+      "card_text": "Offline later this month",
+      "image_url": "https://www.videogameschronicle.com/files/2026/12/power-ranges-battle-for-the-grid.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Power Rangers: Battle for the Grid"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Power Rangers"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Battle for the Grid Steam store page showing delisting status",
+       "url": "https://www.google.com/search?q=Power+Rangers+Battle+for+the+Grid+Steam"
+      },
+      "reply_idea": {
+       "text": "Power Rangers: Battle for the Grid was meant to be delisted at the weekend and is going offline later this month. Short notice like this leaves buyers and fans with little time to react.",
+       "accounts_url": "https://x.com/search?q=Power+Rangers+Battle+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Power+Rangers+Battle+for+the+Grid+delisted&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Power_Rangers_new_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Power_Rangers_new_logo.png/960px-Power_Rangers_new_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Power_Rangers_new_logo.png",
+        "source": "wikimedia",
+        "credit": "Արման Հովհաննիսյան 444",
+        "license": "CC BY-SA 4.0",
+        "query": "Power Rangers",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/San_Diego_Comic-Con_2011_-_Power_Rangers_pose_with_kids_%28Nickelodeon_booth%29_%285977353568%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/San_Diego_Comic-Con_2011_-_Power_Rangers_pose_with_kids_%28Nickelodeon_booth%29_%285977353568%29.jpg/960px-San_Diego_Comic-Con_2011_-_Power_Rangers_pose_with_kids_%28Nickelodeon_booth%29_%285977353568%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:San_Diego_Comic-Con_2011_-_Power_Rangers_pose_with_kids_(Nickelodeon_booth)_(5977353568).jpg",
+        "source": "wikimedia",
+        "credit": "The Conmunity - Pop Culture Geek from Los Angeles, CA, USA",
+        "license": "CC BY 2.0",
+        "query": "Power Rangers",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/William_Shewfelt_as_Power_Rangers_in_January_2021_01.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/William_Shewfelt_as_Power_Rangers_in_January_2021_01.png/960px-William_Shewfelt_as_Power_Rangers_in_January_2021_01.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:William_Shewfelt_as_Power_Rangers_in_January_2021_01.png",
+        "source": "wikimedia",
+        "credit": "Brennan Mejia",
+        "license": "CC BY 3.0",
+        "query": "Power Rangers",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Cast_of_the_Power_Rangers_movie_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Cast_of_the_Power_Rangers_movie_%28cropped%29.jpg/960px-Cast_of_the_Power_Rangers_movie_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Cast_of_the_Power_Rangers_movie_(cropped).jpg",
+        "source": "wikimedia",
+        "credit": "iDominick",
+        "license": "CC BY-SA 2.0",
+        "query": "Power Rangers",
+        "score": 6
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 10,
+     "cache_creation_input_tokens": 17969,
+     "cache_read_input_tokens": 71876,
+     "output_tokens": 5008,
+     "thinking_tokens": 3838,
+     "cost_usd_equiv": 0.00863106
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "556a7988fb22c3e9",
+      "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published_at": "2026-12-08T01:09:29Z",
+      "post": "Nvidia's top lawyer has told Congress how he found out about CEO Jensen Huang's affair with an alleged spy.\n\nHis verdict on that moment: \"Not good.\" Nvidia says the affair has also delayed its financial filing.",
+      "reason": "A CEO affair with an alleged spy, plus a stock-hit company and a quote people will mock or defend.",
+      "card_text": "\"Not good\"",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6fd/live/a36955a0-f29e-11f1-9170-a97d37364e7d.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Jensen Huang"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Nvidia"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Nvidia SEC filing page showing the delayed earnings report",
+       "url": "https://www.google.com/search?q=Nvidia+NT+10-Q+filing+delay"
+      },
+      "reply_idea": {
+       "text": "Nvidia says the affair exposed material weaknesses in its internal financial controls, which is why its filing is delayed. Shares have fallen again.",
+       "accounts_url": "https://x.com/search?q=Jensen+Huang+affair+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Jensen+Huang+affair+Nvidia&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Jensen_Huang_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Jensen_Huang_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_(cropped).jpg",
+        "source": "wikimedia",
+        "credit": "Prime Minister's Office",
+        "license": "GODL-India",
+        "query": "Jensen Huang",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/NVIDIA_Headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/NVIDIA_Headquarters.jpg/960px-NVIDIA_Headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg",
+        "source": "wikimedia",
+        "credit": "Coolcaesar",
+        "license": "CC BY-SA 4.0",
+        "query": "Nvidia",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/960px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
+        "source": "wikimedia",
+        "credit": "Anderseidesvik",
+        "license": "CC BY-SA 4.0",
+        "query": "Jensen Huang",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Nvidia_SLI_GTX280.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Nvidia_SLI_GTX280.jpg/960px-Nvidia_SLI_GTX280.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Nvidia_SLI_GTX280.jpg",
+        "source": "wikimedia",
+        "credit": "Ростислав Александрович Луценко",
+        "license": "CC BY-SA 4.0",
+        "query": "Nvidia",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "e3a51da1110e0b91",
+      "title": "Retail giant Woolworths websites down after new suspected cyberattack",
+      "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published_at": "2026-12-08T06:52:29Z",
+      "post": "Woolworths' websites are down after a suspected new cyberattack on the Australian retail giant.\n\nIt comes days after Woolworths said a database with information on 14 million customers was breached.",
+      "reason": "Second hit in days for a huge retailer, with millions of customers' data already exposed.",
+      "card_text": "14m customers in breached database",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7679/live/184bad30-f2d3-11f1-ab99-9f04c3706548.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Woolworths Group"
+       },
+       {
+        "source": "openverse",
+        "query": "cyberattack laptop"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Woolworths website showing outage or error page",
+       "url": "https://www.google.com/search?q=Woolworths+website+down"
+      },
+      "reply_idea": {
+       "text": "Woolworths said days ago that a database with 14 million customers' information was breached. Now its websites are down again, with a suspected new cyberattack.",
+       "accounts_url": "https://x.com/search?q=Woolworths+cyberattack+14+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Woolworths+cyberattack+14+million&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Woolworths_Camberwell_-_2004_-_Exterior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/20/Woolworths_Camberwell_-_2004_-_Exterior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Woolworths_Camberwell_-_2004_-_Exterior.jpg",
+        "source": "wikimedia",
+        "credit": "The original uploader was Secretlondon at English Wikipedia.",
+        "license": "CC BY-SA 3.0",
+        "query": "Woolworths Group",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Woolworths_-_geograph.org.uk_-_340749.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Woolworths_-_geograph.org.uk_-_340749.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Woolworths_-_geograph.org.uk_-_340749.jpg",
+        "source": "wikimedia",
+        "credit": "Paul McIlroy",
+        "license": "CC BY-SA 2.0",
+        "query": "Woolworths Group",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Caltex_Woolworths_Petrol_Station_From_Curb-side_in_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Caltex_Woolworths_Petrol_Station_From_Curb-side_in_2020.jpg/960px-Caltex_Woolworths_Petrol_Station_From_Curb-side_in_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Caltex_Woolworths_Petrol_Station_From_Curb-side_in_2020.jpg",
+        "source": "wikimedia",
+        "credit": "Printpost",
+        "license": "CC BY-SA 4.0",
+        "query": "Woolworths Group",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Woolworths%2C_Caernarfon_-_geograph.org.uk_-_1367368.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Woolworths%2C_Caernarfon_-_geograph.org.uk_-_1367368.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Woolworths,_Caernarfon_-_geograph.org.uk_-_1367368.jpg",
+        "source": "wikimedia",
+        "credit": "Nigel Mykura",
+        "license": "CC BY-SA 2.0",
+        "query": "Woolworths Group",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "e57a0e6756494c19",
+      "title": "Britain will ban children under 16 from social media platforms from May",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNGs1allBaEhMTVVBdlpPSjlFZ0YwSnU3T2tZQ182NFNIS2FmemxaOTU4cWF4RGdUN2VJNEI4eXZVTjhZWnplN1BhaXNncWUxazVmbTIwdThBZDRYNVVXTmRsSnFscVlYNW5FMUNPV08xUEhUcmVXYTY0WDFmcWFndF91N2k2Rmg3Mklyekd5SVNYbmM?oc=5",
+      "source": "AP Technology",
+      "published_at": "2026-12-08T05:00:00Z",
+      "post": "Britain will ban children under 16 from social media platforms from May.\n\nThe government estimates around 200 services could meet the criteria, including YouTube, Facebook, Instagram, Snapchat and TikTok.",
+      "reason": "Affects every parent and teen, and the list of covered apps is huge.",
+      "card_text": "About 200 services could be covered",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "openverse",
+        "query": "teenager smartphone"
+       },
+       {
+        "source": "wikimedia",
+        "query": "TikTok"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "UK government page on the under-16 social media ban",
+       "url": "https://www.google.com/search?q=UK+under-16+social+media+ban+gov.uk"
+      },
+      "reply_idea": {
+       "text": "The government estimates about 200 services could fall under the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.",
+       "accounts_url": "https://x.com/search?q=UK+under-16+social+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=UK+under-16+social+media+ban&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/TikTok_app.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/TikTok_app.jpg/960px-TikTok_app.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:TikTok_app.jpg",
+        "source": "wikimedia",
+        "credit": "Solen Feyissa",
+        "license": "CC BY-SA 2.0",
+        "query": "TikTok",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Screenshot_of_TikTok_announcing_the_app_being_unbanned_in_the_United_States.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/81/Screenshot_of_TikTok_announcing_the_app_being_unbanned_in_the_United_States.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Screenshot_of_TikTok_announcing_the_app_being_unbanned_in_the_United_States.png",
+        "source": "wikimedia",
+        "credit": "TikTok",
+        "license": "Public domain",
+        "query": "TikTok",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/TikTok_Short_Film_Competition_Venue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/TikTok_Short_Film_Competition_Venue.jpg/960px-TikTok_Short_Film_Competition_Venue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:TikTok_Short_Film_Competition_Venue.jpg",
+        "source": "wikimedia",
+        "credit": "Nik Kranjec",
+        "license": "CC BY-SA 4.0",
+        "query": "TikTok",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 4,
+     "cache_creation_input_tokens": 18346,
+     "cache_read_input_tokens": 20408,
+     "output_tokens": 4871,
+     "thinking_tokens": 3854,
+     "cost_usd_equiv": 0.00685818
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "b65c99e9c229445d",
+      "title": "I save £10k a year in childcare by crossing the border",
+      "url": "https://www.bbc.co.uk/news/articles/ck0530r0j52go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "published_at": "2026-12-07T14:52:24Z",
+      "post": "Energy bills are predicted to rise by more than 15% in January, when the price cap that sets what most UK households pay goes up.\n\nBritain already has some of the highest energy bills in Europe, and millions of families face the increase.",
+      "reason": "Price rise almost every UK household pays, with a big percentage and a cost-of-living angle.",
+      "card_text": "Predicted rise: more than 15%",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9a28/live/d8e34ef0-efe9-11f1-94e8-f5fc2bd6120d.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "openverse",
+        "query": "gas meter"
+       },
+       {
+        "source": "wikimedia",
+        "query": "United Kingdom"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Official energy price cap announcement page for January 2027",
+       "url": "https://www.google.com/search?q=energy+price+cap+January+2027"
+      },
+      "reply_idea": {
+       "text": "The price cap limits what suppliers can charge per unit of energy, so a rise of this size reaches almost every household bill in January.",
+       "accounts_url": "https://x.com/search?q=energy+price+cap+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=energy+price+cap+January&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Great_Britain_Snowy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Great_Britain_Snowy.jpg/960px-Great_Britain_Snowy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Great_Britain_Snowy.jpg",
+        "source": "wikimedia",
+        "credit": "NASA image by Jeff Schmaltz, MODIS Rapid Response Team, Goddard Space Flight Center.",
+        "license": "Public domain",
+        "query": "United Kingdom",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Palace_of_Westminster_from_the_dome_on_Methodist_Central_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Palace_of_Westminster_from_the_dome_on_Methodist_Central_Hall.jpg/960px-Palace_of_Westminster_from_the_dome_on_Methodist_Central_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_from_the_dome_on_Methodist_Central_Hall.jpg",
+        "source": "wikimedia",
+        "credit": "Colin",
+        "license": "CC BY-SA 4.0",
+        "query": "United Kingdom",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Supreme_Court_of_the_United_Kingdom_Stairwell_3%2C_London%2C_UK_-_Diliff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Supreme_Court_of_the_United_Kingdom_Stairwell_3%2C_London%2C_UK_-_Diliff.jpg/960px-Supreme_Court_of_the_United_Kingdom_Stairwell_3%2C_London%2C_UK_-_Diliff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_the_United_Kingdom_Stairwell_3,_London,_UK_-_Diliff.jpg",
+        "source": "wikimedia",
+        "credit": "Diliff",
+        "license": "CC BY-SA 3.0",
+        "query": "United Kingdom",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/St_Raphael%27s_Interior_1%2C_Kingston%2C_Surrey%2C_UK_-_Diliff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/St_Raphael%27s_Interior_1%2C_Kingston%2C_Surrey%2C_UK_-_Diliff.jpg/960px-St_Raphael%27s_Interior_1%2C_Kingston%2C_Surrey%2C_UK_-_Diliff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:St_Raphael%27s_Interior_1,_Kingston,_Surrey,_UK_-_Diliff.jpg",
+        "source": "wikimedia",
+        "credit": "Diliff",
+        "license": "CC BY-SA 3.0",
+        "query": "United Kingdom",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 19693,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 1956,
+     "thinking_tokens": 1585,
+     "cost_usd_equiv": 0.004927109999999999
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 16,
+   "cache_creation_input_tokens": 56008,
+   "cache_read_input_tokens": 93315,
+   "output_tokens": 11835,
+   "thinking_tokens": 9277,
+   "cost_usd_equiv": 0.020416
+  }
  }
 ]
