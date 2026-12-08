@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-07T14:44:25Z",
+ "last_run_at": "2026-12-07T18:36:02Z",
  "categories": [
   {
    "id": "gaming",
@@ -15,8 +15,11 @@
   }
  ],
  "feed_errors": [
-  "BBC Technology: ConnectionError: HTTPSConnectionPool(host='feeds.bbci.co.uk', port=443): Max retries exceeded with url: /news/technology/rss.xml (Caused by NameResolutionError(\"HTTPSConnection(host='feeds.bbci.co.uk', port=443): Failed to resolve 'feeds.bbci.co.uk' ([Errno 8] nodename nor servname provided, or not known)\"))",
-  "Reuters Markets: ChunkedEncodingError: Response ended prematurely"
+  "AP Technology: ReadTimeout: HTTPSConnectionPool(host='news.google.com', port=443): Read timed out. (read timeout=15)",
+  "Reuters Chips: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=site:reuters.com+(chip+OR+semiconductor+OR+Nvidia+OR+TSMC+OR+DRAM)+when:1d",
+  "IGN: ChunkedEncodingError: Response ended prematurely",
+  "Kotaku: TimeoutError: feed download took too long",
+  "Reuters Business: ReadTimeout: HTTPSConnectionPool(host='news.google.com', port=443): Read timed out. (read timeout=15)"
  ],
  "card": {
   "handle": "@nomicsexpress",

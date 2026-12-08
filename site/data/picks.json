@@ -11348,5 +11348,571 @@
    "thinking_tokens": 8400,
    "cost_usd_equiv": 0.016143
   }
+ },
+ {
+  "run_at": "2026-12-07T18:36:02Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "b9f9df2d0a2defdc",
+      "title": "Gen-AI \"may have been used\" in EA's Iron Man, the game's confusing Steam disclosure says",
+      "url": "https://www.eurogamer.net/gen-ai-may-have-been-used-ea-iron-man",
+      "source": "Eurogamer",
+      "published_at": "2026-12-07T17:57:40Z",
+      "post": "EA says its Iron Man game may have used generative AI, based on a vague disclosure on its Steam page.\n\nThe page appears to have since dropped the generative AI wording altogether.",
+      "reason": "EA, Marvel and AI together; the vague wording and quiet edit invite argument.",
+      "card_text": "\"Generative AI may have been used\"",
+      "image_url": "https://assetsio.gnwcdn.com/Iron-man-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Marvel's Iron Man"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Electronic Arts"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Steam store page with the generative AI disclosure for Marvel's Iron Man",
+       "url": "https://www.google.com/search?q=Marvel%27s+Iron+Man+Steam+generative+AI+disclosure"
+      },
+      "reply_idea": {
+       "text": "The Steam disclosure only says generative AI 'may have been used' in pre-rendered or live-generated content. Players want a clear answer, not a maybe.",
+       "accounts_url": "https://x.com/search?q=EA+Iron+Man+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=EA+Iron+Man+generative+AI&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/E3_XBox_Press_Briefing_Celebrity_Green_Room_26_MS_05_2004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/E3_XBox_Press_Briefing_Celebrity_Green_Room_26_MS_05_2004.jpg/960px-E3_XBox_Press_Briefing_Celebrity_Green_Room_26_MS_05_2004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:E3_XBox_Press_Briefing_Celebrity_Green_Room_26_MS_05_2004.jpg",
+        "source": "wikimedia",
+        "credit": "Microsoft",
+        "license": "CC BY-SA 4.0",
+        "query": "Electronic Arts",
+        "score": null
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2494670/7695c55fa94c922dbecd205f57f5c54615c71c69/ss_7695c55fa94c922dbecd205f57f5c54615c71c69.1920x1080.jpg?t=1796670109",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2494670/7695c55fa94c922dbecd205f57f5c54615c71c69/ss_7695c55fa94c922dbecd205f57f5c54615c71c69.600x338.jpg?t=1796670109",
+        "page_url": "https://store.steampowered.com/app/2494670/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Marvel's Iron Man",
+        "score": null
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/EA_Building_RedwoodShores.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/EA_Building_RedwoodShores.JPG/960px-EA_Building_RedwoodShores.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:EA_Building_RedwoodShores.JPG",
+        "source": "wikimedia",
+        "credit": "Eliot Lash",
+        "license": "CC BY-SA 3.0",
+        "query": "Electronic Arts",
+        "score": null
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2494670/e3c114046fbc33ae4c27dfa6ac4035e1ae85e897/ss_e3c114046fbc33ae4c27dfa6ac4035e1ae85e897.1920x1080.jpg?t=1796670109",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2494670/e3c114046fbc33ae4c27dfa6ac4035e1ae85e897/ss_e3c114046fbc33ae4c27dfa6ac4035e1ae85e897.600x338.jpg?t=1796670109",
+        "page_url": "https://store.steampowered.com/app/2494670/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Marvel's Iron Man",
+        "score": null
+       }
+      ]
+     },
+     {
+      "article_id": "a6dc69eea1cd2368",
+      "title": "Steam Event ‘Games Without AI’ Accused Of Using AI To Create Its Marketing Material",
+      "url": "https://kotaku.com/games-without-ai-co-organizers-steam-event-pirate-pr-canva-2001005493",
+      "source": "Kotaku",
+      "published_at": "2026-12-07T13:00:20Z",
+      "post": "Indie developers say the newsletters for a third-party Steam event called Games Without AI were made with generative AI.\n\nThe event is meant to celebrate human-made games.",
+      "reason": "Irony of an anti-AI event allegedly using AI; indie devs are already angry.",
+      "card_text": "Anti-AI event, AI-made newsletters",
+      "image_url": "https://kotaku.com/app/uploads/2026/12/Games-Without-AI-official-logo-on-official-Steam-store-background-1280x720.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Steam (service)"
+       },
+       {
+        "source": "openverse",
+        "query": "newsletter email"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Games Without AI event page on Steam",
+       "url": "https://www.google.com/search?q=Games+Without+AI+Steam+event"
+      },
+      "reply_idea": {
+       "text": "The event sells itself as celebrating human-made games, which is why indie developers are angry about AI-made newsletters promoting it.",
+       "accounts_url": "https://x.com/search?q=Games+Without+AI+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Games+Without+AI+Steam+AI+newsletter&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Krupp_0-8-0T_Industrial_steam_engine_%28No_1751%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Krupp_0-8-0T_Industrial_steam_engine_%28No_1751%29.jpg/960px-Krupp_0-8-0T_Industrial_steam_engine_%28No_1751%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Krupp_0-8-0T_Industrial_steam_engine_(No_1751).jpg",
+        "source": "wikimedia",
+        "credit": "Martinvl",
+        "license": "CC BY-SA 4.0",
+        "query": "Steam (service)",
+        "score": null
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Steam_locomotive_work.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Steam_locomotive_work.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Steam_locomotive_work.gif",
+        "source": "wikimedia",
+        "credit": "Panther",
+        "license": "CC BY-SA 3.0",
+        "query": "Steam (service)",
+        "score": null
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/STEAM_haupt.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f2/STEAM_haupt.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:STEAM_haupt.png",
+        "source": "wikimedia",
+        "credit": "Valve",
+        "license": "Public domain",
+        "query": "Steam (service)",
+        "score": null
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/New_steam_chat.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/cb/New_steam_chat.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:New_steam_chat.png",
+        "source": "wikimedia",
+        "credit": "Valve",
+        "license": "Public domain",
+        "query": "Steam (service)",
+        "score": null
+       }
+      ]
+     },
+     {
+      "article_id": "c1ae051d48c4b77b",
+      "title": "Players Are Saying Hoyoverse’s New AI-Riddled Game Looks A Lot Like Animal Crossing",
+      "url": "https://kotaku.com/petit-planet-hoyoverses-ai-riddled-game-animal-crossing-nintendo-2001005453",
+      "source": "Kotaku",
+      "published_at": "2026-12-07T11:30:26Z",
+      "post": "Players say Hoyoverse's new game Petit Planet looks a lot like Animal Crossing.\n\nIt is also drawing controversy for its AI non-player characters.",
+      "reason": "Copycat accusations plus AI characters; a big studio and a famous rival game.",
+      "card_text": "\"Looks a lot like Animal Crossing\"",
+      "image_url": "https://kotaku.com/app/uploads/2026/12/petit-planet2.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Petit Planet"
+       },
+       {
+        "source": "wikimedia",
+        "query": "HoYoverse"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Side-by-side Petit Planet and Animal Crossing gameplay clips",
+       "url": "https://www.google.com/search?q=Petit+Planet+Animal+Crossing+comparison"
+      },
+      "reply_idea": {
+       "text": "Players are comparing Petit Planet to Animal Crossing, and its AI non-player characters are adding to the controversy over how much AI is too much in games.",
+       "accounts_url": "https://x.com/search?q=Petit+Planet+Animal+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Petit+Planet+Animal+Crossing&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/%E7%B1%B3%E5%93%88%E6%B8%B8%E7%8E%B0%E6%80%BB%E9%83%A8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/%E7%B1%B3%E5%93%88%E6%B8%B8%E7%8E%B0%E6%80%BB%E9%83%A8.jpg/960px-%E7%B1%B3%E5%93%88%E6%B8%B8%E7%8E%B0%E6%80%BB%E9%83%A8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:%E7%B1%B3%E5%93%88%E6%B8%B8%E7%8E%B0%E6%80%BB%E9%83%A8.jpg",
+        "source": "wikimedia",
+        "credit": "李汉宗（Lhzss8）",
+        "license": "CC BY-SA 4.0",
+        "query": "HoYoverse",
+        "score": null
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/HoYoverse_banner_and_TWTC_Exhibition_Hall_name_plate_20240729.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/HoYoverse_banner_and_TWTC_Exhibition_Hall_name_plate_20240729.jpg/960px-HoYoverse_banner_and_TWTC_Exhibition_Hall_name_plate_20240729.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:HoYoverse_banner_and_TWTC_Exhibition_Hall_name_plate_20240729.jpg",
+        "source": "wikimedia",
+        "credit": "Solomon203",
+        "license": "CC BY-SA 4.0",
+        "query": "HoYoverse",
+        "score": null
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/MSI_Mag_Force_112R_and_Acer_XV322QK_V_at_HoYoverse_booth_stage_20240728.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/MSI_Mag_Force_112R_and_Acer_XV322QK_V_at_HoYoverse_booth_stage_20240728.jpg/960px-MSI_Mag_Force_112R_and_Acer_XV322QK_V_at_HoYoverse_booth_stage_20240728.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:MSI_Mag_Force_112R_and_Acer_XV322QK_V_at_HoYoverse_booth_stage_20240728.jpg",
+        "source": "wikimedia",
+        "credit": "Solomon203",
+        "license": "CC BY-SA 4.0",
+        "query": "HoYoverse",
+        "score": null
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Mihoyo_wordmark_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Mihoyo_wordmark_logo.png/960px-Mihoyo_wordmark_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Mihoyo_wordmark_logo.png",
+        "source": "wikimedia",
+        "credit": "miHoYo",
+        "license": "Public domain",
+        "query": "HoYoverse",
+        "score": null
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 44,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 454256,
+     "output_tokens": 5429,
+     "thinking_tokens": 4345,
+     "cost_usd_equiv": 0.018805459999999996
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "d47625a303355002",
+      "title": "The $3.5 trillion SpaceX-Tesla megamerger is dead before it even really started",
+      "url": "https://www.theverge.com/transportation/1051196/tesla-spacex-merger-ends-elon-musk-conflict",
+      "source": "The Verge",
+      "published_at": "2026-12-07T15:44:09Z",
+      "post": "Tesla and SpaceX have called off their merger talks after failing to agree on valuation.\n\nMusk had called the merger \"a good idea\", but admitted shareholder approval was \"a high hurdle\".",
+      "reason": "Musk, Tesla and SpaceX together make a $3.5 trillion deal collapse, with a CEO who called it a good idea.",
+      "card_text": "\"A high hurdle\" – Musk on shareholder approval",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Elon Musk"
+       },
+       {
+        "source": "wikimedia",
+        "query": "SpaceX Starship"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Tesla SEC filing announcing end of SpaceX merger talks",
+       "url": "https://www.google.com/search?q=Tesla+SpaceX+merger+talks+ended+SEC+filing"
+      },
+      "reply_idea": {
+       "text": "Both companies' special committees could not agree on terms, according to their SEC filing. Musk himself admitted shareholder approval would be 'a high hurdle'.",
+       "accounts_url": "https://x.com/search?q=Tesla+SpaceX+merger+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Tesla+SpaceX+merger+called+off&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Elon_Musk_Colorado_2022_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/99/Elon_Musk_Colorado_2022_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Elon_Musk_Colorado_2022_(cropped2).jpg",
+        "source": "wikimedia",
+        "credit": "U.S. Air Force / Trevor Cokley",
+        "license": "Public domain",
+        "query": "Elon Musk",
+        "score": null
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Starship_SN16.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Starship_SN16.jpeg/960px-Starship_SN16.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Starship_SN16.jpeg",
+        "source": "wikimedia",
+        "credit": "Lars Plougmann from United States",
+        "license": "CC BY-SA 2.0",
+        "query": "SpaceX Starship",
+        "score": null
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Elon_Musk_Royal_Society_%28crop2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Elon_Musk_Royal_Society_%28crop2%29.jpg/960px-Elon_Musk_Royal_Society_%28crop2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Elon_Musk_Royal_Society_(crop2).jpg",
+        "source": "wikimedia",
+        "credit": "Debbie Rowe",
+        "license": "CC BY-SA 3.0",
+        "query": "Elon Musk",
+        "score": null
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/SpaceX_Starship_ignition_during_IFT-5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/SpaceX_Starship_ignition_during_IFT-5.jpg/960px-SpaceX_Starship_ignition_during_IFT-5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:SpaceX_Starship_ignition_during_IFT-5.jpg",
+        "source": "wikimedia",
+        "credit": "Steve Jurvetson",
+        "license": "CC BY 2.0",
+        "query": "SpaceX Starship",
+        "score": null
+       }
+      ]
+     },
+     {
+      "article_id": "5d8674447ee8e02d",
+      "title": "Tesla, SpaceX end merger talks: mapping Musk's vast business empire",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMktteFJWcTgyODRtdHhyRFJaYTFSVWszUVNGNmI0U3BXN1Q0V01ZWWlFRXQ4czZPeVo5Z2EzSWNXTk5OMnplMW9idlVMaEhLdVQyRXpMYUs0ME5vNlk2eC1VYWpUalVkV0tkMEphYU1jN2tVY2lXT0dSWDdOTDhOZ2s5Rkh4cjczRzFqWGNvTUJGT0VHbjVWTEY2NjBzNUF5a2Rsck5NSGkxaVVicW83c1paQnNsMUJvc015ck4zSUdUajFBd3l1X2lB?oc=5",
+      "source": "Reuters Technology",
+      "published_at": "2026-12-07T18:02:27Z",
+      "post": "Nvidia shares fell again after the chipmaker delayed its financial filing.\n\nIt says the weaknesses behind the delay relate to CEO Jensen Huang's affair and other policy violations.",
+      "reason": "A CEO affair tied to a delayed financial filing at the world's biggest chipmaker hits investors and fans alike.",
+      "card_text": "Filing delayed over Huang's affair",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Jensen Huang"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Nvidia"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Nvidia investor relations page with filings and notices",
+       "url": "https://www.google.com/search?q=Nvidia+investor+relations+filings+delay+notice"
+      },
+      "reply_idea": {
+       "text": "Nvidia says the weaknesses that delayed its filing relate to Huang's affair and other policy violations. Shares kept falling after the news.",
+       "accounts_url": "https://x.com/search?q=Nvidia+Huang+affair+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Nvidia+Huang+affair+filing+delay&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Jensen_Huang_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Jensen_Huang_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_(cropped).jpg",
+        "source": "wikimedia",
+        "credit": "Prime Minister's Office",
+        "license": "GODL-India",
+        "query": "Jensen Huang",
+        "score": null
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/NVIDIA_Headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/NVIDIA_Headquarters.jpg/960px-NVIDIA_Headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg",
+        "source": "wikimedia",
+        "credit": "Coolcaesar",
+        "license": "CC BY-SA 4.0",
+        "query": "Nvidia",
+        "score": null
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/960px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
+        "source": "wikimedia",
+        "credit": "Anderseidesvik",
+        "license": "CC BY-SA 4.0",
+        "query": "Jensen Huang",
+        "score": null
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Nvidia_SLI_GTX280.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Nvidia_SLI_GTX280.jpg/960px-Nvidia_SLI_GTX280.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Nvidia_SLI_GTX280.jpg",
+        "source": "wikimedia",
+        "credit": "Ростислав Александрович Луценко",
+        "license": "CC BY-SA 4.0",
+        "query": "Nvidia",
+        "score": null
+       }
+      ]
+     },
+     {
+      "article_id": "01fef3f40621ebba",
+      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "source": "TechCrunch",
+      "published_at": "2026-12-07T15:47:33Z",
+      "post": "OpenAI is asking a court to dismiss the Tumbler Ridge school shooting lawsuits, saying it does not accept legal responsibility.\n\nThe request comes days after a federal judge refused to keep excerpts of ChatGPT conversations sealed.",
+      "reason": "AI chatbot linked to a school shooting lawsuit, plus a judge exposing ChatGPT conversations, is a clear privacy and safety fight.",
+      "card_text": "Judge rejects bid to seal ChatGPT chats",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "OpenAI"
+       },
+       {
+        "source": "wikimedia",
+        "query": "ChatGPT"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Coverage of the Tumbler Ridge OpenAI lawsuit ruling",
+       "url": "https://www.google.com/search?q=Tumbler+Ridge+OpenAI+lawsuit+motion+to+dismiss"
+      },
+      "reply_idea": {
+       "text": "The judge rejected OpenAI's bid to keep excerpts of ChatGPT conversations under seal. OpenAI now argues it is not legally responsible for the lawsuits.",
+       "accounts_url": "https://x.com/search?q=OpenAI+Tumbler+Ridge+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=OpenAI+Tumbler+Ridge+lawsuit&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/OpenAI_Codex_extention_for_VScode.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/OpenAI_Codex_extention_for_VScode.png/960px-OpenAI_Codex_extention_for_VScode.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:OpenAI_Codex_extention_for_VScode.png",
+        "source": "wikimedia",
+        "credit": "Wikideas1",
+        "license": "CC0",
+        "query": "OpenAI",
+        "score": null
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Person_holding_the_OpenAI_icon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Person_holding_the_OpenAI_icon.jpg/960px-Person_holding_the_OpenAI_icon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Person_holding_the_OpenAI_icon.jpg",
+        "source": "wikimedia",
+        "credit": "FoxTPNL",
+        "license": "CC BY 4.0",
+        "query": "OpenAI",
+        "score": null
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Screenshot_of_OpenAI_Codex.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Screenshot_of_OpenAI_Codex.png/960px-Screenshot_of_OpenAI_Codex.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Screenshot_of_OpenAI_Codex.png",
+        "source": "wikimedia",
+        "credit": "Wikideas1",
+        "license": "CC0",
+        "query": "OpenAI",
+        "score": null
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Visit_of_OpenAI_representatives_to_the_European_Commission_-_P061880-380830.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Visit_of_OpenAI_representatives_to_the_European_Commission_-_P061880-380830.jpg/960px-Visit_of_OpenAI_representatives_to_the_European_Commission_-_P061880-380830.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Visit_of_OpenAI_representatives_to_the_European_Commission_-_P061880-380830.jpg",
+        "source": "wikimedia",
+        "credit": "European Commission - Photographer: Aurore Martignoni",
+        "license": "CC BY 4.0",
+        "query": "OpenAI",
+        "score": null
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 32,
+     "cache_creation_input_tokens": 34266,
+     "cache_read_input_tokens": 274143,
+     "output_tokens": 3467,
+     "thinking_tokens": 2216,
+     "cost_usd_equiv": 0.019513330000000002
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "6c4729e59823602a",
+      "title": "Audi to cut another 12,500 jobs in coming years, German media report",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNGJDUVdHaC1XcDdTVmNaSnc1UlhnaWNQQjJzMWE0YWZ1R2VLMk1zVlc0RkFzUnpDTnoxQmxhYjNCUnJwY2dDYWtuUUdnU0tabVFJY0tGZ0NTclppSjYydnFmU1V1NnFDOFVIZ3lIVUc4LWxvNUxoa3JyVmtiRUQzX0ZpaEI1OGJTT0FVbUx4MUVNa1BEbnBvc1BucElGQ0JDZGxrdw?oc=5",
+      "source": "Reuters India Tech",
+      "published_at": "2026-12-07T16:22:16Z",
+      "post": "Audi is set to cut another 12,500 jobs in the coming years, according to German media reports.\n\nThe cuts would come on top of earlier job reductions at the carmaker.",
+      "reason": "Huge job-loss story for a household car brand, with a repeat-cuts angle people will argue over.",
+      "card_text": "12,500 more jobs in coming years",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Audi"
+       },
+       {
+        "source": "openverse",
+        "query": "car factory assembly line"
+       }
+      ],
+      "screenshot_idea": null,
+      "reply_idea": {
+       "text": "Audi's 12,500 cuts are described as 'another' round, so earlier job cuts at the carmaker are part of the same story. Germany's car industry has been under pressure for years.",
+       "accounts_url": "https://x.com/search?q=Audi+job+cuts+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=Audi+job+cuts+12%2C500&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Audi_e-tron_%28Edit1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Audi_e-tron_%28Edit1%29.jpg/960px-Audi_e-tron_%28Edit1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Audi_e-tron_(Edit1).jpg",
+        "source": "wikimedia",
+        "credit": "Photograph taken by: Thomas Wolf ( Der Wolf im Wald) Retouched by: LiveChocolate ( Talk)",
+        "license": "CC BY-SA 3.0",
+        "query": "Audi",
+        "score": null
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Audi_Q2_1Y7A4911.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Audi_Q2_1Y7A4911.jpg/960px-Audi_Q2_1Y7A4911.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Audi_Q2_1Y7A4911.jpg",
+        "source": "wikimedia",
+        "credit": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "query": "Audi",
+        "score": null
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Audi_80_LS%2C_Bj._1973%2C_Schriftzug_%282016-05-01%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Audi_80_LS%2C_Bj._1973%2C_Schriftzug_%282016-05-01%29.JPG/960px-Audi_80_LS%2C_Bj._1973%2C_Schriftzug_%282016-05-01%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Audi_80_LS,_Bj._1973,_Schriftzug_(2016-05-01).JPG",
+        "source": "wikimedia",
+        "credit": "Lothar Spurzem",
+        "license": "CC BY-SA 2.0 de",
+        "query": "Audi",
+        "score": null
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/%D0%90%D1%81%D0%B2%D0%B5%D1%81%D1%82%D0%BE%D1%85%D0%BE%D1%80%D0%B8%2C_Audi_Q2_%D0%BD%D0%B0_25_%D0%9C%D0%B0%D1%80%D1%82%D0%B0-%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%BE%D0%BC%D0%B0%D1%85%D0%BE%D0%BD%D0%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/%D0%90%D1%81%D0%B2%D0%B5%D1%81%D1%82%D0%BE%D1%85%D0%BE%D1%80%D0%B8%2C_Audi_Q2_%D0%BD%D0%B0_25_%D0%9C%D0%B0%D1%80%D1%82%D0%B0-%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%BE%D0%BC%D0%B0%D1%85%D0%BE%D0%BD%D0%B5.jpg/960px-%D0%90%D1%81%D0%B2%D0%B5%D1%81%D1%82%D0%BE%D1%85%D0%BE%D1%80%D0%B8%2C_Audi_Q2_%D0%BD%D0%B0_25_%D0%9C%D0%B0%D1%80%D1%82%D0%B0-%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%BE%D0%BC%D0%B0%D1%85%D0%BE%D0%BD%D0%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:%D0%90%D1%81%D0%B2%D0%B5%D1%81%D1%82%D0%BE%D1%85%D0%BE%D1%80%D0%B8,_Audi_Q2_%D0%BD%D0%B0_25_%D0%9C%D0%B0%D1%80%D1%82%D0%B0-%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%BE%D0%BC%D0%B0%D1%85%D0%BE%D0%BD%D0%B5.jpg",
+        "source": "wikimedia",
+        "credit": "Nikolai Bulykin",
+        "license": "CC BY-SA 4.0",
+        "query": "Audi",
+        "score": null
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 8,
+     "cache_creation_input_tokens": 24426,
+     "cache_read_input_tokens": 77402,
+     "output_tokens": 1301,
+     "thinking_tokens": 932,
+     "cost_usd_equiv": 0.00740352
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 84,
+   "cache_creation_input_tokens": 58692,
+   "cache_read_input_tokens": 805801,
+   "output_tokens": 10197,
+   "thinking_tokens": 7493,
+   "cost_usd_equiv": 0.045722
+  }
  }
 ]
