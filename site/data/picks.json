@@ -14510,5 +14510,578 @@
    "thinking_tokens": 12076,
    "cost_usd_equiv": 0.021524
   }
+ },
+ {
+  "run_at": "2026-12-09T18:30:08Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "77d580ce963782d4",
+      "title": "After half a decade in the making, the antitrust lawsuit against Valve over their alleged Steam monopoly is getting put to trial next year",
+      "url": "https://www.rockpapershotgun.com/after-half-a-decade-in-the-making-the-antitrust-lawsuit-against-valve-over-their-alleged-steam-monopoly-is-getting-put-to-trial-next-year",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-09T12:30:00Z",
+      "post": "A jury trial is set for next year in an antitrust lawsuit accusing Valve of abusing a Steam monopoly.\n\nOvergrowth developer Wolfire Games filed the case in 2021, and it was first dismissed.\n\nThe court file has now grown past 700 documents.",
+      "reason": "Steam is huge, and players and developers have long argued about Valve's power over PC games.",
+      "card_text": "5 years, 10 months, 700+ documents",
+      "image_url": "https://assetsio.gnwcdn.com/steam_ROoZJs3.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Valve Corporation"
+       },
+       {
+        "source": "openverse",
+        "query": "courtroom gavel"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Court docket for the Wolfire Games v. Valve antitrust case",
+       "url": "https://www.google.com/search?q=Wolfire+Games+v.+Valve+docket"
+      },
+      "reply_idea": {
+       "text": "Wolfire Games filed this antitrust suit in 2021 and it was first dismissed. A jury trial is now set for next year over the alleged Steam monopoly.",
+       "accounts_url": "https://x.com/search?q=Valve+antitrust+trial%2C+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Valve+antitrust+trial%2C+Wolfire+Steam&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Valve_Lobby_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Valve_Lobby_2016.jpg/960px-Valve_Lobby_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Valve_Lobby_2016.jpg",
+        "source": "wikimedia",
+        "credit": "Tim Eulitz",
+        "license": "CC BY 4.0",
+        "query": "Valve Corporation",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg/960px-Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=91844335",
+        "source": "openverse",
+        "credit": "Courtroom One Gavel - Flickr - Joe Gratz by Joe Gratz (wikimedia)",
+        "license": "CC0",
+        "query": "courtroom gavel",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/In_Valve_office_%2812030878426%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/In_Valve_office_%2812030878426%29.jpg/960px-In_Valve_office_%2812030878426%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:In_Valve_office_(12030878426).jpg",
+        "source": "wikimedia",
+        "credit": "Sergey Galyonkin from Raleigh, USA",
+        "license": "CC BY-SA 2.0",
+        "query": "Valve Corporation",
+        "score": 9
+       },
+       {
+        "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHg4Mzk4NzMtaW1hZ2Uta3d2eGV0bTYuanBn.jpg",
+        "thumb": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHg4Mzk4NzMtaW1hZ2Uta3d2eGV0bTYuanBn.jpg",
+        "page_url": "https://www.rawpixel.com/image/5921176/judges-gavel-free-public-domain-cc0-photo",
+        "source": "openverse",
+        "credit": "Judge's gavel by unknown (rawpixel)",
+        "license": "CC0",
+        "query": "courtroom gavel",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "ba5cfee7f8372537",
+      "title": "Europa Universalis 5's game director says he's trying to save jobs with AI as more Paradox devs defend using Claude: 'Don't f*cking call this corporate greed'",
+      "url": "https://www.pcgamer.com/games/strategy/europa-universalis-5s-game-director-says-hes-trying-to-save-jobs-with-ai-as-more-paradox-devs-defend-using-claude-dont-f-cking-call-this-corporate-greed/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-09T16:37:11Z",
+      "post": "Europa Universalis 5's game director says he is using AI to try to save jobs.\n\nThe Crusader Kings 3 director admitted using AI on a DLC last week, and Stellaris, Victoria 3 and Afterworld teams are now defending their own use.",
+      "reason": "Paradox fans are sensitive about AI, and the director's 'not greed' line invites a fight.",
+      "card_text": "Using AI to save jobs",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/PwDdZEChNsy2G6nMJcDGDi-1920-80.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Europa Universalis"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Paradox Interactive"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Rock Paper Shotgun article on Paradox devs defending AI use",
+       "url": "https://www.google.com/search?q=Paradox+devs+defend+AI+Rock+Paper+Shotgun"
+      },
+      "reply_idea": {
+       "text": "The Crusader Kings 3 director admitted using AI on a DLC last week. Now Stellaris, Victoria 3 and Afterworld teams are explaining why they use it too.",
+       "accounts_url": "https://x.com/search?q=Paradox+AI+Europa+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Paradox+AI+Europa+Universalis%2C+Crusader+Kings+AI&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236850/header.jpg?t=1790873960",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236850/header.jpg?t=1790873960",
+        "page_url": "https://store.steampowered.com/app/236850/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Europa Universalis",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/E3_2011_-_Paradox_Interactive_booth_%285822671244%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/E3_2011_-_Paradox_Interactive_booth_%285822671244%29.jpg/960px-E3_2011_-_Paradox_Interactive_booth_%285822671244%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:E3_2011_-_Paradox_Interactive_booth_(5822671244).jpg",
+        "source": "wikimedia",
+        "credit": "The Conmunity - Pop Culture Geek from Los Angeles, CA, USA",
+        "license": "CC BY 2.0",
+        "query": "Paradox Interactive",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236850/ss_505866198168d5ebaf3b4b76caeca2ee55883786.1920x1080.jpg?t=1790873960",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236850/ss_505866198168d5ebaf3b4b76caeca2ee55883786.600x338.jpg?t=1790873960",
+        "page_url": "https://store.steampowered.com/app/236850/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Europa Universalis",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/E3_2011_-_Paradox_Interactive_booth_%285822671036%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/E3_2011_-_Paradox_Interactive_booth_%285822671036%29.jpg/960px-E3_2011_-_Paradox_Interactive_booth_%285822671036%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:E3_2011_-_Paradox_Interactive_booth_(5822671036).jpg",
+        "source": "wikimedia",
+        "credit": "The Conmunity - Pop Culture Geek from Los Angeles, CA, USA",
+        "license": "CC BY 2.0",
+        "query": "Paradox Interactive",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "701b4f47628f0619",
+      "title": "GameStop Sells Off Its Half-Billion Investment In Bitcoin For A Massive 20 Percent Loss",
+      "url": "https://kotaku.com/gamestop-bitcoin-crypto-collapse-ryan-cohen-losses-financial-report-2001006614",
+      "source": "Kotaku",
+      "published_at": "2026-12-09T11:30:46Z",
+      "post": "According to its latest financial filings, GameStop has sold its roughly half-billion dollar Bitcoin investment at a 20% loss.\n\nThe video game retailer's crypto gamble didn't pay off.\n\nCollectibles now make up more than half of its net sales.",
+      "reason": "A famous retailer, a big number and a bad bet people love to mock.",
+      "card_text": "Half-billion Bitcoin bet, 20% loss",
+      "image_url": "https://kotaku.com/app/uploads/2026/12/gamestop-bitcoin-1280x720.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "GameStop"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Bitcoin"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "GameStop Q3 earnings release showing the Bitcoin sale",
+       "url": "https://www.google.com/search?q=GameStop+Q3+earnings+bitcoin+sale"
+      },
+      "reply_idea": {
+       "text": "The filings show GameStop's crypto gamble didn't pay off. It sold the roughly half-billion dollar position at a 20% loss.",
+       "accounts_url": "https://x.com/search?q=GameStop+Bitcoin+loss%2C+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=GameStop+Bitcoin+loss%2C+GameStop+bitcoin+sold&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/GameStop_interior_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/GameStop_interior_2019.jpg/960px-GameStop_interior_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:GameStop_interior_2019.jpg",
+        "source": "wikimedia",
+        "credit": "Dan Keck",
+        "license": "CC0",
+        "query": "GameStop",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Bitcoin%2C_Wroclaw_%28P1180334%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Bitcoin%2C_Wroclaw_%28P1180334%29.jpg/960px-Bitcoin%2C_Wroclaw_%28P1180334%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Bitcoin,_Wroclaw_(P1180334).jpg",
+        "source": "wikimedia",
+        "credit": "Matti Blume",
+        "license": "CC BY-SA 4.0",
+        "query": "Bitcoin",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/GameStop_Bayside_Miami.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/GameStop_Bayside_Miami.jpg/960px-GameStop_Bayside_Miami.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:GameStop_Bayside_Miami.jpg",
+        "source": "wikimedia",
+        "credit": "Phillip Pessar",
+        "license": "CC BY 2.0",
+        "query": "GameStop",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Bottom_view_of_a_GameStop_sign.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Bottom_view_of_a_GameStop_sign.jpg/960px-Bottom_view_of_a_GameStop_sign.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Bottom_view_of_a_GameStop_sign.jpg",
+        "source": "wikimedia",
+        "credit": "RealGPTV01",
+        "license": "CC BY-SA 4.0",
+        "query": "GameStop",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 25032,
+     "cache_read_input_tokens": 0,
+     "output_tokens": 7618,
+     "thinking_tokens": 6449,
+     "cost_usd_equiv": 0.0088156
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "b5c88266c51af05b",
+      "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber attack",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published_at": "2026-12-09T17:56:54Z",
+      "post": "NI numbers and account information have been stolen in a cyber attack on investment platform Hargreaves Lansdown.\n\nNames and dates of birth were also compromised in the same attack.",
+      "reason": "Personal data and NI numbers stolen from a well-known UK investment platform; people fear for their own identity and money.",
+      "card_text": "NI numbers and account details stolen",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9bba/live/ba06fef0-f3ef-11f1-b8ff-c92a45682c89.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Hargreaves Lansdown"
+       },
+       {
+        "source": "openverse",
+        "query": "data breach"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Hargreaves Lansdown official statement on the cyber attack",
+       "url": "https://www.google.com/search?q=Hargreaves+Lansdown+cyber+attack+statement"
+      },
+      "reply_idea": {
+       "text": "The attack also exposed names and dates of birth, on top of NI numbers and account information. Investment customers now want to know how their data was protected.",
+       "accounts_url": "https://x.com/search?q=Hargreaves+Lansdown+cyber+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Hargreaves+Lansdown+cyber+attack&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Hargreaves_Lansdown_-_geograph.org.uk_-_2174739.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Hargreaves_Lansdown_-_geograph.org.uk_-_2174739.jpg/960px-Hargreaves_Lansdown_-_geograph.org.uk_-_2174739.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Hargreaves_Lansdown_-_geograph.org.uk_-_2174739.jpg",
+        "source": "wikimedia",
+        "credit": "Philip Halling",
+        "license": "CC BY-SA 2.0",
+        "query": "Hargreaves Lansdown",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Healthcare_Data_Breaches_Affecting_500_Individuals_or_More.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Healthcare_Data_Breaches_Affecting_500_Individuals_or_More.jpg/960px-Healthcare_Data_Breaches_Affecting_500_Individuals_or_More.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=164370519",
+        "source": "openverse",
+        "credit": "Healthcare Data Breaches Affecting 500 Individuals or More by Asyed49 (wikimedia)",
+        "license": "CC0",
+        "query": "data breach",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Hargreaves_Lansdown_-_geograph.org.uk_-_2174741.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Hargreaves_Lansdown_-_geograph.org.uk_-_2174741.jpg/960px-Hargreaves_Lansdown_-_geograph.org.uk_-_2174741.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Hargreaves_Lansdown_-_geograph.org.uk_-_2174741.jpg",
+        "source": "wikimedia",
+        "credit": "Philip Halling",
+        "license": "CC BY-SA 2.0",
+        "query": "Hargreaves Lansdown",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Data_breach_published_chart.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Data_breach_published_chart.png/960px-Data_breach_published_chart.png",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=107966544",
+        "source": "openverse",
+        "credit": "Data breach published chart by Svn38 (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "data breach",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "c5ef60f78813680a",
+      "title": "Polymarket says gambling on anything is a First Amendment right",
+      "url": "https://www.theverge.com/policy/1053032/polymarket-utah-ban-first-amendment-lawsuit",
+      "source": "The Verge",
+      "published_at": "2026-12-09T18:17:38Z",
+      "post": "Polymarket is suing Utah, arguing that bets on anything are protected free speech under the First Amendment.\n\nThe prediction market calls itself a \"publisher\" and says its trades are \"speech\".",
+      "reason": "Gambling vs free speech fight over Utah's attempt to ban prediction markets; people split on betting and rights.",
+      "card_text": "Trades count as \"speech\", Polymarket says",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Polymarket"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Utah"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Polymarket lawsuit coverage with filing details against Utah",
+       "url": "https://www.google.com/search?q=Polymarket+Utah+lawsuit+First+Amendment"
+      },
+      "reply_idea": {
+       "text": "Polymarket calls its trades \"speech\" under the First Amendment. Utah is trying to ban prediction markets, so this lawsuit asks whether betting counts as free expression.",
+       "accounts_url": "https://x.com/search?q=Polymarket+Utah+lawsuit+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Polymarket+Utah+lawsuit&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/The_Polymarket.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/The_Polymarket.jpg/960px-The_Polymarket.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:The_Polymarket.jpg",
+        "source": "wikimedia",
+        "credit": "TriStateGuy",
+        "license": "CC BY-SA 4.0",
+        "query": "Polymarket",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/A_bet_on_Polymarket.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d7/A_bet_on_Polymarket.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:A_bet_on_Polymarket.png",
+        "source": "wikimedia",
+        "credit": "Polymarket (UI design)",
+        "license": "Public domain",
+        "query": "Polymarket",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Conformity_Gate_Polymarket.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Conformity_Gate_Polymarket.jpg/960px-Conformity_Gate_Polymarket.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Conformity_Gate_Polymarket.jpg",
+        "source": "wikimedia",
+        "credit": "Brynn Who Likes Editing",
+        "license": "Public domain",
+        "query": "Polymarket",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Flag_of_Utah_%281973%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Flag_of_Utah_%281973%29.png/960px-Flag_of_Utah_%281973%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Utah_(1973).png",
+        "source": "wikimedia",
+        "credit": "Iron County Record | 1973-10-25 | Page 2",
+        "license": "CC0",
+        "query": "Utah",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "f7dad23ebb3da7f5",
+      "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+      "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+      "source": "The Verge",
+      "published_at": "2026-12-09T18:20:18Z",
+      "post": "Cloudflare CEO Matthew Prince has turned X into a fight with the crypto community.\n\nHe quote-posted a user who called Bitcoin holders naive, and hinted at security flaws in Bitcoin without saying what they are.",
+      "reason": "A major CEO feuding with crypto users on X over vague Bitcoin security claims; both sides have strong views.",
+      "card_text": "Vague \"security flaw\" hint about Bitcoin",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Matthew Prince"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Cloudflare"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Matthew Prince's quote post about Bitcoin on X",
+       "url": "https://www.google.com/search?q=Matthew+Prince+Bitcoin+X+post"
+      },
+      "reply_idea": {
+       "text": "Prince quote-posted a user who said Bitcoin holders were naive. His own post hinted at Bitcoin security flaws without naming them, which is why crypto users are pushing back.",
+       "accounts_url": "https://x.com/search?q=Matthew+Prince+Bitcoin+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Matthew+Prince+Bitcoin&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/TechCrunch_Disrupt_SF_2015_-_Day_Two_-_001_%2821643811351%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/TechCrunch_Disrupt_SF_2015_-_Day_Two_-_001_%2821643811351%29.jpg/960px-TechCrunch_Disrupt_SF_2015_-_Day_Two_-_001_%2821643811351%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:TechCrunch_Disrupt_SF_2015_-_Day_Two_-_001_(21643811351).jpg",
+        "source": "wikimedia",
+        "credit": "TechCrunch",
+        "license": "CC BY 2.0",
+        "query": "Matthew Prince",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Cloudflare_office_entrance_area.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Cloudflare_office_entrance_area.jpg/960px-Cloudflare_office_entrance_area.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Cloudflare_office_entrance_area.jpg",
+        "source": "wikimedia",
+        "credit": "HaeB",
+        "license": "CC BY-SA 4.0",
+        "query": "Cloudflare",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Co-founder_and_CEO_of_Cloudflare_Matthew_Prince.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Co-founder_and_CEO_of_Cloudflare_Matthew_Prince.jpg/960px-Co-founder_and_CEO_of_Cloudflare_Matthew_Prince.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Co-founder_and_CEO_of_Cloudflare_Matthew_Prince.jpg",
+        "source": "wikimedia",
+        "credit": "Noam Galai for TechCrunch",
+        "license": "CC BY 2.0",
+        "query": "Matthew Prince",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Cloudflare_SSL_example_on_Firefox_89_screenshot.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Cloudflare_SSL_example_on_Firefox_89_screenshot.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Cloudflare_SSL_example_on_Firefox_89_screenshot.png",
+        "source": "wikimedia",
+        "credit": "Software: Mozilla Foundation and contributors Screenshot: VulcanSphere",
+        "license": "MPL 2",
+        "query": "Cloudflare",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 19538,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 5899,
+     "thinking_tokens": 4788,
+     "cost_usd_equiv": 0.00686761
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "622f24e8f2b54452",
+      "title": "Authorities warn adding BBC levy to council tax could see non-payment rise",
+      "url": "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published_at": "2026-12-09T18:29:42Z",
+      "post": "Andy Burnham says he is open to funding the BBC through a fixed charge on household bills or council tax.\n\nAuthorities warn that adding the BBC levy to council tax could mean more people not paying.",
+      "reason": "Everyone pays council tax, so a BBC levy on it hits every UK household's bills.",
+      "card_text": "BBC levy could join council tax",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ee9/live/20605a60-f3e2-11f1-8195-9b194497d3ab.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Andy Burnham"
+       },
+       {
+        "source": "wikimedia",
+        "query": "BBC Broadcasting House"
+       },
+       {
+        "source": "openverse",
+        "query": "council tax bill"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Official BBC licence fee page on GOV.UK",
+       "url": "https://www.google.com/search?q=BBC+licence+fee+gov.uk"
+      },
+      "reply_idea": {
+       "text": "The idea is to fold BBC funding into bills people already pay. Critics will ask whether everyone should pay for the BBC, whether they use it or not.",
+       "accounts_url": "https://x.com/search?q=BBC+licence+fee+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=BBC+licence+fee+council+tax&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Andy_Burnham%2C_2016_Labour_Party_Conference_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Andy_Burnham%2C_2016_Labour_Party_Conference_2.jpg/960px-Andy_Burnham%2C_2016_Labour_Party_Conference_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Andy_Burnham,_2016_Labour_Party_Conference_2.jpg",
+        "source": "wikimedia",
+        "credit": "Rwendland",
+        "license": "CC BY-SA 4.0",
+        "query": "Andy Burnham",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Andy_Burnham2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Andy_Burnham2.jpg/960px-Andy_Burnham2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Andy_Burnham2.jpg",
+        "source": "wikimedia",
+        "credit": "Department of Health",
+        "license": "OGL v1.0",
+        "query": "Andy Burnham",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/BBC_Broadcasting_House_-_geograph.org.uk_-_1297784.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/22/BBC_Broadcasting_House_-_geograph.org.uk_-_1297784.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:BBC_Broadcasting_House_-_geograph.org.uk_-_1297784.jpg",
+        "source": "wikimedia",
+        "credit": "Philip Halling",
+        "license": "CC BY-SA 2.0",
+        "query": "BBC Broadcasting House",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Andrew_Burnham%2C_September_2009_1_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Andrew_Burnham%2C_September_2009_1_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Andrew_Burnham,_September_2009_1_cropped.jpg",
+        "source": "wikimedia",
+        "credit": "Credit: http://www.acumenimages.com. Uploaded to Flickr by The Health Hotel.",
+        "license": "CC BY-SA 2.0",
+        "query": "Andy Burnham",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 24360,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 3622,
+     "thinking_tokens": 3214,
+     "cost_usd_equiv": 0.00669351
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 68930,
+   "cache_read_input_tokens": 2062,
+   "output_tokens": 17139,
+   "thinking_tokens": 14451,
+   "cost_usd_equiv": 0.022377
+  }
  }
 ]
