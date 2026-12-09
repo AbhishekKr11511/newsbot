@@ -13967,5 +13967,548 @@
    "thinking_tokens": 7502,
    "cost_usd_equiv": 0.018455
   }
+ },
+ {
+  "run_at": "2026-12-09T14:30:06Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "15af7853d19302c0",
+      "title": "Epic Games Senior Staff Are Attempting To Run Damage Control On Fortnite AI Controversy By Beefing With Random People On X",
+      "url": "https://kotaku.com/epic-games-senior-staff-damage-control-fortnite-ai-vogel-sweeney-rein-2001006621",
+      "source": "Kotaku",
+      "published_at": "2026-12-09T13:31:23Z",
+      "post": "Epic Games' VP and COO have been replying to random people on X about the Fortnite AI controversy.\n\nKotaku calls the exchanges disastrous as the row continues.",
+      "reason": "Fortnite fans already split over AI; execs fighting users online adds a clear fan-vs-company fight.",
+      "card_text": "VP and COO trading replies with users on X",
+      "image_url": "https://kotaku.com/app/uploads/2026/10/nikkifortnite.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Fortnite"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Epic Games"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Kotaku article on Epic execs replying to users on X",
+       "url": "https://www.google.com/search?q=Epic+Games+VP+COO+Fortnite+AI+X+replies"
+      },
+      "reply_idea": {
+       "text": "Epic's VP and COO are now trading replies with random people on X over the Fortnite AI row. Kotaku describes the results as disastrous.",
+       "accounts_url": "https://x.com/search?q=Fortnite+AI+controversy+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Fortnite+AI+controversy+Epic&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Epic_Games_office.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Epic_Games_office.jpg/960px-Epic_Games_office.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Epic_Games_office.jpg",
+        "source": "wikimedia",
+        "credit": "Sergey Galyonkin from Berlin, Germany",
+        "license": "CC BY-SA 2.0",
+        "query": "Epic Games",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Mark_Rein_Epic_Games_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Mark_Rein_Epic_Games_2010.jpg/960px-Mark_Rein_Epic_Games_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Mark_Rein_Epic_Games_2010.jpg",
+        "source": "wikimedia",
+        "credit": "Microsoft Corporation",
+        "license": "CC BY-SA 4.0",
+        "query": "Epic Games",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Chris_Perna_Art_Director.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Chris_Perna_Art_Director.jpg/960px-Chris_Perna_Art_Director.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Chris_Perna_Art_Director.jpg",
+        "source": "wikimedia",
+        "credit": "Microsoft Corporation",
+        "license": "CC BY-SA 4.0",
+        "query": "Epic Games",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Lee_Perry_Gameplay_Designer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Lee_Perry_Gameplay_Designer.jpg/960px-Lee_Perry_Gameplay_Designer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Lee_Perry_Gameplay_Designer.jpg",
+        "source": "wikimedia",
+        "credit": "Microsoft Corporation",
+        "license": "CC BY-SA 4.0",
+        "query": "Epic Games",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "3e8342f1f55e9fbd",
+      "title": "Roblox faces backlash over AI tool that lets players create games with text prompts",
+      "url": "https://www.dexerto.com/roblox/roblox-faces-backlash-over-ai-tool-that-lets-players-create-games-with-text-prompts-3435204/",
+      "source": "Dexerto",
+      "published_at": "2026-12-09T13:55:57Z",
+      "post": "Roblox is facing backlash over Build, its AI tool that lets players create games from text prompts.\n\nRoblox plans to expand it so players can sketch level layouts and upload reference images.",
+      "reason": "Roblox players and creators often push back on AI-made content; expansion will likely fuel the argument.",
+      "card_text": "Make games from text prompts",
+      "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2022/05/24/Roblox-logo.jpg?width=1080&quality=75&format=auto",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Roblox"
+       },
+       {
+        "source": "openverse",
+        "query": "game development"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Roblox Build AI feature page or announcement",
+       "url": "https://www.google.com/search?q=Roblox+Build+AI+text+prompts+games"
+      },
+      "reply_idea": {
+       "text": "Roblox plans to take Build beyond text prompts, letting users sketch level layouts and upload reference images. Dexerto reports backlash to the tool already.",
+       "accounts_url": "https://x.com/search?q=Roblox+Build+AI+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Roblox+Build+AI+backlash&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Roblox_Logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Roblox_Logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Roblox_Logo.png",
+        "source": "wikimedia",
+        "credit": "KaiLEK54",
+        "license": "CC0",
+        "query": "Roblox",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Satoru_Iwata_-_Game_Developers_Conference_2011_-_Day_2_%281%29.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Satoru_Iwata_-_Game_Developers_Conference_2011_-_Day_2_%281%29.jpg/960px-Satoru_Iwata_-_Game_Developers_Conference_2011_-_Day_2_%281%29.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=14707978",
+        "source": "openverse",
+        "credit": "Satoru Iwata - Game Developers Conference 2011 - Day 2 (1) by Official GDC (wikimedia)",
+        "license": "CC BY 2.0",
+        "query": "game development",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Roblox_building_in_San_Mateo_CA_January_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Roblox_building_in_San_Mateo_CA_January_2026.jpg/960px-Roblox_building_in_San_Mateo_CA_January_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Roblox_building_in_San_Mateo_CA_January_2026.jpg",
+        "source": "wikimedia",
+        "credit": "4300streetcar",
+        "license": "CC BY 4.0",
+        "query": "Roblox",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Yoshio_Sakamoto_-_Game_Developers_Conference_2010_-_Day_3_%282%29_cropped.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Yoshio_Sakamoto_-_Game_Developers_Conference_2010_-_Day_3_%282%29_cropped.jpg/960px-Yoshio_Sakamoto_-_Game_Developers_Conference_2010_-_Day_3_%282%29_cropped.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=15592421",
+        "source": "openverse",
+        "credit": "Yoshio Sakamoto - Game Developers Conference 2010 - Day 3 (2) cropped by Yoshio_Sakamoto_-_Game_Developers_Conference_2010_-_Day_3_(2).jpg: Official GDC derivative work: Prime Blue (talk) (wikimedia)",
+        "license": "CC BY 2.0",
+        "query": "game development",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "373bc8435200a860",
+      "title": "$55bn later, Saudi Arabia's sovereign Public Investment Fund reportedly is closing on a deal to merge EA with its Savvy Games Group",
+      "url": "https://www.eurogamer.net/saudi-arabia-pif-savvy-games-group-ea-merger-report",
+      "source": "Eurogamer",
+      "published_at": "2026-12-09T13:15:30Z",
+      "post": "Saudi Arabia's Public Investment Fund is reportedly closing in on a deal to merge EA with its Savvy Games Group.\n\nThe deal could be announced within weeks, putting one of the biggest publishers under state-backed ownership.",
+      "reason": "EA is a household name and Saudi state ownership of a major publisher is a clear, divisive angle.",
+      "card_text": "$55bn later, deal reportedly close",
+      "image_url": "https://assetsio.gnwcdn.com/hrw.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Electronic Arts"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Public Investment Fund"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Savvy Games Group official website",
+       "url": "https://www.google.com/search?q=Savvy+Games+Group+EA+deal"
+      },
+      "reply_idea": {
+       "text": "The Public Investment Fund is looking to combine its Savvy Games Group with EA under one company. Reports say it is close, with an announcement possibly in the coming weeks.",
+       "accounts_url": "https://x.com/search?q=EA+Savvy+Games+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=EA+Savvy+Games+PIF+deal&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/E3_XBox_Press_Briefing_Celebrity_Green_Room_26_MS_05_2004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/E3_XBox_Press_Briefing_Celebrity_Green_Room_26_MS_05_2004.jpg/960px-E3_XBox_Press_Briefing_Celebrity_Green_Room_26_MS_05_2004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:E3_XBox_Press_Briefing_Celebrity_Green_Room_26_MS_05_2004.jpg",
+        "source": "wikimedia",
+        "credit": "Microsoft",
+        "license": "CC BY-SA 4.0",
+        "query": "Electronic Arts",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/KAFD_seen_from_North_east_side_of_Riyadh_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/KAFD_seen_from_North_east_side_of_Riyadh_City.jpg/960px-KAFD_seen_from_North_east_side_of_Riyadh_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:KAFD_seen_from_North_east_side_of_Riyadh_City.jpg",
+        "source": "wikimedia",
+        "credit": "B.alotaby",
+        "license": "CC BY-SA 4.0",
+        "query": "Public Investment Fund",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/EA_Building_RedwoodShores.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/EA_Building_RedwoodShores.JPG/960px-EA_Building_RedwoodShores.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:EA_Building_RedwoodShores.JPG",
+        "source": "wikimedia",
+        "credit": "Eliot Lash",
+        "license": "CC BY-SA 3.0",
+        "query": "Electronic Arts",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Electronic_Arts_-_Deutschlandzentrale_K%C3%B6ln.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Electronic_Arts_-_Deutschlandzentrale_K%C3%B6ln.jpg/960px-Electronic_Arts_-_Deutschlandzentrale_K%C3%B6ln.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Electronic_Arts_-_Deutschlandzentrale_K%C3%B6ln.jpg",
+        "source": "wikimedia",
+        "credit": "Raimond Spekking",
+        "license": "CC BY-SA 4.0",
+        "query": "Electronic Arts",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 26273,
+     "cache_read_input_tokens": 0,
+     "output_tokens": 6183,
+     "thinking_tokens": 5154,
+     "cost_usd_equiv": 0.008346300000000001
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "7f03a6474c589aa7",
+      "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+      "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+      "source": "TechCrunch",
+      "published_at": "2026-12-09T14:00:00Z",
+      "post": "According to TechCrunch, Amazon's tiny pink Bee Eclipse AI device listened to conversations for four days, and other people's too.\n\nTechCrunch calls it part of a troubling run of gadgets that threaten privacy.",
+      "reason": "Privacy scare about an always-on Amazon device that recorded bystanders, not just its owner.",
+      "card_text": "Listened to conversations for four days",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Amazon company"
+       },
+       {
+        "source": "openverse",
+        "query": "smart home gadget"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Amazon Bee Eclipse product page or review",
+       "url": "https://www.google.com/search?q=Amazon+Bee+Eclipse+always-on"
+      },
+      "reply_idea": {
+       "text": "An always-on AI gadget that records a room raises a consent question for everyone in it, not just the buyer. Those other people never agreed to be recorded.",
+       "accounts_url": "https://x.com/search?q=Amazon+Bee+Eclipse+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Amazon+Bee+Eclipse+privacy&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Day_1_Tower_Seattle_WA_Jan_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Day_1_Tower_Seattle_WA_Jan_17.jpg/960px-Day_1_Tower_Seattle_WA_Jan_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Day_1_Tower_Seattle_WA_Jan_17.jpg",
+        "source": "wikimedia",
+        "credit": "Adamajreynolds",
+        "license": "CC BY-SA 4.0",
+        "query": "Amazon company",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "7c95700028f3f2b8",
+      "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVVVTUmgyMFR6YzFiaW93eElySkg4aWZTVmFmWmhnVzIxUHRtTC05S042NEVSYVpWTzM0cXVTT3E0T3pjRzNtSUxZb1p2ZUFzS1VUV0NPdVZfU2YzUWlRTW5lWmdiQ2tIUXRtT1NCZzNtSG5hMXRobC1rbEJ4dTg1SzYzY2FlZnR5QWRlelRtNkQ0WVI5RXRGSG9uTmRrZUREblFpTHZLUW5qX1RKVEdZ?oc=5",
+      "source": "Reuters Technology",
+      "published_at": "2026-12-09T12:20:38Z",
+      "post": "A Reuters/Ipsos poll finds Americans have soured on Nvidia CEO Huang.\n\nThe same poll finds Americans are skeptical of AI.",
+      "reason": "Polls on a famous CEO and AI itself; people already have strong feelings about both.",
+      "card_text": "Americans sour on Nvidia CEO Huang",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Jensen Huang"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Nvidia"
+       },
+       {
+        "source": "openverse",
+        "query": "artificial intelligence"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Reuters/Ipsos poll results on Nvidia CEO Huang",
+       "url": "https://www.google.com/search?q=Reuters+Ipsos+poll+Huang+Nvidia+AI"
+      },
+      "reply_idea": {
+       "text": "The poll also found Americans are skeptical of AI. Public trust is not keeping pace with how fast AI companies are pushing it into products.",
+       "accounts_url": "https://x.com/search?q=Reuters+Ipsos+poll+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Reuters+Ipsos+poll+Huang&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Jensen_Huang_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Jensen_Huang_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_(cropped).jpg",
+        "source": "wikimedia",
+        "credit": "Prime Minister's Office",
+        "license": "GODL-India",
+        "query": "Jensen Huang",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/NVIDIA_Headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/NVIDIA_Headquarters.jpg/960px-NVIDIA_Headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg",
+        "source": "wikimedia",
+        "credit": "Coolcaesar",
+        "license": "CC BY-SA 4.0",
+        "query": "Nvidia",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Artificial_Intelligence_%26_AI_%26_Machine_Learning_-_30212411048.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Artificial_Intelligence_%26_AI_%26_Machine_Learning_-_30212411048.jpg/960px-Artificial_Intelligence_%26_AI_%26_Machine_Learning_-_30212411048.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=95608113",
+        "source": "openverse",
+        "credit": "Artificial Intelligence & AI & Machine Learning - 30212411048 by mikemacmarketing (wikimedia)",
+        "license": "CC BY 2.0",
+        "query": "artificial intelligence",
+        "score": 6
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Artificial-Intelligence.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Artificial-Intelligence.jpg/960px-Artificial-Intelligence.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=106438026",
+        "source": "openverse",
+        "credit": "Artificial-Intelligence by El contenido de Pixabay se pone a su disposición en los siguientes términos ('Licencia de Pixabay'). En virtud de la Licencia de Pixabay, se le otorga un derecho irrevocable, mundial, no exclusivo y libre de regalías para usar, descargar, copiar, modificar o adaptar el Contenido con fines comerciales o no comerciales. (wikimedia)",
+        "license": "CC0",
+        "query": "artificial intelligence",
+        "score": 6
+       }
+      ]
+     },
+     {
+      "article_id": "3aaf05e799fa5957",
+      "title": "Oof, tech really got expensive this year",
+      "url": "https://www.theverge.com/tech/1049200/tech-expensive-price-hikes",
+      "source": "The Verge",
+      "published_at": "2026-12-09T12:00:00Z",
+      "post": "The Verge says tech has got much more expensive this year, with the Mac Mini as the example.\n\nThe $599 base model was so popular early in 2026 that it was hard to find, and a memory chip shortage nicknamed RAMaggedon has changed that.",
+      "reason": "Price rises on a popular Mac people already pay for, blamed on a memory shortage.",
+      "card_text": "$599 Mac Mini deal, now RAMaggedon-hit",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Mac mini"
+       },
+       {
+        "source": "openverse",
+        "query": "computer memory chips"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Apple Mac mini store page showing current prices",
+       "url": "https://www.google.com/search?q=Apple+Mac+mini+price"
+      },
+      "reply_idea": {
+       "text": "Early 2026 buyers, many of them AI fans setting up their own machines, snapped up the $599 Mac mini and made it hard to find. Memory shortages are now pushing prices up.",
+       "accounts_url": "https://x.com/search?q=Mac+mini+price+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Mac+mini+price+RAMaggedon&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Apple_Mac_mini_-_fourth_generation-ar_16to10_PNr%C2%B00277.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Apple_Mac_mini_-_fourth_generation-ar_16to10_PNr%C2%B00277.jpg/960px-Apple_Mac_mini_-_fourth_generation-ar_16to10_PNr%C2%B00277.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Apple_Mac_mini_-_fourth_generation-ar_16to10_PNr%C2%B00277.jpg",
+        "source": "wikimedia",
+        "credit": "D-Kuru",
+        "license": "CC BY-SA 3.0 at",
+        "query": "Mac mini",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Processor_board_cray-2_hg.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Processor_board_cray-2_hg.jpg/960px-Processor_board_cray-2_hg.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=1135062",
+        "source": "openverse",
+        "credit": "Processor board cray-2 hg by Hannes Grobe & Chresten Wübber, Alfred Wegener Institute for Polar and Marine Research, Bremerhaven, Germany (wikimedia)",
+        "license": "CC BY-SA 2.5",
+        "query": "computer memory chips",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Mac_Mini_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Mac_Mini_3.jpg/960px-Mac_Mini_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Mac_Mini_3.jpg",
+        "source": "wikimedia",
+        "credit": "Ganesh Mohan T",
+        "license": "CC BY-SA 4.0",
+        "query": "Mac mini",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Apple_Mac_Mini_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Apple_Mac_Mini_2.jpg/960px-Apple_Mac_Mini_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Apple_Mac_Mini_2.jpg",
+        "source": "wikimedia",
+        "credit": "Ganesh Mohan T",
+        "license": "CC BY-SA 4.0",
+        "query": "Mac mini",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 19668,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 6024,
+     "thinking_tokens": 4926,
+     "cost_usd_equiv": 0.006956110000000001
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "27d5bb279437459e",
+      "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+      "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published_at": "2026-12-09T14:14:29Z",
+      "post": "Flights have been cancelled across Japan after an outage hit travel software firm Amadeus.\n\nSome 14,000 travellers in Japan's airports were affected, with the outages linked to the aviation services provider.",
+      "reason": "Mass travel disruption with a concrete number; anyone who flies can relate.",
+      "card_text": "14,000 travellers affected in Japan",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3bd6/live/7240fac0-f3b4-11f1-a20d-45780e565f8f.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Amadeus IT Group"
+       },
+       {
+        "source": "openverse",
+        "query": "airport departure board"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Japan airport notice of cancelled flights",
+       "url": "https://www.google.com/search?q=Japan+flights+cancelled+Amadeus+outage"
+      },
+      "reply_idea": {
+       "text": "The outage was linked to Amadeus, an aviation services provider, and about 14,000 travellers in Japan's airports were hit. One vendor failure can stop flights for thousands of people at once.",
+       "accounts_url": "https://x.com/search?q=Amadeus+outage+Japan+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=Amadeus+outage+Japan+flights&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Amadeus_-_Nice%2C_main_offices_entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Amadeus_-_Nice%2C_main_offices_entrance.jpg/960px-Amadeus_-_Nice%2C_main_offices_entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Amadeus_-_Nice,_main_offices_entrance.jpg",
+        "source": "wikimedia",
+        "credit": "Ddraft at Italian Wikipedia",
+        "license": "CC BY-SA 3.0",
+        "query": "Amadeus IT Group",
+        "score": 9
+       },
+       {
+        "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvaXMxNTE4Mi1pbWFnZS1rd3Z3dDB4MS5qcGc.jpg",
+        "thumb": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvaXMxNTE4Mi1pbWFnZS1rd3Z3dDB4MS5qcGc.jpg",
+        "page_url": "https://www.rawpixel.com/image/5917082/image-light-public-domain-free",
+        "source": "openverse",
+        "credit": "Free airport departure board image by unknown (rawpixel)",
+        "license": "CC0",
+        "query": "airport departure board",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/AmadeusNice-MainOffices.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/AmadeusNice-MainOffices.JPG/960px-AmadeusNice-MainOffices.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:AmadeusNice-MainOffices.JPG",
+        "source": "wikimedia",
+        "credit": "Ddraft at Italian Wikipedia",
+        "license": "CC BY-SA 3.0",
+        "query": "Amadeus IT Group",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Late_1980s_Old_Hong_Kong_Kai_Tak_Airport_Departure_Board.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Late_1980s_Old_Hong_Kong_Kai_Tak_Airport_Departure_Board.jpg/960px-Late_1980s_Old_Hong_Kong_Kai_Tak_Airport_Departure_Board.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=175453906",
+        "source": "openverse",
+        "credit": "Late 1980s Old Hong Kong Kai Tak Airport Departure Board by Can Pac Swire (wikimedia)",
+        "license": "CC BY-SA 2.0",
+        "query": "airport departure board",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 25064,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 2396,
+     "thinking_tokens": 1996,
+     "cost_usd_equiv": 0.006221310000000001
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 71005,
+   "cache_read_input_tokens": 2062,
+   "output_tokens": 14603,
+   "thinking_tokens": 12076,
+   "cost_usd_equiv": 0.021524
+  }
  }
 ]
