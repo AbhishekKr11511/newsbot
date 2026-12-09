@@ -13316,5 +13316,137 @@
    "thinking_tokens": 12026,
    "cost_usd_equiv": 0.02727
   }
+ },
+ {
+  "run_at": "2026-12-08T18:44:41Z",
+  "categories": {
+   "gaming": {
+    "status": "curation_failed",
+    "error": "claude CLI error: Request timed out. If the API is slow to answer, or a proxy or gateway holds responses, set API_TIMEOUT_MS above the limit in force (600000 by default).",
+    "picks": [],
+    "usage": null
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "4904b6c2b0b1d710",
+      "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "source": "The Verge",
+      "published_at": "2026-12-08T18:21:20Z",
+      "post": "Microsoft president Brad Smith says \"humanity has lost control, collectively, over the AI we have created.\"\n\nHe wants Congress to act swiftly, as the balance of power in Washington shifts.",
+      "reason": "Quote from a Microsoft leader that people will argue over; Microsoft is also building AI.",
+      "card_text": "\"Humanity has lost control\"",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Brad Smith"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Microsoft"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Microsoft blog post on AI safety and legislation",
+       "url": "https://www.google.com/search?q=Microsoft+Brad+Smith+AI+safety+blog+post"
+      },
+      "reply_idea": {
+       "text": "Microsoft is one of the companies building these AI systems. The argument now is whether companies should write the rules or governments should, and Smith is asking Congress to act.",
+       "accounts_url": "https://x.com/search?q=Brad+Smith+AI+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Brad+Smith+AI+lost+control&f=top"
+      },
+      "images": []
+     },
+     {
+      "article_id": "fe45116b5387f054",
+      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "source": "TechCrunch",
+      "published_at": "2026-12-08T18:00:00Z",
+      "post": "Canva has launched Cora, an AI agent that can create and edit entire projects across its apps.\n\nThe launch comes after layoffs and a slowdown in growth at the design company.",
+      "reason": "AI replacing creative work, landing right after layoffs; people have strong feelings on both.",
+      "card_text": "Layoffs, then an AI design agent",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Canva"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Canva announcement page for Cora",
+       "url": "https://www.google.com/search?q=Canva+Cora+AI+agent+announcement"
+      },
+      "reply_idea": {
+       "text": "Canva is pitching Cora as a way to win back users after growth slowed. Designers will argue over whether AI agents help their work or replace it.",
+       "accounts_url": "https://x.com/search?q=Canva+Cora+AI+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Canva+Cora+AI+layoffs&f=top"
+      },
+      "images": []
+     },
+     {
+      "article_id": "df0676b386b4f9dc",
+      "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices",
+      "url": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/",
+      "source": "TechCrunch",
+      "published_at": "2026-12-08T14:56:14Z",
+      "post": "TeamViewer is urging all users to install a software update right away after a new bug let hackers take control of devices.\n\nThe company has made server-side changes, but says users still need to update to stop intrusions.",
+      "reason": "Remote access tool many people use; a bug that lets hackers take over devices.",
+      "card_text": "Hackers can take control of devices",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "TeamViewer"
+       },
+       {
+        "source": "openverse",
+        "query": "laptop security"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "TeamViewer security update page",
+       "url": "https://www.google.com/search?q=TeamViewer+security+update+bulletin"
+      },
+      "reply_idea": {
+       "text": "TeamViewer says it has fixed part of this on its servers, but users must still update their apps to block intrusions. Anyone using it for remote support should check their version now.",
+       "accounts_url": "https://x.com/search?q=TeamViewer+bug+update+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=TeamViewer+bug+update+hackers&f=top"
+      },
+      "images": []
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 32,
+     "cache_creation_input_tokens": 19282,
+     "cache_read_input_tokens": 305726,
+     "output_tokens": 4106,
+     "thinking_tokens": 3091,
+     "cost_usd_equiv": 0.013598860000000003
+    }
+   },
+   "trending": {
+    "status": "curation_failed",
+    "error": "claude CLI error: Request timed out. If the API is slow to answer, or a proxy or gateway holds responses, set API_TIMEOUT_MS above the limit in force (600000 by default).",
+    "picks": [],
+    "usage": null
+   }
+  },
+  "usage_total": {
+   "input_tokens": 32,
+   "cache_creation_input_tokens": 19282,
+   "cache_read_input_tokens": 305726,
+   "output_tokens": 4106,
+   "thinking_tokens": 3091,
+   "cost_usd_equiv": 0.013599
+  }
  }
 ]
