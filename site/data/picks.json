@@ -13448,5 +13448,524 @@
    "thinking_tokens": 3091,
    "cost_usd_equiv": 0.013599
   }
+ },
+ {
+  "run_at": "2026-12-09T10:36:03Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "4a4fd445bb8bd961",
+      "title": "Sony's cut-off point for new PlayStation games ordering discs is reportedly less than a year away",
+      "url": "https://www.eurogamer.net/sonys-cut-off-point-for-new-playstation-games-ordering-discs-is-reportedly-less-than-a-year-away",
+      "source": "Eurogamer",
+      "published_at": "2026-12-09T09:31:00Z",
+      "post": "Sony has reportedly given publishers until 1 December 2027 to order discs for new PlayStation games.\n\nAfter that date, new games are expected to be digital only, and Sony isn't backing down despite ongoing complaints from players.",
+      "reason": "PlayStation discs ending is a clear loss for players who own physical games.",
+      "card_text": "Disc orders close 1 December 2027",
+      "image_url": "https://assetsio.gnwcdn.com/sony-ps5-discs.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "PlayStation 5"
+       },
+       {
+        "source": "openverse",
+        "query": "video game discs"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Insider Gaming or Eurogamer article with the December 1, 2027 disc deadline",
+       "url": "https://www.google.com/search?q=PlayStation+disc+ordering+deadline+December+2027"
+      },
+      "reply_idea": {
+       "text": "Sony has reportedly set December 1, 2027 as the last day publishers can order discs for new PlayStation games. After that, new games are expected to be digital only.",
+       "accounts_url": "https://x.com/search?q=PlayStation+discs+digital+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=PlayStation+discs+digital+only+2027&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/PlayStation_5_and_DualSense_with_transparent_background.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/PlayStation_5_and_DualSense_with_transparent_background.png/960px-PlayStation_5_and_DualSense_with_transparent_background.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:PlayStation_5_and_DualSense_with_transparent_background.png",
+        "source": "wikimedia",
+        "credit": "Soberian (this retouched file) Osh33m (original photograph)",
+        "license": "CC BY-SA 4.0",
+        "query": "PlayStation 5",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/PlayStation_5_and_DualSense.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/PlayStation_5_and_DualSense.jpg/960px-PlayStation_5_and_DualSense.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:PlayStation_5_and_DualSense.jpg",
+        "source": "wikimedia",
+        "credit": "Osh33m",
+        "license": "CC BY-SA 4.0",
+        "query": "PlayStation 5",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Black_and_white_Playstation_5_base_edition_with_controller.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Black_and_white_Playstation_5_base_edition_with_controller.png/960px-Black_and_white_Playstation_5_base_edition_with_controller.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Black_and_white_Playstation_5_base_edition_with_controller.png",
+        "source": "wikimedia",
+        "credit": "Howardcorn33",
+        "license": "CC0",
+        "query": "PlayStation 5",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/PlayStation_5_and_DualSense_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/PlayStation_5_and_DualSense_%282%29.jpg/960px-PlayStation_5_and_DualSense_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:PlayStation_5_and_DualSense_(2).jpg",
+        "source": "wikimedia",
+        "credit": "Osh33m",
+        "license": "CC BY-SA 4.0",
+        "query": "PlayStation 5",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "3cdafc70f7c7ce0a",
+      "title": "Iraq's media regulator bans Grand Theft Auto VI, state media reports",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdGt6TTlmcjdxV19seEUyNkc1cWdaY0lWOVI1SFExbFphV21uTWUxazZCeGFrc3kxbVNyYUx4cjJLT2xsWmlUY0RsQnpaajY5SEowSzZlREdYWDd4M0NEd2swMGJrRklfZkN3V04xdE9PMXlFS3c3cFBhdExHSm94QVdhdWhFU3drQzVra2doeWlHNG1ZWXoza0ZDbmM2WjhEbmM4SHRuTkczcEczbFdzTnNIVW1POGE5YWFtZg?oc=5",
+      "source": "Reuters Gaming",
+      "published_at": "2026-12-09T10:23:24Z",
+      "post": "Iraq's media regulator has banned Grand Theft Auto VI, according to state media reports.\n\nGTA 6 is already out and is one of the biggest releases of 2026.",
+      "reason": "A government ban on the year's biggest game will split opinion on censorship.",
+      "card_text": "Banned by Iraq's media regulator",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Grand Theft Auto VI"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Rockstar Games"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Reuters report on the Iraq ban of GTA 6",
+       "url": "https://www.google.com/search?q=Iraq+bans+Grand+Theft+Auto+VI+Reuters"
+      },
+      "reply_idea": {
+       "text": "GTA 6 is one of the biggest releases of 2026, and Iraq's media regulator has now banned it, according to state media reports. Should a government decide what games its citizens can play?",
+       "accounts_url": "https://x.com/search?q=Iraq+GTA+6+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Iraq+GTA+6+ban&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Rockstar_Games_buses_at_E3_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Rockstar_Games_buses_at_E3_2005.jpg/960px-Rockstar_Games_buses_at_E3_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Rockstar_Games_buses_at_E3_2005.jpg",
+        "source": "wikimedia",
+        "credit": "Cian Ginty",
+        "license": "Attribution",
+        "query": "Rockstar Games",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "4c50aa3aad043ca1",
+      "title": "2027 BAFTA Games Awards Full Longlist",
+      "url": "https://insider-gaming.com/2027-bafta-games-awards-full-longlist/",
+      "source": "Insider Gaming",
+      "published_at": "2026-12-08T18:10:14Z",
+      "post": "Arkheron, the battle royale from Bonfire Studios, is shutting down on December 31.\n\nIt launched into early access just two weeks ago, and the studio is out of money.",
+      "reason": "A new game closing within weeks, with a former Blizzard executive's studio involved, invites debate.",
+      "card_text": "\"Making games is incredibly hard\"",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Arkheron"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Blizzard Entertainment"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Arkheron Steam page showing early access and shutdown notice",
+       "url": "https://www.google.com/search?q=Arkheron+Steam+early+access"
+      },
+      "reply_idea": {
+       "text": "Arkheron launched into early access two weeks ago and will shut down on December 31. Bonfire says the studio is out of money, and the team wrote that making games is incredibly hard.",
+       "accounts_url": "https://x.com/search?q=Arkheron+shutdown+Bonfire+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Arkheron+shutdown+Bonfire&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3333850/30aa0db1b4ee4eb19c72add82f8453f17053d309/header.jpg?t=1796697311",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3333850/30aa0db1b4ee4eb19c72add82f8453f17053d309/header.jpg?t=1796697311",
+        "page_url": "https://store.steampowered.com/app/3333850/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Arkheron",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/BlizzardIrvine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/BlizzardIrvine.jpg/960px-BlizzardIrvine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:BlizzardIrvine.jpg",
+        "source": "wikimedia",
+        "credit": "KennethHan",
+        "license": "Public domain",
+        "query": "Blizzard Entertainment",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3333850/42a64d60af20b506400349ddec966b61cf410b56/ss_42a64d60af20b506400349ddec966b61cf410b56.1920x1080.jpg?t=1796697311",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3333850/42a64d60af20b506400349ddec966b61cf410b56/ss_42a64d60af20b506400349ddec966b61cf410b56.600x338.jpg?t=1796697311",
+        "page_url": "https://store.steampowered.com/app/3333850/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Arkheron",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/All-Star_eSports_Arena%2C_Taipei_Game_Show_20190126a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/All-Star_eSports_Arena%2C_Taipei_Game_Show_20190126a.jpg/960px-All-Star_eSports_Arena%2C_Taipei_Game_Show_20190126a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:All-Star_eSports_Arena,_Taipei_Game_Show_20190126a.jpg",
+        "source": "wikimedia",
+        "credit": "Solomon203",
+        "license": "CC BY-SA 4.0",
+        "query": "Blizzard Entertainment",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 24771,
+     "cache_read_input_tokens": 0,
+     "output_tokens": 4108,
+     "thinking_tokens": 3038,
+     "cost_usd_equiv": 0.007008400000000001
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "96b0eecc279cc658",
+      "title": "Spotify cuts 5% of jobs as it reshapes operations for AI era",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYUhTU0FCNlIyd082c0Fsam5feU9BTEhPb0dSRW1VRHl0WXJibkZUWDNuMzFHRlpBTU9mbThYbndfcFg0NXpsdXVoczBLNkRhNC1OSVd5ZFdyb1pBOGd4eDVvM0tpaGRuTUhsdDY1V0thOUU2bENjelhrTTJjeWpHRndrNDgwZmpXM0E?oc=5",
+      "source": "Reuters Technology",
+      "published_at": "2026-12-09T09:59:47Z",
+      "post": "Spotify is cutting about 5% of its global workforce, roughly 400 jobs.\n\nA further 250 employees could lose their jobs next year, as the company reshapes operations for the AI era.",
+      "reason": "Job cuts tied directly to AI, with a second wave of 250 still to come.",
+      "card_text": "400 jobs, 5% of global workforce",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Spotify"
+       },
+       {
+        "source": "openverse",
+        "query": "office workers layoffs"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Spotify's official announcement of the 5% job cuts",
+       "url": "https://www.google.com/search?q=Spotify+layoffs+5+percent+workforce+announcement"
+      },
+      "reply_idea": {
+       "text": "Spotify's 400 cuts now and 250 more next year are subject to workers council consultation. Cutting staff while reshaping for AI is the part people will argue about.",
+       "accounts_url": "https://x.com/search?q=Spotify+layoffs+AI+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Spotify+layoffs+AI&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Spotify_HK_Stockholm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Spotify_HK_Stockholm.jpg/960px-Spotify_HK_Stockholm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Spotify_HK_Stockholm.jpg",
+        "source": "wikimedia",
+        "credit": "Goombah",
+        "license": "CC0",
+        "query": "Spotify",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Spotify%2C_King%27s_Cross_Railway_Station.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Spotify%2C_King%27s_Cross_Railway_Station.JPG/960px-Spotify%2C_King%27s_Cross_Railway_Station.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Spotify,_King%27s_Cross_Railway_Station.JPG",
+        "source": "wikimedia",
+        "credit": "Philafrenzy",
+        "license": "CC BY-SA 4.0",
+        "query": "Spotify",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Spotify_logo_3.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Spotify_logo_3.png/960px-Spotify_logo_3.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Spotify_logo_3.png",
+        "source": "wikimedia",
+        "credit": "Gerçois",
+        "license": "CC BY 4.0",
+        "query": "Spotify",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Spotify_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/78/Spotify_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Spotify_2.png",
+        "source": "wikimedia",
+        "credit": "Spotify",
+        "license": "CC BY-SA 4.0",
+        "query": "Spotify",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "05b0e2c9693ed235",
+      "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+      "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published_at": "2026-12-09T06:45:37Z",
+      "post": "Families of two teenagers are blaming ChatGPT for their sons' deaths.\n\nDoctors are warning about what young people may face when they treat AI as a friend.",
+      "reason": "Families blaming a famous AI chatbot for deaths creates a clear fight over responsibility.",
+      "card_text": "Treating AI as a friend",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd73/live/7a4b72f0-f24b-11f1-a094-5fdc692f3e33.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "ChatGPT"
+       },
+       {
+        "source": "wikimedia",
+        "query": "OpenAI"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "OpenAI's usage policy page covering minors",
+       "url": "https://www.google.com/search?q=OpenAI+usage+policies+minors"
+      },
+      "reply_idea": {
+       "text": "The families want more awareness of the risks when teens treat AI as a friend. Expect argument over whether chatbot makers, parents or regulators should act first.",
+       "accounts_url": "https://x.com/search?q=ChatGPT+teen+deaths+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=ChatGPT+teen+deaths+families&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/ChatGPT_Biden_and_Trump.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e6/ChatGPT_Biden_and_Trump.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:ChatGPT_Biden_and_Trump.png",
+        "source": "wikimedia",
+        "credit": "ChatGPT and User:Red-tailed hawk",
+        "license": "Public domain",
+        "query": "ChatGPT",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/First_time_chat_with_ChatGPT_in_Sylheti.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/03/First_time_chat_with_ChatGPT_in_Sylheti.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:First_time_chat_with_ChatGPT_in_Sylheti.png",
+        "source": "wikimedia",
+        "credit": "ꠢꠣꠍꠘ ꠞꠣꠎꠣ",
+        "license": "Public domain",
+        "query": "ChatGPT",
+        "score": 6
+       }
+      ]
+     },
+     {
+      "article_id": "fd6e98ff5313cbe7",
+      "title": "Social media ban will be 'emergency brake' for online harm to children, government says",
+      "url": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published_at": "2026-12-08T17:14:28Z",
+      "post": "The UK government says its social media ban for under-16s will come into force in May.\n\nThe restrictions will hit popular platforms including Instagram, TikTok and YouTube.",
+      "reason": "A nationwide ban on teens using major apps will split parents and young users.",
+      "card_text": "Emergency brake for online harm",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4c42/live/2f310430-f32f-11f1-bdf3-0bcad70d3196.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Instagram"
+       },
+       {
+        "source": "wikimedia",
+        "query": "TikTok"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Government announcement on under-16 social media restrictions",
+       "url": "https://www.google.com/search?q=gov.uk+under-16+social+media+ban"
+      },
+      "reply_idea": {
+       "text": "The under-16 restrictions start in May and cover Instagram, TikTok and YouTube. The real argument is whether a ban is the right way to protect children online.",
+       "accounts_url": "https://x.com/search?q=under-16+social+media+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=under-16+social+media+ban+UK&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Instagram_screenshot.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Instagram_screenshot.png/960px-Instagram_screenshot.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Instagram_screenshot.png",
+        "source": "wikimedia",
+        "credit": "Instagram",
+        "license": "Public domain",
+        "query": "Instagram",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/TikTok_app.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/TikTok_app.jpg/960px-TikTok_app.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:TikTok_app.jpg",
+        "source": "wikimedia",
+        "credit": "Solen Feyissa",
+        "license": "CC BY-SA 2.0",
+        "query": "TikTok",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Screenshot_of_TikTok_announcing_the_app_being_unbanned_in_the_United_States.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/81/Screenshot_of_TikTok_announcing_the_app_being_unbanned_in_the_United_States.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Screenshot_of_TikTok_announcing_the_app_being_unbanned_in_the_United_States.png",
+        "source": "wikimedia",
+        "credit": "TikTok",
+        "license": "Public domain",
+        "query": "TikTok",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/%C4%B0nstagram_login_error_%28ios%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/%C4%B0nstagram_login_error_%28ios%29.png/960px-%C4%B0nstagram_login_error_%28ios%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:%C4%B0nstagram_login_error_(ios).png",
+        "source": "wikimedia",
+        "credit": "Redivy",
+        "license": "CC BY 4.0",
+        "query": "Instagram",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 19468,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 3767,
+     "thinking_tokens": 2779,
+     "cost_usd_equiv": 0.00578761
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "3fe2d44fcf4fdada",
+      "title": "Apple Outage Hits App Store, Music, TV In India And Other Countries",
+      "url": "https://inc42.com/buzz/apple-outage-hits-app-store-music-tv-in-india-and-other-countries/",
+      "source": "Inc42",
+      "published_at": "2026-12-09T05:48:30Z",
+      "post": "Apple's App Store, Apple Music, Apple TV and Podcasts were hit by disruptions today in India and several other countries.\n\nUsers across multiple countries were affected, and the report does not say what caused the outage.",
+      "reason": "A major outage hitting everyday Apple apps across several countries will prompt people to share their own experience.",
+      "card_text": "App Store, Music, TV disrupted worldwide",
+      "image_url": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/apple-pay-India-featured-1.png",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Apple Inc. logo"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Apple App Store"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Apple System Status page showing App Store and Music issues",
+       "url": "https://www.google.com/search?q=Apple+system+status+page+App+Store"
+      },
+      "reply_idea": {
+       "text": "Apple's App Store, Music, TV and Podcasts all went down together in several countries, including India. Many people rely on these apps daily, so one outage affects a lot of people at once.",
+       "accounts_url": "https://x.com/search?q=Apple+outage+App+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=Apple+outage+App+Store+Music&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/App_Store_icon.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/App_Store_icon.webp/960px-App_Store_icon.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:App_Store_icon.webp",
+        "source": "wikimedia",
+        "credit": "Apple",
+        "license": "CC0",
+        "query": "Apple App Store",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Apple_App_Store_Download.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Apple_App_Store_Download.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Apple_App_Store_Download.png",
+        "source": "wikimedia",
+        "credit": "RWambua-WMF",
+        "license": "CC BY-SA 4.0",
+        "query": "Apple App Store",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/App_Store_Gift_Card_by_Zihexin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/App_Store_Gift_Card_by_Zihexin.jpg/960px-App_Store_Gift_Card_by_Zihexin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:App_Store_Gift_Card_by_Zihexin.jpg",
+        "source": "wikimedia",
+        "credit": "Jianhui Gong",
+        "license": "CC BY-SA 4.0",
+        "query": "Apple App Store",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Logo_Apple_Blanco.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Logo_Apple_Blanco.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Logo_Apple_Blanco.png",
+        "source": "wikimedia",
+        "credit": "Stebanpq7",
+        "license": "CC0",
+        "query": "Apple Inc. logo",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 23033,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 2083,
+     "thinking_tokens": 1685,
+     "cost_usd_equiv": 0.0056586100000000005
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 67272,
+   "cache_read_input_tokens": 2062,
+   "output_tokens": 9958,
+   "thinking_tokens": 7502,
+   "cost_usd_equiv": 0.018455
+  }
  }
 ]
