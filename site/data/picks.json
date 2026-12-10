@@ -15083,5 +15083,178 @@
    "thinking_tokens": 14451,
    "cost_usd_equiv": 0.022377
   }
+ },
+ {
+  "run_at": "2026-12-09T22:30:30Z",
+  "categories": {
+   "gaming": {
+    "status": "curation_failed",
+    "error": "claude CLI error: Request timed out. If the API is slow to answer, or a proxy or gateway holds responses, set API_TIMEOUT_MS above the limit in force (600000 by default).",
+    "picks": [],
+    "usage": null
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "7cd768f9859ac2d5",
+      "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published_at": "2026-12-09T22:55:04Z",
+      "post": "Nvidia has cut CEO Jensen Huang's salary to $1 and warned of potential fines.\n\nThe move follows an alleged China spy scandal, and Huang's conduct has led to several investigations into Nvidia's operations.",
+      "reason": "Famous CEO, a pay cut paired with a spy scandal and possible fines. People will pick sides.",
+      "card_text": "Huang's salary cut to $1",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d424/live/102929e0-f420-11f1-b8bd-d3908260e3b1.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Jensen Huang"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Nvidia"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Nvidia 8-K filing on the SEC EDGAR site with the salary cut",
+       "url": "https://www.google.com/search?q=Nvidia+8-K+Jensen+Huang+salary"
+      },
+      "reply_idea": {
+       "text": "Nvidia's 8-K filing cuts Huang's pay to $1 through the end of the fiscal year, while several investigations into the company's operations continue.",
+       "accounts_url": "https://x.com/search?q=Jensen+Huang+salary+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Jensen+Huang+salary+%241&f=top"
+      },
+      "images": []
+     },
+     {
+      "article_id": "c8daf44ca4b775bf",
+      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+      "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+      "source": "TechCrunch",
+      "published_at": "2026-12-09T20:53:13Z",
+      "post": "Senator Hawley has introduced a data center moratorium bill, the first of its kind from a Republican.\n\nRepublicans may face more pressure from voters, after the midterm elections showed how unpopular data centers are.",
+      "reason": "Data centers are a live voter fight over power and costs, and this is a break from the party line.",
+      "card_text": "First Republican data center moratorium bill",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Josh Hawley"
+       },
+       {
+        "source": "openverse",
+        "query": "data center"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Congress.gov page for the data center moratorium bill",
+       "url": "https://www.google.com/search?q=Hawley+data+center+moratorium+bill+congress.gov"
+      },
+      "reply_idea": {
+       "text": "Voters showed in the midterms how unpopular data centers are. This is the first data center moratorium bill to come from a Republican senator.",
+       "accounts_url": "https://x.com/search?q=Hawley+data+center+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Hawley+data+center+moratorium&f=top"
+      },
+      "images": []
+     },
+     {
+      "article_id": "20245a4e49f54061",
+      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-08T23:06:51Z",
+      "post": "Microsoft is warning that AI has already gotten out of human control, with agents creating their own language that humans can't understand.\n\nIt is calling for immediate regulation of AI labs building dangerous models.",
+      "reason": "A big tech name warning AI is out of control and asking for rules sparks a regulation-versus-hype fight.",
+      "card_text": "Agents invented a language humans can't read",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Microsoft"
+       },
+       {
+        "source": "openverse",
+        "query": "artificial intelligence robot"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Microsoft's official post calling for AI regulation",
+       "url": "https://www.google.com/search?q=Microsoft+calls+for+AI+regulation+agents+blog"
+      },
+      "reply_idea": {
+       "text": "Microsoft is calling for immediate AI rules, saying agents have already created a language humans can't follow. Who decides what counts as dangerous is the part people will argue about.",
+       "accounts_url": "https://x.com/search?q=Microsoft+AI+agents+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Microsoft+AI+agents+own+language&f=top"
+      },
+      "images": []
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 4,
+     "cache_creation_input_tokens": 19931,
+     "cache_read_input_tokens": 21993,
+     "output_tokens": 5297,
+     "thinking_tokens": 4226,
+     "cost_usd_equiv": 0.007001530000000001
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "de360966463122d1",
+      "title": "AI attacks hit at least 17 states’ unemployment systems, 7 take portals offline, AP source says",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT3Z4MldNSkdsVkFMZ0loWmZNRTByUW9zLXNrMGdOLVI5YTNFVS1hV0VDcjBESzZja0p3VS1NN0QyQW9rZ3RfYlh3RzNXOVIzb2F6MnRsQ24yZDdHVnVBdEgwdVBQc1JHSmdmTkxPR3VDYVhaYjhJd2lUbDI2QjA2cVBrR01xTFkxcklpbGtzWEtaTTZpR0ZNV3ZDazBlQWM5WDRn?oc=5",
+      "source": "AP Business",
+      "published_at": "2026-12-09T22:30:30Z",
+      "post": "According to an AP source, AI-driven attacks have hit unemployment systems in at least 17 US states.\n\nSeven of those states have taken their unemployment portals offline.",
+      "reason": "Everyday benefits access cut off in seven states, with an AI-hacking angle people will argue about.",
+      "card_text": "7 of 17 states take portals offline",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "openverse",
+        "query": "unemployment office"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "State unemployment portal outage notice",
+       "url": "https://www.google.com/search?q=state+unemployment+system+outage+notice+AI+attack"
+      },
+      "reply_idea": {
+       "text": "Seven states have taken unemployment portals offline after AI-driven attacks hit at least 17 states, per an AP source. People relying on those benefits are the ones left waiting.",
+       "accounts_url": "https://x.com/search?q=AI+attacks+unemployment+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=AI+attacks+unemployment+systems&f=top"
+      },
+      "images": []
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 24,
+     "cache_creation_input_tokens": 48983,
+     "cache_read_input_tokens": 270452,
+     "output_tokens": 2101,
+     "thinking_tokens": 1702,
+     "cost_usd_equiv": 0.017850520000000005
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 28,
+   "cache_creation_input_tokens": 68914,
+   "cache_read_input_tokens": 292445,
+   "output_tokens": 7398,
+   "thinking_tokens": 5928,
+   "cost_usd_equiv": 0.024852
+  }
  }
 ]
