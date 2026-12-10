@@ -16151,5 +16151,282 @@
    "thinking_tokens": 7736,
    "cost_usd_equiv": 0.018806
   }
+ },
+ {
+  "run_at": "2026-12-10T18:30:02Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "4ca514a79f7cf722",
+      "title": "Professor Layton And The New World Of Steam Is Getting Review-Bombed For Suspected AI Use And A Draconian Streaming Policy",
+      "url": "https://kotaku.com/professor-layton-and-the-new-world-of-steam-is-getting-review-bombed-for-suspected-ai-use-and-a-draconian-streaming-policy-2001007056",
+      "source": "Kotaku",
+      "published_at": "2026-12-10T17:45:50Z",
+      "post": "Professor Layton and the New World of Steam is being review-bombed over suspected AI use and a draconian streaming policy.\n\nThe game is still rated mostly positive on Steam, but that could change.",
+      "reason": "Review-bombing over AI use and a streaming rule hits both AI and creator-rights nerves.",
+      "card_text": "Still mostly positive on Steam, for now",
+      "image_url": "https://kotaku.com/app/uploads/2026/12/professorlaytonsteam-1280x720.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Professor Layton and the New World of Steam"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Steam review summary page for Professor Layton and the New World of Steam",
+       "url": "https://www.google.com/search?q=Professor+Layton+New+World+of+Steam+steam+reviews"
+      },
+      "reply_idea": {
+       "text": "The review bomb is about two issues at once: suspected AI use in the game and a streaming policy players say is too strict. The Steam score will show how many people agree.",
+       "accounts_url": "https://x.com/search?q=Professor+Layton+review+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Professor+Layton+review+bomb%2C+Steam+AI&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/7ca8815e48a947c0b2890a56fb115f03d1cf02c9/header.jpg?t=1796829310",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/7ca8815e48a947c0b2890a56fb115f03d1cf02c9/header.jpg?t=1796829310",
+        "page_url": "https://store.steampowered.com/app/3384600/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Professor Layton and the New World of Steam",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/514ab001dcd93773ce4bf6b6abced22563391478/ss_514ab001dcd93773ce4bf6b6abced22563391478.1920x1080.jpg?t=1796829310",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/514ab001dcd93773ce4bf6b6abced22563391478/ss_514ab001dcd93773ce4bf6b6abced22563391478.600x338.jpg?t=1796829310",
+        "page_url": "https://store.steampowered.com/app/3384600/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Professor Layton and the New World of Steam",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "ace746792cbd98e3",
+      "title": "Another Beloved Indie Game Has Been Pulled From Xbox In Support Of BDS Boycott",
+      "url": "https://kotaku.com/untitled-goose-game-big-walk-xbox-store-removal-delisted-bds-boycott-2001007036",
+      "source": "Kotaku",
+      "published_at": "2026-12-10T14:31:00Z",
+      "post": "Kotaku reports that House House has pulled Untitled Goose Game from Xbox, and will not release Big Walk on the system.\n\nThe moves are in support of a BDS boycott. Another beloved indie game has been pulled from Xbox.",
+      "reason": "Politically charged boycott with a beloved indie game caught in the middle, sure to split replies.",
+      "card_text": "Pulled from Xbox in support of BDS boycott",
+      "image_url": "https://kotaku.com/app/uploads/2019/11/fvmluq72tus0tmfnuh45-1280x720.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Untitled Goose Game"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Xbox Series X"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Untitled Goose Game Xbox store page or its removal",
+       "url": "https://www.google.com/search?q=Untitled+Goose+Game+Xbox+Game+Pass+removed"
+      },
+      "reply_idea": {
+       "text": "Kotaku reports House House has taken Untitled Goose Game off Xbox and won't release Big Walk there. Players will argue whether a publisher's boycott stance should decide what games stay on a console.",
+       "accounts_url": "https://x.com/search?q=Untitled+Goose+Game+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Untitled+Goose+Game+Xbox+pulled%2C+BDS&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/837470/header.jpg?t=1699052664",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/837470/header.jpg?t=1699052664",
+        "page_url": "https://store.steampowered.com/app/837470/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Untitled Goose Game",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Xbox_Series_X%E3%81%A8Series_S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Xbox_Series_X%E3%81%A8Series_S.jpg/960px-Xbox_Series_X%E3%81%A8Series_S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Xbox_Series_X%E3%81%A8Series_S.jpg",
+        "source": "wikimedia",
+        "credit": "Kyu3a",
+        "license": "CC BY-SA 4.0",
+        "query": "Xbox Series X",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Xbox_Series_X.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Xbox_Series_X.png/960px-Xbox_Series_X.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Xbox_Series_X.png",
+        "source": "wikimedia",
+        "credit": "Emrekozan00",
+        "license": "CC BY-SA 4.0",
+        "query": "Xbox Series X",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/837470/ss_deb5b83b07d3f7c1050ea46b51117109da06952b.1920x1080.jpg?t=1699052664",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/837470/ss_deb5b83b07d3f7c1050ea46b51117109da06952b.600x338.jpg?t=1699052664",
+        "page_url": "https://store.steampowered.com/app/837470/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Untitled Goose Game",
+        "score": 6
+       }
+      ]
+     },
+     {
+      "article_id": "f19670ecda284596",
+      "title": "Cyberpunk 2077 Won’t Get Another Expansion, Dev Says, But The Studio Also Said That About Witcher 3",
+      "url": "https://www.gamespot.com/articles/cyberpunk-2077-wont-get-another-expansion-dev-says-but-the-studio-also-said-that-about-witcher-3/",
+      "source": "GameSpot",
+      "published_at": "2026-12-09T19:55:21Z",
+      "post": "CD Projekt Red says it will not release any more expansions for Cyberpunk 2077.\n\nThe studio said the same thing about The Witcher 3, then released the Songs of the Past expansion.",
+      "reason": "A studio promise that already broke once, on a famous franchise fans care about.",
+      "card_text": "Said the same about The Witcher 3",
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/songsofthepast-Large.jpeg?w=300",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Cyberpunk 2077"
+       },
+       {
+        "source": "wikimedia",
+        "query": "CD Projekt"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Cyberpunk 2077 official news or store page",
+       "url": "https://www.google.com/search?q=Cyberpunk+2077+no+more+expansions+CD+Projekt"
+      },
+      "reply_idea": {
+       "text": "CD Projekt Red said the same thing about The Witcher 3 before releasing the Songs of the Past expansion. Fans are asking whether a no-expansion promise from this studio means anything.",
+       "accounts_url": "https://x.com/search?q=Cyberpunk+2077+expansion%2C+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Cyberpunk+2077+expansion%2C+Witcher+3+Songs+of+the+Past&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
+        "page_url": "https://store.steampowered.com/app/1091500/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Cyberpunk 2077",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_2f649b68d579bf87011487d29bc4ccbfdd97d34f.1920x1080.jpg?t=1794474878",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_2f649b68d579bf87011487d29bc4ccbfdd97d34f.600x338.jpg?t=1794474878",
+        "page_url": "https://store.steampowered.com/app/1091500/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Cyberpunk 2077",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Visit_of_Henna_Virkkunen%2C_to_Poland_%28P-065767-00-05%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Visit_of_Henna_Virkkunen%2C_to_Poland_%28P-065767-00-05%29.jpg/960px-Visit_of_Henna_Virkkunen%2C_to_Poland_%28P-065767-00-05%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Visit_of_Henna_Virkkunen,_to_Poland_(P-065767-00-05).jpg",
+        "source": "wikimedia",
+        "credit": "Europäische Kommission - Audiovisueller Dienst, CE - Service audiovisuel, EC - Audiovisual Service, FACTSTORY, Janek Skarzynski",
+        "license": "CC BY 4.0",
+        "query": "CD Projekt",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Valery_as_Geralt_from_Witcher_3_at_Igromir_2013_%2810101609736%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Valery_as_Geralt_from_Witcher_3_at_Igromir_2013_%2810101609736%29.jpg/960px-Valery_as_Geralt_from_Witcher_3_at_Igromir_2013_%2810101609736%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Valery_as_Geralt_from_Witcher_3_at_Igromir_2013_(10101609736).jpg",
+        "source": "wikimedia",
+        "credit": "Sergey Galyonkin from Raleigh, USA",
+        "license": "CC BY-SA 2.0",
+        "query": "CD Projekt",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 26233,
+     "cache_read_input_tokens": 0,
+     "output_tokens": 3943,
+     "thinking_tokens": 2832,
+     "cost_usd_equiv": 0.0072183
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 19342,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 4722,
+     "thinking_tokens": 4568,
+     "cost_usd_equiv": 0.00623991
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "6ebd41069618623c",
+      "title": "Woman claims £12m lottery prize after ticket thrown in bin",
+      "url": "https://www.bbc.co.uk/news/videos/cwlymezxx041o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "published_at": "2026-12-10T15:32:07Z",
+      "post": "A UK woman has claimed a £12m lottery prize after her winning ticket was accidentally thrown in the bin.\n\nKath Main was furious with her mum at first. Her anger turned to joy after a six-month wait for the money.",
+      "reason": "Universal, relatable mix of a big payout, a costly mistake and a family row people will pick sides on.",
+      "card_text": "£12m ticket thrown in the bin",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82ec/live/96afb460-f4a3-11f1-8195-9b194497d3ab.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "openverse",
+        "query": "lottery ticket"
+       }
+      ],
+      "screenshot_idea": null,
+      "reply_idea": {
+       "text": "Kath Main's ticket was accidentally thrown away, and it still took a six-month investigation to confirm the £12m claim before the money arrived.",
+       "accounts_url": "https://x.com/search?q=lottery+ticket+thrown+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=lottery+ticket+thrown+in+bin%2C+%C2%A312m+claim&f=top"
+      },
+      "images": []
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 25843,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 5249,
+     "thinking_tokens": 4909,
+     "cost_usd_equiv": 0.007803610000000001
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 71418,
+   "cache_read_input_tokens": 2062,
+   "output_tokens": 13914,
+   "thinking_tokens": 12309,
+   "cost_usd_equiv": 0.021262
+  }
  }
 ]
