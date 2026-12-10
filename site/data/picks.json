@@ -15256,5 +15256,551 @@
    "thinking_tokens": 5928,
    "cost_usd_equiv": 0.024852
   }
+ },
+ {
+  "run_at": "2026-12-10T10:30:07Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "2bbeb170cd941d3d",
+      "title": "Star Wars KOTOR remake trailer leaks ahead of The Game Awards, appears to be coming to Xbox Game Pass",
+      "url": "https://www.videogameschronicle.com/news/star-wars-kotor-remake-trailer-leaks-ahead-of-the-game-awards-appears-to-be-coming-to-xbox-game-pass/",
+      "source": "VGC",
+      "published_at": "2026-12-10T10:14:17Z",
+      "post": "A Star Wars: Knights of the Old Republic remake trailer has leaked ahead of The Game Awards.\n\nThe leaked trailer suggests the remake is no longer a PS5 exclusive and is coming to Xbox Game Pass.",
+      "reason": "Star Wars fans, PS5 owners and Game Pass debates collide over an exclusivity change.",
+      "card_text": "No longer a PS5 exclusive",
+      "image_url": "https://www.videogameschronicle.com/files/2026/12/Screenshot-2026-12-10-100911.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Star Wars Knights of the Old Republic"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Xbox Game Pass"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Xbox Store listing for the KOTOR Remake",
+       "url": "https://www.google.com/search?q=Star+Wars+Knights+of+the+Old+Republic+Remake+Xbox+Store"
+      },
+      "reply_idea": {
+       "text": "The trailer came out through a leaked listing before the reveal. The big argument is whether a remake that was once PS5-linked is now heading to Game Pass on day one.",
+       "accounts_url": "https://x.com/search?q=KOTOR+remake+leak+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=KOTOR+remake+leak+Game+Pass&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/32370/header.jpg?t=1681144833",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/32370/header.jpg?t=1681144833",
+        "page_url": "https://store.steampowered.com/app/32370/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Star Wars Knights of the Old Republic",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/32370/ss_ab015a5ebe59f92fc333ad9316a3c2d5cf2f19d9.1920x1080.jpg?t=1681144833",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/32370/ss_ab015a5ebe59f92fc333ad9316a3c2d5cf2f19d9.600x338.jpg?t=1681144833",
+        "page_url": "https://store.steampowered.com/app/32370/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Star Wars Knights of the Old Republic",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Acer_Predator_booth_and_iPhone_%2853362376717%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Acer_Predator_booth_and_iPhone_%2853362376717%29.jpg/960px-Acer_Predator_booth_and_iPhone_%2853362376717%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Acer_Predator_booth_and_iPhone_(53362376717).jpg",
+        "source": "wikimedia",
+        "credit": "玄史生",
+        "license": "CC0",
+        "query": "Xbox Game Pass",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Game_pass.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Game_pass.jpg/960px-Game_pass.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Game_pass.jpg",
+        "source": "wikimedia",
+        "credit": "KK PANG",
+        "license": "Public domain",
+        "query": "Xbox Game Pass",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "1682be17b5e01368",
+      "title": "GTA 6 Online is reportedly still months away",
+      "url": "https://www.polygon.com/gta-6-online-summer-2027/",
+      "source": "Polygon",
+      "published_at": "2026-12-10T09:47:59Z",
+      "post": "Kotaku reports GTA 6 Online may not arrive until summer 2027 or later, citing multiple sources.\n\nEurogamer notes GTA 5 and Red Dead Redemption 2 had much quicker online launches. The online mode is still in development.",
+      "reason": "GTA 6 fans are huge, and a long online wait hits the money-and-time debate hard.",
+      "card_text": "Summer 2027 at the earliest",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jason_and_lucia_02.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Grand Theft Auto VI"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Rockstar Games"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Kotaku report on GTA 6 Online timing",
+       "url": "https://www.google.com/search?q=Kotaku+GTA+6+Online+summer+2027+sources"
+      },
+      "reply_idea": {
+       "text": "GTA 5 and Red Dead Redemption 2 both had quick online turnarounds. If GTA 6 Online waits until summer 2027 or later, players will question why this one is so far behind.",
+       "accounts_url": "https://x.com/search?q=GTA+6+Online+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=GTA+6+Online+delay+2027&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Biggest_Rockstar_Games_fan_ever_-_Flickr_-_Sergey_Galyonkin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Biggest_Rockstar_Games_fan_ever_-_Flickr_-_Sergey_Galyonkin.jpg/960px-Biggest_Rockstar_Games_fan_ever_-_Flickr_-_Sergey_Galyonkin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Biggest_Rockstar_Games_fan_ever_-_Flickr_-_Sergey_Galyonkin.jpg",
+        "source": "wikimedia",
+        "credit": "Sergey Galyonkin from Kyiv, Ukraine",
+        "license": "CC BY-SA 2.0",
+        "query": "Rockstar Games",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Rockstar_Games_buses_at_E3_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Rockstar_Games_buses_at_E3_2005.jpg/960px-Rockstar_Games_buses_at_E3_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Rockstar_Games_buses_at_E3_2005.jpg",
+        "source": "wikimedia",
+        "credit": "Cian Ginty",
+        "license": "Attribution",
+        "query": "Rockstar Games",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "9add0b48e8e69e23",
+      "title": "Ubisoft to receive nearly $500m more from Tencent as it increases stake in subsidiary that controls Assassin's Creed, Rainbow Six and Far Cry",
+      "url": "https://www.eurogamer.net/tencent-ubisoft-500-million-investment-vantage-studios",
+      "source": "Eurogamer",
+      "published_at": "2026-12-10T09:33:50Z",
+      "post": "Ubisoft is reportedly getting €448m, about $487m, from Tencent for a bigger stake in Vantage Studios.\n\nVantage controls Assassin's Creed, Rainbow Six and Far Cry, and the deal gives Tencent extra voting rights.",
+      "reason": "Big franchises plus a Chinese giant gaining control sparks fan and ownership arguments.",
+      "card_text": "€448m for a bigger stake",
+      "image_url": "https://assetsio.gnwcdn.com/ubisoft_twGFEoN.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Assassin's Creed"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Ubisoft"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Tencent"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Ubisoft investor news on the Tencent deal",
+       "url": "https://www.google.com/search?q=Ubisoft+Tencent+Vantage+Studios+investment"
+      },
+      "reply_idea": {
+       "text": "Tencent already has a large stake in Ubisoft. This deal gives it an even bigger share in Vantage Studios, which makes Assassin's Creed, Rainbow Six and Far Cry.",
+       "accounts_url": "https://x.com/search?q=Ubisoft+Tencent+Vantage+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Ubisoft+Tencent+Vantage&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3751950/9b046115b1663a4be2b252712328e4f6c162da68/header.jpg?t=1795534981",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3751950/9b046115b1663a4be2b252712328e4f6c162da68/header.jpg?t=1795534981",
+        "page_url": "https://store.steampowered.com/app/3751950/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Assassin's Creed",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Ubisoft2017.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Ubisoft2017.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Ubisoft2017.png",
+        "source": "wikimedia",
+        "credit": "Ubisoft",
+        "license": "Public domain",
+        "query": "Ubisoft",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Tencent_binghai_building202012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Tencent_binghai_building202012.jpg/960px-Tencent_binghai_building202012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Tencent_binghai_building202012.jpg",
+        "source": "wikimedia",
+        "credit": "Charlie fong",
+        "license": "CC BY-SA 4.0",
+        "query": "Tencent",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3751950/5de8c44752bdbc724b905b76bc5023bbff57547f/ss_5de8c44752bdbc724b905b76bc5023bbff57547f.1920x1080.jpg?t=1795534981",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3751950/5de8c44752bdbc724b905b76bc5023bbff57547f/ss_5de8c44752bdbc724b905b76bc5023bbff57547f.600x338.jpg?t=1795534981",
+        "page_url": "https://store.steampowered.com/app/3751950/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Assassin's Creed",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 26184,
+     "cache_read_input_tokens": 0,
+     "output_tokens": 4671,
+     "thinking_tokens": 3448,
+     "cost_usd_equiv": 0.007572499999999999
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "b0a8e8e626f15c7e",
+      "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
+      "url": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published_at": "2026-12-10T08:18:07Z",
+      "post": "YouTube is rolling out dynamic thumbnails, so the picture you see for a video may differ from what someone else sees.\n\nCreators can upload up to three thumbnails, and YouTube picks the one it thinks will resonate with each audience.",
+      "reason": "Hidden personalisation that changes what everyone sees on a platform millions use.",
+      "card_text": "Up to three thumbnails per video",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/beb9/live/1dba8c50-f472-11f1-a84a-317f12e8f123.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "YouTube"
+       },
+       {
+        "source": "openverse",
+        "query": "video player screen"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "YouTube's official creator announcement on dynamic thumbnails",
+       "url": "https://www.google.com/search?q=YouTube+dynamic+thumbnails+creators+announcement"
+      },
+      "reply_idea": {
+       "text": "Creators can upload up to three thumbnails, and YouTube picks which one each viewer sees. Two people may now see different covers for the same video.",
+       "accounts_url": "https://x.com/search?q=YouTube+dynamic+thumbnails+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=YouTube+dynamic+thumbnails&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Launch_of_Shenzhou_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Launch_of_Shenzhou_13.jpg/960px-Launch_of_Shenzhou_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Launch_of_Shenzhou_13.jpg",
+        "source": "wikimedia",
+        "credit": "Created by Forrest XYC, photoshopped by Ib",
+        "license": "CC BY-SA 4.0",
+        "query": "YouTube",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Demis_Hassabis_Royal_Society.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Demis_Hassabis_Royal_Society.jpg/960px-Demis_Hassabis_Royal_Society.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=76329945",
+        "source": "openverse",
+        "credit": "Demis Hassabis Royal Society by Duncan.Hull (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "video player screen",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/YouTube_results_screenshot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/YouTube_results_screenshot.jpg/960px-YouTube_results_screenshot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:YouTube_results_screenshot.jpg",
+        "source": "wikimedia",
+        "credit": "Smile and Learn - English, Rockin Robin Cooks, Nicky's Kitchen",
+        "license": "Public domain",
+        "query": "YouTube",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Worlds_first_DVD_Camcorder_Sony_DCM-M1_1999_MD_DISCAM_VIDEO_MD.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Worlds_first_DVD_Camcorder_Sony_DCM-M1_1999_MD_DISCAM_VIDEO_MD.jpg/960px-Worlds_first_DVD_Camcorder_Sony_DCM-M1_1999_MD_DISCAM_VIDEO_MD.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=131227202",
+        "source": "openverse",
+        "credit": "Worlds first DVD Camcorder Sony DCM-M1 1999 MD DISCAM VIDEO MD by spondooley (wikimedia)",
+        "license": "CC BY-SA 2.0",
+        "query": "video player screen",
+        "score": 6
+       }
+      ]
+     },
+     {
+      "article_id": "34512c03f55955d8",
+      "title": "Meta loses fight in EU data dispute, court confirms EU regulatory power",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRXc5OFV5THlKSnU4N1hoSGlOSDc2d0xKWmdKLXBKRmVLaE1CdjZKdURkOXhWM1RGRUduT2dDazBSWjBLSFR1X2ZraEpyY01tLTU5Z3BHRDZUVmhjQklEcWVOZXZhSHlUNzZ0X3Y0SFhRNThXbS12X3UtTC0tc3RBaHZlZ0lpTFFMSXYzTGhrWFJCaEdMbVlYZ1RiWDRzVVJoekROOVZB?oc=5",
+      "source": "Reuters Technology",
+      "published_at": "2026-12-10T09:05:58Z",
+      "post": "Meta has lost a court fight with the EU over data, with the court confirming the bloc's power to regulate it.\n\nThe ruling is a setback for the company that owns Facebook and Instagram in Europe.",
+      "reason": "Big name losing to regulators, touching privacy and who makes the rules.",
+      "card_text": "Court confirms EU regulatory power",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Meta Platforms"
+       },
+       {
+        "source": "wikimedia",
+        "query": "European Commission"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Court of Justice of the EU press release on the Meta case",
+       "url": "https://www.google.com/search?q=Court+of+Justice+EU+Meta+data+ruling"
+      },
+      "reply_idea": {
+       "text": "The ruling is about whether the EU has the power to regulate Meta's data handling at all. Expect the debate over who sets tech rules in Europe to continue.",
+       "accounts_url": "https://x.com/search?q=Meta+EU+data+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Meta+EU+data+court+ruling&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg/960px-Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg",
+        "source": "wikimedia",
+        "credit": "EmDee",
+        "license": "CC BY-SA 4.0",
+        "query": "European Commission",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Meta_Platforms_Headquarters_Menlo_Park_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Meta_Platforms_Headquarters_Menlo_Park_California.jpg/960px-Meta_Platforms_Headquarters_Menlo_Park_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Meta_Platforms_Headquarters_Menlo_Park_California.jpg",
+        "source": "wikimedia",
+        "credit": "LPS.1",
+        "license": "CC0",
+        "query": "Meta Platforms",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Visit_of_Barna_T%C3%A1nczos%2C_Romanian_Deputy_Prime_Minister_and_Minister_for_Finance%2C_to_the_European_Commission.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Visit_of_Barna_T%C3%A1nczos%2C_Romanian_Deputy_Prime_Minister_and_Minister_for_Finance%2C_to_the_European_Commission.jpg/960px-Visit_of_Barna_T%C3%A1nczos%2C_Romanian_Deputy_Prime_Minister_and_Minister_for_Finance%2C_to_the_European_Commission.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Visit_of_Barna_T%C3%A1nczos,_Romanian_Deputy_Prime_Minister_and_Minister_for_Finance,_to_the_European_Commission.jpg",
+        "source": "wikimedia",
+        "credit": "European Union",
+        "license": "CC BY 4.0",
+        "query": "European Commission",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Visit_of_Sebastian_Burduja%2C_Romanian_Minister_for_Energy%2C_to_the_European_Commission.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Visit_of_Sebastian_Burduja%2C_Romanian_Minister_for_Energy%2C_to_the_European_Commission.jpg/960px-Visit_of_Sebastian_Burduja%2C_Romanian_Minister_for_Energy%2C_to_the_European_Commission.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Visit_of_Sebastian_Burduja,_Romanian_Minister_for_Energy,_to_the_European_Commission.jpg",
+        "source": "wikimedia",
+        "credit": "European Commission",
+        "license": "CC BY 4.0",
+        "query": "European Commission",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "db5de24b7096fb9b",
+      "title": "Worried by AI data collectors, South Korean publishers team up to negotiate book deals",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZFZZdERHSFEzcXl3MFRpRWZJWUlQRkV5VUowaUdLWlZ3Y0xuUFB5eklaVlVxWUJtUXM1MV9NNkdwNmFhWXVleHR4UUh1bm8tX1owajlkd2pUaGE5OHVpWXNicmlKbDNNVU9mSVlYQ0JYOHdsRV90cHJGNmpqczBpb0laamRGYk5iMmZiSWo4cWJZZmkta25IQVlmNG01RVdJUEVGUms0WFB0MUpVMVhMdC1neDJFSEJwRzRyN3o0S0l0QkhKNkJrRQ?oc=5",
+      "source": "Reuters Technology",
+      "published_at": "2026-12-10T07:13:00Z",
+      "post": "South Korean publishers are joining forces to negotiate book deals with AI data collectors.\n\nThey say AI data collection worries them, so they will bargain as a group rather than one by one.",
+      "reason": "Authors and creatives against AI firms, a fight people feel strongly about.",
+      "card_text": "Publishers bargain together with AI firms",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "openverse",
+        "query": "old books shelf"
+       }
+      ],
+      "screenshot_idea": null,
+      "reply_idea": {
+       "text": "Publishers are negotiating with AI data collectors as a group, not one by one. Authors and publishers will be watching what those book deals pay.",
+       "accounts_url": "https://x.com/search?q=AI+book+deals+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=AI+book+deals+South+Korea+publishers&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Book_Shelf_%283251116646%29.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Book_Shelf_%283251116646%29.jpg/960px-Book_Shelf_%283251116646%29.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=37553960",
+        "source": "openverse",
+        "credit": "Book Shelf (3251116646) by mxmstryo (wikimedia)",
+        "license": "CC BY 2.0",
+        "query": "old books shelf",
+        "score": 9
+       },
+       {
+        "url": "https://cdn.stocksnap.io/img-thumbs/960w/8LWW70V4KC.jpg",
+        "thumb": "https://cdn.stocksnap.io/img-thumbs/960w/8LWW70V4KC.jpg",
+        "page_url": "https://stocksnap.io/photo/antique-books-8LWW70V4KC",
+        "source": "openverse",
+        "credit": "Antique Books by Eneida Nieves (stocksnap)",
+        "license": "CC0",
+        "query": "old books shelf",
+        "score": 9
+       },
+       {
+        "url": "https://cdn.stocksnap.io/img-thumbs/960w/J3BMFFPPSA.jpg",
+        "thumb": "https://cdn.stocksnap.io/img-thumbs/960w/J3BMFFPPSA.jpg",
+        "page_url": "https://stocksnap.io/photo/books-notebook-J3BMFFPPSA",
+        "source": "openverse",
+        "credit": "Books Notebook by Simson Petrol (stocksnap)",
+        "license": "CC0",
+        "query": "old books shelf",
+        "score": 9
+       },
+       {
+        "url": "https://cdn.stocksnap.io/img-thumbs/960w/U2GQR11K8N.jpg",
+        "thumb": "https://cdn.stocksnap.io/img-thumbs/960w/U2GQR11K8N.jpg",
+        "page_url": "https://stocksnap.io/photo/camera-old-U2GQR11K8N",
+        "source": "openverse",
+        "credit": "Camera Old by Daniela Cuevas (stocksnap)",
+        "license": "CC0",
+        "query": "old books shelf",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 20376,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 5795,
+     "thinking_tokens": 4833,
+     "cost_usd_equiv": 0.00698321
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "81ac2b28af220868",
+      "title": "Flu cases in hospital hit record high as NHS warns of tough winter",
+      "url": "https://www.bbc.co.uk/news/articles/ck782yeq4nw5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published_at": "2026-12-10T10:02:08Z",
+      "post": "Flu patients in hospital in England have hit a record high, with 5,793 people in beds.\n\nThat is the highest figure since modern records began in 2021, and the NHS warns of a tough winter ahead.",
+      "reason": "Everyone is affected by winter pressure on the NHS, and a record number gives a clear figure people will argue over.",
+      "card_text": "5,793 flu patients in English hospitals",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d139/live/e6cfa2e0-f47e-11f1-8108-0b67f345a19a.png",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "National Health Service"
+       },
+       {
+        "source": "openverse",
+        "query": "hospital ward"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "NHS England winter situation report showing flu patient numbers",
+       "url": "https://www.google.com/search?q=NHS+England+winter+situation+report+flu+patients"
+      },
+      "reply_idea": {
+       "text": "The 5,793 figure is the highest since modern records began in 2021. Many people will want to know how the NHS plans to cope with a busy winter.",
+       "accounts_url": "https://x.com/search?q=NHS+flu+record+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=NHS+flu+record+hospital+winter&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/NHS_Booster_nationwide_text_message_%282021-12-26%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/NHS_Booster_nationwide_text_message_%282021-12-26%29.jpg/960px-NHS_Booster_nationwide_text_message_%282021-12-26%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:NHS_Booster_nationwide_text_message_(2021-12-26).jpg",
+        "source": "wikimedia",
+        "credit": "David Wheatley",
+        "license": "CC0",
+        "query": "National Health Service",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/A_hospital_ward_in_Assam_in_response_to_the_2020_COVID-19_pandemic.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/A_hospital_ward_in_Assam_in_response_to_the_2020_COVID-19_pandemic.jpg/960px-A_hospital_ward_in_Assam_in_response_to_the_2020_COVID-19_pandemic.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=88947661",
+        "source": "openverse",
+        "credit": "A hospital ward in Assam in response to the 2020 COVID-19 pandemic by AnjanBorah (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "hospital ward",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/National_Health_Service_leaflet%2C_May_1948.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/0a/National_Health_Service_leaflet%2C_May_1948.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:National_Health_Service_leaflet,_May_1948.jpg",
+        "source": "wikimedia",
+        "credit": "Unknown author Unknown author",
+        "license": "Public domain",
+        "query": "National Health Service",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Hospital_ward%2C_Sainte_Adresse%2C_Le_Havre%2C_November_1914_%286223872788%29.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Hospital_ward%2C_Sainte_Adresse%2C_Le_Havre%2C_November_1914_%286223872788%29.jpg/960px-Hospital_ward%2C_Sainte_Adresse%2C_Le_Havre%2C_November_1914_%286223872788%29.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=35827252",
+        "source": "openverse",
+        "credit": "Hospital ward, Sainte Adresse, Le Havre, November 1914 (6223872788) by whatsthatpicture from Hanwell, London, UK (wikimedia)",
+        "license": "CC BY 2.0",
+        "query": "hospital ward",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 24976,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 1240,
+     "thinking_tokens": 850,
+     "cost_usd_equiv": 0.005625710000000001
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 71536,
+   "cache_read_input_tokens": 2062,
+   "output_tokens": 11706,
+   "thinking_tokens": 9131,
+   "cost_usd_equiv": 0.020181
+  }
  }
 ]

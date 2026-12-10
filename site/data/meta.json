@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-09T22:30:30Z",
+ "last_run_at": "2026-12-10T10:30:07Z",
  "categories": [
   {
    "id": "gaming",
@@ -14,13 +14,7 @@
    "name": "Trending for everyone"
   }
  ],
- "feed_errors": [
-  "The Verge: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-  "EE Times: TimeoutError: feed download took too long",
-  "Inc42: ReadTimeout: HTTPSConnectionPool(host='inc42.com', port=443): Read timed out. (read timeout=15)",
-  "Reuters Business: ReadTimeout: HTTPSConnectionPool(host='news.google.com', port=443): Read timed out. (read timeout=15)",
-  "AP Top Stories: ReadTimeout: HTTPSConnectionPool(host='news.google.com', port=443): Read timed out. (read timeout=15)"
- ],
+ "feed_errors": [],
  "card": {
   "handle": "@nomicsexpress",
   "tagline": ""
