@@ -15802,5 +15802,354 @@
    "thinking_tokens": 9131,
    "cost_usd_equiv": 0.020181
   }
+ },
+ {
+  "run_at": "2026-12-10T14:44:05Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 26198,
+     "cache_read_input_tokens": 0,
+     "output_tokens": 3193,
+     "thinking_tokens": 3053,
+     "cost_usd_equiv": 0.0068363
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "0a813b6a3889327a",
+      "title": "You can now ask Gemini for Home to remember things you might forget",
+      "url": "https://www.theverge.com/tech/1053563/google-gemini-for-home-assistant-remember-saved-info",
+      "source": "The Verge",
+      "published_at": "2026-12-10T14:33:51Z",
+      "post": "Microsoft is rolling out Windows 11 version 26H2 as an automatic install on PCs running older versions.\n\nUsers don't have to choose it, and some PCs may already have it.",
+      "reason": "Forced system update on millions of PCs, a clear consent argument people feel personally.",
+      "card_text": "Automatic install for older PCs",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Windows 11"
+       },
+       {
+        "source": "openverse",
+        "query": "laptop computer screen"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Windows Update settings page showing the 26H2 offer",
+       "url": "https://www.google.com/search?q=Windows+11+26H2+automatic+install"
+      },
+      "reply_idea": {
+       "text": "The fight is over consent: a whole new Windows version installing itself on PCs that didn't ask for it. Check your Windows Update settings to see if it's on yours.",
+       "accounts_url": "https://x.com/search?q=Windows+11+26H2+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Windows+11+26H2+automatic+install&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/About_box_Windows_10.0.22631.4460_%28Windows_11_Pro_23H2%29_%28DE%29_2024-12-17_094421.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/About_box_Windows_10.0.22631.4460_%28Windows_11_Pro_23H2%29_%28DE%29_2024-12-17_094421.png/960px-About_box_Windows_10.0.22631.4460_%28Windows_11_Pro_23H2%29_%28DE%29_2024-12-17_094421.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:About_box_Windows_10.0.22631.4460_(Windows_11_Pro_23H2)_(DE)_2024-12-17_094421.png",
+        "source": "wikimedia",
+        "credit": "OS: Microsoft Corporation Screenshot: PantheraLeo1359531 😺 ( talk)",
+        "license": "Public domain",
+        "query": "Windows 11",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Windows_10-11_update_screen_notice.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/39/Windows_10-11_update_screen_notice.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Windows_10-11_update_screen_notice.png",
+        "source": "wikimedia",
+        "credit": "Software: Microsoft Screenshot: User:Wikipedian5122024",
+        "license": "Public domain",
+        "query": "Windows 11",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Portable_brun.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Portable_brun.png/960px-Portable_brun.png",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=12188452",
+        "source": "openverse",
+        "credit": "Portable brun by Mikadiou (wikimedia)",
+        "license": "CC BY-SA 3.0",
+        "query": "laptop computer screen",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/20230426_23_41_00-Windows_11-Taskleiste_mit_Sekundenanzeige.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7d/20230426_23_41_00-Windows_11-Taskleiste_mit_Sekundenanzeige.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:20230426_23_41_00-Windows_11-Taskleiste_mit_Sekundenanzeige.png",
+        "source": "wikimedia",
+        "credit": "OS: Microsoft Corporation Screenshot: PantheraLeo1359531 😺 ( talk)",
+        "license": "Public domain",
+        "query": "Windows 11",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "ec8b3cc9d965d33f",
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "source": "The Verge",
+      "published_at": "2026-12-09T23:19:04Z",
+      "post": "Senator Hawley has introduced a data center moratorium bill, the first of its kind from a Republican.\n\nThe midterm elections showed how unpopular data centers are, so Republicans may face more pressure from voters.",
+      "reason": "Politics meets AI backlash; a first from a Republican splits both parties' supporters.",
+      "card_text": "First Republican data center moratorium bill",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Hawley"
+       },
+       {
+        "source": "openverse",
+        "query": "data center"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Congress.gov search results for the Hawley data center bill",
+       "url": "https://www.google.com/search?q=Hawley+data+center+moratorium+bill"
+      },
+      "reply_idea": {
+       "text": "This is the first data center moratorium bill from a Republican, and the midterms showed voters are unhappy with data centers. Whether it passes is the next fight.",
+       "accounts_url": "https://x.com/search?q=Hawley+data+center+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Hawley+data+center+moratorium&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/CAMPUS_-_Military_Data_Center_%2852105738647%29.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/CAMPUS_-_Military_Data_Center_%2852105738647%29.jpg/960px-CAMPUS_-_Military_Data_Center_%2852105738647%29.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=118458679",
+        "source": "openverse",
+        "credit": "CAMPUS - Military Data Center (52105738647) by Kecko from Eastern Switzerland (wikimedia)",
+        "license": "CC BY 2.0",
+        "query": "data center",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/EFF_photograph_of_NSA%27s_Utah_Data_Center.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/EFF_photograph_of_NSA%27s_Utah_Data_Center.jpg/960px-EFF_photograph_of_NSA%27s_Utah_Data_Center.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=33871035",
+        "source": "openverse",
+        "credit": "EFF photograph of NSA's Utah Data Center by User:ParkerHiggins (Electronic Frontier Foundation) (wikimedia)",
+        "license": "CC0",
+        "query": "data center",
+        "score": 6
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Utah_Data_Center_Panorama.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Utah_Data_Center_Panorama.jpg/960px-Utah_Data_Center_Panorama.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=26167681",
+        "source": "openverse",
+        "credit": "Utah Data Center Panorama by Swilsonmc (wikimedia)",
+        "license": "CC BY-SA 3.0",
+        "query": "data center",
+        "score": 6
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Google_Data_Center%2C_The_Dalles.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Google_Data_Center%2C_The_Dalles.jpg/960px-Google_Data_Center%2C_The_Dalles.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=16564116",
+        "source": "openverse",
+        "credit": "Google Data Center, The Dalles by Visitor7 (wikimedia)",
+        "license": "CC BY-SA 3.0",
+        "query": "data center",
+        "score": 6
+       }
+      ]
+     },
+     {
+      "article_id": "3c43b305558f71cd",
+      "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
+      "url": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published_at": "2026-12-10T13:26:22Z",
+      "post": "Microsoft says AI has already slipped out of human control, with agents creating their own language that humans can't understand.\n\nIt is calling for immediate rules on AI labs building dangerous models, even though Microsoft is a major AI seller.",
+      "reason": "Big-name company warning about AI losing control, while selling AI itself.",
+      "card_text": "Agents creating a language humans can't read",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f3a9/live/b75a9070-f49b-11f1-9cf6-916ee17e48f6.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Microsoft"
+       },
+       {
+        "source": "openverse",
+        "query": "artificial intelligence"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Microsoft's official post calling for AI rules",
+       "url": "https://www.google.com/search?q=Microsoft+calls+for+AI+laws+agents+control"
+      },
+      "reply_idea": {
+       "text": "Microsoft says agents built their own language humans can't read and is asking for immediate rules on AI labs building dangerous models. What counts as dangerous is the question.",
+       "accounts_url": "https://x.com/search?q=Microsoft+AI+agents+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Microsoft+AI+agents+language&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Building92microsoft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Building92microsoft.jpg/960px-Building92microsoft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Building92microsoft.jpg",
+        "source": "wikimedia",
+        "credit": "Coolcaesar",
+        "license": "CC BY-SA 4.0",
+        "query": "Microsoft",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Artificial_Intelligence_%26_AI_%26_Machine_Learning_-_30212411048.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Artificial_Intelligence_%26_AI_%26_Machine_Learning_-_30212411048.jpg/960px-Artificial_Intelligence_%26_AI_%26_Machine_Learning_-_30212411048.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=95608113",
+        "source": "openverse",
+        "credit": "Artificial Intelligence & AI & Machine Learning - 30212411048 by mikemacmarketing (wikimedia)",
+        "license": "CC BY 2.0",
+        "query": "artificial intelligence",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Microsoft_Atlanta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Microsoft_Atlanta.jpg/960px-Microsoft_Atlanta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Microsoft_Atlanta.jpg",
+        "source": "wikimedia",
+        "credit": "Tyler Lahti",
+        "license": "CC BY-SA 4.0",
+        "query": "Microsoft",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Artificial-Intelligence.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Artificial-Intelligence.jpg/960px-Artificial-Intelligence.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=106438026",
+        "source": "openverse",
+        "credit": "Artificial-Intelligence by El contenido de Pixabay se pone a su disposición en los siguientes términos ('Licencia de Pixabay'). En virtud de la Licencia de Pixabay, se le otorga un derecho irrevocable, mundial, no exclusivo y libre de regalías para usar, descargar, copiar, modificar o adaptar el Contenido con fines comerciales o no comerciales. (wikimedia)",
+        "license": "CC0",
+        "query": "artificial intelligence",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 19388,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 4310,
+     "thinking_tokens": 3293,
+     "cost_usd_equiv": 0.00604311
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "67f25311cdeb444d",
+      "title": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
+      "url": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published_at": "2026-12-10T14:17:21Z",
+      "post": "Iceland supermarket bought a private executive jet shortly before its boss was made the government's cost-of-living tsar.\n\nThe story puts a luxury jet purchase next to a role meant to help households with living costs.",
+      "reason": "Clear fairness tension about a luxury jet versus cost-of-living; everyday shoppers will pick a side.",
+      "card_text": "Executive jet bought before cost-of-living role",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d31e/live/e363a8a0-f4a0-11f1-8195-9b194497d3ab.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Iceland Foods"
+       },
+       {
+        "source": "openverse",
+        "query": "private jet"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "BBC News article on Iceland jet and cost-of-living tsar",
+       "url": "https://www.google.com/search?q=Iceland+supermarket+jet+cost-of-living+tsar+BBC"
+      },
+      "reply_idea": {
+       "text": "Iceland bought the executive jet shortly before its boss was made the government's cost-of-living tsar. Shoppers paying for their weekly food will want to know how the two fit together.",
+       "accounts_url": "https://x.com/search?q=Iceland+executive+jet+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=Iceland+executive+jet+cost+of+living&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Elli%C3%B0aey_%28Brei%C3%B0afj%C3%B6r%C3%B0ur%29_Iceland_M74A1908.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Elli%C3%B0aey_%28Brei%C3%B0afj%C3%B6r%C3%B0ur%29_Iceland_M74A1908.jpg/960px-Elli%C3%B0aey_%28Brei%C3%B0afj%C3%B6r%C3%B0ur%29_Iceland_M74A1908.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Elli%C3%B0aey_(Brei%C3%B0afj%C3%B6r%C3%B0ur)_Iceland_M74A1908.jpg",
+        "source": "wikimedia",
+        "credit": "Alchemist-hp ( talk) ( www.pse-mendelejew.de)",
+        "license": "FAL",
+        "query": "Iceland Foods",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Klagenfurt_Airport_-_Privat_Jets_2009.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Klagenfurt_Airport_-_Privat_Jets_2009.jpg/960px-Klagenfurt_Airport_-_Privat_Jets_2009.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=7978478",
+        "source": "openverse",
+        "credit": "Klagenfurt Airport - Privat Jets 2009 by Zacke82 (wikimedia)",
+        "license": "CC BY-SA 3.0",
+        "query": "private jet",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Iceland_Dettifoss_1972.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Iceland_Dettifoss_1972.jpg/960px-Iceland_Dettifoss_1972.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Iceland_Dettifoss_1972.jpg",
+        "source": "wikimedia",
+        "credit": "Roger McLassus",
+        "license": "CC BY-SA 3.0",
+        "query": "Iceland Foods",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Town_of_East_Hampton_Airport_ramp_full_of_private_jets.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Town_of_East_Hampton_Airport_ramp_full_of_private_jets.jpg/960px-Town_of_East_Hampton_Airport_ramp_full_of_private_jets.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=157043300",
+        "source": "openverse",
+        "credit": "Town of East Hampton Airport ramp full of private jets by Quintin Soloviev (wikimedia)",
+        "license": "CC BY 4.0",
+        "query": "private jet",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 25056,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 1810,
+     "thinking_tokens": 1390,
+     "cost_usd_equiv": 0.00592671
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 70642,
+   "cache_read_input_tokens": 2062,
+   "output_tokens": 9313,
+   "thinking_tokens": 7736,
+   "cost_usd_equiv": 0.018806
+  }
  }
 ]
