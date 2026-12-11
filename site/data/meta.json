@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-11T10:30:06Z",
+ "last_run_at": "2026-12-11T14:30:06Z",
  "categories": [
   {
    "id": "gaming",
@@ -15,8 +15,7 @@
   }
  ],
  "feed_errors": [
-  "AP Technology: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=site:apnews.com+technology+when:1d",
-  "Reuters World: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=site:reuters.com+world+when:1d"
+  "Reuters Media: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=site:reuters.com+media+when:1d"
  ],
  "card": {
   "handle": "@nomicsexpress",

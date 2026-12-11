@@ -17832,5 +17832,273 @@
    "thinking_tokens": 12879,
    "cost_usd_equiv": 0.022332
   }
+ },
+ {
+  "run_at": "2026-12-11T14:30:06Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 27744,
+     "cache_read_input_tokens": 0,
+     "output_tokens": 7763,
+     "thinking_tokens": 6641,
+     "cost_usd_equiv": 0.009430500000000001
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "54204154201bc888",
+      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "source": "The Verge",
+      "published_at": "2026-12-11T13:00:00Z",
+      "post": "Sen. Elizabeth Warren says she will use her incoming role as Senate Banking Committee chair to rein in the AI industry.\n\nShe says companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause.",
+      "reason": "Prison threat for AI executives, aimed at a famous senator, with clear industry vs regulator tension.",
+      "card_text": "Threatening AI executives with prison",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Elizabeth Warren"
+       },
+       {
+        "source": "openverse",
+        "query": "artificial intelligence"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Warren's statement or Senate Banking page on AI accountability",
+       "url": "https://www.google.com/search?q=Elizabeth+Warren+AI+executives+accountability"
+      },
+      "reply_idea": {
+       "text": "Warren's point is that AI companies and their executives shouldn't escape civil and criminal accountability for harms their models cause. She will chair the Senate Banking Committee.",
+       "accounts_url": "https://x.com/search?q=Elizabeth+Warren+AI+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Elizabeth+Warren+AI+executives+prison&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Elizabeth_Warren_%2847992252913%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Elizabeth_Warren_%2847992252913%29_%28cropped%29.jpg/960px-Elizabeth_Warren_%2847992252913%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Elizabeth_Warren_(47992252913)_(cropped).jpg",
+        "source": "wikimedia",
+        "credit": "Gage Skidmore from Peoria, AZ, United States of America",
+        "license": "CC BY-SA 2.0",
+        "query": "Elizabeth Warren",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Artificial_Intelligence_%26_AI_%26_Machine_Learning_-_30212411048.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Artificial_Intelligence_%26_AI_%26_Machine_Learning_-_30212411048.jpg/960px-Artificial_Intelligence_%26_AI_%26_Machine_Learning_-_30212411048.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=95608113",
+        "source": "openverse",
+        "credit": "Artificial Intelligence & AI & Machine Learning - 30212411048 by mikemacmarketing (wikimedia)",
+        "license": "CC BY 2.0",
+        "query": "artificial intelligence",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Elizabeth_Warren_in_1970_Houstonian.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/67/Elizabeth_Warren_in_1970_Houstonian.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Elizabeth_Warren_in_1970_Houstonian.jpg",
+        "source": "wikimedia",
+        "credit": "University of Houston",
+        "license": "Public domain",
+        "query": "Elizabeth Warren",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Artificial-Intelligence.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Artificial-Intelligence.jpg/960px-Artificial-Intelligence.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=106438026",
+        "source": "openverse",
+        "credit": "Artificial-Intelligence by El contenido de Pixabay se pone a su disposición en los siguientes términos ('Licencia de Pixabay'). En virtud de la Licencia de Pixabay, se le otorga un derecho irrevocable, mundial, no exclusivo y libre de regalías para usar, descargar, copiar, modificar o adaptar el Contenido con fines comerciales o no comerciales. (wikimedia)",
+        "license": "CC0",
+        "query": "artificial intelligence",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "cdabe05c48c39fb5",
+      "title": "Texas power demand could triple over next 8 years on data center boom, grid operator says",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaUsza3l1QUpEY0VCYnpDSXcyTzVGOTg1UmNsem5SXzhPUFdRenpGZUZiUlBQMGxUbGxVdDFWVEFmN3I4M0dDZ2pjNjk5T01idzlQaDVxcGw4MlNUREJsbURTTldGNlp6eWp5cUM0TEhNbjN0dUVYSUVUeUdJRTNCVUladGpZWTV0dFRyNVBKWkhtaUpOOTFJU3hsZmk2UWlPT2s2U2hxaGFXRkh6?oc=5",
+      "source": "Reuters Technology",
+      "published_at": "2026-12-11T12:47:32Z",
+      "post": "Texas power demand could triple over the next eight years, according to the state's grid operator.\n\nThe jump is driven by a boom in data centers.",
+      "reason": "Huge number tied to data centers, a topic voters are already angry about.",
+      "card_text": "Demand could triple in 8 years",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Texas"
+       },
+       {
+        "source": "openverse",
+        "query": "data center server room"
+       }
+      ],
+      "screenshot_idea": null,
+      "reply_idea": {
+       "text": "Tripling demand in eight years would be a big jump for the grid. Data centers are the driver the grid operator points to, so the question is who pays for the power.",
+       "accounts_url": "https://x.com/search?q=Texas+power+demand+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Texas+power+demand+data+centers&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/University_of_North_Texas_September_2015_40_%28pedestrian_bridge%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/University_of_North_Texas_September_2015_40_%28pedestrian_bridge%29.jpg/960px-University_of_North_Texas_September_2015_40_%28pedestrian_bridge%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:University_of_North_Texas_September_2015_40_(pedestrian_bridge).jpg",
+        "source": "wikimedia",
+        "credit": "Michael Barera",
+        "license": "CC BY-SA 4.0",
+        "query": "Texas",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Lake_Tawakoni_Iron_Bridge_Dam_in_East_Texas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Lake_Tawakoni_Iron_Bridge_Dam_in_East_Texas.jpg/960px-Lake_Tawakoni_Iron_Bridge_Dam_in_East_Texas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Lake_Tawakoni_Iron_Bridge_Dam_in_East_Texas.jpg",
+        "source": "wikimedia",
+        "credit": "Matthew T Rader",
+        "license": "CC BY-SA 4.0",
+        "query": "Texas",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Greetings_from_Texas%2C_The_Lone_Star_State_-_Large_Letter_Postcard_%288333599614%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Greetings_from_Texas%2C_The_Lone_Star_State_-_Large_Letter_Postcard_%288333599614%29.jpg/960px-Greetings_from_Texas%2C_The_Lone_Star_State_-_Large_Letter_Postcard_%288333599614%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Greetings_from_Texas,_The_Lone_Star_State_-_Large_Letter_Postcard_(8333599614).jpg",
+        "source": "wikimedia",
+        "credit": "Steve Shook from Moscow, Idaho, USA",
+        "license": "CC BY 2.0",
+        "query": "Texas",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Greetings_from_Texas%2C_The_Lone_Star_State_-_Large_Letter_Postcard_%284453112457%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Greetings_from_Texas%2C_The_Lone_Star_State_-_Large_Letter_Postcard_%284453112457%29.jpg/960px-Greetings_from_Texas%2C_The_Lone_Star_State_-_Large_Letter_Postcard_%284453112457%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Greetings_from_Texas,_The_Lone_Star_State_-_Large_Letter_Postcard_(4453112457).jpg",
+        "source": "wikimedia",
+        "credit": "Steve Shook from Moscow, Idaho, USA",
+        "license": "CC BY 2.0",
+        "query": "Texas",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "e7debb1af93b2119",
+      "title": "Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims",
+      "url": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/",
+      "source": "TechCrunch",
+      "published_at": "2026-12-10T21:58:08Z",
+      "post": "Rocket Money, an app built to help people cancel subscriptions, will pay $27.5M to settle FTC claims.\n\nThe company allegedly made users go through as many as 15 screens to cancel its own subscription.",
+      "reason": "Irony of a cancel app making users jump through 15 screens, plus a big fine.",
+      "card_text": "$27.5M to settle FTC claims",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Federal Trade Commission"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "FTC announcement of the Rocket Money settlement",
+       "url": "https://www.google.com/search?q=Rocket+Money+FTC+settlement+%2427.5+million"
+      },
+      "reply_idea": {
+       "text": "Rocket Money's pitch was cutting subscription costs. The FTC settlement is $27.5M, and cancelling its own service allegedly took up to 15 screens.",
+       "accounts_url": "https://x.com/search?q=Rocket+Money+FTC+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Rocket+Money+FTC+settlement&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/The_Apex_Building%2C_headquarters_of_the_Federal_Trade_Commission%2C_on_Constitution_Avenue_and_7th_Streets_in_Washington%2C_D.C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/The_Apex_Building%2C_headquarters_of_the_Federal_Trade_Commission%2C_on_Constitution_Avenue_and_7th_Streets_in_Washington%2C_D.C.jpg/960px-The_Apex_Building%2C_headquarters_of_the_Federal_Trade_Commission%2C_on_Constitution_Avenue_and_7th_Streets_in_Washington%2C_D.C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:The_Apex_Building,_headquarters_of_the_Federal_Trade_Commission,_on_Constitution_Avenue_and_7th_Streets_in_Washington,_D.C.jpg",
+        "source": "wikimedia",
+        "credit": "Harrison Keely",
+        "license": "CC BY 4.0",
+        "query": "Federal Trade Commission",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Federal_Trade_Commission_Building_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Federal_Trade_Commission_Building_3.jpg/960px-Federal_Trade_Commission_Building_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Federal_Trade_Commission_Building_3.jpg",
+        "source": "wikimedia",
+        "credit": "Kurt Kaiser",
+        "license": "Public domain",
+        "query": "Federal Trade Commission",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Federal_Trade_Commission_logo_Washington_DC_2025-04-05_14-07-24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Federal_Trade_Commission_logo_Washington_DC_2025-04-05_14-07-24.jpg/960px-Federal_Trade_Commission_logo_Washington_DC_2025-04-05_14-07-24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Federal_Trade_Commission_logo_Washington_DC_2025-04-05_14-07-24.jpg",
+        "source": "wikimedia",
+        "credit": "G. Edward Johnson",
+        "license": "CC BY 4.0",
+        "query": "Federal Trade Commission",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Federal_Trade_Commission_Building_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Federal_Trade_Commission_Building_2.jpg/960px-Federal_Trade_Commission_Building_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Federal_Trade_Commission_Building_2.jpg",
+        "source": "wikimedia",
+        "credit": "Kurt Kaiser",
+        "license": "Public domain",
+        "query": "Federal Trade Commission",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 19026,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 10588,
+     "thinking_tokens": 9569,
+     "cost_usd_equiv": 0.00910971
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 25849,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 2954,
+     "thinking_tokens": 2556,
+     "cost_usd_equiv": 0.0066573100000000005
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 72619,
+   "cache_read_input_tokens": 2062,
+   "output_tokens": 21305,
+   "thinking_tokens": 18766,
+   "cost_usd_equiv": 0.025198
+  }
  }
 ]
