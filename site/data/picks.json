@@ -17261,5 +17261,576 @@
    "thinking_tokens": 13427,
    "cost_usd_equiv": 0.021096
   }
+ },
+ {
+  "run_at": "2026-12-11T10:30:06Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "5a13de85564df243",
+      "title": "The Duskbloods is getting a limited edition Nintendo Switch 2 for $520, an amiibo, and a big Collector's Edition",
+      "url": "https://www.eurogamer.net/duskbloods-limited-edition-switch-2",
+      "source": "Eurogamer",
+      "published_at": "2026-12-11T09:39:20Z",
+      "post": "Nintendo has announced a limited edition Switch 2 themed after The Duskbloods, priced at $520.\n\nIt launches the same day as FromSoftware's multiplayer game, alongside a Collector's Edition and an amiibo. Buyers will have to decide whether a console at that price is worth it for one game.",
+      "reason": "A $520 console bundle hits wallets, and FromSoftware and Nintendo fans will split on it.",
+      "card_text": "$520 limited edition Switch 2",
+      "image_url": "https://assetsio.gnwcdn.com/The-Duskbloods-%E2%80%93-Nintendo-Direct-_-Nintendo-Switch-2-1-58-screenshot.png?width=690&quality=85&format=jpg&auto=webp",
+      "flags": [
+       "too_long"
+      ],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "The Duskbloods"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Nintendo Switch 2"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Nintendo store page for the limited edition Duskbloods Switch 2",
+       "url": "https://www.google.com/search?q=Nintendo+Switch+2+Duskbloods+limited+edition"
+      },
+      "reply_idea": {
+       "text": "Limited Switch 2 at $520, plus a Collector's Edition and amiibo, all tied to one multiplayer game launching the same day. Plenty of buyers will say that is a lot to pay for one title.",
+       "accounts_url": "https://x.com/search?q=Duskbloods+Switch+2+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Duskbloods+Switch+2+%24520&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Nintendo_Switch_2_in_Docking_Console.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Nintendo_Switch_2_in_Docking_Console.jpg/960px-Nintendo_Switch_2_in_Docking_Console.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_in_Docking_Console.jpg",
+        "source": "wikimedia",
+        "credit": "Crisco 1492",
+        "license": "CC BY-SA 4.0",
+        "query": "Nintendo Switch 2",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Nintendo_Switch_2_in_Handheld_Mode.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Nintendo_Switch_2_in_Handheld_Mode.jpg/960px-Nintendo_Switch_2_in_Handheld_Mode.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_in_Handheld_Mode.jpg",
+        "source": "wikimedia",
+        "credit": "Crisco 1492",
+        "license": "CC BY-SA 4.0",
+        "query": "Nintendo Switch 2",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Nintendo_Switch_2_Joy-Con_2_Blue_and_Orange.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Nintendo_Switch_2_Joy-Con_2_Blue_and_Orange.jpg/960px-Nintendo_Switch_2_Joy-Con_2_Blue_and_Orange.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_Joy-Con_2_Blue_and_Orange.jpg",
+        "source": "wikimedia",
+        "credit": "Crisco 1492",
+        "license": "CC BY-SA 4.0",
+        "query": "Nintendo Switch 2",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Nintendo_Switch_2_20250605_HOF4489_RAW-Export.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Nintendo_Switch_2_20250605_HOF4489_RAW-Export.png/960px-Nintendo_Switch_2_20250605_HOF4489_RAW-Export.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_20250605_HOF4489_RAW-Export.png",
+        "source": "wikimedia",
+        "credit": "PantheraLeo1359531",
+        "license": "CC BY 4.0",
+        "query": "Nintendo Switch 2",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "0145fdec8a53aa07",
+      "title": "Former BioWare devs say studio's closure and cancellation of Mass Effect 5 was \"sad\", but creates a \"void\" for their game Exodus to fill",
+      "url": "https://www.eurogamer.net/bioware-closure-mass-effect-cancellation-exodus-archetype",
+      "source": "Eurogamer",
+      "published_at": "2026-12-11T09:00:00Z",
+      "post": "Former BioWare developers say the closure of the studio and the cancellation of Mass Effect 5 were sad.\n\nThe team behind their game Exodus says the loss leaves a 'void' that their game can fill. EA closed BioWare earlier this year.",
+      "reason": "EA closing BioWare and cancelling Mass Effect 5 is a fan flashpoint, and the 'void' quote invites debate.",
+      "card_text": "Mass Effect 5 cancelled, BioWare closed by EA",
+      "image_url": "https://assetsio.gnwcdn.com/exodus-bioware-mass-effect.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Mass Effect"
+       },
+       {
+        "source": "wikimedia",
+        "query": "BioWare"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Eurogamer article quoting former BioWare developers on Exodus",
+       "url": "https://www.google.com/search?q=former+BioWare+devs+Exodus+void+Eurogamer"
+      },
+      "reply_idea": {
+       "text": "BioWare was closed by EA earlier this year, and Mass Effect 5 was cancelled with it. The Exodus developers say they are sad about it, but see a void their own game can fill.",
+       "accounts_url": "https://x.com/search?q=BioWare+closure+Mass+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=BioWare+closure+Mass+Effect+5&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/17460/header.jpg?t=1777395273",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/17460/header.jpg?t=1777395273",
+        "page_url": "https://store.steampowered.com/app/17460/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Mass Effect",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Bioware_founders.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Bioware_founders.jpg/960px-Bioware_founders.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Bioware_founders.jpg",
+        "source": "wikimedia",
+        "credit": "Photo is by Richard Cabrera",
+        "license": "CC BY 2.0",
+        "query": "BioWare",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/17460/0000006620.1920x1080.jpg?t=1777395273",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/17460/0000006620.600x338.jpg?t=1777395273",
+        "page_url": "https://store.steampowered.com/app/17460/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Mass Effect",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/BioWare_Cosplay_Parade_2015_%2820979000545%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/BioWare_Cosplay_Parade_2015_%2820979000545%29.jpg/960px-BioWare_Cosplay_Parade_2015_%2820979000545%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:BioWare_Cosplay_Parade_2015_(20979000545).jpg",
+        "source": "wikimedia",
+        "credit": "Michael B. from Seattle, USA",
+        "license": "CC BY 2.0",
+        "query": "BioWare",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "5bf551b7288d9d4b",
+      "title": "After 24 years and cancellation worries, The Simpsons: Hit & Run remaster is real and coming from Activision's Crash Team Racing studio",
+      "url": "https://www.eurogamer.net/simpsons-hit-and-run-remake-activision",
+      "source": "Eurogamer",
+      "published_at": "2026-12-11T08:34:40Z",
+      "post": "Activision has confirmed a remake of The Simpsons: Hit & Run for PC and consoles, set for summer 2027.\n\nThe 2003 open-world game is back 24 years later, made by the studio behind Crash Team Racing, after cancellation worries.",
+      "reason": "Nostalgia for a 2003 classic after a 24-year wait, with fans likely to judge the remake's look.",
+      "card_text": "Summer 2027, 24 years after the original",
+      "image_url": "https://assetsio.gnwcdn.com/Simpsons-hit-and-run-remake.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "The Simpsons"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Activision"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Activision before-and-after screenshots of The Simpsons: Hit & Run remake",
+       "url": "https://www.google.com/search?q=Simpsons+Hit+%26+Run+remake+Activision+screenshots"
+      },
+      "reply_idea": {
+       "text": "The 2003 original was an open-world Simpsons game, and this remake is set for summer 2027 on PC and consoles. Fans will judge whether the new look lives up to the before-and-after shots.",
+       "accounts_url": "https://x.com/search?q=Simpsons+Hit+and+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Simpsons+Hit+and+Run+remake&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231510/8bd3efe535e928bc8d5bd19bdc44cfe6df36142b/header.jpg?t=1796966043",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231510/8bd3efe535e928bc8d5bd19bdc44cfe6df36142b/header.jpg?t=1796966043",
+        "page_url": "https://store.steampowered.com/app/4231510/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "The Simpsons",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Activisionheadquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Activisionheadquarters.jpg/960px-Activisionheadquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Activisionheadquarters.jpg",
+        "source": "wikimedia",
+        "credit": "w:User:Coolcaesar",
+        "license": "CC BY-SA 3.0",
+        "query": "Activision",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231510/e697504c414fced10e28a44730fec04d2a83b60b/ss_e697504c414fced10e28a44730fec04d2a83b60b.1920x1080.jpg?t=1796966043",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231510/e697504c414fced10e28a44730fec04d2a83b60b/ss_e697504c414fced10e28a44730fec04d2a83b60b.600x338.jpg?t=1796966043",
+        "page_url": "https://store.steampowered.com/app/4231510/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "The Simpsons",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Activision-Gamescom_2013.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Activision-Gamescom_2013.JPG/960px-Activision-Gamescom_2013.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Activision-Gamescom_2013.JPG",
+        "source": "wikimedia",
+        "credit": "Dinosaur918",
+        "license": "CC BY-SA 3.0",
+        "query": "Activision",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 28534,
+     "cache_read_input_tokens": 0,
+     "output_tokens": 7683,
+     "thinking_tokens": 6457,
+     "cost_usd_equiv": 0.009548500000000001
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "c5732a93a8de8dd0",
+      "title": "After outcry, Chamberlain decides it doesn’t own your data",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "source": "The Verge",
+      "published_at": "2026-12-11T09:07:13Z",
+      "post": "Garage door opener maker Chamberlain has backed off new terms that claimed a forever license to customer data.\n\nThe terms, which included training AI, were due to take effect January 6 and drew an outcry from customers.",
+      "reason": "Owners of MyQ devices feel their data is being taken; a reversal after backlash invites debate on who won.",
+      "card_text": "Forever license to your data",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Chamberlain Group"
+       },
+       {
+        "source": "openverse",
+        "query": "garage door opener"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Chamberlain MyQ terms of service update page",
+       "url": "https://www.google.com/search?q=Chamberlain+MyQ+terms+of+service+update"
+      },
+      "reply_idea": {
+       "text": "Chamberlain only reversed course after the outcry. The original terms gave it a forever license to customer data, including for AI training, starting January 6.",
+       "accounts_url": "https://x.com/search?q=Chamberlain+MyQ+data+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Chamberlain+MyQ+data+terms&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Chamberlain_Group_global_headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Chamberlain_Group_global_headquarters.jpg/960px-Chamberlain_Group_global_headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Chamberlain_Group_global_headquarters.jpg",
+        "source": "wikimedia",
+        "credit": "Chamberlain Group",
+        "license": "CC BY-SA 4.0",
+        "query": "Chamberlain Group",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Electric_eye_for_garage_door_opener.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Electric_eye_for_garage_door_opener.jpg/960px-Electric_eye_for_garage_door_opener.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=89266842",
+        "source": "openverse",
+        "credit": "Electric eye for garage door opener by Jud McCranie (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "garage door opener",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Labeled_group_photo_of_Joseph_Chamberlain_%281836%E2%80%931914%29%2C_the_Marquis_of_Lorne%2C_John_Maclure_%281835%E2%80%931901%29_and_their_families.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Labeled_group_photo_of_Joseph_Chamberlain_%281836%E2%80%931914%29%2C_the_Marquis_of_Lorne%2C_John_Maclure_%281835%E2%80%931901%29_and_their_families.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Labeled_group_photo_of_Joseph_Chamberlain_(1836%E2%80%931914),_the_Marquis_of_Lorne,_John_Maclure_(1835%E2%80%931901)_and_their_families.png",
+        "source": "wikimedia",
+        "credit": "Brown, Barnes, and Bell, Manchester (no individual credited)",
+        "license": "Public domain",
+        "query": "Chamberlain Group",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Overhead_Door_Legacy_Garage_Door_Opener_%2855253047150%29.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Overhead_Door_Legacy_Garage_Door_Opener_%2855253047150%29.jpg/960px-Overhead_Door_Legacy_Garage_Door_Opener_%2855253047150%29.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=194893074",
+        "source": "openverse",
+        "credit": "Overhead Door Legacy Garage Door Opener (55253047150) by Tony Webster (wikimedia)",
+        "license": "CC BY 4.0",
+        "query": "garage door opener",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "5ea6bb532676c814",
+      "title": "Meta’s Muse is now the top free App Store app in all 27 EU countries",
+      "url": "https://9to5mac.com/2026/12/10/metas-muse-is-now-the-top-free-app-store-app-in-all-27-eu-countries/",
+      "source": "9to5Mac",
+      "published_at": "2026-12-10T21:01:41Z",
+      "post": "Data of 1.7 million passengers has been stolen in a hack on Singapore's Changi Airport.\n\nThe airport is warning travellers to be on alert for scam calls and emails.",
+      "reason": "Millions of travellers affected and a clear privacy failure that regular flyers will relate to.",
+      "card_text": "1.7 million passengers' data stolen",
+      "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/Muse-by-Meta.webp?w=1600",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Changi Airport"
+       },
+       {
+        "source": "openverse",
+        "query": "airport terminal"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Changi Airport official statement on data incident",
+       "url": "https://www.google.com/search?q=Changi+Airport+data+hack+statement"
+      },
+      "reply_idea": {
+       "text": "Travellers should treat unexpected calls and emails about flights with suspicion. The hack reportedly exposed personal data of 1.7 million passengers.",
+       "accounts_url": "https://x.com/search?q=Changi+airport+hack+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Changi+airport+hack+passengers&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Singapore_Changi_Airport_Terminal_4_%28165259%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Singapore_Changi_Airport_Terminal_4_%28165259%29.jpg/960px-Singapore_Changi_Airport_Terminal_4_%28165259%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Singapore_Changi_Airport_Terminal_4_(165259).jpg",
+        "source": "wikimedia",
+        "credit": "Moheen Reeyad",
+        "license": "CC BY-SA 4.0",
+        "query": "Changi Airport",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Hamburg_airport_terminals.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Hamburg_airport_terminals.jpg/960px-Hamburg_airport_terminals.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=106136773",
+        "source": "openverse",
+        "credit": "Hamburg airport terminals by Arne Müseler (wikimedia)",
+        "license": "CC BY-SA 3.0",
+        "query": "airport terminal",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Singapore_Changi_Airport_Terminal_3_%28113212%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Singapore_Changi_Airport_Terminal_3_%28113212%29.jpg/960px-Singapore_Changi_Airport_Terminal_3_%28113212%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Singapore_Changi_Airport_Terminal_3_(113212).jpg",
+        "source": "wikimedia",
+        "credit": "Moheen Reeyad",
+        "license": "CC BY-SA 4.0",
+        "query": "Changi Airport",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Southend_Airport_terminal_building_02.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Southend_Airport_terminal_building_02.jpg/960px-Southend_Airport_terminal_building_02.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=20469679",
+        "source": "openverse",
+        "credit": "Southend Airport terminal building 02 by Chris j wood (wikimedia)",
+        "license": "CC BY-SA 3.0",
+        "query": "airport terminal",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "862afd1dbf827454",
+      "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
+      "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+      "source": "TechCrunch",
+      "published_at": "2026-12-10T21:09:39Z",
+      "post": "Rep. Jamie Raskin accuses the FBI director of trying to cover up a second FBI data breach this year.\n\nThe breach reportedly exposed personal information of 100,000 people.",
+      "reason": "Accusation of a cover-up by the FBI director, plus a privacy breach affecting many people, invites partisan and public debate.",
+      "card_text": "100,000 people's data exposed",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Jamie Raskin"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Federal Bureau of Investigation"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Raskin statement on second FBI data breach",
+       "url": "https://www.google.com/search?q=Jamie+Raskin+FBI+data+breach+cover+up"
+      },
+      "reply_idea": {
+       "text": "This is the second FBI data breach this year, according to the lawmaker's claim. He says it exposed personal information of 100,000 people and accuses the director of covering it up.",
+       "accounts_url": "https://x.com/search?q=Raskin+FBI+breach+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Raskin+FBI+breach+cover+up&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Jamie_Raskin_Official_Portrait_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Jamie_Raskin_Official_Portrait_2019.jpg/960px-Jamie_Raskin_Official_Portrait_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Jamie_Raskin_Official_Portrait_2019.jpg",
+        "source": "wikimedia",
+        "credit": "Leah Herman",
+        "license": "Public domain",
+        "query": "Jamie Raskin",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Patch_of_the_FBI_Police.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Patch_of_the_FBI_Police.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Patch_of_the_FBI_Police.png",
+        "source": "wikimedia",
+        "credit": "The original uploader was SGT141 at English Wikipedia.",
+        "license": "Public domain",
+        "query": "Federal Bureau of Investigation",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Jamie_Raskin_and_Harry_Dunn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/23/Jamie_Raskin_and_Harry_Dunn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Jamie_Raskin_and_Harry_Dunn.jpg",
+        "source": "wikimedia",
+        "credit": "U.S. House of Representatives",
+        "license": "Public domain",
+        "query": "Jamie Raskin",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Federal_Bureau_of_Investigation_%28FBI%29_Minneapolis_Division_Field_Office_%2848343597171%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Federal_Bureau_of_Investigation_%28FBI%29_Minneapolis_Division_Field_Office_%2848343597171%29.jpg/960px-Federal_Bureau_of_Investigation_%28FBI%29_Minneapolis_Division_Field_Office_%2848343597171%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Federal_Bureau_of_Investigation_(FBI)_Minneapolis_Division_Field_Office_(48343597171).jpg",
+        "source": "wikimedia",
+        "credit": "Tony Webster from Minneapolis, Minnesota, United States",
+        "license": "CC BY-SA 2.0",
+        "query": "Federal Bureau of Investigation",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 17999,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 4981,
+     "thinking_tokens": 3948,
+     "cost_usd_equiv": 0.00610081
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "c10f545a6aae9580",
+      "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+      "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published_at": "2026-12-11T08:45:53Z",
+      "post": "The competition regulator says drivers were charged up to 12p more per litre of petrol in 'blackspots'.\n\nGarages charged more where fewer retailers compete for customers, the regulator said.",
+      "reason": "Everyone buys petrol, and a 12p gap in areas with fewer stations feels like being ripped off.",
+      "card_text": "Up to 12p more per litre",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9598/live/bd17bb50-f4f5-11f1-8ada-9d5f32ac7284.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Petrol station"
+       },
+       {
+        "source": "openverse",
+        "query": "petrol pump"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Competition regulator's petrol price findings page",
+       "url": "https://www.google.com/search?q=competition+regulator+petrol+blackspots+report"
+      },
+      "reply_idea": {
+       "text": "The regulator found garages charged more where fewer retailers compete. Up to 12p more per litre is a real cost for drivers in those areas.",
+       "accounts_url": "https://x.com/search?q=petrol+blackspots+12p+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=petrol+blackspots+12p&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Petrol_station_in_B%C3%A9nin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Petrol_station_in_B%C3%A9nin.jpg/960px-Petrol_station_in_B%C3%A9nin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Petrol_station_in_B%C3%A9nin.jpg",
+        "source": "wikimedia",
+        "credit": "Ferdinand Reus",
+        "license": "CC BY-SA 2.0",
+        "query": "Petrol station",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Old_Petrol_Pumps%2C_Yapton_-_geograph.org.uk_-_138591.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Old_Petrol_Pumps%2C_Yapton_-_geograph.org.uk_-_138591.jpg/960px-Old_Petrol_Pumps%2C_Yapton_-_geograph.org.uk_-_138591.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=9240656",
+        "source": "openverse",
+        "credit": "Old Petrol Pumps, Yapton - geograph.org.uk - 138591 by Simon Carey (wikimedia)",
+        "license": "CC BY-SA 2.0",
+        "query": "petrol pump",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/HP_Petrol_Bunk_31102016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/HP_Petrol_Bunk_31102016.jpg/960px-HP_Petrol_Bunk_31102016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:HP_Petrol_Bunk_31102016.jpg",
+        "source": "wikimedia",
+        "credit": "Nikhilb239",
+        "license": "CC BY-SA 4.0",
+        "query": "Petrol station",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Kargil_Town_as_sen_from_Petrol_Pump.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Kargil_Town_as_sen_from_Petrol_Pump.jpg/960px-Kargil_Town_as_sen_from_Petrol_Pump.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=32758974",
+        "source": "openverse",
+        "credit": "Kargil Town as sen from Petrol Pump by Narender9 (wikimedia)",
+        "license": "CC BY-SA 3.0",
+        "query": "petrol pump",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 26237,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 2849,
+     "thinking_tokens": 2474,
+     "cost_usd_equiv": 0.00668241
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 72770,
+   "cache_read_input_tokens": 2062,
+   "output_tokens": 15513,
+   "thinking_tokens": 12879,
+   "cost_usd_equiv": 0.022332
+  }
  }
 ]
