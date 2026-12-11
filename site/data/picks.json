@@ -16769,5 +16769,497 @@
    "thinking_tokens": 7978,
    "cost_usd_equiv": 0.013244
   }
+ },
+ {
+  "run_at": "2026-12-11T06:30:06Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "63cf3d6bc82332f9",
+      "title": "‘People Still Want Great Single-Player Experiences’ Says Rockstar’s Rob Nelson as GTA 6 Wins GOTY at The Game Awards 2026",
+      "url": "https://www.ign.com/articles/people-still-want-great-single-player-experiences-says-rockstars-rob-nelson-as-gta-6-wins-goty-at-the-game-awards-2026",
+      "source": "IGN",
+      "published_at": "2026-12-11T04:34:51Z",
+      "post": "GTA 6 has won Game of the Year at The Game Awards 2026.\n\nRockstar's Rob Nelson told the crowd that people still want great single-player experiences. A report says the game's online mode is still months away.",
+      "reason": "Huge franchise, a GOTY win, and a single-player vs online debate people will pick sides on.",
+      "card_text": "\"People still want great single-player experiences\"",
+      "image_url": "https://assets-prd.ignimgs.com/2026/11/23/gta-6-secret-blogroll-1795445757736.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Grand Theft Auto"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Rockstar Games"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Official Game Awards 2026 winners list",
+       "url": "https://www.google.com/search?q=Game+Awards+2026+winners+full+list"
+      },
+      "reply_idea": {
+       "text": "GTA 6 took Game of the Year and 7 more awards at the show. Rockstar's single-player praise lands while a report says GTA 6 Online is still months away.",
+       "accounts_url": "https://x.com/search?q=GTA+6+Game+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=GTA+6+Game+of+the+Year&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+        "page_url": "https://store.steampowered.com/app/3240220/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Grand Theft Auto",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Biggest_Rockstar_Games_fan_ever_-_Flickr_-_Sergey_Galyonkin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Biggest_Rockstar_Games_fan_ever_-_Flickr_-_Sergey_Galyonkin.jpg/960px-Biggest_Rockstar_Games_fan_ever_-_Flickr_-_Sergey_Galyonkin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Biggest_Rockstar_Games_fan_ever_-_Flickr_-_Sergey_Galyonkin.jpg",
+        "source": "wikimedia",
+        "credit": "Sergey Galyonkin from Kyiv, Ukraine",
+        "license": "CC BY-SA 2.0",
+        "query": "Rockstar Games",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/d61184a98c1cf2db2b08b2999c04b0519e3615bb/ss_d61184a98c1cf2db2b08b2999c04b0519e3615bb.1920x1080.jpg?t=1781187782",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/d61184a98c1cf2db2b08b2999c04b0519e3615bb/ss_d61184a98c1cf2db2b08b2999c04b0519e3615bb.600x338.jpg?t=1781187782",
+        "page_url": "https://store.steampowered.com/app/3240220/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Grand Theft Auto",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Rockstar_Games_buses_at_E3_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Rockstar_Games_buses_at_E3_2005.jpg/960px-Rockstar_Games_buses_at_E3_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Rockstar_Games_buses_at_E3_2005.jpg",
+        "source": "wikimedia",
+        "credit": "Cian Ginty",
+        "license": "Attribution",
+        "query": "Rockstar Games",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "ec90969d684acfda",
+      "title": "Wow, A “Save Mass Effect” At The Game Awards",
+      "url": "https://www.gamespot.com/articles/wow-a-save-mass-effect-at-the-game-awards/",
+      "source": "GameSpot",
+      "published_at": "2026-12-11T05:18:58Z",
+      "post": "The Save Mass Effect fan petition got a moment on stage at The Game Awards 2026.\n\nFormer Mass Effect director Casey Hudson walked out to acknowledge the campaign. BioWare, the studio behind the series, was closed by EA earlier this year.",
+      "reason": "Fan campaign, a closed studio, and EA all in one story, a classic fans-vs-publisher fight.",
+      "card_text": "BioWare closed by EA earlier this year",
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-194237.png?w=300",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Mass Effect Legendary Edition"
+       },
+       {
+        "source": "wikimedia",
+        "query": "BioWare"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Save Mass Effect petition page",
+       "url": "https://www.google.com/search?q=Save+Mass+Effect+petition"
+      },
+      "reply_idea": {
+       "text": "BioWare was closed by EA earlier this year. The Save Mass Effect petition was acknowledged on the biggest stage in games, but the series has no studio working on it right now.",
+       "accounts_url": "https://x.com/search?q=Save+Mass+Effect+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Save+Mass+Effect+petition&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1328670/header.jpg?t=1777395134",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1328670/header.jpg?t=1777395134",
+        "page_url": "https://store.steampowered.com/app/1328670/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Mass Effect Legendary Edition",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1328670/ss_3cfdbd8a5d94f9005d33ba17bb6b163dc458ddf7.1920x1080.jpg?t=1777395134",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1328670/ss_3cfdbd8a5d94f9005d33ba17bb6b163dc458ddf7.600x338.jpg?t=1777395134",
+        "page_url": "https://store.steampowered.com/app/1328670/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Mass Effect Legendary Edition",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/BioWare_Cosplay_Parade_2015_%2820792252979%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/BioWare_Cosplay_Parade_2015_%2820792252979%29.jpg/960px-BioWare_Cosplay_Parade_2015_%2820792252979%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:BioWare_Cosplay_Parade_2015_(20792252979).jpg",
+        "source": "wikimedia",
+        "credit": "Michael B. from Seattle, USA",
+        "license": "CC BY 2.0",
+        "query": "BioWare",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/BioWare_Cosplay_Parade_2015_%2820979000545%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/BioWare_Cosplay_Parade_2015_%2820979000545%29.jpg/960px-BioWare_Cosplay_Parade_2015_%2820979000545%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:BioWare_Cosplay_Parade_2015_(20979000545).jpg",
+        "source": "wikimedia",
+        "credit": "Michael B. from Seattle, USA",
+        "license": "CC BY 2.0",
+        "query": "BioWare",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "77c74539511d1cfc",
+      "title": "Four Years After It Was Announced, Ken Levine’s Judas Finally Has A Release Date",
+      "url": "https://kotaku.com/four-years-after-it-was-announced-ken-levines-judas-finally-has-a-release-date-2001007371",
+      "source": "Kotaku",
+      "published_at": "2026-12-11T03:33:31Z",
+      "post": "Ken Levine's Judas, the next game from the BioShock creator, now has a 2027 release date.\n\nIt was first announced four years ago. Levine describes it as narrative Lego.",
+      "reason": "A long-delayed game from a famous creator with a clear promise-vs-wait tension.",
+      "card_text": "Four years after it was announced",
+      "image_url": "https://kotaku.com/app/uploads/2026/12/VS-19thegameawards-Twitch-18051-1280x720.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "BioShock Infinite"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Ken Levine"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Judas reveal trailer on YouTube",
+       "url": "https://www.google.com/search?q=Judas+Ken+Levine+gameplay+trailer"
+      },
+      "reply_idea": {
+       "text": "Judas was first announced four years ago and now has a 2027 window. Fans of BioShock have waited a long time for Ken Levine's next game.",
+       "accounts_url": "https://x.com/search?q=Judas+Ken+Levine+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Judas+Ken+Levine+2027&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8870/86c754c2289fec5c955df422bf67df7cbb40a398/header_alt_assets_0.jpg?t=1796959413",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8870/86c754c2289fec5c955df422bf67df7cbb40a398/header_alt_assets_0.jpg?t=1796959413",
+        "page_url": "https://store.steampowered.com/app/8870/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "BioShock Infinite",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Ken_Levine_2014_GDC_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/75/Ken_Levine_2014_GDC_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Ken_Levine_2014_GDC_cropped.jpg",
+        "source": "wikimedia",
+        "credit": "Game Developers Conference",
+        "license": "CC BY 2.0",
+        "query": "Ken Levine",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8870/ss_26e2d983948edfb911db3e0d2c3679900b4ef9fa.1920x1080.jpg?t=1796959413",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8870/ss_26e2d983948edfb911db3e0d2c3679900b4ef9fa.600x338.jpg?t=1796959413",
+        "page_url": "https://store.steampowered.com/app/8870/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "BioShock Infinite",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Ken_Levine%2C_PAX_East_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Ken_Levine%2C_PAX_East_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Ken_Levine,_PAX_East_2011.jpg",
+        "source": "wikimedia",
+        "credit": "Anna the Red",
+        "license": "CC BY 2.0",
+        "query": "Ken Levine",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 27263,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 7844,
+     "thinking_tokens": 6787,
+     "cost_usd_equiv": 0.00938511
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "85cd401033acfe5a",
+      "title": "Government investigating breach appearing to expose royals and ex-PMs' passports",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published_at": "2026-12-11T05:24:33Z",
+      "post": "The UK government is investigating a data breach that appears to expose the passports of royals and ex-prime ministers.\n\nA security researcher at the centre of it has shared redacted documents he says belong to the Duke and Duchess of Sussex.",
+      "reason": "Famous royal names plus a passport leak hits privacy fears and the royals debate at once.",
+      "card_text": "Passports of Duke and Duchess of Sussex",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1eb/live/de8566d0-f51c-11f1-837f-0d579f3a0e88.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Duke of Sussex"
+       },
+       {
+        "source": "openverse",
+        "query": "passport document"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "UK government statement on the passport data breach",
+       "url": "https://www.google.com/search?q=UK+government+passport+data+breach+investigation"
+      },
+      "reply_idea": {
+       "text": "The breach reportedly covers former prime ministers as well as royals, so it is wider than one family. The government is investigating, and the key question is how the data got out.",
+       "accounts_url": "https://x.com/search?q=passport+breach+royals+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=passport+breach+royals&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Duke_of_Sussex_Corner_View.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Duke_of_Sussex_Corner_View.jpg/960px-Duke_of_Sussex_Corner_View.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Duke_of_Sussex_Corner_View.jpg",
+        "source": "wikimedia",
+        "credit": "Ian Alexander",
+        "license": "CC BY-SA 4.0",
+        "query": "Duke of Sussex",
+        "score": 9
+       },
+       {
+        "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvdXB3azYxODA2Njc3LXdpa2ltZWRpYS1pbWFnZS1rb3dicmt6Yy5qcGc.jpg",
+        "thumb": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvdXB3azYxODA2Njc3LXdpa2ltZWRpYS1pbWFnZS1rb3dicmt6Yy5qcGc.jpg",
+        "page_url": "https://www.rawpixel.com/image/3284103/free-photo-image-passport-identity-cc0",
+        "source": "openverse",
+        "credit": "Passport documents desk phone earphones by unknown (rawpixel)",
+        "license": "CC0",
+        "query": "passport document",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/The_Duke_of_Sussex_pub_-_geograph.org.uk_-_4032415.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/06/The_Duke_of_Sussex_pub_-_geograph.org.uk_-_4032415.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:The_Duke_of_Sussex_pub_-_geograph.org.uk_-_4032415.jpg",
+        "source": "wikimedia",
+        "credit": "JThomas",
+        "license": "CC BY-SA 2.0",
+        "query": "Duke of Sussex",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Passport_documents_desk_%28Unsplash%29.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Passport_documents_desk_%28Unsplash%29.jpg/960px-Passport_documents_desk_%28Unsplash%29.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=61806677",
+        "source": "openverse",
+        "credit": "Passport documents desk (Unsplash) by Alex Robert alexrobert (wikimedia)",
+        "license": "CC0",
+        "query": "passport document",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "34e6cb2af96075b5",
+      "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+      "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published_at": "2026-12-10T11:25:53Z",
+      "post": "Data of 1.7 million passengers has been stolen in a hack on Singapore's Changi airport.\n\nThe airport is warning travellers to be on alert for scam calls and emails.",
+      "reason": "A huge passenger number and scam warnings hit anyone who flies.",
+      "card_text": "1.7 million passengers' data stolen",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e63/live/2f511dc0-f48c-11f1-82ed-d7a9ea026b70.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Changi Airport"
+       },
+       {
+        "source": "openverse",
+        "query": "airport terminal"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Changi Airport official notice about the hack",
+       "url": "https://www.google.com/search?q=Changi+Airport+data+breach+scam+warning"
+      },
+      "reply_idea": {
+       "text": "The airport is warning passengers to be on alert for scam calls or emails after the hack. Check any unexpected message through official channels before clicking anything.",
+       "accounts_url": "https://x.com/search?q=Changi+airport+hack+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Changi+airport+hack+passengers&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Singapore_Changi_Airport_Terminal_4_%28165259%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Singapore_Changi_Airport_Terminal_4_%28165259%29.jpg/960px-Singapore_Changi_Airport_Terminal_4_%28165259%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Singapore_Changi_Airport_Terminal_4_(165259).jpg",
+        "source": "wikimedia",
+        "credit": "Moheen Reeyad",
+        "license": "CC BY-SA 4.0",
+        "query": "Changi Airport",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Hamburg_airport_terminals.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Hamburg_airport_terminals.jpg/960px-Hamburg_airport_terminals.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=106136773",
+        "source": "openverse",
+        "credit": "Hamburg airport terminals by Arne Müseler (wikimedia)",
+        "license": "CC BY-SA 3.0",
+        "query": "airport terminal",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Singapore_Changi_Airport_Terminal_3_%28113212%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Singapore_Changi_Airport_Terminal_3_%28113212%29.jpg/960px-Singapore_Changi_Airport_Terminal_3_%28113212%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Singapore_Changi_Airport_Terminal_3_(113212).jpg",
+        "source": "wikimedia",
+        "credit": "Moheen Reeyad",
+        "license": "CC BY-SA 4.0",
+        "query": "Changi Airport",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Southend_Airport_terminal_building_02.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Southend_Airport_terminal_building_02.jpg/960px-Southend_Airport_terminal_building_02.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=20469679",
+        "source": "openverse",
+        "credit": "Southend Airport terminal building 02 by Chris j wood (wikimedia)",
+        "license": "CC BY-SA 3.0",
+        "query": "airport terminal",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "ba4be09411bc4fe7",
+      "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+      "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published_at": "2026-12-10T19:28:58Z",
+      "post": "AI firms want Australia to change its copyright laws.\n\nArtists fear the changes could weaken protection for their work and turn the country into \"a kind of pariah\".",
+      "reason": "AI firms versus artists over creative work is a fight people already have strong views on.",
+      "card_text": "\"A kind of pariah\"",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0ef/live/5d6d3eb0-f3a5-11f1-b64c-832f19e17473.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "openverse",
+        "query": "artist studio"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Australia"
+       }
+      ],
+      "screenshot_idea": null,
+      "reply_idea": {
+       "text": "Artists' concern is that weaker copyright laws would leave creators with less control over their work. Australia is now being asked to decide that question.",
+       "accounts_url": "https://x.com/search?q=Australia+AI+copyright+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Australia+AI+copyright+artists&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Australia_satellite_plane.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Australia_satellite_plane.jpg/960px-Australia_satellite_plane.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Australia_satellite_plane.jpg",
+        "source": "wikimedia",
+        "credit": "Reto Stöckl / NASA Goddard Space Flight Center",
+        "license": "Public domain",
+        "query": "Australia",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Sydney_Opera_House_-_Dec_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Sydney_Opera_House_-_Dec_2008.jpg/960px-Sydney_Opera_House_-_Dec_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_-_Dec_2008.jpg",
+        "source": "wikimedia",
+        "credit": "Diliff",
+        "license": "CC BY-SA 3.0",
+        "query": "Australia",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/The_Artist%27s_Studio_by_Auguste-Xavier_Leprince%2C_1826%2C_oil_on_canvas_-_Chazen_Museum_of_Art_-_DSC02202_%28cropped%29.JPG",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/The_Artist%27s_Studio_by_Auguste-Xavier_Leprince%2C_1826%2C_oil_on_canvas_-_Chazen_Museum_of_Art_-_DSC02202_%28cropped%29.JPG/960px-The_Artist%27s_Studio_by_Auguste-Xavier_Leprince%2C_1826%2C_oil_on_canvas_-_Chazen_Museum_of_Art_-_DSC02202_%28cropped%29.JPG",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=98699198",
+        "source": "openverse",
+        "credit": "The Artist's Studio label QS:Len,'The Artist's Studio' label QS:Lde,'Das Atelier des Künstlers' by Eugène Le Poittevin / Auguste-Xavier Leprince (wikimedia)",
+        "license": "CC0",
+        "query": "artist studio",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Pitta_versicolor_-_Kembla_Heights.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Pitta_versicolor_-_Kembla_Heights.jpg/960px-Pitta_versicolor_-_Kembla_Heights.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Pitta_versicolor_-_Kembla_Heights.jpg",
+        "source": "wikimedia",
+        "credit": "JJ Harrison ( https://tiny.jjharrison.com.au/t/wrlB0uiwLp3IWBAI)",
+        "license": "CC BY-SA 4.0",
+        "query": "Australia",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 17396,
+     "cache_read_input_tokens": 3246,
+     "output_tokens": 4994,
+     "thinking_tokens": 4056,
+     "cost_usd_equiv": 0.00600886
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 21544,
+     "cache_read_input_tokens": 3171,
+     "output_tokens": 2722,
+     "thinking_tokens": 2584,
+     "cost_usd_equiv": 0.0057017100000000005
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 66203,
+   "cache_read_input_tokens": 7448,
+   "output_tokens": 15560,
+   "thinking_tokens": 13427,
+   "cost_usd_equiv": 0.021096
+  }
  }
 ]
