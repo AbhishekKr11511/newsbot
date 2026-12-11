@@ -16428,5 +16428,346 @@
    "thinking_tokens": 12309,
    "cost_usd_equiv": 0.021262
   }
+ },
+ {
+  "run_at": "2026-12-10T22:31:38Z",
+  "categories": {
+   "gaming": {
+    "status": "curation_failed",
+    "error": "claude CLI error: API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)",
+    "picks": [],
+    "usage": null
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "dd84cf5cd61e8715",
+      "title": "Apple’s new ‘managed financing’ will disable iPhone apps if you don’t pay on time",
+      "url": "https://www.theverge.com/tech/1053739/apple-iphone-managed-financing-disable-apps",
+      "source": "The Verge",
+      "published_at": "2026-12-10T16:50:15Z",
+      "post": "Apple's new Managed Financing program may switch an iPhone into Restricted Mode if a customer misses a payment.\n\nIn that mode, most apps are disabled, but Phone and Messages would still work, according to a support document.",
+      "reason": "Big name, a payment rule that locks a phone people already paid for, and a clear fairness fight.",
+      "card_text": "Apps disabled after a missed payment",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "iPhone"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Apple Inc."
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Apple support document on Managed Financing Restricted Mode",
+       "url": "https://www.google.com/search?q=Apple+Managed+Financing+Restricted+Mode+support"
+      },
+      "reply_idea": {
+       "text": "Per the report, Phone and Messages would stay available in Restricted Mode. The debate is whether locking apps over a missed payment is fair for a phone the customer is still paying off.",
+       "accounts_url": "https://x.com/search?q=Apple+managed+financing+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Apple+managed+financing+restricted+mode&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Compare_iPhone_16_Pro_with_the_iPhone_15_Pro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Compare_iPhone_16_Pro_with_the_iPhone_15_Pro.jpg/960px-Compare_iPhone_16_Pro_with_the_iPhone_15_Pro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Compare_iPhone_16_Pro_with_the_iPhone_15_Pro.jpg",
+        "source": "wikimedia",
+        "credit": "Hannerdy",
+        "license": "CC BY-SA 4.0",
+        "query": "iPhone",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Apple_Headquarters_in_Cupertino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Apple_Headquarters_in_Cupertino.jpg/960px-Apple_Headquarters_in_Cupertino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Apple_Headquarters_in_Cupertino.jpg",
+        "source": "wikimedia",
+        "credit": "Joe Ravi ( Shutterstock iStock Dreamstime)",
+        "license": "CC BY-SA 3.0",
+        "query": "Apple Inc.",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/IPhone_models.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/IPhone_models.jpg/960px-IPhone_models.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:IPhone_models.jpg",
+        "source": "wikimedia",
+        "credit": "Ka Kit Pang",
+        "license": "CC BY-SA 4.0",
+        "query": "iPhone",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Aerial_view_of_Apple_Park_dllu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Aerial_view_of_Apple_Park_dllu.jpg/960px-Aerial_view_of_Apple_Park_dllu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Apple_Park_dllu.jpg",
+        "source": "wikimedia",
+        "credit": "Daniel L. Lu (user:dllu)",
+        "license": "CC BY-SA 4.0",
+        "query": "Apple Inc.",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "7c0c07d53168f8bf",
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "source": "TechCrunch",
+      "published_at": "2026-12-10T21:20:03Z",
+      "post": "Google engineer Jeff Klinger has publicly resigned after 14 years at the company.\n\nHe says Google has broken with its stance on building AI weapons, and calls its pace of AI development reckless.",
+      "reason": "Named insider quitting over AI weapons and speed, a clear side-picking story about AI safety.",
+      "card_text": "\"Reckless pace of AI development\"",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Google"
+       },
+       {
+        "source": "openverse",
+        "query": "artificial intelligence"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "TechCrunch article on Jeff Klinger's resignation",
+       "url": "https://www.google.com/search?q=Jeff+Klinger+Google+resigns+AI"
+      },
+      "reply_idea": {
+       "text": "Klinger spent 14 years at Google before resigning over the company's change on AI weapons. His complaint is about how fast AI is being developed, not only what it is used for.",
+       "accounts_url": "https://x.com/search?q=Google+engineer+resigns+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Google+engineer+resigns+AI&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Googleplex_HQ_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Googleplex_HQ_%28cropped%29.jpg/960px-Googleplex_HQ_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Googleplex_HQ_(cropped).jpg",
+        "source": "wikimedia",
+        "credit": "Asoundd",
+        "license": "CC BY-SA 4.0",
+        "query": "Google",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Artificial_Intelligence_%26_AI_%26_Machine_Learning_-_30212411048.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Artificial_Intelligence_%26_AI_%26_Machine_Learning_-_30212411048.jpg/960px-Artificial_Intelligence_%26_AI_%26_Machine_Learning_-_30212411048.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=95608113",
+        "source": "openverse",
+        "credit": "Artificial Intelligence & AI & Machine Learning - 30212411048 by mikemacmarketing (wikimedia)",
+        "license": "CC BY 2.0",
+        "query": "artificial intelligence",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Google_shopping_s%C3%B8k.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Google_shopping_s%C3%B8k.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Google_shopping_s%C3%B8k.jpg",
+        "source": "wikimedia",
+        "credit": "JOestby",
+        "license": "CC BY-SA 4.0",
+        "query": "Google",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Artificial-Intelligence.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Artificial-Intelligence.jpg/960px-Artificial-Intelligence.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=106438026",
+        "source": "openverse",
+        "credit": "Artificial-Intelligence by El contenido de Pixabay se pone a su disposición en los siguientes términos ('Licencia de Pixabay'). En virtud de la Licencia de Pixabay, se le otorga un derecho irrevocable, mundial, no exclusivo y libre de regalías para usar, descargar, copiar, modificar o adaptar el Contenido con fines comerciales o no comerciales. (wikimedia)",
+        "license": "CC0",
+        "query": "artificial intelligence",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "cc924081fd1c93ff",
+      "title": "Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNFZkRTJYSXYyNEV4SGVxNmZQblZ2SlNRUFNmMlFZQThnWWI1aDhWN0trN3ZnSlA0aDdxTDRVMHNxUXpmM2p5MTZ1bVZ2bGJvaVRUN0ROU25leVptRkpCNzRPQlBPUmVuSWhhSlJiWmdOMG1fWTJwek4xQkNsbjZlUkZ5N0FHdkNJS0hqWTFfdWJsV01wN1R1d2drRmRBZnU5VDR2MDNRMHo3Nlk1X2c?oc=5",
+      "source": "AP Technology",
+      "published_at": "2026-12-10T20:57:00Z",
+      "post": "Nvidia has cut CEO Jensen Huang's pay to $1 and warned of potential fines after an alleged China spy scandal.\n\nThe scandal has led to several investigations into Nvidia's operations.",
+      "reason": "Famous CEO, a striking $1 salary number, and fines tied to a spy scandal.",
+      "card_text": "Pay cut to $1",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Jensen Huang"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Nvidia"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Nvidia apology and chip safeguards coverage from AP",
+       "url": "https://www.google.com/search?q=Jensen+Huang+apologizes+poor+judgment+chip+safeguards"
+      },
+      "reply_idea": {
+       "text": "Huang has apologized for using poor judgment and outlined new chip sale safeguards, per AP. The pay cut comes as Nvidia faces several investigations at once.",
+       "accounts_url": "https://x.com/search?q=Jensen+Huang+pay+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Jensen+Huang+pay+cut+%241&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Jensen_Huang_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Jensen_Huang_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_(cropped).jpg",
+        "source": "wikimedia",
+        "credit": "Prime Minister's Office",
+        "license": "GODL-India",
+        "query": "Jensen Huang",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/NVIDIA_Headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/NVIDIA_Headquarters.jpg/960px-NVIDIA_Headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg",
+        "source": "wikimedia",
+        "credit": "Coolcaesar",
+        "license": "CC BY-SA 4.0",
+        "query": "Nvidia",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/960px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
+        "source": "wikimedia",
+        "credit": "Anderseidesvik",
+        "license": "CC BY-SA 4.0",
+        "query": "Jensen Huang",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Jensen_huang_stanford_2026-04-30_011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Jensen_huang_stanford_2026-04-30_011.jpg/960px-Jensen_huang_stanford_2026-04-30_011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_011.jpg",
+        "source": "wikimedia",
+        "credit": "Anders Eidesvik",
+        "license": "CC BY 4.0",
+        "query": "Jensen Huang",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 18163,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 5836,
+     "thinking_tokens": 4759,
+     "cost_usd_equiv": 0.00656111
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "beff07f62723b65a",
+      "title": "Govt Withdraws SIM Binding Mandate Amid Industry Outcry",
+      "url": "https://inc42.com/buzz/govt-withdraws-sim-binding-mandate-amid-industry-outcry/",
+      "source": "Inc42",
+      "published_at": "2026-12-10T21:38:15Z",
+      "post": "India's government has reportedly withdrawn its SIM binding mandate after an outcry from the industry.\n\nThe rule would have applied to messaging apps like WhatsApp and Telegram.",
+      "reason": "Touches WhatsApp and Telegram users in India, and a government U-turn invites debate.",
+      "card_text": "Mandate withdrawn after industry outcry",
+      "image_url": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/SIM-Binding-ftr-1.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "WhatsApp"
+       },
+       {
+        "source": "openverse",
+        "query": "SIM card"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Report or official notice on the SIM binding mandate being withdrawn",
+       "url": "https://www.google.com/search?q=SIM+binding+mandate+withdrawn+WhatsApp+Telegram"
+      },
+      "reply_idea": {
+       "text": "The reported U-turn follows industry outcry over the SIM binding rule for WhatsApp and Telegram. Check the official order before treating it as final.",
+       "accounts_url": "https://x.com/search?q=SIM+binding+WhatsApp+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=SIM+binding+WhatsApp+Telegram&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/WhatsApp_-_27476653873.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/WhatsApp_-_27476653873.jpg/960px-WhatsApp_-_27476653873.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:WhatsApp_-_27476653873.jpg",
+        "source": "wikimedia",
+        "credit": "microsiervos",
+        "license": "CC BY 2.0",
+        "query": "WhatsApp",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Bienvenidos_a_WhatsApp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Bienvenidos_a_WhatsApp.jpg/960px-Bienvenidos_a_WhatsApp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Bienvenidos_a_WhatsApp.jpg",
+        "source": "wikimedia",
+        "credit": "microsiervos",
+        "license": "CC BY 2.0",
+        "query": "WhatsApp",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Typical_cellphone_SIM_cards.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Typical_cellphone_SIM_cards.jpg/960px-Typical_cellphone_SIM_cards.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=2416609",
+        "source": "openverse",
+        "credit": "Typical cellphone SIM cards by Kirk (wikimedia)",
+        "license": "CC BY-SA 3.0",
+        "query": "SIM card",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Sim_card.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Sim_card.png/960px-Sim_card.png",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=39478",
+        "source": "openverse",
+        "credit": "Sim card by unknown (wikimedia)",
+        "license": "CC BY-SA 3.0",
+        "query": "SIM card",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 24313,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 3619,
+     "thinking_tokens": 3219,
+     "cost_usd_equiv": 0.00668261
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 42476,
+   "cache_read_input_tokens": 2062,
+   "output_tokens": 9455,
+   "thinking_tokens": 7978,
+   "cost_usd_equiv": 0.013244
+  }
  }
 ]
