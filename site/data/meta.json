@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-11T18:33:53Z",
+ "last_run_at": "2026-12-12T06:32:18Z",
  "categories": [
   {
    "id": "gaming",
@@ -15,8 +15,9 @@
   }
  ],
  "feed_errors": [
-  "Reuters Gaming: ReadTimeout: HTTPSConnectionPool(host='news.google.com', port=443): Read timed out. (read timeout=15)",
-  "AP Business: ChunkedEncodingError: ('Connection broken: IncompleteRead(2366 bytes read, 3447 more expected)', IncompleteRead(2366 bytes read, 3447 more expected))"
+  "IGN: ChunkedEncodingError: Response ended prematurely",
+  "Skill Up: HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCZ7AeeVbyslLM_8-nVy2B8Q",
+  "Reuters World: ReadTimeout: HTTPSConnectionPool(host='news.google.com', port=443): Read timed out. (read timeout=15)"
  ],
  "card": {
   "handle": "@nomicsexpress",
