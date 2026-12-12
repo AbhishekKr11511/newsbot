@@ -18100,5 +18100,108 @@
    "thinking_tokens": 18766,
    "cost_usd_equiv": 0.025198
   }
+ },
+ {
+  "run_at": "2026-12-11T18:33:53Z",
+  "categories": {
+   "gaming": {
+    "status": "curation_failed",
+    "error": "claude CLI error: Request timed out. If the API is slow to answer, or a proxy or gateway holds responses, set API_TIMEOUT_MS above the limit in force (600000 by default).",
+    "picks": [],
+    "usage": null
+   },
+   "tech-ai": {
+    "status": "curation_failed",
+    "error": "claude CLI error: Request timed out. If the API is slow to answer, or a proxy or gateway holds responses, set API_TIMEOUT_MS above the limit in force (600000 by default).",
+    "picks": [],
+    "usage": null
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "584a24623cc9ad0f",
+      "title": "More than 31 million Nutribullet blenders recalled due to burn and laceration hazards",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ0pwN1JjYkc0bTJpSDl4dnFTZk1yNmhCUTBJVGZZVFRjelhfdVF3VTRXckQwdzJkbERmWWxFUlR2ckZObXdKZUpLbVJqa3RZOE9jWVBGMW9WMW5qb1o0bkV2OWFXZjFiRUJCTE5WR21ZSkw4Uko3ZWwtMHViR1hRanMxdUtZX0NrcUdzWUxoVQ?oc=5",
+      "source": "AP Top Stories",
+      "published_at": "2026-12-11T18:26:00Z",
+      "post": "More than 31 million Nutribullet blenders are being recalled over burn and laceration hazards.\n\nThe recall covers a common kitchen appliance, and owners should check whether their model is included.",
+      "reason": "Huge recall number on a household appliance everyone uses; safety risk people can relate to.",
+      "card_text": "31 million blenders recalled",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Nutribullet"
+       },
+       {
+        "source": "openverse",
+        "query": "kitchen blender"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Official Nutribullet recall notice listing affected models",
+       "url": "https://www.google.com/search?q=Nutribullet+blender+recall+notice"
+      },
+      "reply_idea": {
+       "text": "The recall covers more than 31 million Nutribullet blenders because of burn and laceration hazards. Check the official recall notice for your model before using it again.",
+       "accounts_url": "https://x.com/search?q=Nutribullet+recall+31+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=Nutribullet+recall+31+million&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Magic_Bullet_and_Nutribullet_Blenders.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Magic_Bullet_and_Nutribullet_Blenders.jpg/960px-Magic_Bullet_and_Nutribullet_Blenders.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Magic_Bullet_and_Nutribullet_Blenders.jpg",
+        "source": "wikimedia",
+        "credit": "Anna Powell",
+        "license": "CC BY-SA 4.0",
+        "query": "Nutribullet",
+        "score": null
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Trevor_Thompson_Scaffati_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/55/Trevor_Thompson_Scaffati_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Trevor_Thompson_Scaffati_(cropped).jpg",
+        "source": "wikimedia",
+        "credit": "Basketinside il basket a 360°",
+        "license": "CC BY 2.0",
+        "query": "Nutribullet",
+        "score": null
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Trevor_Thompson_Scaffati.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Trevor_Thompson_Scaffati.jpg/960px-Trevor_Thompson_Scaffati.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Trevor_Thompson_Scaffati.jpg",
+        "source": "wikimedia",
+        "credit": "Basketinside il basket a 360°",
+        "license": "CC BY 2.0",
+        "query": "Nutribullet",
+        "score": null
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 8,
+     "cache_creation_input_tokens": 24275,
+     "cache_read_input_tokens": 76949,
+     "output_tokens": 1766,
+     "thinking_tokens": 1371,
+     "cost_usd_equiv": 0.007694290000000001
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 8,
+   "cache_creation_input_tokens": 24275,
+   "cache_read_input_tokens": 76949,
+   "output_tokens": 1766,
+   "thinking_tokens": 1371,
+   "cost_usd_equiv": 0.007694
+  }
  }
 ]
