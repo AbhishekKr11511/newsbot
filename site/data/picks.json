@@ -18441,5 +18441,274 @@
    "thinking_tokens": 4131,
    "cost_usd_equiv": 0.016444
   }
+ },
+ {
+  "run_at": "2026-12-13T10:30:06Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 14446,
+     "cache_read_input_tokens": 0,
+     "output_tokens": 2960,
+     "thinking_tokens": 2826,
+     "cost_usd_equiv": 0.0043694
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "77edadc1211cf3ff",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "source": "TechCrunch",
+      "published_at": "2026-12-12T17:27:55Z",
+      "post": "Reports say OpenAI missed most of its revenue targets in November.\n\nA slowdown at the maker of ChatGPT would matter to anyone watching how well the AI boom is paying off.",
+      "reason": "Big name, money angle, and a clear gap between targets and results.",
+      "card_text": "Missed most November revenue targets",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "OpenAI"
+       },
+       {
+        "source": "wikimedia",
+        "query": "ChatGPT"
+       }
+      ],
+      "screenshot_idea": null,
+      "reply_idea": {
+       "text": "The report covers missed November revenue targets. Big AI spending plans assume growth keeps climbing, so the gap is worth watching.",
+       "accounts_url": "https://x.com/search?q=OpenAI+revenue+slowdown%2C+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=OpenAI+revenue+slowdown%2C+OpenAI+missed+targets&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/ChatGPT_Biden_and_Trump.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e6/ChatGPT_Biden_and_Trump.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:ChatGPT_Biden_and_Trump.png",
+        "source": "wikimedia",
+        "credit": "ChatGPT and User:Red-tailed hawk",
+        "license": "Public domain",
+        "query": "ChatGPT",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/OpenAI_Codex_extention_for_VScode.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/OpenAI_Codex_extention_for_VScode.png/960px-OpenAI_Codex_extention_for_VScode.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:OpenAI_Codex_extention_for_VScode.png",
+        "source": "wikimedia",
+        "credit": "Wikideas1",
+        "license": "CC0",
+        "query": "OpenAI",
+        "score": 6
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/ChatGPT_essay_draft.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/ChatGPT_essay_draft.png/960px-ChatGPT_essay_draft.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:ChatGPT_essay_draft.png",
+        "source": "wikimedia",
+        "credit": "ChatGPT",
+        "license": "Public domain",
+        "query": "ChatGPT",
+        "score": 6
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Person_holding_the_OpenAI_icon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Person_holding_the_OpenAI_icon.jpg/960px-Person_holding_the_OpenAI_icon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Person_holding_the_OpenAI_icon.jpg",
+        "source": "wikimedia",
+        "credit": "FoxTPNL",
+        "license": "CC BY 4.0",
+        "query": "OpenAI",
+        "score": 6
+       }
+      ]
+     },
+     {
+      "article_id": "be3cd8a1227feda5",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "source": "The Verge",
+      "published_at": "2026-12-12T17:24:57Z",
+      "post": "OpenAI says a single ChatGPT query uses a median 0.33 watt-hours of energy, in a new technical report.\n\nThe Verge argues the figures miss the real toll data centers take on local communities.",
+      "reason": "AI energy and water use is a live fight, and the report's numbers invite debate.",
+      "card_text": "0.33 watt-hours per ChatGPT query",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "OpenAI"
+       },
+       {
+        "source": "openverse",
+        "query": "data center"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "OpenAI technical report on ChatGPT energy use",
+       "url": "https://www.google.com/search?q=OpenAI+ChatGPT+energy+per+query+0.33+watt-hours"
+      },
+      "reply_idea": {
+       "text": "A 0.33 watt-hour median per query sounds small. The argument is about total data center power and water use in local towns, not per-question numbers.",
+       "accounts_url": "https://x.com/search?q=ChatGPT+energy+per+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=ChatGPT+energy+per+query%2C+OpenAI+water+power&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/EFF_photograph_of_NSA%27s_Utah_Data_Center.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/EFF_photograph_of_NSA%27s_Utah_Data_Center.jpg/960px-EFF_photograph_of_NSA%27s_Utah_Data_Center.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=33871035",
+        "source": "openverse",
+        "credit": "EFF photograph of NSA's Utah Data Center by User:ParkerHiggins (Electronic Frontier Foundation) (wikimedia)",
+        "license": "CC0",
+        "query": "data center",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Person_holding_the_OpenAI_icon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Person_holding_the_OpenAI_icon.jpg/960px-Person_holding_the_OpenAI_icon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Person_holding_the_OpenAI_icon.jpg",
+        "source": "wikimedia",
+        "credit": "FoxTPNL",
+        "license": "CC BY 4.0",
+        "query": "OpenAI",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Utah_Data_Center_Panorama.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Utah_Data_Center_Panorama.jpg/960px-Utah_Data_Center_Panorama.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=26167681",
+        "source": "openverse",
+        "credit": "Utah Data Center Panorama by Swilsonmc (wikimedia)",
+        "license": "CC BY-SA 3.0",
+        "query": "data center",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Screenshot_of_OpenAI_Codex.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Screenshot_of_OpenAI_Codex.png/960px-Screenshot_of_OpenAI_Codex.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Screenshot_of_OpenAI_Codex.png",
+        "source": "wikimedia",
+        "credit": "Wikideas1",
+        "license": "CC0",
+        "query": "OpenAI",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "95b05a0442b935fd",
+      "title": "Why the SpaceX-Tesla merger fell apart",
+      "url": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
+      "source": "The Verge",
+      "published_at": "2026-12-12T15:00:00Z",
+      "post": "Elon Musk's proposed merger of SpaceX and Tesla has been abruptly called off.\n\nIt was one of the biggest surprises in Musk's business empire in a while.",
+      "reason": "Musk plus a huge, sudden reversal on a deal many people followed closely.",
+      "card_text": "SpaceX-Tesla merger called off",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Elon Musk"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Tesla, Inc."
+       }
+      ],
+      "screenshot_idea": null,
+      "reply_idea": {
+       "text": "The SpaceX-Tesla merger was abruptly called off. The Verge's reporting digs into why it fell apart, a rare surprise in Musk's empire.",
+       "accounts_url": "https://x.com/search?q=SpaceX+Tesla+merger+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=SpaceX+Tesla+merger+called+off%2C+Musk+merger&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Elon_Musk_Colorado_2022_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/99/Elon_Musk_Colorado_2022_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Elon_Musk_Colorado_2022_(cropped2).jpg",
+        "source": "wikimedia",
+        "credit": "U.S. Air Force / Trevor Cokley",
+        "license": "Public domain",
+        "query": "Elon Musk",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Tesla_Model_Y_Classic-Days_2022_DSC_0118.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Tesla_Model_Y_Classic-Days_2022_DSC_0118.jpg/960px-Tesla_Model_Y_Classic-Days_2022_DSC_0118.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Tesla_Model_Y_Classic-Days_2022_DSC_0118.jpg",
+        "source": "wikimedia",
+        "credit": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "query": "Tesla, Inc.",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/USAFA_Hosts_Elon_Musk_%28Image_1_of_17%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f4/USAFA_Hosts_Elon_Musk_%28Image_1_of_17%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:USAFA_Hosts_Elon_Musk_(Image_1_of_17)_(cropped).jpg",
+        "source": "wikimedia",
+        "credit": "Justin Pacheco",
+        "license": "Public domain",
+        "query": "Elon Musk",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Elon_Musk_Royal_Society_%28crop2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Elon_Musk_Royal_Society_%28crop2%29.jpg/960px-Elon_Musk_Royal_Society_%28crop2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Elon_Musk_Royal_Society_(crop2).jpg",
+        "source": "wikimedia",
+        "credit": "Debbie Rowe",
+        "license": "CC BY-SA 3.0",
+        "query": "Elon Musk",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 12391,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 3288,
+     "thinking_tokens": 2320,
+     "cost_usd_equiv": 0.0041327099999999995
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 16787,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 982,
+     "thinking_tokens": 928,
+     "cost_usd_equiv": 0.00385891
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 43624,
+   "cache_read_input_tokens": 2062,
+   "output_tokens": 7230,
+   "thinking_tokens": 6074,
+   "cost_usd_equiv": 0.012361
+  }
  }
 ]
