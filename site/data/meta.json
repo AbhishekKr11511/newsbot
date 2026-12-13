@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-12T06:32:18Z",
+ "last_run_at": "2026-12-12T18:42:13Z",
  "categories": [
   {
    "id": "gaming",
@@ -15,9 +15,11 @@
   }
  ],
  "feed_errors": [
-  "IGN: ChunkedEncodingError: Response ended prematurely",
-  "Skill Up: HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCZ7AeeVbyslLM_8-nVy2B8Q",
-  "Reuters World: ReadTimeout: HTTPSConnectionPool(host='news.google.com', port=443): Read timed out. (read timeout=15)"
+  "Windows Central: ConnectionError: HTTPSConnectionPool(host='www.windowscentral.com', port=443): Read timed out.",
+  "Rock Paper Shotgun: ReadTimeout: HTTPSConnectionPool(host='www.rockpapershotgun.com', port=443): Read timed out. (read timeout=15)",
+  "Inc42: TimeoutError: feed download took too long",
+  "ET Tech: TimeoutError: feed download took too long",
+  "AP Business: ConnectionError: ('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer'))"
  ],
  "card": {
   "handle": "@nomicsexpress",
