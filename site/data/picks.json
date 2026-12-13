@@ -18710,5 +18710,557 @@
    "thinking_tokens": 6074,
    "cost_usd_equiv": 0.012361
   }
+ },
+ {
+  "run_at": "2026-12-13T14:31:01Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "0d21f0d1024d5062",
+      "title": "Grand Theft Auto: Vice City review (2003)",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-vice-city-review-2003/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-12T18:00:00Z",
+      "post": "House House has pulled Untitled Goose Game from the Xbox store and will donate its revenue to the BDS movement.\n\nThe move follows developer Jake Strasser speaking in support of BDS at The Game Awards.",
+      "reason": "Political boycott tied to a famous indie game; players will split hard on whether politics should touch a game's store listing.",
+      "card_text": "Revenue donated to BDS movement",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/MpG4sq4nhSBfgJKr5qJzrT-1920-80.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Untitled Goose Game"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Xbox"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Untitled Goose Game store page on Xbox, before removal",
+       "url": "https://www.google.com/search?q=Untitled+Goose+Game+Xbox+store"
+      },
+      "reply_idea": {
+       "text": "The pull comes after developer Jake Strasser spoke in support of BDS at The Game Awards. Players are split on whether a creator's politics should decide if a game is sold.",
+       "accounts_url": "https://x.com/search?q=Untitled+Goose+Game+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Untitled+Goose+Game+Xbox+BDS&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/837470/header.jpg?t=1699052664",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/837470/header.jpg?t=1699052664",
+        "page_url": "https://store.steampowered.com/app/837470/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Untitled Goose Game",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Xbox-console.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Xbox-console.jpg/960px-Xbox-console.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Xbox-console.jpg",
+        "source": "wikimedia",
+        "credit": "Evan-Amos",
+        "license": "Public domain",
+        "query": "Xbox",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/837470/ss_deb5b83b07d3f7c1050ea46b51117109da06952b.1920x1080.jpg?t=1699052664",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/837470/ss_deb5b83b07d3f7c1050ea46b51117109da06952b.600x338.jpg?t=1699052664",
+        "page_url": "https://store.steampowered.com/app/837470/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Untitled Goose Game",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Microsoft-Xbox-One-Console-wKinect.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Microsoft-Xbox-One-Console-wKinect.png/960px-Microsoft-Xbox-One-Console-wKinect.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Microsoft-Xbox-One-Console-wKinect.png",
+        "source": "wikimedia",
+        "credit": "Removed white background. Original by Evan-Amos.",
+        "license": "Public domain",
+        "query": "Xbox",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "edca8340f067f785",
+      "title": "Eve Online data breach exposes players' character names and, for some, \"the name of the person behind them\"",
+      "url": "https://www.eurogamer.net/eve-online-data-breach-fenris-creations-character-names",
+      "source": "Eurogamer",
+      "published_at": "2026-12-13T13:32:00Z",
+      "post": "Eve Online developer Fenris Creations has confirmed a data breach that exposed player account information.\n\nIn some cases, character names were linked to the real people who play them. Passwords and payment details are said to be safe.",
+      "reason": "Real identities tied to in-game characters in a long-running MMO; players fear spy networks could be exposed.",
+      "card_text": "Character names linked to real players",
+      "image_url": "https://assetsio.gnwcdn.com/eve-online-ship_y3b6jAZ.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "EVE Online"
+       },
+       {
+        "source": "wikimedia",
+        "query": "EVE Online"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Official EVE Online post about the data breach",
+       "url": "https://www.google.com/search?q=EVE+Online+data+breach+Fenris+Creations"
+      },
+      "reply_idea": {
+       "text": "The breach linked some character names to the real people behind them, which is the part players are worried about. Passwords and payment details are said to be secure.",
+       "accounts_url": "https://x.com/search?q=EVE+Online+data+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=EVE+Online+data+breach&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8500/fed1ea9b01dd6564101518a5201740fb44929fb4/header.jpg?t=1794836994",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8500/fed1ea9b01dd6564101518a5201740fb44929fb4/header.jpg?t=1794836994",
+        "page_url": "https://store.steampowered.com/app/8500/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "EVE Online",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Albrecht_D%C3%BCrer%2C_Adam_and_Eve%2C_1504%2C_Engraving.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Albrecht_D%C3%BCrer%2C_Adam_and_Eve%2C_1504%2C_Engraving.jpg/960px-Albrecht_D%C3%BCrer%2C_Adam_and_Eve%2C_1504%2C_Engraving.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_Adam_and_Eve,_1504,_Engraving.jpg",
+        "source": "wikimedia",
+        "credit": "Albrecht Dürer",
+        "license": "Public domain",
+        "query": "EVE Online",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8500/ca5a6945b485a33386789bb535ee275ebab3d275/ss_ca5a6945b485a33386789bb535ee275ebab3d275.1920x1080.jpg?t=1794836994",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8500/ca5a6945b485a33386789bb535ee275ebab3d275/ss_ca5a6945b485a33386789bb535ee275ebab3d275.600x338.jpg?t=1794836994",
+        "page_url": "https://store.steampowered.com/app/8500/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "EVE Online",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/EVE_Online_-_Caldari_Freighters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d0/EVE_Online_-_Caldari_Freighters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:EVE_Online_-_Caldari_Freighters.jpg",
+        "source": "wikimedia",
+        "credit": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "query": "EVE Online",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "f845f689d2ace1eb",
+      "title": "Leaked Internal Survey Suggests Xbox Staff Are Losing Confidence With Leadership",
+      "url": "https://kotaku.com/leaked-internal-survey-suggests-xbox-staff-are-losing-confidence-with-leadership-2001008168",
+      "source": "Kotaku",
+      "published_at": "2026-12-12T21:09:26Z",
+      "post": "A leaked internal Xbox staff survey shows employees losing confidence in company leadership.\n\nBrand confidence remains strong, but optimism about the higher-ups is sinking and staff sense of belonging has tanked.",
+      "reason": "Xbox is a big brand and leaked staff morale data suggests trouble at the top, which fans will debate.",
+      "card_text": "Staff optimism with leaders is sinking",
+      "image_url": "https://kotaku.com/app/uploads/2026/02/Asha-Sharma-Matt-Booty-crop-1280x720.jpeg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "openverse",
+        "query": "office meeting"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Kotaku article on the leaked Xbox staff survey",
+       "url": "https://www.google.com/search?q=Xbox+leaked+internal+survey+staff+confidence"
+      },
+      "reply_idea": {
+       "text": "The survey shows brand confidence is still strong, but staff optimism about leadership is sinking and their sense of belonging has tanked.",
+       "accounts_url": "https://x.com/search?q=Xbox+leaked+survey+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Xbox+leaked+survey+staff+leadership&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Indian_Officers_Meeting.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Indian_Officers_Meeting.jpg/960px-Indian_Officers_Meeting.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=27358883",
+        "source": "openverse",
+        "credit": "Indian Officers Meeting by User:Spanwar (wikimedia)",
+        "license": "CC BY-SA 3.0",
+        "query": "office meeting",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/SCO_office_meeting_room_Watford_England_December_1997.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/SCO_office_meeting_room_Watford_England_December_1997.jpg/960px-SCO_office_meeting_room_Watford_England_December_1997.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=86495519",
+        "source": "openverse",
+        "credit": "SCO office meeting room Watford England December 1997 by Jonathan Schilling (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "office meeting",
+        "score": 9
+       },
+       {
+        "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4MTA4NDQ2OS1pbWFnZS1rd3Z3ZGR0ei5qcGc.jpg",
+        "thumb": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4MTA4NDQ2OS1pbWFnZS1rd3Z3ZGR0ei5qcGc.jpg",
+        "page_url": "https://www.rawpixel.com/image/5914070/image-public-domain-business-room",
+        "source": "openverse",
+        "credit": "Empty office meeting room by unknown (rawpixel)",
+        "license": "CC0",
+        "query": "office meeting",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 14479,
+     "cache_read_input_tokens": 0,
+     "output_tokens": 3430,
+     "thinking_tokens": 2408,
+     "cost_usd_equiv": 0.0046110000000000005
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "1dd96fe32da74269",
+      "title": "Microsoft abandoned regular consumers because AI and Azure pay too well",
+      "url": "https://www.windowscentral.com/microsoft/the-microsoft-that-cared-about-regular-people-is-dead-and-too-rich-to-come-back",
+      "source": "Windows Central",
+      "published_at": "2026-12-13T14:00:00Z",
+      "post": "Windows Central argues Microsoft has abandoned regular consumers because AI and Azure pay too well.\n\nIt says booming cloud revenue gives leadership little reason to reverse years of cuts for everyday users.",
+      "reason": "Big brand, Windows users feel it directly, clear money-versus-users tension.",
+      "card_text": "Consumers cut as AI and Azure boom",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/KjTmjYiAEXkrMB94M9xkVo-1920-80.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Microsoft Windows"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Microsoft Azure"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Microsoft Windows 11 home page or a recent consumer feature cut",
+       "url": "https://www.google.com/search?q=Microsoft+Windows+consumer+features+cut+2026"
+      },
+      "reply_idea": {
+       "text": "Microsoft's cloud and AI business is booming, and the consumer side is the part losing ground. Plenty of Windows users will feel that trade-off first-hand.",
+       "accounts_url": "https://x.com/search?q=Microsoft+Azure+consumers+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Microsoft+Azure+consumers+Windows+cuts&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Sch%C3%A4rfenvergleich_Windows-Uhr_4K_8K_20200503.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Sch%C3%A4rfenvergleich_Windows-Uhr_4K_8K_20200503.png/960px-Sch%C3%A4rfenvergleich_Windows-Uhr_4K_8K_20200503.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Sch%C3%A4rfenvergleich_Windows-Uhr_4K_8K_20200503.png",
+        "source": "wikimedia",
+        "credit": "PantheraLeo1359531",
+        "license": "CC0",
+        "query": "Microsoft Windows",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/The_Seven_Properties_of_Highly_Secure_IoT_Devices_-_Dr._David_Tarditi%2C_Microsoft_%28Azure_Sphere_OS_Architecture%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/The_Seven_Properties_of_Highly_Secure_IoT_Devices_-_Dr._David_Tarditi%2C_Microsoft_%28Azure_Sphere_OS_Architecture%29.png/960px-The_Seven_Properties_of_Highly_Secure_IoT_Devices_-_Dr._David_Tarditi%2C_Microsoft_%28Azure_Sphere_OS_Architecture%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:The_Seven_Properties_of_Highly_Secure_IoT_Devices_-_Dr._David_Tarditi,_Microsoft_(Azure_Sphere_OS_Architecture).png",
+        "source": "wikimedia",
+        "credit": "The Linux Foundation",
+        "license": "CC BY 3.0",
+        "query": "Microsoft Azure",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Windows_Neptune_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Windows_Neptune_logo.png/960px-Windows_Neptune_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Windows_Neptune_logo.png",
+        "source": "wikimedia",
+        "credit": "Microsoft",
+        "license": "CC0",
+        "query": "Microsoft Windows",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/New-azure-logo-square.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/cb/New-azure-logo-square.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:New-azure-logo-square.png",
+        "source": "wikimedia",
+        "credit": "dsd",
+        "license": "CC BY-SA 4.0",
+        "query": "Microsoft Azure",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "b23c4543da30edad",
+      "title": "Ledger tells Taproot users to move funds",
+      "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+      "source": "The Verge",
+      "published_at": "2026-12-12T17:20:14Z",
+      "post": "Ledger has confirmed a flaw in older versions of its Bitcoin app that left Taproot addresses vulnerable.\n\nUsers who sent bitcoin from a Taproot address using a Ledger Bitcoin app older than 2.6.0 are being told to move their funds.",
+      "reason": "Named wallet maker, people's real money at risk, clear urgent action.",
+      "card_text": "Older Ledger Bitcoin apps below 2.6.0",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Ledger hardware wallet"
+       },
+       {
+        "source": "openverse",
+        "query": "bitcoin coin"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Ledger's post on X about the Taproot flaw and the 2.6.0 fix",
+       "url": "https://www.google.com/search?q=Ledger+Taproot+bitcoin+app+2.6.0+flaw"
+      },
+      "reply_idea": {
+       "text": "Ledger says anyone who sent bitcoin from a Taproot (bc1p) address using a Bitcoin app older than 2.6.0 should move those funds. Check your app version now.",
+       "accounts_url": "https://x.com/search?q=Ledger+Taproot+flaw+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Ledger+Taproot+flaw+bitcoin&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/An_actual_Bitcoin_transaction_from_the_Kraken_cryptocurrency_exchange_to_a_hardware_LedgerWallet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/An_actual_Bitcoin_transaction_from_the_Kraken_cryptocurrency_exchange_to_a_hardware_LedgerWallet.jpg/960px-An_actual_Bitcoin_transaction_from_the_Kraken_cryptocurrency_exchange_to_a_hardware_LedgerWallet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:An_actual_Bitcoin_transaction_from_the_Kraken_cryptocurrency_exchange_to_a_hardware_LedgerWallet.jpg",
+        "source": "wikimedia",
+        "credit": "FlippyFlink",
+        "license": "CC BY-SA 4.0",
+        "query": "Ledger hardware wallet",
+        "score": 9
+       },
+       {
+        "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHUyMzQ5NTY0LWltYWdlLWt3dndoejlqLmpwZw.jpg",
+        "thumb": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHUyMzQ5NTY0LWltYWdlLWt3dndoejlqLmpwZw.jpg",
+        "page_url": "https://www.rawpixel.com/image/5914956/dark-bitcoin-coins",
+        "source": "openverse",
+        "credit": "Dark Bitcoin Coins by unknown (rawpixel)",
+        "license": "CC0",
+        "query": "bitcoin coin",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Ledger_HW.1_%2829165329233%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Ledger_HW.1_%2829165329233%29.png/960px-Ledger_HW.1_%2829165329233%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Ledger_HW.1_(29165329233).png",
+        "source": "wikimedia",
+        "credit": "Gareth Halfacree from Bradford, UK",
+        "license": "CC BY-SA 2.0",
+        "query": "Ledger hardware wallet",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Physical_Bitcoin_2011_Casascius_1_Bitcoin_Coin_Token.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Physical_Bitcoin_2011_Casascius_1_Bitcoin_Coin_Token.png/960px-Physical_Bitcoin_2011_Casascius_1_Bitcoin_Coin_Token.png",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=97326253",
+        "source": "openverse",
+        "credit": "Physical Bitcoin 2011 Casascius 1 Bitcoin Coin Token by Tiberiandusk (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "bitcoin coin",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "2314ab1e43fe7fb7",
+      "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+      "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
+      "source": "TechCrunch",
+      "published_at": "2026-12-12T22:10:44Z",
+      "post": "Brooklyn's Pioneer Works says it is 'deeply sorry' for hosting a holiday party for Palantir.\n\nThe venue is still dealing with the fallout from the event.",
+      "reason": "Palantir draws strong opinions, and the apology shows the backlash is real.",
+      "card_text": "\"Deeply sorry\" for Palantir party",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Palantir Technologies"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Pioneer Works"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Pioneer Works statement apologising for the Palantir party",
+       "url": "https://www.google.com/search?q=Pioneer+Works+deeply+sorry+Palantir+party"
+      },
+      "reply_idea": {
+       "text": "Pioneer Works has apologised for hosting a Palantir holiday party and says it is still dealing with the fallout. Expect a lot of argument over whether venues should host firms like this.",
+       "accounts_url": "https://x.com/search?q=Pioneer+Works+Palantir+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Pioneer+Works+Palantir+party&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Palantir_1_2018-09-06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Palantir_1_2018-09-06.jpg/960px-Palantir_1_2018-09-06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Palantir_1_2018-09-06.jpg",
+        "source": "wikimedia",
+        "credit": "F ASTILY",
+        "license": "CC BY-SA 4.0",
+        "query": "Palantir Technologies",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/The_main_hall_of_Pioneer_Works.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5b/The_main_hall_of_Pioneer_Works.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:The_main_hall_of_Pioneer_Works.jpg",
+        "source": "wikimedia",
+        "credit": "Taylornelson",
+        "license": "CC BY-SA 3.0",
+        "query": "Pioneer Works",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Palantir_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Palantir_2022.jpg/960px-Palantir_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Palantir_2022.jpg",
+        "source": "wikimedia",
+        "credit": "Rathfelder",
+        "license": "CC BY-SA 4.0",
+        "query": "Palantir Technologies",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Deli_Girls_at_Pioneer_Works%2C_Halloween.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Deli_Girls_at_Pioneer_Works%2C_Halloween.jpg/960px-Deli_Girls_at_Pioneer_Works%2C_Halloween.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Deli_Girls_at_Pioneer_Works,_Halloween.jpg",
+        "source": "wikimedia",
+        "credit": "Reconrabbit",
+        "license": "CC BY-SA 3.0",
+        "query": "Pioneer Works",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 12700,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 3911,
+     "thinking_tokens": 2767,
+     "cost_usd_equiv": 0.00450601
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "89480683e259207f",
+      "title": "Merit in BBC being funded by everyone, director general says",
+      "url": "https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published_at": "2026-12-13T14:41:42Z",
+      "post": "BBC director general Matt Brittin says there is merit in the BBC being funded by everyone.\n\nThe government is due to set out its preferred funding model in a white paper that could overhaul the £180-a-year licence fee.",
+      "reason": "Everyone in the UK pays the licence fee, and a possible overhaul puts that money on the line.",
+      "card_text": "£180 a year licence fee",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2617/live/cad3a8e0-f6f7-11f1-8356-f92457f632dc.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "BBC Broadcasting House"
+       },
+       {
+        "source": "openverse",
+        "query": "television remote control"
+       }
+      ],
+      "screenshot_idea": null,
+      "reply_idea": {
+       "text": "The BBC is funded by the £180 a year licence fee. A government white paper on its future funding could change that model, so the argument over who should pay is only starting.",
+       "accounts_url": "https://x.com/search?q=BBC+licence+fee+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=BBC+licence+fee+white+paper&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/BBC_Broadcasting_House_-_geograph.org.uk_-_5867280.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/BBC_Broadcasting_House_-_geograph.org.uk_-_5867280.jpg/960px-BBC_Broadcasting_House_-_geograph.org.uk_-_5867280.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:BBC_Broadcasting_House_-_geograph.org.uk_-_5867280.jpg",
+        "source": "wikimedia",
+        "credit": "Les Hull",
+        "license": "CC BY-SA 2.0",
+        "query": "BBC Broadcasting House",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Television_remote_control_-_black_01.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Television_remote_control_-_black_01.jpg/960px-Television_remote_control_-_black_01.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=78237053",
+        "source": "openverse",
+        "credit": "Television remote control - black 01 by Dmitry Makeev (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "television remote control",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/BBC_Broadcasting_House_%28geograph_4148807%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/BBC_Broadcasting_House_%28geograph_4148807%29.jpg/960px-BBC_Broadcasting_House_%28geograph_4148807%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:BBC_Broadcasting_House_(geograph_4148807).jpg",
+        "source": "wikimedia",
+        "credit": "Paul Gillett",
+        "license": "CC BY-SA 2.0",
+        "query": "BBC Broadcasting House",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Television_remote_control_-_black_colour.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Television_remote_control_-_black_colour.jpg/960px-Television_remote_control_-_black_colour.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=78237052",
+        "source": "openverse",
+        "credit": "Television remote control - black colour by Dmitry Makeev (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "television remote control",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 17258,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 1997,
+     "thinking_tokens": 1640,
+     "cost_usd_equiv": 0.00446061
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 44437,
+   "cache_read_input_tokens": 2062,
+   "output_tokens": 9338,
+   "thinking_tokens": 6815,
+   "cost_usd_equiv": 0.013578
+  }
  }
 ]
