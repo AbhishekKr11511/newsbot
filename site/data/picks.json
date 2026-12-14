@@ -19821,5 +19821,398 @@
    "thinking_tokens": 6435,
    "cost_usd_equiv": 0.034713
   }
+ },
+ {
+  "run_at": "2026-12-14T10:30:06Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "e7254934e393e152",
+      "title": "Microsoft Solitaire, Formerly Free Card Game, Has Doubled Annual Subscription Price To $20",
+      "url": "https://kotaku.com/microsoft-solitaire-formerly-free-card-game-has-doubled-annual-subscription-price-to-20-2001008328",
+      "source": "Kotaku",
+      "published_at": "2026-12-13T23:27:56Z",
+      "post": "According to Kotaku, Microsoft has doubled the annual subscription price of Solitaire to $20.\n\nThe card game used to be free to play.",
+      "reason": "Classic free game now charges more; a familiar name and a clear price rise people feel.",
+      "card_text": "Annual price doubled to $20",
+      "image_url": "https://kotaku.com/app/uploads/2026/12/microsoftsolitaire.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Microsoft Solitaire Collection"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Microsoft"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Microsoft Solitaire subscription price page",
+       "url": "https://www.google.com/search?q=Microsoft+Solitaire+Collection+subscription+price"
+      },
+      "reply_idea": {
+       "text": "Solitaire used to be a free game that came with Windows. Now the annual subscription costs $20, double the old price. Free classics going paid is the argument here.",
+       "accounts_url": "https://x.com/search?q=Solitaire+subscription+price+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Solitaire+subscription+price&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Building92microsoft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Building92microsoft.jpg/960px-Building92microsoft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Building92microsoft.jpg",
+        "source": "wikimedia",
+        "credit": "Coolcaesar",
+        "license": "CC BY-SA 4.0",
+        "query": "Microsoft",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Microsoft_Atlanta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Microsoft_Atlanta.jpg/960px-Microsoft_Atlanta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Microsoft_Atlanta.jpg",
+        "source": "wikimedia",
+        "credit": "Tyler Lahti",
+        "license": "CC BY-SA 4.0",
+        "query": "Microsoft",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Microsoft_Policies.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Microsoft_Policies.jpg/960px-Microsoft_Policies.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Microsoft_Policies.jpg",
+        "source": "wikimedia",
+        "credit": "Mike Mozart",
+        "license": "CC BY 2.0",
+        "query": "Microsoft",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Microsoft_Software_Development_Center%2C_Seestrasse_356%2C_Z%C3%BCrich_%28Ank_Kumar%2C_Infosys_Limited%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Microsoft_Software_Development_Center%2C_Seestrasse_356%2C_Z%C3%BCrich_%28Ank_Kumar%2C_Infosys_Limited%29_03.jpg/960px-Microsoft_Software_Development_Center%2C_Seestrasse_356%2C_Z%C3%BCrich_%28Ank_Kumar%2C_Infosys_Limited%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Microsoft_Software_Development_Center,_Seestrasse_356,_Z%C3%BCrich_(Ank_Kumar,_Infosys_Limited)_03.jpg",
+        "source": "wikimedia",
+        "credit": "Ank Kumar",
+        "license": "CC BY-SA 4.0",
+        "query": "Microsoft",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 15066,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 4376,
+     "thinking_tokens": 3943,
+     "cost_usd_equiv": 0.00521171
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "cc6d95b2bcc4f9b6",
+      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+      "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published_at": "2026-12-14T09:52:15Z",
+      "post": "Instagram, Facebook and WhatsApp all went down at the same time, and Meta says the outage is resolved.\n\nA Meta spokesperson apologised and said the problems were fixed \"as quickly as possible\".",
+      "reason": "Three of the biggest apps going down together hits billions of daily users; outages always spark anger.",
+      "card_text": "\"As quickly as possible\" - Meta spokesperson",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f97a/live/4956e470-f7a2-11f1-b770-bfef53247cca.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Instagram logo"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Meta Platforms"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Downdetector outage reports for Instagram",
+       "url": "https://www.google.com/search?q=Instagram+down+Downdetector+December+2026"
+      },
+      "reply_idea": {
+       "text": "When Instagram, Facebook and WhatsApp all go down at once, a lot of people lose messaging and feeds in one go. Relying on one company for so much is the real debate.",
+       "accounts_url": "https://x.com/search?q=Instagram+Facebook+WhatsApp+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Instagram+Facebook+WhatsApp+outage&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Instagram_screenshot.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Instagram_screenshot.png/960px-Instagram_screenshot.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Instagram_screenshot.png",
+        "source": "wikimedia",
+        "credit": "Instagram",
+        "license": "Public domain",
+        "query": "Instagram logo",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Meta_HQ_2023.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Meta_HQ_2023.png/960px-Meta_HQ_2023.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Meta_HQ_2023.png",
+        "source": "wikimedia",
+        "credit": "InvadingInvader",
+        "license": "CC BY-SA 4.0",
+        "query": "Meta Platforms",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Instagram_verifed.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Instagram_verifed.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Instagram_verifed.png",
+        "source": "wikimedia",
+        "credit": "Ahmedmustafa 74",
+        "license": "CC BY-SA 4.0",
+        "query": "Instagram logo",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Meta_Platforms_Headquarters_Menlo_Park_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Meta_Platforms_Headquarters_Menlo_Park_California.jpg/960px-Meta_Platforms_Headquarters_Menlo_Park_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Meta_Platforms_Headquarters_Menlo_Park_California.jpg",
+        "source": "wikimedia",
+        "credit": "LPS.1",
+        "license": "CC0",
+        "query": "Meta Platforms",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "8b234aed04f720de",
+      "title": "Anthropic boss says 'we don't know how' AI models work",
+      "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published_at": "2026-12-14T04:45:19Z",
+      "post": "Anthropic CEO Dario Amodei says \"we don't know how\" AI models work.\n\nIn a CBS interview, he compared AI to growing a plant rather than designing a bridge.",
+      "reason": "A top AI boss admitting the tech is not fully understood will split people on whether to trust it.",
+      "card_text": "\"More like growing a plant than designing a bridge\"",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e107/live/14a09ba0-f76a-11f1-8ba1-7542c16ae33b.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Dario Amodei"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Anthropic"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "CBS interview clip where Amodei makes the plant comparison",
+       "url": "https://www.google.com/search?q=Amodei+CBS+interview+growing+a+plant+bridge"
+      },
+      "reply_idea": {
+       "text": "Anthropic's own CEO says the company doesn't fully know how its AI models work. Is that reassuring or alarming? The plant vs bridge comparison is the part to debate.",
+       "accounts_url": "https://x.com/search?q=Amodei+we+don%27t+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Amodei+we+don%27t+know+how+AI+works&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Dario_Amodei_in_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Dario_Amodei_in_2023.jpg/960px-Dario_Amodei_in_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_in_2023.jpg",
+        "source": "wikimedia",
+        "credit": "UK Prime Minister",
+        "license": "CC BY 2.0",
+        "query": "Dario Amodei",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Dario_Amodei_at_TechCrunch_Disrupt_2023_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Dario_Amodei_at_TechCrunch_Disrupt_2023_06.jpg/960px-Dario_Amodei_at_TechCrunch_Disrupt_2023_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_06.jpg",
+        "source": "wikimedia",
+        "credit": "TechCrunch",
+        "license": "CC BY 2.0",
+        "query": "Dario Amodei",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854098999333%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854098999333%29.jpg/960px-Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854098999333%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._(54098999333).jpg",
+        "source": "wikimedia",
+        "credit": "Department for Science, Innovation and Technology",
+        "license": "CC BY 2.0",
+        "query": "Anthropic",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Dario_Amodei_at_TechCrunch_Disrupt_2023_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Dario_Amodei_at_TechCrunch_Disrupt_2023_08.jpg/960px-Dario_Amodei_at_TechCrunch_Disrupt_2023_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_08.jpg",
+        "source": "wikimedia",
+        "credit": "TechCrunch",
+        "license": "CC BY 2.0",
+        "query": "Dario Amodei",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "529061862fd5e9bf",
+      "title": "Microsoft To Do alternatives: I tested 3 replacement apps ahead of a 2027 shutdown",
+      "url": "https://www.windowscentral.com/software-apps/microsoft-to-do-alternatives-3-free-apps",
+      "source": "Windows Central",
+      "published_at": "2026-12-13T14:00:00Z",
+      "post": "Microsoft To Do, its free task list app, is set to shut down in 2027.\n\nThe app stops working on June 30, 2027, and users will need to move their lists to another service.",
+      "reason": "A free app people rely on being taken away is a clear trigger for complaints.",
+      "card_text": "Free To Do app shuts down June 30, 2027",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/Nm7YuDnUqccpAJ6ethJ2j9-1920-80.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Microsoft To Do"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Microsoft Corporation"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Microsoft's official To Do shutdown notice",
+       "url": "https://www.google.com/search?q=Microsoft+To+Do+retirement+2027+announcement"
+      },
+      "reply_idea": {
+       "text": "Microsoft To Do is closing on June 30, 2027, and it was free. Users who built their lists in it will have to move them somewhere else before then.",
+       "accounts_url": "https://x.com/search?q=Microsoft+To+Do+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Microsoft+To+Do+shutdown+2027&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Microsoft_Office_Teams_%28Inverted%2C_2016-2019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/75/Microsoft_Office_Teams_%28Inverted%2C_2016-2019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Microsoft_Office_Teams_(Inverted,_2016-2019).jpg",
+        "source": "wikimedia",
+        "credit": "Microsoft",
+        "license": "CC BY-SA 4.0",
+        "query": "Microsoft To Do",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 12892,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 4167,
+     "thinking_tokens": 3063,
+     "cost_usd_equiv": 0.00467241
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "774a82b2b3430803",
+      "title": "IndiGo Restores Systems After Microsoft Azure Outage, Around 12% Of Flights Cancelled",
+      "url": "https://inc42.com/buzz/indigo-restores-systems-after-microsoft-azure-outage-around-12-of-flights-cancelled/",
+      "source": "Inc42",
+      "published_at": "2026-12-14T05:41:58Z",
+      "post": "Kotak Mahindra Bank customers across India are facing disruptions to UPI payments, net banking, mobile apps and ATMs.\n\nThe glitch came after scheduled maintenance, and users are reporting failed transactions.",
+      "reason": "Everyday payments down nationwide in India; people feel it immediately and blame the bank.",
+      "card_text": "UPI, net banking and ATMs hit nationwide",
+      "image_url": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/indigo-1.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Kotak Mahindra Bank"
+       },
+       {
+        "source": "openverse",
+        "query": "UPI payment phone"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Downdetector outage reports page for Kotak Mahindra Bank",
+       "url": "https://www.google.com/search?q=Kotak+Mahindra+Bank+outage+downdetector"
+      },
+      "reply_idea": {
+       "text": "Kotak's UPI, net banking, app and ATM services were hit after scheduled maintenance, leaving customers across India unable to pay. A maintenance window should not mean a payment outage.",
+       "accounts_url": "https://x.com/search?q=Kotak+UPI+down+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=Kotak+UPI+down&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Kotak_Mahindra_Bank_ATM.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Kotak_Mahindra_Bank_ATM.JPG/960px-Kotak_Mahindra_Bank_ATM.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Kotak_Mahindra_Bank_ATM.JPG",
+        "source": "wikimedia",
+        "credit": "Ask27",
+        "license": "CC BY-SA 4.0",
+        "query": "Kotak Mahindra Bank",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/The_Executive_Vice_Chairman_and_MD%2C_Kotak_Mahindra_Bank%2C_Shri_Uday_Kotak_calling_on_the_Union_Minister_for_Railways%2C_Shri_Suresh_Prabhakar_Prabhu%2C_in_New_Delhi_on_August_27%2C_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/The_Executive_Vice_Chairman_and_MD%2C_Kotak_Mahindra_Bank%2C_Shri_Uday_Kotak_calling_on_the_Union_Minister_for_Railways%2C_Shri_Suresh_Prabhakar_Prabhu%2C_in_New_Delhi_on_August_27%2C_2015.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:The_Executive_Vice_Chairman_and_MD,_Kotak_Mahindra_Bank,_Shri_Uday_Kotak_calling_on_the_Union_Minister_for_Railways,_Shri_Suresh_Prabhakar_Prabhu,_in_New_Delhi_on_August_27,_2015.jpg",
+        "source": "wikimedia",
+        "credit": "Ministry of Railways",
+        "license": "GODL-India",
+        "query": "Kotak Mahindra Bank",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/ATM_of_Kotak_in_Shyambazar_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/ATM_of_Kotak_in_Shyambazar_01.jpg/960px-ATM_of_Kotak_in_Shyambazar_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:ATM_of_Kotak_in_Shyambazar_01.jpg",
+        "source": "wikimedia",
+        "credit": "Indrajit Das",
+        "license": "CC BY-SA 4.0",
+        "query": "Kotak Mahindra Bank",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/One_entrance_of_Kotak_Bandra_Kurla_metro_station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/One_entrance_of_Kotak_Bandra_Kurla_metro_station.jpg/960px-One_entrance_of_Kotak_Bandra_Kurla_metro_station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:One_entrance_of_Kotak_Bandra_Kurla_metro_station.jpg",
+        "source": "wikimedia",
+        "credit": "DesiBoy101",
+        "license": "CC BY 4.0",
+        "query": "Kotak Mahindra Bank",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 21241,
+     "cache_read_input_tokens": 3171,
+     "output_tokens": 2538,
+     "thinking_tokens": 2112,
+     "cost_usd_equiv": 0.0055491099999999995
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 49199,
+   "cache_read_input_tokens": 5233,
+   "output_tokens": 11081,
+   "thinking_tokens": 9118,
+   "cost_usd_equiv": 0.015433
+  }
  }
 ]
