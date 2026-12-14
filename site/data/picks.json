@@ -20214,5 +20214,452 @@
    "thinking_tokens": 9118,
    "cost_usd_equiv": 0.015433
   }
+ },
+ {
+  "run_at": "2026-12-14T14:31:32Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "548f70679c9d3e6a",
+      "title": "Good News: Final Fantasy 7 Revelation Won’t Be A 200GB Download. Bad News: It’s Much Bigger",
+      "url": "https://www.gamespot.com/articles/good-news-final-fantasy-7-revelation-wont-be-a-200gb-download-bad-news-its-much-bigger/",
+      "source": "GameSpot",
+      "published_at": "2026-12-14T14:11:42Z",
+      "post": "Square Enix has published the PC requirements for Final Fantasy 7 Revelation, and it needs 250GB of SSD space.\n\nThe final chapter of the Remake trilogy is only months away, and the storage demand is more than 200GB.",
+      "reason": "Huge storage demand hits PC players' wallets and patience; a familiar, beloved franchise.",
+      "card_text": "250GB minimum SSD space",
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/FF-SSD-2.jpg?w=300",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Final Fantasy VII"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Square Enix"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Official PC requirements for Final Fantasy 7 Revelation",
+       "url": "https://www.google.com/search?q=Final+Fantasy+7+Revelation+PC+requirements"
+      },
+      "reply_idea": {
+       "text": "The final chapter of the Remake trilogy needs 250GB of SSD space as a minimum, according to Square Enix's PC requirements. Players with smaller drives will have to clear room first.",
+       "accounts_url": "https://x.com/search?q=FF7+Revelation+250GB+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=FF7+Revelation+250GB&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/e1750093047ef96e99879977810c9b4c774bab68/header.jpg?t=1797216353",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/e1750093047ef96e99879977810c9b4c774bab68/header.jpg?t=1797216353",
+        "page_url": "https://store.steampowered.com/app/4354570/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Final Fantasy VII",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Square_Enix_HQ_%28Shinjuku_Eastside_Square%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Square_Enix_HQ_%28Shinjuku_Eastside_Square%29.jpg/960px-Square_Enix_HQ_%28Shinjuku_Eastside_Square%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Square_Enix_HQ_(Shinjuku_Eastside_Square).jpg",
+        "source": "wikimedia",
+        "credit": "Wirtz",
+        "license": "CC BY-SA 3.0",
+        "query": "Square Enix",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/c166a76890654e65af2842070c8e88c660c16d23/ss_c166a76890654e65af2842070c8e88c660c16d23.1920x1080.jpg?t=1797216353",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/c166a76890654e65af2842070c8e88c660c16d23/ss_c166a76890654e65af2842070c8e88c660c16d23.600x338.jpg?t=1797216353",
+        "page_url": "https://store.steampowered.com/app/4354570/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Final Fantasy VII",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/WikiProject_Square_Enix_Barnstar.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/WikiProject_Square_Enix_Barnstar.png/960px-WikiProject_Square_Enix_Barnstar.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:WikiProject_Square_Enix_Barnstar.png",
+        "source": "wikimedia",
+        "credit": "User:PresN, based on works by User:Antonu and User:Anomie",
+        "license": "Public domain",
+        "query": "Square Enix",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "c31cb9ae9b50b5d4",
+      "title": "Ubisoft Is Officially Shutting Down Its New Rainbow Six Game in 2027",
+      "url": "https://www.polygon.com/ubisoft-shutting-down-rainbox-six-mobile-2027/",
+      "source": "Polygon",
+      "published_at": "2026-12-14T03:23:16Z",
+      "post": "Ubisoft is shutting down Rainbow Six Mobile in 2027, just months after its official launch.\n\nThe Android and iOS shooter has a set end date, and the closure comes quickly after release.",
+      "reason": "Live game shut down after a short run hits anyone who invested time and money in it.",
+      "card_text": "Shutting down in 2027, months after launch",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/r6-mobile.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Ubisoft"
+       },
+       {
+        "source": "openverse",
+        "query": "mobile phone gaming"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Ubisoft's official Rainbow Six Mobile shutdown announcement",
+       "url": "https://www.google.com/search?q=Rainbow+Six+Mobile+shutdown+2027"
+      },
+      "reply_idea": {
+       "text": "Rainbow Six Mobile only officially launched on Android and iOS months ago. Ubisoft has now set a 2027 shutdown, a short run for a live shooter.",
+       "accounts_url": "https://x.com/search?q=Rainbow+Six+Mobile+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Rainbow+Six+Mobile+shutdown&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Ubisoft2017.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Ubisoft2017.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Ubisoft2017.png",
+        "source": "wikimedia",
+        "credit": "Ubisoft",
+        "license": "Public domain",
+        "query": "Ubisoft",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/AC_adapters.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/AC_adapters.jpg/960px-AC_adapters.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=793926",
+        "source": "openverse",
+        "credit": "AC adapters by Qurren (wikimedia)",
+        "license": "CC BY-SA 3.0",
+        "query": "mobile phone gaming",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Edge_%28video_game%29_mockup_on_Sony_Ericsson_phone.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Edge_%28video_game%29_mockup_on_Sony_Ericsson_phone.jpg/960px-Edge_%28video_game%29_mockup_on_Sony_Ericsson_phone.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=34008828",
+        "source": "openverse",
+        "credit": "File:Edge (video game) mockup on Sony Ericsson phone.jpg by Mobigame (wikimedia)",
+        "license": "CC BY-SA 3.0",
+        "query": "mobile phone gaming",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Gamescom_2009_-_Ubisoft_%285070%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Gamescom_2009_-_Ubisoft_%285070%29.jpg/960px-Gamescom_2009_-_Ubisoft_%285070%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Gamescom_2009_-_Ubisoft_(5070).jpg",
+        "source": "wikimedia",
+        "credit": "Raimond Spekking",
+        "license": "CC BY-SA 4.0",
+        "query": "Ubisoft",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "d94b4d862d0f87be",
+      "title": "EVE Online data breach exposes account info, devs Fenris Creations urge players to turn on two-factor authentication and watch out for phishing",
+      "url": "https://www.rockpapershotgun.com/eve-online-data-breach-exposes-account-info-devs-fenris-creations-urge-players-to-turn-on-two-factor-authentication-and-watch-out-for-phishing",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-14T10:33:00Z",
+      "post": "EVE Online developer Fenris Creations has confirmed a data breach. A third party gained access to account information.\n\nEmail addresses, usernames and character names are exposed for most affected accounts, and players are urged to turn on two-factor authentication.",
+      "reason": "Personal data leak with possible real-world identity exposure worries every player.",
+      "card_text": "Email addresses and usernames exposed",
+      "image_url": "https://assetsio.gnwcdn.com/eve-online-google-deepmind-ai-research-01.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "EVE Online"
+       },
+       {
+        "source": "wikimedia",
+        "query": "EVE Online"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Fenris Creations official breach statement",
+       "url": "https://www.google.com/search?q=EVE+Online+data+breach+Fenris+Creations+statement"
+      },
+      "reply_idea": {
+       "text": "EVE Online's developers say emails, usernames and character names were exposed for most affected accounts. Kotaku reports accounts from before 2019 may face a bigger risk.",
+       "accounts_url": "https://x.com/search?q=EVE+Online+breach+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=EVE+Online+breach+two-factor&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8500/fed1ea9b01dd6564101518a5201740fb44929fb4/header.jpg?t=1794836994",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8500/fed1ea9b01dd6564101518a5201740fb44929fb4/header.jpg?t=1794836994",
+        "page_url": "https://store.steampowered.com/app/8500/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "EVE Online",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Albrecht_D%C3%BCrer%2C_Adam_and_Eve%2C_1504%2C_Engraving.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Albrecht_D%C3%BCrer%2C_Adam_and_Eve%2C_1504%2C_Engraving.jpg/960px-Albrecht_D%C3%BCrer%2C_Adam_and_Eve%2C_1504%2C_Engraving.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_Adam_and_Eve,_1504,_Engraving.jpg",
+        "source": "wikimedia",
+        "credit": "Albrecht Dürer",
+        "license": "Public domain",
+        "query": "EVE Online",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8500/ca5a6945b485a33386789bb535ee275ebab3d275/ss_ca5a6945b485a33386789bb535ee275ebab3d275.1920x1080.jpg?t=1794836994",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8500/ca5a6945b485a33386789bb535ee275ebab3d275/ss_ca5a6945b485a33386789bb535ee275ebab3d275.600x338.jpg?t=1794836994",
+        "page_url": "https://store.steampowered.com/app/8500/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "EVE Online",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/EVE_Online_-_Caldari_Freighters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d0/EVE_Online_-_Caldari_Freighters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:EVE_Online_-_Caldari_Freighters.jpg",
+        "source": "wikimedia",
+        "credit": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "query": "EVE Online",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 4,
+     "cache_creation_input_tokens": 20010,
+     "cache_read_input_tokens": 20010,
+     "output_tokens": 6376,
+     "thinking_tokens": 5273,
+     "cost_usd_equiv": 0.007637
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "4112433f4bf5f738",
+      "title": "EXCLUSIVE: US space, energy and patent agencies hit by new AI hacking wave, data shows",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZXJWR2VaR0FwNnZTUUVveFNYckF1aXFzY2wwV24zcGJXUGllZ3lKNTVnWmtGSjBTMVpVYV9uT0czUnlCc3RadkpqMWppT3hYR0h2eUI5ZHdJSmtDUVgxaDEtcW16anNNQWlEcmhQVHZ3QThFeW5mbUdGVGNEMlRiTzVNeVlmSkNfcXlnS3YwNXM4Y1lqckhXZTFRd1VaTkprMDcybFRtWHBJZGRUTDVrRmNhd1pLVjdlNkVnbGxRQQ?oc=5",
+      "source": "Reuters Technology",
+      "published_at": "2026-12-14T12:36:25Z",
+      "post": "Reuters reports US space, energy and patent agencies have been hit by a new wave of AI-driven hacking, according to data it has seen.\n\nThe attacks reached agencies that run space, energy and patent systems at the same time.",
+      "reason": "AI being used against government systems is a fear regular people already have strong views on.",
+      "card_text": "Space, energy, patent agencies hit",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "openverse",
+        "query": "hacker laptop code"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Reuters exclusive on US agencies and the AI hacking wave",
+       "url": "https://www.google.com/search?q=Reuters+US+agencies+AI+hacking+wave+exclusive"
+      },
+      "reply_idea": {
+       "text": "AI-driven hacking has now reached agencies covering space, energy and patents. Reuters says this is a new wave, so the threat is growing faster than many people expect.",
+       "accounts_url": "https://x.com/search?q=AI+hacking+wave+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=AI+hacking+wave+agencies&f=top"
+      },
+      "images": []
+     },
+     {
+      "article_id": "6a8939efb7beec29",
+      "title": "Watch the iPhone Duo hit a million folds, screen still looking & feeling like new",
+      "url": "https://9to5mac.com/2026/12/14/watch-the-iphone-duo-hit-a-million-folds-still-looking-feeling-like-new/",
+      "source": "9to5Mac",
+      "published_at": "2026-12-14T12:04:51Z",
+      "post": "Apple's iPhone Duo has been folded a million times in a durability test, and the screen still looks and feels like new.\n\nThe test appears to back up Apple's claims about the crease and hinge design.",
+      "reason": "Foldable durability is a real buyer worry, and the result invites people to argue whether it holds up.",
+      "card_text": "1 million folds tested",
+      "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Watch-the-iPhone-Duo-hit-a-million-folds.jpg?quality=82&strip=all&w=1600",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "iPhone"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "9to5Mac article on iPhone Duo million-fold test",
+       "url": "https://www.google.com/search?q=9to5Mac+iPhone+Duo+million+folds+test"
+      },
+      "reply_idea": {
+       "text": "Apple says it put a huge amount of work into the crease and hinge. A million-fold test is a big claim, so the real question is how it holds up after years of daily use.",
+       "accounts_url": "https://x.com/search?q=iPhone+Duo+durability+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=iPhone+Duo+durability+folds&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Compare_iPhone_16_Pro_with_the_iPhone_15_Pro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Compare_iPhone_16_Pro_with_the_iPhone_15_Pro.jpg/960px-Compare_iPhone_16_Pro_with_the_iPhone_15_Pro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Compare_iPhone_16_Pro_with_the_iPhone_15_Pro.jpg",
+        "source": "wikimedia",
+        "credit": "Hannerdy",
+        "license": "CC BY-SA 4.0",
+        "query": "iPhone",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/IPhone_models.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/IPhone_models.jpg/960px-IPhone_models.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:IPhone_models.jpg",
+        "source": "wikimedia",
+        "credit": "Ka Kit Pang",
+        "license": "CC BY-SA 4.0",
+        "query": "iPhone",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/IPhone_13_iPhone_4s_frontside.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/IPhone_13_iPhone_4s_frontside.jpg/960px-IPhone_13_iPhone_4s_frontside.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:IPhone_13_iPhone_4s_frontside.jpg",
+        "source": "wikimedia",
+        "credit": "CGBR",
+        "license": "CC BY-SA 4.0",
+        "query": "iPhone",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/IPhone_13_iPhone_4s_backside_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/IPhone_13_iPhone_4s_backside_01.jpg/960px-IPhone_13_iPhone_4s_backside_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:IPhone_13_iPhone_4s_backside_01.jpg",
+        "source": "wikimedia",
+        "credit": "CGBR",
+        "license": "CC BY-SA 4.0",
+        "query": "iPhone",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 13624,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 4084,
+     "thinking_tokens": 3396,
+     "cost_usd_equiv": 0.00477731
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "500f15da66322514",
+      "title": "Airline data breach affects 5.75 lakh customers, exposes payment details: Why it matters for air travellers",
+      "url": "https://www.livemint.com/technology/tech-news/airline-data-breach-affects-5-75-lakh-customers-exposes-payment-details-why-it-matters-for-air-travellers-11797231859333.html",
+      "source": "Mint Technology",
+      "published_at": "2026-12-14T07:15:01Z",
+      "post": "A breach at payment service Apexx has exposed personal data of airline customers, including Ryanair, Jet2 and Virgin Atlantic.\n\nRyanair reported about 500,000 affected passengers, and payment details were exposed.",
+      "reason": "Names Ryanair and exposed payment details, which hits anyone who has booked a flight.",
+      "card_text": "About 500,000 Ryanair passengers affected",
+      "image_url": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/pexels-photo-12639057_1797232031604_Fr86_1797232045319_CV1D_735b1752-fb54-425c-a7c4-e64b964c688f_rhRe.jpeg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Ryanair"
+       },
+       {
+        "source": "openverse",
+        "query": "airport check-in desk"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Ryanair's official statement on the Apexx data breach",
+       "url": "https://www.google.com/search?q=Ryanair+Apexx+data+breach+statement"
+      },
+      "reply_idea": {
+       "text": "The breach was at payment service Apexx, which handled data for Ryanair, Jet2 and Virgin Atlantic customers. Anyone who booked with them should watch for scam emails.",
+       "accounts_url": "https://x.com/search?q=Apexx+data+breach+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=Apexx+data+breach+Ryanair&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Athens_International_Airport_check_in_desks.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Athens_International_Airport_check_in_desks.jpg/960px-Athens_International_Airport_check_in_desks.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=5065269",
+        "source": "openverse",
+        "credit": "Athens International Airport check in desks by Leonid Mamchenkov (wikimedia)",
+        "license": "CC BY 2.0",
+        "query": "airport check-in desk",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Glasgow_Airport_check_in_desks_-_geograph.org.uk_-_6684096.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Glasgow_Airport_check_in_desks_-_geograph.org.uk_-_6684096.jpg/960px-Glasgow_Airport_check_in_desks_-_geograph.org.uk_-_6684096.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=152336246",
+        "source": "openverse",
+        "credit": "Glasgow Airport check in desks - geograph.org.uk - 6684096 by Thomas Nugent (wikimedia)",
+        "license": "CC BY-SA 2.0",
+        "query": "airport check-in desk",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Luton_Airport_check_in_desks_-_geograph.org.uk_-_7753528.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Luton_Airport_check_in_desks_-_geograph.org.uk_-_7753528.jpg/960px-Luton_Airport_check_in_desks_-_geograph.org.uk_-_7753528.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=166370184",
+        "source": "openverse",
+        "credit": "Luton Airport check in desks - geograph.org.uk - 7753528 by Thomas Nugent (wikimedia)",
+        "license": "CC BY-SA 2.0",
+        "query": "airport check-in desk",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Brighton_City_Airport_check-in_desk_2026-01-20.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Brighton_City_Airport_check-in_desk_2026-01-20.jpg/960px-Brighton_City_Airport_check-in_desk_2026-01-20.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=182368254",
+        "source": "openverse",
+        "credit": "Brighton City Airport check-in desk 2026-01-20 by Andy Li (wikimedia)",
+        "license": "CC0",
+        "query": "airport check-in desk",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 21964,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 2251,
+     "thinking_tokens": 1850,
+     "cost_usd_equiv": 0.00552881
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 8,
+   "cache_creation_input_tokens": 55598,
+   "cache_read_input_tokens": 22072,
+   "output_tokens": 12711,
+   "thinking_tokens": 10519,
+   "cost_usd_equiv": 0.017943
+  }
  }
 ]
