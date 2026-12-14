@@ -19309,5 +19309,517 @@
    "thinking_tokens": 1537,
    "cost_usd_equiv": 0.008868
   }
+ },
+ {
+  "run_at": "2026-12-14T02:31:49Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "b47fec71eda22449",
+      "title": "Escape from Tarkov Down ‘Indefinitely’ As Battlestate Prepares Compensation",
+      "url": "https://insider-gaming.com/tarkov-down-indefinitely-as-maintenance-battlestate/",
+      "source": "Insider Gaming",
+      "published_at": "2026-12-13T21:56:23Z",
+      "post": "Escape from Tarkov is offline indefinitely because of maintenance problems at Battlestate Games.\n\nThe studio says it is preparing compensation for the downtime.",
+      "reason": "Major live game with no return date, and players are watching how the studio handles compensation.",
+      "card_text": "Offline indefinitely",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Escape from Tarkov"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Battlestate Games"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Escape from Tarkov official news or status post about the downtime",
+       "url": "https://www.google.com/search?q=Escape+from+Tarkov+offline+indefinitely+compensation"
+      },
+      "reply_idea": {
+       "text": "Escape from Tarkov is offline indefinitely, and compensation is still being prepared. Players will judge the studio on how it handles the downtime and what it actually pays out.",
+       "accounts_url": "https://x.com/search?q=Escape+from+Tarkov+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Escape+from+Tarkov+offline+compensation&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/4e3ee96a0776b20386d03290a7ad524d34d32d0e/header.jpg?t=1797240263",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/4e3ee96a0776b20386d03290a7ad524d34d32d0e/header.jpg?t=1797240263",
+        "page_url": "https://store.steampowered.com/app/3932890/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Escape from Tarkov",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/National_anthem_Sweden-Switzerland_EFT_20181020_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/National_anthem_Sweden-Switzerland_EFT_20181020_07.jpg/960px-National_anthem_Sweden-Switzerland_EFT_20181020_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:National_anthem_Sweden-Switzerland_EFT_20181020_07.jpg",
+        "source": "wikimedia",
+        "credit": "Rolandhino1",
+        "license": "CC BY-SA 4.0",
+        "query": "Battlestate Games",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/ce1407465e6207a69dafd22e7e071097c4a56757/ss_ce1407465e6207a69dafd22e7e071097c4a56757.1920x1080.jpg?t=1797240263",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/ce1407465e6207a69dafd22e7e071097c4a56757/ss_ce1407465e6207a69dafd22e7e071097c4a56757.600x338.jpg?t=1797240263",
+        "page_url": "https://store.steampowered.com/app/3932890/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Escape from Tarkov",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Alexander_Rudd_in_Sweden-Switzerland_EFT_20181020_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Alexander_Rudd_in_Sweden-Switzerland_EFT_20181020_03.jpg/960px-Alexander_Rudd_in_Sweden-Switzerland_EFT_20181020_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Alexander_Rudd_in_Sweden-Switzerland_EFT_20181020_03.jpg",
+        "source": "wikimedia",
+        "credit": "Rolandhino1",
+        "license": "CC BY-SA 4.0",
+        "query": "Battlestate Games",
+        "score": 6
+       }
+      ]
+     },
+     {
+      "article_id": "37fcd45139e4651b",
+      "title": "Ninja calls Epic Games’ use of AI in Fortnite “disgusting” following mass layoffs",
+      "url": "https://www.dexerto.com/gaming/ninja-calls-epic-games-use-of-ai-in-fortnite-disgusting-following-mass-layoffs-3436292/",
+      "source": "Dexerto",
+      "published_at": "2026-12-13T14:59:59Z",
+      "post": "Twitch star Ninja has called Epic Games' use of AI in Fortnite \"disgusting\".\n\nHe made the comments after Epic's mass layoffs.",
+      "reason": "A famous streamer attacking a big publisher over AI and job cuts is a clear fan-versus-company fight.",
+      "card_text": "\"Disgusting\" over AI in Fortnite",
+      "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2024/12/10/ninja-reveals-disgusting-amount-of-money-he-earned-in-peak-fortnite-days.jpg?width=1080&quality=75&format=auto",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Fortnite"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Epic Games"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Tyler Blevins"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Ninja's post criticising Epic Games over AI in Fortnite",
+       "url": "https://www.google.com/search?q=Ninja+Epic+Games+AI+Fortnite+disgusting"
+      },
+      "reply_idea": {
+       "text": "Ninja says Epic's use of AI in Fortnite is disgusting, and the comments came after Epic's mass layoffs. Players and creators are split on whether AI is a fair tool or a replacement for staff.",
+       "accounts_url": "https://x.com/search?q=Ninja+Epic+AI+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Ninja+Epic+AI+Fortnite+layoffs&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Epic_Games_office.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Epic_Games_office.jpg/960px-Epic_Games_office.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Epic_Games_office.jpg",
+        "source": "wikimedia",
+        "credit": "Sergey Galyonkin from Berlin, Germany",
+        "license": "CC BY-SA 2.0",
+        "query": "Epic Games",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Lee_Perry_Gameplay_Designer_Gears_of_War.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Lee_Perry_Gameplay_Designer_Gears_of_War.jpg/960px-Lee_Perry_Gameplay_Designer_Gears_of_War.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Lee_Perry_Gameplay_Designer_Gears_of_War.jpg",
+        "source": "wikimedia",
+        "credit": "Microsoft Corporation",
+        "license": "CC BY-SA 4.0",
+        "query": "Epic Games",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Mark_Rein_Epic_Games_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Mark_Rein_Epic_Games_2010.jpg/960px-Mark_Rein_Epic_Games_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Mark_Rein_Epic_Games_2010.jpg",
+        "source": "wikimedia",
+        "credit": "Microsoft Corporation",
+        "license": "CC BY-SA 4.0",
+        "query": "Epic Games",
+        "score": 6
+       }
+      ]
+     },
+     {
+      "article_id": "681053f84a385b0e",
+      "title": "Fortnite Officially Teams Up With Avengers: Doomsday for Exclusive Trailer",
+      "url": "https://www.polygon.com/fortnite-avengers-doomsday-trailer/",
+      "source": "Polygon",
+      "published_at": "2026-12-13T22:07:36Z",
+      "post": "CD Projekt Red and Paramount Pictures are making a live-action Cyberpunk 2077 movie.\n\nA producer from the Transformers films is on board.",
+      "reason": "Famous game world going to film, and fans often argue about game-to-movie adaptations.",
+      "card_text": "Transformers producer on board",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/magneto-doomsday.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Cyberpunk 2077"
+       },
+       {
+        "source": "wikimedia",
+        "query": "CD Projekt"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Official Cyberpunk 2077 movie announcement post",
+       "url": "https://www.google.com/search?q=Cyberpunk+2077+live-action+movie+Paramount+CD+Projekt+Red"
+      },
+      "reply_idea": {
+       "text": "CD Projekt Red and Paramount Pictures are making a Cyberpunk 2077 live-action movie, with a Transformers producer on board. Fans will want to see whether it captures the game's world.",
+       "accounts_url": "https://x.com/search?q=Cyberpunk+2077+movie+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Cyberpunk+2077+movie+Paramount&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
+        "page_url": "https://store.steampowered.com/app/1091500/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Cyberpunk 2077",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_2f649b68d579bf87011487d29bc4ccbfdd97d34f.1920x1080.jpg?t=1794474878",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_2f649b68d579bf87011487d29bc4ccbfdd97d34f.600x338.jpg?t=1794474878",
+        "page_url": "https://store.steampowered.com/app/1091500/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Cyberpunk 2077",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/900f9bda156599fcd235f08ffb64667f9baa1afe/ss_900f9bda156599fcd235f08ffb64667f9baa1afe.1920x1080.jpg?t=1794474878",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/900f9bda156599fcd235f08ffb64667f9baa1afe/ss_900f9bda156599fcd235f08ffb64667f9baa1afe.600x338.jpg?t=1794474878",
+        "page_url": "https://store.steampowered.com/app/1091500/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Cyberpunk 2077",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 16,
+     "cache_creation_input_tokens": 21807,
+     "cache_read_input_tokens": 78256,
+     "output_tokens": 3502,
+     "thinking_tokens": 2373,
+     "cost_usd_equiv": 0.011653059999999998
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "e5a048443689dbb3",
+      "title": "Xbox is banning users for dumb reasons again — this time for a GTA 6 achievement. Here's how to avoid it.",
+      "url": "https://www.windowscentral.com/gaming/xbox/xbox-is-banning-users-for-no-reason-this-time-for-a-gta-6-achievement-can-we-stop-vibe-coding-moderation-tools-please",
+      "source": "Windows Central",
+      "published_at": "2026-12-14T01:51:27Z",
+      "post": "Windows Central reports Xbox players can be banned over a Grand Theft Auto 6 achievement.\n\nThe outlet calls it the latest ban for 'dumb reasons' from Microsoft's systems, and says there is a way to avoid it.",
+      "reason": "Ban threat, Xbox, and GTA 6 are all things players already argue about.",
+      "card_text": "Banned over a GTA 6 achievement",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/B9dgfkTqYUeQovUx6XybE4-1920-80.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Grand Theft Auto VI"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Microsoft"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Xbox account ban policy page",
+       "url": "https://www.google.com/search?q=Xbox+account+ban+policy"
+      },
+      "reply_idea": {
+       "text": "Players unlocking a GTA 6 achievement and getting banned is a bad look for Xbox. Microsoft should explain what triggers these bans before more people get caught.",
+       "accounts_url": "https://x.com/search?q=Xbox+ban+GTA+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Xbox+ban+GTA+6+achievement&f=top"
+      },
+      "images": []
+     },
+     {
+      "article_id": "1d6744d363766f11",
+      "title": "Democratic socialist Nithya Raman sworn in as Los Angeles mayor",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYkhEMExjX0ZTbTFOcjdiTUVQUGY5T0hUNU5qOHU0bkN2U0pmUnQ3Y0ZuNUNKWmhYaTZLdEtmdS1zekZ6NjRYZ2daOFpwaXE4NXBKZExVR09HRWFQbDdUX0Z6OTZPMFRpQlFOa3MycE1CbC1Ka3JOSTlJZUphSWdCa3BkdWxVVEZwcnRPblRsSHE4XzJiRnpyLU9YanU4dDJjWWc?oc=5",
+      "source": "AP Technology",
+      "published_at": "2026-12-14T01:45:00Z",
+      "post": "Windows Central argues Microsoft has abandoned regular consumers because AI and Azure pay too well.\n\nIt says booming cloud revenue gives leadership little reason to reverse years of cuts for everyday users.",
+      "reason": "Names Microsoft and frames a clear profit-versus-users tension people pick sides on.",
+      "card_text": "AI and Azure pay too well",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Microsoft"
+       },
+       {
+        "source": "openverse",
+        "query": "laptop keyboard"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Windows Central article on Microsoft consumer cuts",
+       "url": "https://www.google.com/search?q=Microsoft+abandoned+regular+consumers+AI+Azure+Windows+Central"
+      },
+      "reply_idea": {
+       "text": "Cloud and AI revenue is growing, so the question is whether everyday Windows users still get any of that attention. Years of cuts for regular users is the real issue here.",
+       "accounts_url": "https://x.com/search?q=Microsoft+consumers+Azure+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Microsoft+consumers+Azure+AI+Windows&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Building92microsoft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Building92microsoft.jpg/960px-Building92microsoft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Building92microsoft.jpg",
+        "source": "wikimedia",
+        "credit": "Coolcaesar",
+        "license": "CC BY-SA 4.0",
+        "query": "Microsoft",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Microsoft_Atlanta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Microsoft_Atlanta.jpg/960px-Microsoft_Atlanta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Microsoft_Atlanta.jpg",
+        "source": "wikimedia",
+        "credit": "Tyler Lahti",
+        "license": "CC BY-SA 4.0",
+        "query": "Microsoft",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Microsoft_Policies.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Microsoft_Policies.jpg/960px-Microsoft_Policies.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Microsoft_Policies.jpg",
+        "source": "wikimedia",
+        "credit": "Mike Mozart",
+        "license": "CC BY 2.0",
+        "query": "Microsoft",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Microsoft_Software_Development_Center%2C_Seestrasse_356%2C_Z%C3%BCrich_%28Ank_Kumar%2C_Infosys_Limited%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Microsoft_Software_Development_Center%2C_Seestrasse_356%2C_Z%C3%BCrich_%28Ank_Kumar%2C_Infosys_Limited%29_03.jpg/960px-Microsoft_Software_Development_Center%2C_Seestrasse_356%2C_Z%C3%BCrich_%28Ank_Kumar%2C_Infosys_Limited%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Microsoft_Software_Development_Center,_Seestrasse_356,_Z%C3%BCrich_(Ank_Kumar,_Infosys_Limited)_03.jpg",
+        "source": "wikimedia",
+        "credit": "Ank Kumar",
+        "license": "CC BY-SA 4.0",
+        "query": "Microsoft",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "8f5741f38e620522",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "source": "TechCrunch",
+      "published_at": "2026-12-13T21:51:05Z",
+      "post": "Ledger has confirmed a flaw in older versions of its Bitcoin app that left Taproot addresses vulnerable.\n\nUsers who sent bitcoin from a Taproot address on a Ledger Bitcoin app older than 2.6.0 are being told to move their funds.",
+      "reason": "Real money at risk, a named company, and users must act now.",
+      "card_text": "Bitcoin app older than 2.6.0",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Ledger"
+       },
+       {
+        "source": "openverse",
+        "query": "bitcoin coins"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Ledger security notice on Taproot flaw",
+       "url": "https://www.google.com/search?q=Ledger+Taproot+2.6.0+security+notice"
+      },
+      "reply_idea": {
+       "text": "Ledger says users on Bitcoin app versions older than 2.6.0 who sent from Taproot addresses should move their funds. Check your app version now.",
+       "accounts_url": "https://x.com/search?q=Ledger+Taproot+bitcoin+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Ledger+Taproot+bitcoin+flaw&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/%D0%9A%D0%B0%D1%81%D1%81%D0%BE%D0%B2%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/15/%D0%9A%D0%B0%D1%81%D1%81%D0%BE%D0%B2%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%81%D1%81%D0%BE%D0%B2%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0.png",
+        "source": "wikimedia",
+        "credit": "Минфина России",
+        "license": "Public domain",
+        "query": "Ledger",
+        "score": 9
+       },
+       {
+        "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHUyMzQ5NTY0LWltYWdlLWt3dndoejlqLmpwZw.jpg",
+        "thumb": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHUyMzQ5NTY0LWltYWdlLWt3dndoejlqLmpwZw.jpg",
+        "page_url": "https://www.rawpixel.com/image/5914956/dark-bitcoin-coins",
+        "source": "openverse",
+        "credit": "Dark Bitcoin Coins by unknown (rawpixel)",
+        "license": "CC0",
+        "query": "bitcoin coins",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Physical_Bitcoin_2011_Casascius_1_Bitcoin_Coin_Token.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Physical_Bitcoin_2011_Casascius_1_Bitcoin_Coin_Token.png/960px-Physical_Bitcoin_2011_Casascius_1_Bitcoin_Coin_Token.png",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=97326253",
+        "source": "openverse",
+        "credit": "Physical Bitcoin 2011 Casascius 1 Bitcoin Coin Token by Tiberiandusk (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "bitcoin coins",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Heath_Ledger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Heath_Ledger.jpg/960px-Heath_Ledger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Heath_Ledger.jpg",
+        "source": "wikimedia",
+        "credit": "Howie",
+        "license": "CC BY-SA 2.0",
+        "query": "Ledger",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 34,
+     "cache_creation_input_tokens": 22972,
+     "cache_read_input_tokens": 209132,
+     "output_tokens": 3740,
+     "thinking_tokens": 2606,
+     "cost_usd_equiv": 0.01573512
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "2ea2a5a4c64c7c7f",
+      "title": "Microsoft Azure outage disrupts cloud services across multiple regions; 80% of affected VMs restored",
+      "url": "https://economictimes.indiatimes.com/tech/technology/microsoft-azure-outage-disrupts-cloud-services-across-multiple-regions-80-of-affected-vms-restored/articleshow/136714130.cms",
+      "source": "ET Tech",
+      "published_at": "2026-12-14T02:48:10Z",
+      "post": "Microsoft's Azure cloud service is still disrupted across multiple regions, affecting storage, virtual machines and databases.\n\nMicrosoft says about 80% of affected virtual machines are back up, but India's IndiGo airline says flights were disrupted by the Microsoft outage.",
+      "reason": "Major outage hitting everyday flights and many services at once; people blame Microsoft.",
+      "card_text": "80% of affected VMs restored",
+      "image_url": "https://img.etimg.com/photo/msid-136714130,imgsize-232237.cms",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Microsoft Azure"
+       },
+       {
+        "source": "openverse",
+        "query": "server room"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Azure status history page showing the outage incident",
+       "url": "https://www.google.com/search?q=Azure+status+history+outage"
+      },
+      "reply_idea": {
+       "text": "The Azure outage also hit India's IndiGo flights, which says its systems are back up. One cloud provider failing can take down airlines, banks and games at the same time.",
+       "accounts_url": "https://x.com/search?q=Azure+outage+IndiGo+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=Azure+outage+IndiGo+flights&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/The_Seven_Properties_of_Highly_Secure_IoT_Devices_-_Dr._David_Tarditi%2C_Microsoft_%28Azure_Sphere_OS_Architecture%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/The_Seven_Properties_of_Highly_Secure_IoT_Devices_-_Dr._David_Tarditi%2C_Microsoft_%28Azure_Sphere_OS_Architecture%29.png/960px-The_Seven_Properties_of_Highly_Secure_IoT_Devices_-_Dr._David_Tarditi%2C_Microsoft_%28Azure_Sphere_OS_Architecture%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:The_Seven_Properties_of_Highly_Secure_IoT_Devices_-_Dr._David_Tarditi,_Microsoft_(Azure_Sphere_OS_Architecture).png",
+        "source": "wikimedia",
+        "credit": "The Linux Foundation",
+        "license": "CC BY 3.0",
+        "query": "Microsoft Azure",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/New-azure-logo-square.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/cb/New-azure-logo-square.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:New-azure-logo-square.png",
+        "source": "wikimedia",
+        "credit": "dsd",
+        "license": "CC BY-SA 4.0",
+        "query": "Microsoft Azure",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/A_view_of_the_server_room_at_The_National_Archives.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/A_view_of_the_server_room_at_The_National_Archives.jpg/960px-A_view_of_the_server_room_at_The_National_Archives.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=16886979",
+        "source": "openverse",
+        "credit": "A view of the server room at The National Archives by The National Archives (UK) (wikimedia)",
+        "license": "CC BY 3.0",
+        "query": "server room",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/PDC_server_room.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/PDC_server_room.jpg/960px-PDC_server_room.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=15152154",
+        "source": "openverse",
+        "credit": "PDC server room by Esquilo (wikimedia)",
+        "license": "CC BY-SA 3.0",
+        "query": "server room",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 24,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 257136,
+     "output_tokens": 1902,
+     "thinking_tokens": 1456,
+     "cost_usd_equiv": 0.007325259999999999
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 74,
+   "cache_creation_input_tokens": 44779,
+   "cache_read_input_tokens": 544524,
+   "output_tokens": 9144,
+   "thinking_tokens": 6435,
+   "cost_usd_equiv": 0.034713
+  }
  }
 ]
