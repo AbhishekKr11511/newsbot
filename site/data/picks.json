@@ -20661,5 +20661,205 @@
    "thinking_tokens": 10519,
    "cost_usd_equiv": 0.017943
   }
+ },
+ {
+  "run_at": "2026-12-14T18:32:59Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "411e85bff2eafe87",
+      "title": "Rahul Kohli Says Saros’ Backlash May Have Soured Him On Acting In Games: ‘I Don’t Like The Community, Sorry’",
+      "url": "https://kotaku.com/saros-rahul-kohli-game-awards-best-performance-racist-controversy-2001008562",
+      "source": "Kotaku",
+      "published_at": "2026-12-14T18:30:17Z",
+      "post": "Rahul Kohli says the backlash to Saros may have soured him on acting in video games.\n\nHe said: \"I don't like the community, sorry.\" He added that TV and film audiences are more forward thinking.",
+      "reason": "Actor insults the gaming community, sparking a fan vs creator clash.",
+      "card_text": "\"I don't like the community, sorry\"",
+      "image_url": "https://kotaku.com/app/uploads/2026/05/bafkreig4oxwkkgy2ozoruyrmqfeefge7hxamf3qd77vgy5jjoodbkhgtha-1280x720.jpg",
+      "flags": [
+       "reply_too_long"
+      ],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Saros"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Rahul Kohli"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Kotaku interview with Rahul Kohli on Saros backlash",
+       "url": "https://www.google.com/search?q=Rahul+Kohli+Saros+backlash+Kotaku"
+      },
+      "reply_idea": {
+       "text": "Kohli says TV and film audiences are more forward thinking than gamers. Plenty of players will read that as a dig at the community, and it's a fair debate about how fans treat the people behind a game.",
+       "accounts_url": "https://x.com/search?q=Rahul+Kohli+Saros+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Rahul+Kohli+Saros+backlash&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Rahul_Kohli_April_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Rahul_Kohli_April_2015.jpg/960px-Rahul_Kohli_April_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Rahul_Kohli_April_2015.jpg",
+        "source": "wikimedia",
+        "credit": "Gage Skidmore",
+        "license": "CC BY-SA 2.0",
+        "query": "Rahul Kohli",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Rahul_Kohli_%2816872217459%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Rahul_Kohli_%2816872217459%29.jpg/960px-Rahul_Kohli_%2816872217459%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Rahul_Kohli_(16872217459).jpg",
+        "source": "wikimedia",
+        "credit": "Gage Skidmore from Peoria, AZ, United States of America",
+        "license": "CC BY-SA 2.0",
+        "query": "Rahul Kohli",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Rahul_Kohli_%2817057002932%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Rahul_Kohli_%2817057002932%29.jpg/960px-Rahul_Kohli_%2817057002932%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Rahul_Kohli_(17057002932).jpg",
+        "source": "wikimedia",
+        "credit": "Gage Skidmore from Peoria, AZ, United States of America",
+        "license": "CC BY-SA 2.0",
+        "query": "Rahul Kohli",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Rahul_Kohli_%2816870871930%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Rahul_Kohli_%2816870871930%29.jpg/960px-Rahul_Kohli_%2816870871930%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Rahul_Kohli_(16870871930).jpg",
+        "source": "wikimedia",
+        "credit": "Gage Skidmore from Peoria, AZ, United States of America",
+        "license": "CC BY-SA 2.0",
+        "query": "Rahul Kohli",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "fa94a7051dee1922",
+      "title": "Nintendo's updated guidelines seemingly aim to tackle low-effort shovelware and copycat games on the Switch and Switch 2 eShop",
+      "url": "https://www.eurogamer.net/nintendo-guidelines-switch-eshop-shovelware",
+      "source": "Eurogamer",
+      "published_at": "2026-12-14T18:31:00Z",
+      "post": "According to Eurogamer, Nintendo has updated its eShop guidelines to target low-effort shovelware and copycat games on Switch and Switch 2.\n\nClones have plagued the store for years. The rules are meant to clean that up, but where the line sits between cheap and creative is open to debate.",
+      "reason": "Nintendo cracking down on clones; who decides quality will split people.",
+      "card_text": "Targets low-effort, copycat games",
+      "image_url": "https://assetsio.gnwcdn.com/A-lot-of-Yoshis-racing-in-Mario-Kart-World.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "flags": [
+       "too_long"
+      ],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Nintendo Switch 2"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Nintendo"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Nintendo eShop updated guidelines announcement",
+       "url": "https://www.google.com/search?q=Nintendo+eShop+updated+guidelines+shovelware"
+      },
+      "reply_idea": {
+       "text": "Nintendo's new guidelines target asset flips and copycats on Switch and Switch 2. The hard part is deciding what counts as low effort, and that's where the argument will be.",
+       "accounts_url": "https://x.com/search?q=Nintendo+eShop+shovelware+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Nintendo+eShop+shovelware+guidelines&f=top"
+      },
+      "images": []
+     },
+     {
+      "article_id": "0e3b97165d488f5e",
+      "title": "Halo: Campaign Evolved gets Firefight mode tomorrow, but it feels a bit overshadowed by Halo Studios' grim recent history",
+      "url": "https://www.eurogamer.net/halo-campaign-firefight-update-release-date",
+      "source": "Eurogamer",
+      "published_at": "2026-12-14T09:43:10Z",
+      "post": "Halo: Campaign Evolved gets a free co-op Firefight update on 15 December, on Xbox, PlayStation and PC.\n\nEurogamer says the game failed to sell particularly well and is likely the last Halo game from Halo Studios before Activision takes over the franchise.",
+      "reason": "Halo flop plus Activision takeover; free update versus weak sales.",
+      "card_text": "\"Failed to sell particularly well\"",
+      "image_url": "https://assetsio.gnwcdn.com/Halo-Firefight-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Halo: Campaign Evolved"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Halo Studios"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Halo: Campaign Evolved Steam store page",
+       "url": "https://www.google.com/search?q=Halo+Campaign+Evolved+Steam"
+      },
+      "reply_idea": {
+       "text": "The Firefight update is free and adds nine modes and 10 arenas. The real debate is whether a free update can fix a launch that didn't sell well.",
+       "accounts_url": "https://x.com/search?q=Halo+Campaign+Evolved+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Halo+Campaign+Evolved+Firefight&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Halo-Studios-Logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Halo-Studios-Logo.png/960px-Halo-Studios-Logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Halo-Studios-Logo.png",
+        "source": "wikimedia",
+        "credit": "Unknown author Unknown author",
+        "license": "Public domain",
+        "query": "Halo Studios",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 20,
+     "cache_creation_input_tokens": 24160,
+     "cache_read_input_tokens": 217440,
+     "output_tokens": 6110,
+     "thinking_tokens": 4900,
+     "cost_usd_equiv": 0.0133104
+    }
+   },
+   "tech-ai": {
+    "status": "curation_failed",
+    "error": "claude CLI error: Request timed out. If the API is slow to answer, or a proxy or gateway holds responses, set API_TIMEOUT_MS above the limit in force (600000 by default).",
+    "picks": [],
+    "usage": null
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 30,
+     "cache_creation_input_tokens": 24221,
+     "cache_read_input_tokens": 354559,
+     "output_tokens": 1965,
+     "thinking_tokens": 1747,
+     "cost_usd_equiv": 0.013743790000000002
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 50,
+   "cache_creation_input_tokens": 48381,
+   "cache_read_input_tokens": 571999,
+   "output_tokens": 8075,
+   "thinking_tokens": 6647,
+   "cost_usd_equiv": 0.027054
+  }
  }
 ]
