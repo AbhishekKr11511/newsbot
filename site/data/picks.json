@@ -21461,5 +21461,540 @@
    "thinking_tokens": 11914,
    "cost_usd_equiv": 0.019961
   }
+ },
+ {
+  "run_at": "2026-12-15T14:35:17Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "95514ba0a49cf013",
+      "title": "Tim Sweeney hits out at petition demanding he be removed as Epic Games CEO",
+      "url": "https://www.dexerto.com/entertainment/tim-sweeney-calls-out-change-org-over-petition-demanding-his-removal-as-epic-games-ceo-3436714/",
+      "source": "Dexerto",
+      "published_at": "2026-12-15T10:42:52Z",
+      "post": "A petition calling for Tim Sweeney to be removed as Epic Games CEO has been launched, and Sweeney has hit back at it.\n\nThe petition started on December 6, a day after Fortnite's new season went live, amid backlash over Epic's use of AI.",
+      "reason": "A CEO removal petition over AI, with the CEO publicly firing back, will split players fast.",
+      "card_text": "Petition launched December 6",
+      "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2025/11/27/Tim-Sweeney.jpg?width=1080&quality=75&format=auto",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Tim Sweeney"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Epic Games"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Petition page calling for Tim Sweeney's removal",
+       "url": "https://www.google.com/search?q=Tim+Sweeney+CEO+removal+petition"
+      },
+      "reply_idea": {
+       "text": "The petition began December 6, a day after Fortnite's new season launched, amid anger over Epic's AI use. Sweeney has publicly hit back at it.",
+       "accounts_url": "https://x.com/search?q=Tim+Sweeney+petition+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Tim+Sweeney+petition&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Tim_Sweeney%2C_GDCA_2017_%28portrait_crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Tim_Sweeney%2C_GDCA_2017_%28portrait_crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Tim_Sweeney,_GDCA_2017_(portrait_crop).jpg",
+        "source": "wikimedia",
+        "credit": "Official GDC",
+        "license": "CC BY 2.0",
+        "query": "Tim Sweeney",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Epic_Games_office.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Epic_Games_office.jpg/960px-Epic_Games_office.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Epic_Games_office.jpg",
+        "source": "wikimedia",
+        "credit": "Sergey Galyonkin from Berlin, Germany",
+        "license": "CC BY-SA 2.0",
+        "query": "Epic Games",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Tim_sweeney_GDCA_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/37/Tim_sweeney_GDCA_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Tim_sweeney_GDCA_2017.jpg",
+        "source": "wikimedia",
+        "credit": "Official GDC",
+        "license": "CC BY 2.0",
+        "query": "Tim Sweeney",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Chris_Perna_Art_Director.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Chris_Perna_Art_Director.jpg/960px-Chris_Perna_Art_Director.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Chris_Perna_Art_Director.jpg",
+        "source": "wikimedia",
+        "credit": "Microsoft Corporation",
+        "license": "CC BY-SA 4.0",
+        "query": "Epic Games",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "3d878a68e47301de",
+      "title": "World of Warcraft just got a new executive producer, and his first major change is to kill the disastrous eight week patch cadence",
+      "url": "https://www.eurogamer.net/world-of-warcraft-executive-producer-kills-8-week-patch-cadence",
+      "source": "Eurogamer",
+      "published_at": "2026-12-15T12:51:30Z",
+      "post": "World of Warcraft is ending its eight-week update schedule, according to new executive producer Ion Hazzikostas.\n\nIt follows a run of updates plagued by frustrating gameplay and graphical bugs, and patch 12.2 is now being delayed.",
+      "reason": "A promise to fix a bug-hit game, with a long-loyal fanbase watching for the change.",
+      "card_text": "End of the 8-week patch cadence",
+      "image_url": "https://assetsio.gnwcdn.com/Ion-WoW.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "World of Warcraft"
+       },
+       {
+        "source": "wikimedia",
+        "query": "World of Warcraft"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Official WoW patch notes page for patch 12.2",
+       "url": "https://www.google.com/search?q=World+of+Warcraft+patch+12.2+notes"
+      },
+      "reply_idea": {
+       "text": "Patch 12.2 is being delayed and the 8-week update cycle is ending after a run of bug-heavy patches. The new producer says quality matters more than how often updates arrive.",
+       "accounts_url": "https://x.com/search?q=WoW+patch+cadence+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=WoW+patch+cadence+12.2&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5038780/c9a52ced05cec2b4776b7cee6e2b7619bbb61671/header.jpg?t=1794924695",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5038780/c9a52ced05cec2b4776b7cee6e2b7619bbb61671/header.jpg?t=1794924695",
+        "page_url": "https://store.steampowered.com/app/5038780/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "World of Warcraft",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5038780/fee9c3bcf4c2b5d1e09074b86db4f6561fd181ec/ss_fee9c3bcf4c2b5d1e09074b86db4f6561fd181ec.1920x1080.jpg?t=1794924695",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5038780/fee9c3bcf4c2b5d1e09074b86db4f6561fd181ec/ss_fee9c3bcf4c2b5d1e09074b86db4f6561fd181ec.600x338.jpg?t=1794924695",
+        "page_url": "https://store.steampowered.com/app/5038780/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "World of Warcraft",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5038780/2b51f5ba2a08c81552efb270f5f30ce9d50ab1ca/ss_2b51f5ba2a08c81552efb270f5f30ce9d50ab1ca.1920x1080.jpg?t=1794924695",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5038780/2b51f5ba2a08c81552efb270f5f30ce9d50ab1ca/ss_2b51f5ba2a08c81552efb270f5f30ce9d50ab1ca.600x338.jpg?t=1794924695",
+        "page_url": "https://store.steampowered.com/app/5038780/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "World of Warcraft",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "b1e34a90adca092f",
+      "title": "Final Fantasy 7 Revelation specs reveal the game needs \"250GB or more\" SSD space, 40GB more than even GTA 6",
+      "url": "https://www.eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6",
+      "source": "Eurogamer",
+      "published_at": "2026-12-15T11:07:40Z",
+      "post": "Final Fantasy 7 Revelation needs 250GB or more of SSD space, according to its specs.\n\nThat is 40GB more than GTA 6. The game launches April 8, 2027 on Xbox, PlayStation, PC and Switch 2.",
+      "reason": "A concrete storage number players can compare against GTA 6 and their own drives.",
+      "card_text": "250GB or more of SSD space",
+      "image_url": "https://assetsio.gnwcdn.com/cloud-storage.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Final Fantasy VII Remake"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Final Fantasy VII"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Official Final Fantasy 7 Revelation system requirements page",
+       "url": "https://www.google.com/search?q=Final+Fantasy+7+Revelation+system+requirements"
+      },
+      "reply_idea": {
+       "text": "Final Fantasy 7 Revelation is due April 8, 2027. Its listed storage need is 250GB or more, which is 40GB more than GTA 6.",
+       "accounts_url": "https://x.com/search?q=FF7+Revelation+250GB+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=FF7+Revelation+250GB+storage&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1462040/67aebedbdfc261278fc5e3cd45b519212ac0555a/header.jpg?t=1796384219",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1462040/67aebedbdfc261278fc5e3cd45b519212ac0555a/header.jpg?t=1796384219",
+        "page_url": "https://store.steampowered.com/app/1462040/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Final Fantasy VII Remake",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1462040/ss_20a352a2c20dd4bfb08fa131dc4c2e763510f584.1920x1080.jpg?t=1796384219",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1462040/ss_20a352a2c20dd4bfb08fa131dc4c2e763510f584.600x338.jpg?t=1796384219",
+        "page_url": "https://store.steampowered.com/app/1462040/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Final Fantasy VII Remake",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1462040/ss_55903e74751601e42fb7f858d5c07ec048386ce2.1920x1080.jpg?t=1796384219",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1462040/ss_55903e74751601e42fb7f858d5c07ec048386ce2.600x338.jpg?t=1796384219",
+        "page_url": "https://store.steampowered.com/app/1462040/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Final Fantasy VII Remake",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 23836,
+     "cache_read_input_tokens": 0,
+     "output_tokens": 7185,
+     "thinking_tokens": 6074,
+     "cost_usd_equiv": 0.0083599
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "0c1d0392e02ff0e1",
+      "title": "Tesla's self-driving system approved for whole of EU",
+      "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published_at": "2026-12-15T14:06:38Z",
+      "post": "Tesla's self-driving system has been approved across the whole of the EU.\n\nTesla calls it a positive step towards a UK release, but campaigners have raised safety concerns.",
+      "reason": "Tesla plus self-driving safety fears split people fast, and the UK launch is still open.",
+      "card_text": "Approved across the whole EU",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/252a/live/9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Tesla"
+       },
+       {
+        "source": "openverse",
+        "query": "self-driving car"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Tesla newsroom or press post on the EU approval",
+       "url": "https://www.google.com/search?q=Tesla+EU+approval+self-driving"
+      },
+      "reply_idea": {
+       "text": "Tesla says this is a positive step towards a UK release. Campaigners have raised safety concerns, so the approval is not the end of the debate.",
+       "accounts_url": "https://x.com/search?q=Tesla+EU+self-driving+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Tesla+EU+self-driving+approval&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Nikola_Tesla%2C_with_his_equipment_EDIT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Nikola_Tesla%2C_with_his_equipment_EDIT.jpg/960px-Nikola_Tesla%2C_with_his_equipment_EDIT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Nikola_Tesla,_with_his_equipment_EDIT.jpg",
+        "source": "wikimedia",
+        "credit": "Photographer: Dickenson V. Alley Restored by Lošmi",
+        "license": "Public domain",
+        "query": "Tesla",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Waymo_self-driving_car_front_view.gk.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Waymo_self-driving_car_front_view.gk.jpg/960px-Waymo_self-driving_car_front_view.gk.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=56611386",
+        "source": "openverse",
+        "credit": "File:Waymo self-driving car front view.gk.jpg by Grendelkhan (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "self-driving car",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Nikola_Tesla%2C_with_his_equipment_Wellcome_M0014782_-_restoration2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Nikola_Tesla%2C_with_his_equipment_Wellcome_M0014782_-_restoration2.jpg/960px-Nikola_Tesla%2C_with_his_equipment_Wellcome_M0014782_-_restoration2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Nikola_Tesla,_with_his_equipment_Wellcome_M0014782_-_restoration2.jpg",
+        "source": "wikimedia",
+        "credit": "Wikimedia Commons",
+        "license": "Public domain",
+        "query": "Tesla",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Waymo_self-driving_car_side_view.gk.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Waymo_self-driving_car_side_view.gk.jpg/960px-Waymo_self-driving_car_side_view.gk.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=56611382",
+        "source": "openverse",
+        "credit": "File:Waymo self-driving car side view.gk.jpg by Grendelkhan (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "self-driving car",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "34250082e72b7ea3",
+      "title": "iCloud Private Relay privacy failure is back in iOS 27.3",
+      "url": "https://9to5mac.com/2026/12/15/icloud-private-relay-privacy-failure-is-back-in-ios-27-3/",
+      "source": "9to5Mac",
+      "published_at": "2026-12-15T12:18:56Z",
+      "post": "Apple's iCloud Private Relay privacy flaw is back in iOS 27.3, according to 9to5Mac.\n\nThe bug can reveal your real IP address to websites. The same flaw led to a fraud class action lawsuit against Apple, and Apple had already fixed it after the August discovery.",
+      "reason": "Privacy promise broken again, plus a past lawsuit, aimed at a huge brand.",
+      "card_text": "Fixed in August, back in iOS 27.3",
+      "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/Apple-faces-class-action-lawsuit-for-fraud-over-iCloud-Private-Relay-flaw.webp?w=1500",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "iCloud"
+       },
+       {
+        "source": "openverse",
+        "query": "smartphone privacy"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "9to5Mac article on the iCloud Private Relay flaw in iOS 27.3",
+       "url": "https://www.google.com/search?q=iCloud+Private+Relay+iOS+27.3+flaw"
+      },
+      "reply_idea": {
+       "text": "Apple fixed this flaw after it was found in August, and a class action lawsuit followed. Now it is back in iOS 27.3, so privacy-minded users may want to check their settings.",
+       "accounts_url": "https://x.com/search?q=iCloud+Private+Relay+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=iCloud+Private+Relay+iOS+27.3&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Cirrus_uncinus_clouds_in_the_morning_sky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Cirrus_uncinus_clouds_in_the_morning_sky.jpg/960px-Cirrus_uncinus_clouds_in_the_morning_sky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Cirrus_uncinus_clouds_in_the_morning_sky.jpg",
+        "source": "wikimedia",
+        "credit": "ADARSHluck",
+        "license": "CC BY-SA 4.0",
+        "query": "iCloud",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Dual_SIM_on_modern_smartphone.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Dual_SIM_on_modern_smartphone.png/960px-Dual_SIM_on_modern_smartphone.png",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=134756831",
+        "source": "openverse",
+        "credit": "Dual SIM on modern smartphone by Paowee (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "smartphone privacy",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Iridescent_clouds_during_snowfall_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Iridescent_clouds_during_snowfall_1.jpg/960px-Iridescent_clouds_during_snowfall_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Iridescent_clouds_during_snowfall_1.jpg",
+        "source": "wikimedia",
+        "credit": "W.carter",
+        "license": "CC BY-SA 4.0",
+        "query": "iCloud",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Comment-verifier-icloud-avec-imei-696x497.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/19/Comment-verifier-icloud-avec-imei-696x497.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Comment-verifier-icloud-avec-imei-696x497.jpg",
+        "source": "wikimedia",
+        "credit": "Ahadi Donatien Vamuleke",
+        "license": "CC BY-SA 4.0",
+        "query": "iCloud",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "f680211e8f167a69",
+      "title": "MetLife confirms data breach after November cyberattack",
+      "url": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
+      "source": "TechCrunch",
+      "published_at": "2026-12-15T14:28:43Z",
+      "post": "MetLife has confirmed a data breach linked to a November cyberattack.\n\nThe insurer has over 100 million customers worldwide, and it is the latest financial services company to be hacked.",
+      "reason": "A breach hitting over 100 million customers is a number people feel in their own data.",
+      "card_text": "Over 100 million customers worldwide",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "MetLife"
+       },
+       {
+        "source": "openverse",
+        "query": "cybersecurity hacker"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "MetLife's breach notice or statement on the November cyberattack",
+       "url": "https://www.google.com/search?q=MetLife+data+breach+November+cyberattack"
+      },
+      "reply_idea": {
+       "text": "MetLife has over 100 million customers worldwide, and this breach followed a November cyberattack. It is the latest financial services company to be hacked.",
+       "accounts_url": "https://x.com/search?q=MetLife+data+breach+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=MetLife+data+breach+cyberattack&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/MetLIfe_GC.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/MetLIfe_GC.JPG/960px-MetLIfe_GC.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:MetLIfe_GC.JPG",
+        "source": "wikimedia",
+        "credit": "Jnn13",
+        "license": "CC BY-SA 4.0",
+        "query": "MetLife",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/MetLife_Stadium_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/MetLife_Stadium_2022.jpg/960px-MetLife_Stadium_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:MetLife_Stadium_2022.jpg",
+        "source": "wikimedia",
+        "credit": "Thecoolone1223",
+        "license": "CC BY 4.0",
+        "query": "MetLife",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/MetLife_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/MetLife_Building.jpg/960px-MetLife_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:MetLife_Building.jpg",
+        "source": "wikimedia",
+        "credit": "Choinowski",
+        "license": "CC BY-SA 4.0",
+        "query": "MetLife",
+        "score": 6
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 18393,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 5327,
+     "thinking_tokens": 4263,
+     "cost_usd_equiv": 0.00635261
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "3e51323a050ab6b4",
+      "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
+      "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published_at": "2026-12-15T13:58:14Z",
+      "post": "The car finance compensation scheme has been axed, and millions of drivers may now face payment delays.\n\nAn estimated 19 million complaints are affected, with an average payout of around £829 per mis-sold agreement.",
+      "reason": "Millions of UK drivers affected, a £829 average payout, and a scheme being scrapped.",
+      "card_text": "£829 average payout per mis-sold deal",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b070/live/56dc8470-f85f-11f1-9530-a1ac7bb3bb16.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "openverse",
+        "query": "car dealership"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Official car finance compensation scheme update page",
+       "url": "https://www.google.com/search?q=car+finance+compensation+scheme+axed"
+      },
+      "reply_idea": {
+       "text": "An estimated 19 million complaints are affected, with an average payout of around £829 per mis-sold agreement. Scrapping the scheme leaves the timing of those payments uncertain.",
+       "accounts_url": "https://x.com/search?q=car+finance+scheme+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=car+finance+scheme+axed&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Honda_CLIO_Japan_Car_dealership_Saitama.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Honda_CLIO_Japan_Car_dealership_Saitama.jpg/960px-Honda_CLIO_Japan_Car_dealership_Saitama.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=2253594",
+        "source": "openverse",
+        "credit": "Honda CLIO Japan Car dealership Saitama by S-8500 (wikimedia)",
+        "license": "CC BY-SA 3.0",
+        "query": "car dealership",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Exeter_%2C_Marsh_Barton_-_Inchcape_Vauxhall_Car_Dealership_-_geograph.org.uk_-_1234527.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Exeter_%2C_Marsh_Barton_-_Inchcape_Vauxhall_Car_Dealership_-_geograph.org.uk_-_1234527.jpg/960px-Exeter_%2C_Marsh_Barton_-_Inchcape_Vauxhall_Car_Dealership_-_geograph.org.uk_-_1234527.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=13952875",
+        "source": "openverse",
+        "credit": "Exeter , Marsh Barton - Inchcape Vauxhall Car Dealership - geograph.org.uk - 1234527 by Lewis Clarke (wikimedia)",
+        "license": "CC BY-SA 2.0",
+        "query": "car dealership",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Toyota_TOYOPET_Japan_Car_dealership_Saitama_1.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Toyota_TOYOPET_Japan_Car_dealership_Saitama_1.jpg/960px-Toyota_TOYOPET_Japan_Car_dealership_Saitama_1.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=2253643",
+        "source": "openverse",
+        "credit": "Toyota TOYOPET Japan Car dealership Saitama 1 by S-8500 (wikimedia)",
+        "license": "CC BY-SA 3.0",
+        "query": "car dealership",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Mazda_Japan_Car_dealership_Saitama.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Mazda_Japan_Car_dealership_Saitama.jpg/960px-Mazda_Japan_Car_dealership_Saitama.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=2253608",
+        "source": "openverse",
+        "credit": "Mazda Japan Car dealership Saitama by S-8500 (wikimedia)",
+        "license": "CC BY-SA 3.0",
+        "query": "car dealership",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 24433,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 1979,
+     "thinking_tokens": 1619,
+     "cost_usd_equiv": 0.0058866100000000005
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 66662,
+   "cache_read_input_tokens": 2062,
+   "output_tokens": 14491,
+   "thinking_tokens": 11956,
+   "cost_usd_equiv": 0.020599
+  }
  }
 ]
