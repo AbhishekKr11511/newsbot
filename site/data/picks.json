@@ -20861,5 +20861,335 @@
    "thinking_tokens": 6647,
    "cost_usd_equiv": 0.027054
   }
+ },
+ {
+  "run_at": "2026-12-15T06:40:21Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "8e0668564d44d1a7",
+      "title": "Epic Games COO Says Making a Game Like GTA 6 Is 'Not Out of Reach' for AI",
+      "url": "https://www.ign.com/articles/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai",
+      "source": "IGN",
+      "published_at": "2026-12-15T00:17:02Z",
+      "post": "Epic Games COO Daniel Vogel says AI could make a game comparable to GTA 6 within months.\n\nHe says a game like GTA 6 is \"not out of reach\" for AI, a claim that will split game makers and players.",
+      "reason": "Pairs AI with GTA 6, the year's biggest game, and a bold claim from a major company's executive.",
+      "card_text": "\"Not out of reach\" for AI",
+      "image_url": "https://assets-prd.ignimgs.com/2026/11/23/gta-6-secret-blogroll-1795445757736.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Grand Theft Auto VI"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Epic Games"
+       }
+      ],
+      "screenshot_idea": null,
+      "reply_idea": {
+       "text": "Epic COO Daniel Vogel's claim is about a game like GTA 6 in months, not years. Players will want to see a playable result before they believe it.",
+       "accounts_url": "https://x.com/search?q=Epic+COO+GTA+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Epic+COO+GTA+6+AI&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Mark_Rein_Epic_Games_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Mark_Rein_Epic_Games_2010.jpg/960px-Mark_Rein_Epic_Games_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Mark_Rein_Epic_Games_2010.jpg",
+        "source": "wikimedia",
+        "credit": "Microsoft Corporation",
+        "license": "CC BY-SA 4.0",
+        "query": "Epic Games",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Chris_Perna_Art_Director.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Chris_Perna_Art_Director.jpg/960px-Chris_Perna_Art_Director.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Chris_Perna_Art_Director.jpg",
+        "source": "wikimedia",
+        "credit": "Microsoft Corporation",
+        "license": "CC BY-SA 4.0",
+        "query": "Epic Games",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Lee_Perry_Gameplay_Designer_Gears_of_War.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Lee_Perry_Gameplay_Designer_Gears_of_War.jpg/960px-Lee_Perry_Gameplay_Designer_Gears_of_War.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Lee_Perry_Gameplay_Designer_Gears_of_War.jpg",
+        "source": "wikimedia",
+        "credit": "Microsoft Corporation",
+        "license": "CC BY-SA 4.0",
+        "query": "Epic Games",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Lee_Perry_Gameplay_Designer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Lee_Perry_Gameplay_Designer.jpg/960px-Lee_Perry_Gameplay_Designer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Lee_Perry_Gameplay_Designer.jpg",
+        "source": "wikimedia",
+        "credit": "Microsoft Corporation",
+        "license": "CC BY-SA 4.0",
+        "query": "Epic Games",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "e2fa127044bcce4e",
+      "title": "Xbox says players are being ‘incorrectly suspended’ after earning GTA 6 achievement with swearing in its title",
+      "url": "https://www.videogameschronicle.com/news/xbox-says-players-are-being-incorrectly-suspended-after-earning-gta-6-achievement-with-swearing-in-its-title/",
+      "source": "VGC",
+      "published_at": "2026-12-14T10:02:14Z",
+      "post": "Xbox says players are being incorrectly suspended after earning a GTA 6 achievement with swearing in its title.\n\nThe achievement has been appearing in player feeds and getting reported, Xbox says.",
+      "reason": "Players being punished over a swear-word achievement and an Xbox admission of error is an easy argument.",
+      "card_text": "Players \"incorrectly suspended\" over achievement",
+      "image_url": "https://www.videogameschronicle.com/files/2026/11/GTA-6-Xbox.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Grand Theft Auto VI"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Xbox Series X"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Xbox support or social post about the GTA 6 achievement suspensions",
+       "url": "https://www.google.com/search?q=Xbox+incorrectly+suspended+GTA+6+achievement"
+      },
+      "reply_idea": {
+       "text": "Xbox says the suspensions were incorrect, but the swearing in the achievement's title is what drew the reports. Players will want to know how that gets flagged.",
+       "accounts_url": "https://x.com/search?q=Xbox+GTA+6+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Xbox+GTA+6+achievement+suspended&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Xbox-console.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Xbox-console.jpg/960px-Xbox-console.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Xbox-console.jpg",
+        "source": "wikimedia",
+        "credit": "Evan-Amos",
+        "license": "Public domain",
+        "query": "Xbox Series X",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Xbox_Series_X%E3%81%A8Series_S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Xbox_Series_X%E3%81%A8Series_S.jpg/960px-Xbox_Series_X%E3%81%A8Series_S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Xbox_Series_X%E3%81%A8Series_S.jpg",
+        "source": "wikimedia",
+        "credit": "Kyu3a",
+        "license": "CC BY-SA 4.0",
+        "query": "Xbox Series X",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Optimized_for_xbox_series_x_branding.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Optimized_for_xbox_series_x_branding.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Optimized_for_xbox_series_x_branding.png",
+        "source": "wikimedia",
+        "credit": "Microsoft/Xbox",
+        "license": "Public domain",
+        "query": "Xbox Series X",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "c578056b68e10dfb",
+      "title": "The Witcher 4 Dev Discusses Moving On From Geralt",
+      "url": "https://www.gamespot.com/articles/the-witcher-4-dev-discusses-moving-on-from-geralt/",
+      "source": "GameSpot",
+      "published_at": "2026-12-14T21:01:22Z",
+      "post": "Lady Gaga has been cast in CD Projekt Red's The Witcher 4, where she appears to be a central villain.\n\nKotaku says the Witcher 4 fandom is \"eating itself alive\" over the casting.",
+      "reason": "A pop star in a famous RPG, with fans already split and arguing loudly online.",
+      "card_text": "\"Eating itself alive\"",
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/geraltw4.png?w=300",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "The Witcher 3: Wild Hunt"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Lady Gaga"
+       }
+      ],
+      "screenshot_idea": null,
+      "reply_idea": {
+       "text": "CD Projekt Red says its celebrity casting is about doing 'larger-than-life' characters justice. Lady Gaga's role is what fans are arguing about now.",
+       "accounts_url": "https://x.com/search?q=Lady+Gaga+Witcher+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Lady+Gaga+Witcher+4&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/4b5b1ba5061b8a992cc69ac58b4245434edb4296/header.jpg?t=1797005586",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/4b5b1ba5061b8a992cc69ac58b4245434edb4296/header.jpg?t=1797005586",
+        "page_url": "https://store.steampowered.com/app/292030/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "The Witcher 3: Wild Hunt",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Lady_Gaga_at_the_White_House_in_2023_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Lady_Gaga_at_the_White_House_in_2023_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Lady_Gaga_at_the_White_House_in_2023_(3).jpg",
+        "source": "wikimedia",
+        "credit": "The White House",
+        "license": "Public domain",
+        "query": "Lady Gaga",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/f7f564ecedd09b3e503b071a637aeefdedbeedd8/ss_f7f564ecedd09b3e503b071a637aeefdedbeedd8.1920x1080.jpg?t=1797005586",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/f7f564ecedd09b3e503b071a637aeefdedbeedd8/ss_f7f564ecedd09b3e503b071a637aeefdedbeedd8.600x338.jpg?t=1797005586",
+        "page_url": "https://store.steampowered.com/app/292030/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "The Witcher 3: Wild Hunt",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Lady_Gaga_at_Joe_Biden%27s_inauguration_%28cropped_5%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Lady_Gaga_at_Joe_Biden%27s_inauguration_%28cropped_5%29.jpg/960px-Lady_Gaga_at_Joe_Biden%27s_inauguration_%28cropped_5%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Lady_Gaga_at_Joe_Biden%27s_inauguration_(cropped_5).jpg",
+        "source": "wikimedia",
+        "credit": "Carlos M. Vazquez II",
+        "license": "CC BY 2.0",
+        "query": "Lady Gaga",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 6,
+     "cache_creation_input_tokens": 24573,
+     "cache_read_input_tokens": 49146,
+     "output_tokens": 4998,
+     "thinking_tokens": 3954,
+     "cost_usd_equiv": 0.00850066
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 17418,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 4946,
+     "thinking_tokens": 3906,
+     "cost_usd_equiv": 0.005967109999999999
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "7b3a301332c49043",
+      "title": "Chipotle to remove nonstick cooking surface after online backlash",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdExPRjFDOXY1ZXktYmZab0ZlbWlDcUFVZm05V21OWHlhSTRUTUZkdE1CZGVtUWZnUkFQR2FzOUZzYUZzVTREWnljZGxJdVY0TW9CcndwM042SnphRm42cU15bzlLVWpNWk9xb3RUVzN4NEZZY0xBOURvRVgzWHg3OUZaRjQ0bUZTTlRrbFo4emFwUkY2Mm9GUGlPLXU3Q2FKcC04LWFraGlMWjFTVUZQazVCdUpTdk5JWE1VYUlB?oc=5",
+      "source": "Reuters Business",
+      "published_at": "2026-12-14T21:19:37Z",
+      "post": "Chipotle will remove its nonstick cooking surface after an online backlash, Reuters reports.\n\nThe chain is changing course after complaints spread across social media.",
+      "reason": "Viral backlash forcing a huge chain to reverse; everyone understands it. Summary is thin, so keep the post simple.",
+      "card_text": "Nonstick cooking surface to be removed",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Chipotle Mexican Grill"
+       },
+       {
+        "source": "openverse",
+        "query": "nonstick frying pan"
+       }
+      ],
+      "screenshot_idea": null,
+      "reply_idea": {
+       "text": "Chipotle's reversal came after an online backlash, which shows how quickly complaints can push a big chain to change. People will argue over whether the backlash was fair.",
+       "accounts_url": "https://x.com/search?q=Chipotle+nonstick+backlash+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=Chipotle+nonstick+backlash&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Chipotle_Mexican_Grill_Brickell%2C_Miami_Florida_Sept_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Chipotle_Mexican_Grill_Brickell%2C_Miami_Florida_Sept_2022.jpg/960px-Chipotle_Mexican_Grill_Brickell%2C_Miami_Florida_Sept_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Chipotle_Mexican_Grill_Brickell,_Miami_Florida_Sept_2022.jpg",
+        "source": "wikimedia",
+        "credit": "Phillip Pessar",
+        "license": "CC BY 2.0",
+        "query": "Chipotle Mexican Grill",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Diamond_surface_nonstick_frying_pan.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Diamond_surface_nonstick_frying_pan.jpg/960px-Diamond_surface_nonstick_frying_pan.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=160569780",
+        "source": "openverse",
+        "credit": "Diamond surface nonstick frying pan by Diamond diamond diamond (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "nonstick frying pan",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Chipotle_Mexican_Grill_%2848069356197%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Chipotle_Mexican_Grill_%2848069356197%29.jpg/960px-Chipotle_Mexican_Grill_%2848069356197%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Chipotle_Mexican_Grill_(48069356197).jpg",
+        "source": "wikimedia",
+        "credit": "Tony Webster",
+        "license": "CC BY-SA 2.0",
+        "query": "Chipotle Mexican Grill",
+        "score": 9
+       },
+       {
+        "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHg3NzA2MzItaW1hZ2Uta3d2eGdzMHUuanBn.jpg",
+        "thumb": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHg3NzA2MzItaW1hZ2Uta3d2eGdzMHUuanBn.jpg",
+        "page_url": "https://www.rawpixel.com/image/5921197/photo-image-light-public-domain-green",
+        "source": "openverse",
+        "credit": "Free black cooking pan image by unknown (rawpixel)",
+        "license": "CC0",
+        "query": "nonstick frying pan",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 25942,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 2320,
+     "thinking_tokens": 1965,
+     "cost_usd_equiv": 0.00635891
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 67933,
+   "cache_read_input_tokens": 51208,
+   "output_tokens": 12264,
+   "thinking_tokens": 9825,
+   "cost_usd_equiv": 0.020827
+  }
  }
 ]

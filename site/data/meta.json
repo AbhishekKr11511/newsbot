@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-14T18:32:59Z",
+ "last_run_at": "2026-12-15T06:40:21Z",
  "categories": [
   {
    "id": "gaming",
@@ -15,7 +15,7 @@
   }
  ],
  "feed_errors": [
-  "Reuters Chips: ReadTimeout: HTTPSConnectionPool(host='news.google.com', port=443): Read timed out. (read timeout=15)"
+  "Reuters Media: ChunkedEncodingError: Response ended prematurely"
  ],
  "card": {
   "handle": "@nomicsexpress",
