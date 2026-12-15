@@ -21191,5 +21191,275 @@
    "thinking_tokens": 9825,
    "cost_usd_equiv": 0.020827
   }
+ },
+ {
+  "run_at": "2026-12-15T10:30:07Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "b7cf3977f74a8367",
+      "title": "Microsoft charges $20 a year for ad-free Solitaire but paying players say the ads came back",
+      "url": "https://www.dexerto.com/gaming/microsoft-charges-20-a-year-for-ad-free-solitaire-but-paying-players-say-the-ads-came-back-3436490/",
+      "source": "Dexerto",
+      "published_at": "2026-12-14T16:03:27Z",
+      "post": "Microsoft is charging $19.99 a year to remove ads from Solitaire, the card game that came free with Windows for 20 years.\n\nPaying players say the mattress ads came back anyway.",
+      "reason": "Free-to-paid backlash on a famous Windows game, plus a claim the paid version still shows ads.",
+      "card_text": "$19.99 a year to hide the ads",
+      "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/14/Solitaire-ad.jpg?width=1080&quality=75&format=auto",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Microsoft Windows"
+       },
+       {
+        "source": "openverse",
+        "query": "playing cards solitaire"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Microsoft Store listing for ad-free Solitaire pricing",
+       "url": "https://www.google.com/search?q=Microsoft+Solitaire+Collection+ad-free+%2419.99+year"
+      },
+      "reply_idea": {
+       "text": "Solitaire has shipped free with Windows since the 1990s. Charging a yearly fee to remove ads, and then reports that the ads still show, is the part people are going to argue about.",
+       "accounts_url": "https://x.com/search?q=Solitaire+ads+subscription+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Solitaire+ads+subscription+Microsoft&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Sch%C3%A4rfenvergleich_Windows-Uhr_4K_8K_20200503.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Sch%C3%A4rfenvergleich_Windows-Uhr_4K_8K_20200503.png/960px-Sch%C3%A4rfenvergleich_Windows-Uhr_4K_8K_20200503.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Sch%C3%A4rfenvergleich_Windows-Uhr_4K_8K_20200503.png",
+        "source": "wikimedia",
+        "credit": "PantheraLeo1359531",
+        "license": "CC0",
+        "query": "Microsoft Windows",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Strip_solitaire.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Strip_solitaire.jpg/960px-Strip_solitaire.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=115156691",
+        "source": "openverse",
+        "credit": "Strip solitaire by Mark Heffron (wikimedia)",
+        "license": "CC BY 2.0",
+        "query": "playing cards solitaire",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/ChatGPT_schreibt_eine_fiktive_Geschichte_mit_Microsoft_Windows-Elementen_20241223.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/ChatGPT_schreibt_eine_fiktive_Geschichte_mit_Microsoft_Windows-Elementen_20241223.png/960px-ChatGPT_schreibt_eine_fiktive_Geschichte_mit_Microsoft_Windows-Elementen_20241223.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:ChatGPT_schreibt_eine_fiktive_Geschichte_mit_Microsoft_Windows-Elementen_20241223.png",
+        "source": "wikimedia",
+        "credit": "ChatGPT: OpenAI Prompts & Screenshot: PantheraLeo1359531 😺 ( talk)",
+        "license": "Public domain",
+        "query": "Microsoft Windows",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Spider_Solitaire_Card_Game.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Spider_Solitaire_Card_Game.jpg/960px-Spider_Solitaire_Card_Game.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=146227220",
+        "source": "openverse",
+        "credit": "Spider Solitaire Card Game by lahirides (wikimedia)",
+        "license": "CC BY 4.0",
+        "query": "playing cards solitaire",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "58e3cc3ee07e0c67",
+      "title": "Watch Over 50,000 Video Game Layoffs In Less Than Three Minutes",
+      "url": "https://kotaku.com/watch-over-50000-video-game-layoffs-in-less-than-three-minutes-2001008684",
+      "source": "Kotaku",
+      "published_at": "2026-12-15T00:00:23Z",
+      "post": "A Kotaku video runs through more than 50,000 video game layoffs in under three minutes.\n\nKotaku calls the industry's economic reckoning brutal.",
+      "reason": "Huge job-loss number that gamers and devs both feel personally.",
+      "card_text": "50,000+ layoffs in under 3 minutes",
+      "image_url": "https://kotaku.com/app/uploads/2026/12/cyberpunk.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "openverse",
+        "query": "video game layoffs"
+       },
+       {
+        "source": "openverse",
+        "query": "game controller"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Kotaku layoffs video page showing the counter",
+       "url": "https://www.google.com/search?q=Kotaku+50%2C000+video+game+layoffs+video"
+      },
+      "reply_idea": {
+       "text": "Over 50,000 jobs lost across games is a number that hits developers and players alike. Who is paying for the industry's bad bets, the studios or the people who made the games?",
+       "accounts_url": "https://x.com/search?q=game+industry+layoffs+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=game+industry+layoffs+50%2C000&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Sixth_generation_era_game_controllers.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Sixth_generation_era_game_controllers.jpg/960px-Sixth_generation_era_game_controllers.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=1016018",
+        "source": "openverse",
+        "credit": "Sixth generation era game controllers by Cke77 (wikimedia)",
+        "license": "CC BY-SA 3.0",
+        "query": "game controller",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/A_man_posing_with_two_game_controllers%2C_while_playing_on_his_Xbox_One.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/A_man_posing_with_two_game_controllers%2C_while_playing_on_his_Xbox_One.jpg/960px-A_man_posing_with_two_game_controllers%2C_while_playing_on_his_Xbox_One.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=123822622",
+        "source": "openverse",
+        "credit": "A man posing with two game controllers, while playing on his Xbox One by Humphrey Muleba (wikimedia)",
+        "license": "CC0",
+        "query": "game controller",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Game_controller_PlayStation_2.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Game_controller_PlayStation_2.jpg/960px-Game_controller_PlayStation_2.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=518965",
+        "source": "openverse",
+        "credit": "Game controller PlayStation 2 by No machine-readable author provided. YolanC assumed (based on copyright claims). (wikimedia)",
+        "license": "CC BY-SA 2.5",
+        "query": "game controller",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 23540,
+     "cache_read_input_tokens": 0,
+     "output_tokens": 4273,
+     "thinking_tokens": 3197,
+     "cost_usd_equiv": 0.0068447000000000004
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 18278,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 4397,
+     "thinking_tokens": 4258,
+     "cost_usd_equiv": 0.00586461
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "bd13bbd86df94242",
+      "title": "Microsoft Azure outage disrupts flights, payments in India, showing cloud’s perils",
+      "url": "https://www.livemint.com/technology/azure-outage-disrupts-flights-payments-in-india-showing-cloud-perils-11797249461321.html",
+      "source": "Mint Technology",
+      "published_at": "2026-12-14T15:54:45Z",
+      "post": "Microsoft's Azure cloud outage led IndiGo to cancel hundreds of flights, and Kotak Mahindra Bank temporarily suspended some services in India.\n\nAirline bookings and bank payments failed from the same glitch.",
+      "reason": "Flights cancelled and payments hit at once; everyday impact plus a cloud-reliance argument.",
+      "card_text": "Hundreds of IndiGo flights cancelled",
+      "image_url": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/T1-Indigo-16_1797263017041_6F8v_1797263038022_uGKh_f631fba2-0213-4a04-a505-a04bdea4415c_yku0.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Microsoft Azure"
+       },
+       {
+        "source": "wikimedia",
+        "query": "IndiGo airline"
+       },
+       {
+        "source": "openverse",
+        "query": "server room"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Azure status history page showing the incident",
+       "url": "https://www.google.com/search?q=Azure+status+history"
+      },
+      "reply_idea": {
+       "text": "One Azure outage cancelled hundreds of IndiGo flights and paused some Kotak services in India. Flights and payments failing together shows how much depends on one cloud.",
+       "accounts_url": "https://x.com/search?q=Azure+outage+IndiGo+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=Azure+outage+IndiGo+Kotak&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/IndiGo_Airlines.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/IndiGo_Airlines.jpg/960px-IndiGo_Airlines.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:IndiGo_Airlines.jpg",
+        "source": "wikimedia",
+        "credit": "Md Shaifuzzaman Ayon",
+        "license": "CC BY-SA 4.0",
+        "query": "IndiGo airline",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Snacks_in_indigo_airlines_india.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Snacks_in_indigo_airlines_india.jpg/960px-Snacks_in_indigo_airlines_india.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Snacks_in_indigo_airlines_india.jpg",
+        "source": "wikimedia",
+        "credit": "Manishontop02",
+        "license": "CC BY-SA 4.0",
+        "query": "IndiGo airline",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/A_view_of_the_server_room_at_The_National_Archives.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/A_view_of_the_server_room_at_The_National_Archives.jpg/960px-A_view_of_the_server_room_at_The_National_Archives.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=16886979",
+        "source": "openverse",
+        "credit": "A view of the server room at The National Archives by The National Archives (UK) (wikimedia)",
+        "license": "CC BY 3.0",
+        "query": "server room",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/PDC_server_room.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/PDC_server_room.jpg/960px-PDC_server_room.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=15152154",
+        "source": "openverse",
+        "credit": "PDC server room by Esquilo (wikimedia)",
+        "license": "CC BY-SA 3.0",
+        "query": "server room",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 23994,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 4885,
+     "thinking_tokens": 4459,
+     "cost_usd_equiv": 0.007251810000000001
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 65812,
+   "cache_read_input_tokens": 2062,
+   "output_tokens": 13555,
+   "thinking_tokens": 11914,
+   "cost_usd_equiv": 0.019961
+  }
  }
 ]

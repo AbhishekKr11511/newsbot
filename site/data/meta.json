@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-15T06:40:21Z",
+ "last_run_at": "2026-12-15T10:30:07Z",
  "categories": [
   {
    "id": "gaming",
@@ -14,9 +14,7 @@
    "name": "Trending for everyone"
   }
  ],
- "feed_errors": [
-  "Reuters Media: ChunkedEncodingError: Response ended prematurely"
- ],
+ "feed_errors": [],
  "card": {
   "handle": "@nomicsexpress",
   "tagline": ""
