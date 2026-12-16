@@ -23170,5 +23170,468 @@
    "thinking_tokens": 12705,
    "cost_usd_equiv": 0.02156
   }
+ },
+ {
+  "run_at": "2026-12-16T14:30:07Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "e05f7a0b6cbf270f",
+      "title": "GTA 6’s Crudest Achievement Is Getting Xbox Players Banned",
+      "url": "https://www.gamespot.com/articles/gta-6s-crudest-achievement-is-getting-xbox-players-in-trouble/",
+      "source": "GameSpot",
+      "published_at": "2026-12-15T15:50:54Z",
+      "post": "GameSpot reports that completing Chapter 2 of GTA 6 can earn Xbox players a two-day ban.\n\nThe problem is blamed on AI moderation tools that aren't working as intended, and the achievement got shared online publicly.",
+      "reason": "Huge game, Xbox bans, and an AI moderation failure that players can easily take sides on.",
+      "card_text": "Two-day ban for one achievement",
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-Boobie.jpg?w=300",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Grand Theft Auto VI"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Xbox Series X"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Xbox support or news post about GTA 6 achievement bans",
+       "url": "https://www.google.com/search?q=GTA+6+Xbox+achievement+ban+Chapter+2"
+      },
+      "reply_idea": {
+       "text": "A two-day ban over one achievement, blamed on AI moderation tools that reportedly weren't working as intended. Automated systems making this call is the real argument.",
+       "accounts_url": "https://x.com/search?q=GTA+6+Xbox+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=GTA+6+Xbox+ban+achievement&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Xbox_Series_X%E3%81%A8Series_S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Xbox_Series_X%E3%81%A8Series_S.jpg/960px-Xbox_Series_X%E3%81%A8Series_S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Xbox_Series_X%E3%81%A8Series_S.jpg",
+        "source": "wikimedia",
+        "credit": "Kyu3a",
+        "license": "CC BY-SA 4.0",
+        "query": "Xbox Series X",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Xbox_Series_X.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Xbox_Series_X.png/960px-Xbox_Series_X.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Xbox_Series_X.png",
+        "source": "wikimedia",
+        "credit": "Emrekozan00",
+        "license": "CC BY-SA 4.0",
+        "query": "Xbox Series X",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/X_Xbox_Series_X_S_black.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/X_Xbox_Series_X_S_black.png/960px-X_Xbox_Series_X_S_black.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:X_Xbox_Series_X_S_black.png",
+        "source": "wikimedia",
+        "credit": "Microsoft",
+        "license": "Public domain",
+        "query": "Xbox Series X",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Optimized_for_xbox_series_x_branding.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Optimized_for_xbox_series_x_branding.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Optimized_for_xbox_series_x_branding.png",
+        "source": "wikimedia",
+        "credit": "Microsoft/Xbox",
+        "license": "Public domain",
+        "query": "Xbox Series X",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "29192c6ec85182e5",
+      "title": "EA Changes Forever As It Becomes Savvy Entertainment Under Saudi Ownership",
+      "url": "https://www.gamespot.com/articles/ea-is-changing-forever-as-it-combines-with-saudi-arabia-even-more-to-become-savvy-entertainment/",
+      "source": "GameSpot",
+      "published_at": "2026-12-16T13:16:53Z",
+      "post": "Reports say Electronic Arts is being folded into Savvy Entertainment, a new brand backed by Saudi Arabia's Public Investment Fund.\n\nThe $55 billion acquisition was a record, and EA is merging with the PIF's Savvy Games Group.",
+      "reason": "Famous publisher changing hands to Saudi state-backed ownership, with a record price and a new name.",
+      "card_text": "Record $55 billion, now Savvy Entertainment",
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/EAPIF-1.png?w=300",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Electronic Arts"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Public Investment Fund"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Savvy Games Group official site showing the company",
+       "url": "https://www.google.com/search?q=Savvy+Games+Group+Electronic+Arts"
+      },
+      "reply_idea": {
+       "text": "The $55 billion EA buyout was led by Saudi Arabia's Public Investment Fund. Now EA is being folded into Savvy Entertainment, a brand backed by the same fund.",
+       "accounts_url": "https://x.com/search?q=EA+Savvy+Entertainment+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=EA+Savvy+Entertainment+Saudi&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/KAFD_seen_from_North_east_side_of_Riyadh_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/KAFD_seen_from_North_east_side_of_Riyadh_City.jpg/960px-KAFD_seen_from_North_east_side_of_Riyadh_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:KAFD_seen_from_North_east_side_of_Riyadh_City.jpg",
+        "source": "wikimedia",
+        "credit": "B.alotaby",
+        "license": "CC BY-SA 4.0",
+        "query": "Public Investment Fund",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Public_Investment_Fund_Tower_20260128_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Public_Investment_Fund_Tower_20260128_2.jpg/960px-Public_Investment_Fund_Tower_20260128_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Public_Investment_Fund_Tower_20260128_2.jpg",
+        "source": "wikimedia",
+        "credit": "Z thomas",
+        "license": "CC BY 4.0",
+        "query": "Public Investment Fund",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/European_Investment_Fund_logo_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/European_Investment_Fund_logo_2025.png/960px-European_Investment_Fund_logo_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:European_Investment_Fund_logo_2025.png",
+        "source": "wikimedia",
+        "credit": "European Investment Fund",
+        "license": "Public domain",
+        "query": "Public Investment Fund",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Public_Investment_Fund_Tower_20260128_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Public_Investment_Fund_Tower_20260128_1.jpg/960px-Public_Investment_Fund_Tower_20260128_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Public_Investment_Fund_Tower_20260128_1.jpg",
+        "source": "wikimedia",
+        "credit": "Z thomas",
+        "license": "CC BY 4.0",
+        "query": "Public Investment Fund",
+        "score": 6
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 25628,
+     "cache_read_input_tokens": 0,
+     "output_tokens": 5786,
+     "thinking_tokens": 4919,
+     "cost_usd_equiv": 0.008018800000000001
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "df2fb08c2cf30894",
+      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "source": "TechCrunch",
+      "published_at": "2026-12-16T14:00:00Z",
+      "post": "Adobe will let Photoshop and Lightroom users turn off generative AI.\n\nThe new setting switches off features like Generative Fill, after photographers complained about AI editing tools and the authenticity of their images.",
+      "reason": "Forced AI features in tools people pay for, with photographers already angry.",
+      "card_text": "Photoshop lets users turn off generative AI",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Adobe Photoshop"
+       },
+       {
+        "source": "openverse",
+        "query": "photographer editing photos"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Adobe Photoshop generative AI settings page",
+       "url": "https://www.google.com/search?q=Photoshop+generative+AI+setting+turn+off"
+      },
+      "reply_idea": {
+       "text": "This follows photographer complaints about AI editing and whether their images are still authentic. The question now is how many users will know the switch exists.",
+       "accounts_url": "https://x.com/search?q=Photoshop+generative+AI+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Photoshop+generative+AI+off&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Photoshop-screenshot.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Photoshop-screenshot.JPG/960px-Photoshop-screenshot.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Photoshop-screenshot.JPG",
+        "source": "wikimedia",
+        "credit": "Screenshot: Own work Photograph: Frederic Eugene Ives (1856–1937)",
+        "license": "Public domain",
+        "query": "Adobe Photoshop",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Photoshop_CC_2018_hlavn%C3%AD_strana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Photoshop_CC_2018_hlavn%C3%AD_strana.jpg/960px-Photoshop_CC_2018_hlavn%C3%AD_strana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Photoshop_CC_2018_hlavn%C3%AD_strana.jpg",
+        "source": "wikimedia",
+        "credit": "DarkerTheme",
+        "license": "CC BY-SA 4.0",
+        "query": "Adobe Photoshop",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/WLA_metmuseum_Water_Lilies_by_Claude_Monet.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/WLA_metmuseum_Water_Lilies_by_Claude_Monet.jpg/960px-WLA_metmuseum_Water_Lilies_by_Claude_Monet.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=8947762",
+        "source": "openverse",
+        "credit": "Water Lilies p title QS:P1476,en:'Water Lilies p ' label QS:Len,'Water Lilies p ' label QS:Lro,'Nuferi (pictură de Monet)' label QS:Lmk,'Водни лилјани (1919)' label QS:Lml,'വാട്ടർ ലില്ലീസ് (1919)' label QS:Lde,'Seerosen' label QS:Lfr,'Nymphéas' by Claude Monet (wikimedia)",
+        "license": "CC BY-SA 2.5",
+        "query": "photographer editing photos",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Fries_cooking.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Fries_cooking.jpg/960px-Fries_cooking.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=684640",
+        "source": "openverse",
+        "credit": "File:Fries cooking.jpg by Hayford Peirce (wikimedia)",
+        "license": "CC BY-SA 3.0",
+        "query": "photographer editing photos",
+        "score": 6
+       }
+      ]
+     },
+     {
+      "article_id": "c08d0e268cda34e0",
+      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "source": "The Verge",
+      "published_at": "2026-12-16T13:13:06Z",
+      "post": "Four US states are suing OpenAI, Anthropic, Google, Meta and SpaceX over AI safety.\n\nThey want more safety measures before 'high-risk' AI is released, and independent oversight of the companies.",
+      "reason": "Governments suing the biggest AI firms over risks to the public is a clear for-or-against fight.",
+      "card_text": "Sued over 'ultrahazardous' AI",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "OpenAI"
+       },
+       {
+        "source": "openverse",
+        "query": "courtroom gavel law"
+       }
+      ],
+      "screenshot_idea": null,
+      "reply_idea": {
+       "text": "The states want independent safety oversight before high-risk models are released. The named companies are OpenAI, Anthropic, Google, Meta and SpaceX.",
+       "accounts_url": "https://x.com/search?q=states+sue+AI+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=states+sue+AI+companies+safety&f=top"
+      },
+      "images": [
+       {
+        "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHg4Mzk4NzMtaW1hZ2Uta3d2eGV0bTYuanBn.jpg",
+        "thumb": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHg4Mzk4NzMtaW1hZ2Uta3d2eGV0bTYuanBn.jpg",
+        "page_url": "https://www.rawpixel.com/image/5921176/judges-gavel-free-public-domain-cc0-photo",
+        "source": "openverse",
+        "credit": "Judge's gavel by unknown (rawpixel)",
+        "license": "CC0",
+        "query": "courtroom gavel law",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "71026b368c996b9c",
+      "title": "AI model used MacBook webcam to work out iPhone passcodes from thumb movements",
+      "url": "https://9to5mac.com/2026/12/16/ai-model-used-macbook-webcam-to-work-out-iphone-passcodes-from-thumb-movements/",
+      "source": "9to5Mac",
+      "published_at": "2026-12-16T12:44:23Z",
+      "post": "According to 9to5Mac, an AI model used a MacBook webcam to work out iPhone passcodes from thumb movements.\n\nIt was shown video of people entering their passcodes and proved alarmingly effective at spotting them from behind the phone.",
+      "reason": "Privacy scare about a passcode people think only they can see, with a simple webcam.",
+      "card_text": "Passcodes read from thumb movements",
+      "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/AI-model-used-MacBook-webcam-to-work-out-iPhone-passcodes-from-thumb-movements.jpg?quality=82&strip=all&w=1600",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "iPhone"
+       },
+       {
+        "source": "openverse",
+        "query": "person typing phone passcode"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "9to5Mac article on AI reading iPhone passcodes",
+       "url": "https://www.google.com/search?q=9to5Mac+AI+iPhone+passcode+MacBook+webcam"
+      },
+      "reply_idea": {
+       "text": "Shoulder surfing used to mean someone standing close by. This shows a laptop camera may be enough to spot a passcode being typed.",
+       "accounts_url": "https://x.com/search?q=iPhone+passcode+webcam+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=iPhone+passcode+webcam+AI&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Compare_iPhone_16_Pro_with_the_iPhone_15_Pro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Compare_iPhone_16_Pro_with_the_iPhone_15_Pro.jpg/960px-Compare_iPhone_16_Pro_with_the_iPhone_15_Pro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Compare_iPhone_16_Pro_with_the_iPhone_15_Pro.jpg",
+        "source": "wikimedia",
+        "credit": "Hannerdy",
+        "license": "CC BY-SA 4.0",
+        "query": "iPhone",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/IPhone_models.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/IPhone_models.jpg/960px-IPhone_models.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:IPhone_models.jpg",
+        "source": "wikimedia",
+        "credit": "Ka Kit Pang",
+        "license": "CC BY-SA 4.0",
+        "query": "iPhone",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/IPhone_13_iPhone_4s_frontside.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/IPhone_13_iPhone_4s_frontside.jpg/960px-IPhone_13_iPhone_4s_frontside.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:IPhone_13_iPhone_4s_frontside.jpg",
+        "source": "wikimedia",
+        "credit": "CGBR",
+        "license": "CC BY-SA 4.0",
+        "query": "iPhone",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/IPhone_13_iPhone_4s_backside_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/IPhone_13_iPhone_4s_backside_01.jpg/960px-IPhone_13_iPhone_4s_backside_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:IPhone_13_iPhone_4s_backside_01.jpg",
+        "source": "wikimedia",
+        "credit": "CGBR",
+        "license": "CC BY-SA 4.0",
+        "query": "iPhone",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 19304,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 4169,
+     "thinking_tokens": 3159,
+     "cost_usd_equiv": 0.005955810000000001
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "89cbf796ca0ef714",
+      "title": "Travelodge criticised for ending bookings for rough sleepers",
+      "url": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published_at": "2026-12-16T14:12:01Z",
+      "post": "Travelodge has stopped taking bookings for rough sleepers.\n\nThe budget chain says its hotels are not suitable for people brought in from the streets, who often have \"complex needs\". Critics say it is walking away from the people who most need a bed.",
+      "reason": "Household-name chain, a bed-for-the-homeless fight that splits people on charity versus business.",
+      "card_text": "Hotels \"not suitable\" for rough sleepers",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2594/live/1f362970-f94c-11f1-91f0-89536d3253f4.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Travelodge"
+       },
+       {
+        "source": "openverse",
+        "query": "homeless person street"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Travelodge's official statement on rough sleeper bookings",
+       "url": "https://www.google.com/search?q=Travelodge+rough+sleepers+bookings+statement"
+      },
+      "reply_idea": {
+       "text": "Travelodge says its hotels are not suitable for people brought in from the streets with complex needs. Critics say that leaves the people most in need with fewer places to go.",
+       "accounts_url": "https://x.com/search?q=Travelodge+rough+sleepers+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=Travelodge+rough+sleepers&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Travelodge_PLUS_Dublin_City_Centre%2C_Dublin%2C_Ireland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Travelodge_PLUS_Dublin_City_Centre%2C_Dublin%2C_Ireland.jpg/960px-Travelodge_PLUS_Dublin_City_Centre%2C_Dublin%2C_Ireland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Travelodge_PLUS_Dublin_City_Centre,_Dublin,_Ireland.jpg",
+        "source": "wikimedia",
+        "credit": "Kenneth C. Zirkel",
+        "license": "CC BY 4.0",
+        "query": "Travelodge",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Cleveland_night_homeless.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Cleveland_night_homeless.jpg/960px-Cleveland_night_homeless.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=6303214",
+        "source": "openverse",
+        "credit": "Cleveland night homeless by Pineapple XVI (wikimedia)",
+        "license": "CC BY 2.0",
+        "query": "homeless person street",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Travelodge_hotel_Lake_George_NY_2026-05-07_09-45-25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Travelodge_hotel_Lake_George_NY_2026-05-07_09-45-25.jpg/960px-Travelodge_hotel_Lake_George_NY_2026-05-07_09-45-25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Travelodge_hotel_Lake_George_NY_2026-05-07_09-45-25.jpg",
+        "source": "wikimedia",
+        "credit": "G. Edward Johnson",
+        "license": "CC BY 4.0",
+        "query": "Travelodge",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Stellenbosch_bergie.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Stellenbosch_bergie.jpg/960px-Stellenbosch_bergie.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=30811903",
+        "source": "openverse",
+        "credit": "File:Stellenbosch bergie.jpg by HelenOnline (wikimedia)",
+        "license": "CC BY-SA 3.0",
+        "query": "homeless person street",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 25620,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 1828,
+     "thinking_tokens": 1413,
+     "cost_usd_equiv": 0.00604851
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 70552,
+   "cache_read_input_tokens": 2062,
+   "output_tokens": 11783,
+   "thinking_tokens": 9491,
+   "cost_usd_equiv": 0.020023
+  }
  }
 ]
