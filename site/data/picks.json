@@ -23633,5 +23633,464 @@
    "thinking_tokens": 9491,
    "cost_usd_equiv": 0.020023
   }
+ },
+ {
+  "run_at": "2026-12-16T18:30:02Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "4cfda1cfde3ed7c4",
+      "title": "Report: Geoff Keighley Asked Saber To Pay To Keep The KOTOR Remake In The Game Awards After Leak",
+      "url": "https://kotaku.com/star-wars-knights-of-the-old-republic-remake-game-awards-saber-geoff-keighley-2001009926",
+      "source": "Kotaku",
+      "published_at": "2026-12-16T15:10:39Z",
+      "post": "A report says The Game Awards asked Saber Interactive to pay to keep the Star Wars: Knights of the Old Republic remake trailer in the show after it leaked.\n\nThe trailer leaked early through a Microsoft Store mistake, and the reveal was almost pulled from the show.",
+      "reason": "Pay-to-play allegation against a major show, tied to a beloved Star Wars RPG.",
+      "card_text": "Reportedly asked to pay to keep trailer",
+      "image_url": "https://kotaku.com/app/uploads/2026/12/carth.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Star Wars: Knights of the Old Republic"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Geoff Keighley"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Game Awards 2026 KOTOR remake trailer video page",
+       "url": "https://www.google.com/search?q=Knights+of+the+Old+Republic+remake+Game+Awards+trailer"
+      },
+      "reply_idea": {
+       "text": "The report says the Game Awards nearly pulled the KOTOR remake trailer after the leak, unless Saber paid to keep it. Pay-to-play slots at a major show are a fight waiting to happen.",
+       "accounts_url": "https://x.com/search?q=KOTOR+Game+Awards+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=KOTOR+Game+Awards+pay+leak&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715540/fa411a23deec184b78aaed02276b5c480f1ec013/header.jpg?t=1796961790",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715540/fa411a23deec184b78aaed02276b5c480f1ec013/header.jpg?t=1796961790",
+        "page_url": "https://store.steampowered.com/app/2715540/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Star Wars: Knights of the Old Republic",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715540/e8aef7e63209ddf793ea656fa28b7b90624ad837/ss_e8aef7e63209ddf793ea656fa28b7b90624ad837.1920x1080.jpg?t=1796961790",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715540/e8aef7e63209ddf793ea656fa28b7b90624ad837/ss_e8aef7e63209ddf793ea656fa28b7b90624ad837.600x338.jpg?t=1796961790",
+        "page_url": "https://store.steampowered.com/app/2715540/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Star Wars: Knights of the Old Republic",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Xbox_One_Launch_Geoff_Keighley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Xbox_One_Launch_Geoff_Keighley.jpg/960px-Xbox_One_Launch_Geoff_Keighley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Xbox_One_Launch_Geoff_Keighley.jpg",
+        "source": "wikimedia",
+        "credit": "Microsoft",
+        "license": "CC BY-SA 4.0",
+        "query": "Geoff Keighley",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Geoff_Keighley%2C_Gamelab_2018_%2843110966172%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Geoff_Keighley%2C_Gamelab_2018_%2843110966172%29.jpg/960px-Geoff_Keighley%2C_Gamelab_2018_%2843110966172%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Geoff_Keighley,_Gamelab_2018_(43110966172).jpg",
+        "source": "wikimedia",
+        "credit": "Gamelab Congreso Videojuegos",
+        "license": "Public domain",
+        "query": "Geoff Keighley",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "7e65c2e2b5c83ed4",
+      "title": "Crusader Kings 3 update rewrites Silk & Silver events that the game's director used AI to slap together, but it'll take more than that to earn back my trust",
+      "url": "https://www.rockpapershotgun.com/crusader-kings-3-update-rewrites-silk-silver-events-that-the-games-director-used-ai-to-slap-together-but-itll-take-more-than-that-to-earn-back-my-trust",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-16T13:00:00Z",
+      "post": "Crusader Kings 3 director Alexander Oltner says he used AI to write text for the Silk & Silver expansion.\n\nAn update now rewrites those events, but Rock Paper Shotgun's writer says that won't be enough to win back trust.",
+      "reason": "Director admitting AI-written game text is a direct trust fight with a loyal strategy fanbase.",
+      "card_text": "Director used AI to write event text",
+      "image_url": "https://assetsio.gnwcdn.com/crusader-kings-3-silk-and-silver-impressions-01.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Crusader Kings III"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Crusader Kings III"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Crusader Kings 3 patch notes for Silk & Silver event rewrite",
+       "url": "https://www.google.com/search?q=Crusader+Kings+3+Silk+Silver+patch+notes"
+      },
+      "reply_idea": {
+       "text": "The game's director admitted he used AI to write Silk & Silver event text. The update rewrites those events, but the question is whether fans trust future expansions.",
+       "accounts_url": "https://x.com/search?q=Crusader+Kings+3+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Crusader+Kings+3+AI+text&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158310/8a7e814d13f8e73c0d40471f585ece908f9be282/header.jpg?t=1796026637",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158310/8a7e814d13f8e73c0d40471f585ece908f9be282/header.jpg?t=1796026637",
+        "page_url": "https://store.steampowered.com/app/1158310/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Crusader Kings III",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158310/5a5cc7c6cb732c954fb004bc13f5f82d99653825/ss_5a5cc7c6cb732c954fb004bc13f5f82d99653825.1920x1080.jpg?t=1796026637",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158310/5a5cc7c6cb732c954fb004bc13f5f82d99653825/ss_5a5cc7c6cb732c954fb004bc13f5f82d99653825.600x338.jpg?t=1796026637",
+        "page_url": "https://store.steampowered.com/app/1158310/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Crusader Kings III",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Soulfingers_Ck_3_0708.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Soulfingers_Ck_3_0708.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Soulfingers_Ck_3_0708.jpg",
+        "source": "wikimedia",
+        "credit": "Roberta F.",
+        "license": "CC BY-SA 3.0",
+        "query": "Crusader Kings III",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/CK_3_kalemegdan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/CK_3_kalemegdan.jpg/960px-CK_3_kalemegdan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:CK_3_kalemegdan.jpg",
+        "source": "wikimedia",
+        "credit": "Marinko Uzelac",
+        "license": "CC BY-SA 3.0",
+        "query": "Crusader Kings III",
+        "score": 6
+       }
+      ]
+     },
+     {
+      "article_id": "3cb646e907a5fdb9",
+      "title": "I’ll Believe It When I See It: Star Citizen’s Squadron 42 Mode Is Officially Out Next Year",
+      "url": "https://www.gamespot.com/articles/ill-believe-it-when-i-see-it-star-citizen-squadron-42-mode-is-officially-out-next-year-june/",
+      "source": "GameSpot",
+      "published_at": "2026-12-16T16:48:50Z",
+      "post": "Squadron 42, the single-player spinoff of Star Citizen, now has a release date: June 30, 2027, on PC.\n\nIt was announced more than a decade ago and has been delayed many times since.",
+      "reason": "Long-delayed promise finally dated, with a famous cast and a record-long wait fans will argue over.",
+      "card_text": "Release date: June 30, 2027",
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Squadron-42.jpg?w=300",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Star Citizen"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Cloud Imperium Games"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Squadron 42 official release date announcement post",
+       "url": "https://www.google.com/search?q=Squadron+42+June+30+2027+release+date"
+      },
+      "reply_idea": {
+       "text": "Squadron 42 has been delayed many times since it was announced more than a decade ago. The new June 30, 2027 PC date is the one fans will be watching closely.",
+       "accounts_url": "https://x.com/search?q=Squadron+42+release+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Squadron+42+release+date&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Star_Citizen_Stand_Gamescom_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Star_Citizen_Stand_Gamescom_2017.jpg/960px-Star_Citizen_Stand_Gamescom_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Star_Citizen_Stand_Gamescom_2017.jpg",
+        "source": "wikimedia",
+        "credit": "QSO4YOU.com [DE]",
+        "license": "CC BY-SA 2.0",
+        "query": "Cloud Imperium Games",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 27355,
+     "cache_read_input_tokens": 0,
+     "output_tokens": 6499,
+     "thinking_tokens": 5319,
+     "cost_usd_equiv": 0.0087207
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "db43181a3d671b1e",
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "source": "TechCrunch",
+      "published_at": "2026-12-16T17:39:53Z",
+      "post": "Google will let schools switch off AI in Search as part of a $1 billion settlement with the FTC.\n\nGoogle had previously argued that AI and Search were too deeply integrated to let schools turn AI off without losing Search.",
+      "reason": "Big name, AI forced into a core product, a $1B penalty, and a reversal of an earlier argument.",
+      "card_text": "$1B FTC settlement",
+      "image_url": null,
+      "flags": [
+       "reply_too_long"
+      ],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Google Search"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Federal Trade Commission"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "FTC announcement of the Google settlement",
+       "url": "https://www.google.com/search?q=FTC+Google+%241+billion+settlement+schools+AI"
+      },
+      "reply_idea": {
+       "text": "Google previously argued AI and Search were too deeply integrated to let schools turn AI off. Now it is paying $1 billion in an FTC settlement and letting schools opt out. Schools and parents will feel this directly.",
+       "accounts_url": "https://x.com/search?q=Google+schools+AI+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Google+schools+AI+opt+out&f=top"
+      },
+      "images": []
+     },
+     {
+      "article_id": "4ffe440aa5cbd78f",
+      "title": "Meta will soon limit teens to two hours of scrolling a day and restrict use at night and during school",
+      "url": "https://www.theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens",
+      "source": "The Verge",
+      "published_at": "2026-12-16T13:30:00Z",
+      "post": "Meta will limit US teens to two hours a day of scrolling on Instagram and Facebook, with tighter limits at night and during school.\n\nThe changes follow a settlement with US state attorneys general, and bigger changes are due next year.",
+      "reason": "Teen screen time hits every parent, and Meta's record makes the limits a fight.",
+      "card_text": "Two hours a day for teens",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Instagram"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Meta Platforms"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Instagram teen account settings page",
+       "url": "https://www.google.com/search?q=Instagram+teen+accounts+time+limit"
+      },
+      "reply_idea": {
+       "text": "These limits come from a settlement with US state attorneys general this summer, with bigger changes due next year. Teens get screen break reminders and parents get partial control over feeds.",
+       "accounts_url": "https://x.com/search?q=Instagram+teens+two+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Instagram+teens+two+hours&f=top"
+      },
+      "images": []
+     },
+     {
+      "article_id": "fabf310cf482e480",
+      "title": "The Trump administration says AI so far is changing jobs, not eliminating them, in a new tracker",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWGFCNUc1TU5fdXpaWGhtZXNSUHlKMGFaUXBvSU9nbUxCMHZwWFhYTGlDbUZIMGVKWVl3amNKN2RteEh5ZEVUX0ZnODZJODVSNkxwMEM1QWxVV2szQzN3QU5SZHZBY1lHczNEZWh4bzdPaS1JV0F2NFkzWnlaWjZfdjU1RUNMM1owbER1eGxGRQ?oc=5",
+      "source": "AP Technology",
+      "published_at": "2026-12-16T17:17:00Z",
+      "post": "The Trump administration says AI has so far changed jobs rather than eliminated them, according to a new tracker.\n\nThe tracker gives the government's own read on AI and employment.",
+      "reason": "AI and jobs is a direct worry for workers, and the official claim invites a fight.",
+      "card_text": "Changing jobs, not eliminating them",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "openverse",
+        "query": "office workers laptop"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Donald Trump"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Administration's AI jobs tracker page",
+       "url": "https://www.google.com/search?q=AI+jobs+tracker+Trump+administration"
+      },
+      "reply_idea": {
+       "text": "This tracker is the administration's own measure of AI's effect on work. Workers who have lost jobs or seen their roles change will judge whether AI is changing jobs or removing them.",
+       "accounts_url": "https://x.com/search?q=AI+jobs+tracker+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=AI+jobs+tracker+administration&f=top"
+      },
+      "images": [
+       {
+        "url": "https://cdn.stocksnap.io/img-thumbs/960w/KSLK5TYFZI.jpg",
+        "thumb": "https://cdn.stocksnap.io/img-thumbs/960w/KSLK5TYFZI.jpg",
+        "page_url": "https://stocksnap.io/photo/man-laptop-KSLK5TYFZI",
+        "source": "openverse",
+        "credit": "Man Laptop by Kristin Hardwick (stocksnap)",
+        "license": "CC0",
+        "query": "office workers laptop",
+        "score": 9
+       },
+       {
+        "url": "https://cdn.stocksnap.io/img-thumbs/960w/HYRSHH13TD.jpg",
+        "thumb": "https://cdn.stocksnap.io/img-thumbs/960w/HYRSHH13TD.jpg",
+        "page_url": "https://stocksnap.io/photo/man-laptop-HYRSHH13TD",
+        "source": "openverse",
+        "credit": "Man Laptop by Kristin Hardwick (stocksnap)",
+        "license": "CC0",
+        "query": "office workers laptop",
+        "score": 9
+       },
+       {
+        "url": "https://cdn.stocksnap.io/img-thumbs/960w/OOZGCFXSSP.jpg",
+        "thumb": "https://cdn.stocksnap.io/img-thumbs/960w/OOZGCFXSSP.jpg",
+        "page_url": "https://stocksnap.io/photo/man-laptop-OOZGCFXSSP",
+        "source": "openverse",
+        "credit": "Man Laptop by Kristin Hardwick (stocksnap)",
+        "license": "CC0",
+        "query": "office workers laptop",
+        "score": 9
+       },
+       {
+        "url": "https://cdn.stocksnap.io/img-thumbs/960w/SOR4BRVWJC.jpg",
+        "thumb": "https://cdn.stocksnap.io/img-thumbs/960w/SOR4BRVWJC.jpg",
+        "page_url": "https://stocksnap.io/photo/table-office-SOR4BRVWJC",
+        "source": "openverse",
+        "credit": "Table Office by Kristin Hardwick (stocksnap)",
+        "license": "CC0",
+        "query": "office workers laptop",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 19059,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 5811,
+     "thinking_tokens": 4770,
+     "cost_usd_equiv": 0.006727810000000001
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "fc2892bdf2b5e3cb",
+      "title": "What's behind Marvel's Avengers: Doomsday's bad reviews?",
+      "url": "https://www.bbc.co.uk/news/videos/crwy4d49p4gvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published_at": "2026-12-16T16:44:56Z",
+      "post": "Film critics have delivered a stinging verdict on Marvel's Avengers: Doomsday.\n\nThe bad reviews come after months of promotional hype for the blockbuster.",
+      "reason": "Huge franchise, months of hype versus critics; almost everyone has an opinion on Marvel.",
+      "card_text": "Stinging reviews after months of hype",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/06ae/live/6a7a1db0-f96f-11f1-a177-cdd300155b36.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Marvel Studios"
+       },
+       {
+        "source": "openverse",
+        "query": "movie theater popcorn"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Review score page for Avengers: Doomsday",
+       "url": "https://www.google.com/search?q=Avengers+Doomsday+reviews+score"
+      },
+      "reply_idea": {
+       "text": "Critics have given Avengers: Doomsday a stinging assessment after months of promotional hype. The debate is whether big marketing campaigns set expectations too high for a film to meet.",
+       "accounts_url": "https://x.com/search?q=Avengers+Doomsday+reviews+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=Avengers+Doomsday+reviews&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Movie_Theater_Popcorn_in_Bucket.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Movie_Theater_Popcorn_in_Bucket.jpg/960px-Movie_Theater_Popcorn_in_Bucket.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=98707567",
+        "source": "openverse",
+        "credit": "Movie Theater Popcorn in Bucket by TMBLover (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "movie theater popcorn",
+        "score": 9
+       },
+       {
+        "url": "https://images.rawpixel.com/image_png_1300/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIzLTA0L2pvYjk2OS0xMS1kLXAucG5n.png",
+        "thumb": "https://images.rawpixel.com/image_png_1300/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIzLTA0L2pvYjk2OS0xMS1kLXAucG5n.png",
+        "page_url": "https://www.rawpixel.com/image/10093166/png-white-background-people",
+        "source": "openverse",
+        "credit": "Movie theater popcorn png sticker by unknown (rawpixel)",
+        "license": "CC0",
+        "query": "movie theater popcorn",
+        "score": 9
+       },
+       {
+        "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIzLTA0L2pvYjk2OS0xMS1jLXguanBn.jpg",
+        "thumb": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIzLTA0L2pvYjk2OS0xMS1jLXguanBn.jpg",
+        "page_url": "https://www.rawpixel.com/image/10093141/image-people-illustrations-public-domain",
+        "source": "openverse",
+        "credit": "Movie theater popcorn illustration by unknown (rawpixel)",
+        "license": "CC0",
+        "query": "movie theater popcorn",
+        "score": 9
+       },
+       {
+        "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIzLTA0L2pvYjk2OS0xMS1jLXYuanBn.jpg",
+        "thumb": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIzLTA0L2pvYjk2OS0xMS1jLXYuanBn.jpg",
+        "page_url": "https://www.rawpixel.com/image/10093230/vector-people-illustrations-public-domain",
+        "source": "openverse",
+        "credit": "Movie theater popcorn collage element by unknown (rawpixel)",
+        "license": "CC0",
+        "query": "movie theater popcorn",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 23775,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 7819,
+     "thinking_tokens": 7423,
+     "cost_usd_equiv": 0.00867501
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 70189,
+   "cache_read_input_tokens": 2062,
+   "output_tokens": 20129,
+   "thinking_tokens": 17512,
+   "cost_usd_equiv": 0.024124
+  }
  }
 ]
