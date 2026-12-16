@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-16T06:30:06Z",
+ "last_run_at": "2026-12-16T10:30:06Z",
  "categories": [
   {
    "id": "gaming",
@@ -14,9 +14,7 @@
    "name": "Trending for everyone"
   }
  ],
- "feed_errors": [
-  "Reuters Media: HTTPError: 404 Client Error: Not Found for url: https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=site:reuters.com+media+when:1d"
- ],
+ "feed_errors": [],
  "card": {
   "handle": "@nomicsexpress",
   "tagline": ""

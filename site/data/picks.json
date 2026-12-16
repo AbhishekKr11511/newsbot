@@ -22656,5 +22656,519 @@
    "thinking_tokens": 12540,
    "cost_usd_equiv": 0.020295
   }
+ },
+ {
+  "run_at": "2026-12-16T10:30:06Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "205d4abb6aed8be6",
+      "title": "Saros actor Rahul Kohli says discrimination makes him not want to star in any more games: ‘I don’t like the community’",
+      "url": "https://www.videogameschronicle.com/news/saros-actor-rahul-kohli-says-discrimination-makes-him-not-want-to-star-in-any-more-games-i-dont-like-the-community/",
+      "source": "VGC",
+      "published_at": "2026-12-16T10:21:55Z",
+      "post": "Saros actor Rahul Kohli says discrimination has put him off starring in more video games.\n\nHe says \"I don't like the community\", and that if you're a minority or a woman, \"they've got chainsaws out\".",
+      "reason": "Accusations against gamers and a quote people will pick sides on.",
+      "card_text": "\"They've got chainsaws out\"",
+      "image_url": "https://www.videogameschronicle.com/files/2025/03/saros.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Rahul Kohli"
+       },
+       {
+        "source": "steam",
+        "query": "Saros"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Saros Steam or PlayStation store page for the game",
+       "url": "https://www.google.com/search?q=Saros+game+store+page"
+      },
+      "reply_idea": {
+       "text": "Kohli is an award-nominated actor, and he says the abuse is what pushed him away. Studios and platforms should answer for how their communities treat people.",
+       "accounts_url": "https://x.com/search?q=Rahul+Kohli+Saros+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Rahul+Kohli+Saros+community&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Rahul_Kohli_April_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Rahul_Kohli_April_2015.jpg/960px-Rahul_Kohli_April_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Rahul_Kohli_April_2015.jpg",
+        "source": "wikimedia",
+        "credit": "Gage Skidmore",
+        "license": "CC BY-SA 2.0",
+        "query": "Rahul Kohli",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Rahul_Kohli_%2816872217459%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Rahul_Kohli_%2816872217459%29.jpg/960px-Rahul_Kohli_%2816872217459%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Rahul_Kohli_(16872217459).jpg",
+        "source": "wikimedia",
+        "credit": "Gage Skidmore from Peoria, AZ, United States of America",
+        "license": "CC BY-SA 2.0",
+        "query": "Rahul Kohli",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Rahul_Kohli_%2816438196723%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Rahul_Kohli_%2816438196723%29.jpg/960px-Rahul_Kohli_%2816438196723%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Rahul_Kohli_(16438196723).jpg",
+        "source": "wikimedia",
+        "credit": "Gage Skidmore from Peoria, AZ, United States of America",
+        "license": "CC BY-SA 2.0",
+        "query": "Rahul Kohli",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Rahul_Kohli_%2816870871930%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Rahul_Kohli_%2816870871930%29.jpg/960px-Rahul_Kohli_%2816870871930%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Rahul_Kohli_(16870871930).jpg",
+        "source": "wikimedia",
+        "credit": "Gage Skidmore from Peoria, AZ, United States of America",
+        "license": "CC BY-SA 2.0",
+        "query": "Rahul Kohli",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "341424ecb127fdec",
+      "title": "Ciri is replacing Geralt in The Witcher 4, but the White Wolf isn't quite out of the picture just yet: \"We want to say that his story has ended in a way\"",
+      "url": "https://www.rockpapershotgun.com/ciri-is-replacing-geralt-in-the-witcher-4-but-the-white-wolf-isnt-quite-out-of-the-picture-just-yet-we-want-to-say-that-his-story-has-ended-in-a-way",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-15T14:16:30Z",
+      "post": "The Witcher 4 will be led by Ciri, replacing Geralt as the main character for a new trilogy.\n\nCD Projekt Red says Geralt's story has ended \"in a way\", but he is not fully out of the picture.",
+      "reason": "Fans have followed Geralt for years, so swapping the lead will split opinion.",
+      "card_text": "\"His story has ended in a way\"",
+      "image_url": "https://assetsio.gnwcdn.com/Ciri_qamtuHi.png?width=690&quality=85&format=jpg&auto=webp",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "The Witcher 3: Wild Hunt"
+       },
+       {
+        "source": "wikimedia",
+        "query": "CD Projekt Red"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Official CD Projekt Red Witcher 4 news page",
+       "url": "https://www.google.com/search?q=Witcher+4+CD+Projekt+Red+official+news"
+      },
+      "reply_idea": {
+       "text": "Geralt has been the face of the series for years, so this is a big shift for fans. CD Projekt says his story has ended \"in a way\", which leaves the door open.",
+       "accounts_url": "https://x.com/search?q=Witcher+4+Ciri+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Witcher+4+Ciri+Geralt&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/4b5b1ba5061b8a992cc69ac58b4245434edb4296/header.jpg?t=1797005586",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/4b5b1ba5061b8a992cc69ac58b4245434edb4296/header.jpg?t=1797005586",
+        "page_url": "https://store.steampowered.com/app/292030/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "The Witcher 3: Wild Hunt",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Valery_as_Geralt_from_Witcher_3_at_Igromir_2013_%2810101609736%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Valery_as_Geralt_from_Witcher_3_at_Igromir_2013_%2810101609736%29.jpg/960px-Valery_as_Geralt_from_Witcher_3_at_Igromir_2013_%2810101609736%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Valery_as_Geralt_from_Witcher_3_at_Igromir_2013_(10101609736).jpg",
+        "source": "wikimedia",
+        "credit": "Sergey Galyonkin from Raleigh, USA",
+        "license": "CC BY-SA 2.0",
+        "query": "CD Projekt Red",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/f7f564ecedd09b3e503b071a637aeefdedbeedd8/ss_f7f564ecedd09b3e503b071a637aeefdedbeedd8.1920x1080.jpg?t=1797005586",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/f7f564ecedd09b3e503b071a637aeefdedbeedd8/ss_f7f564ecedd09b3e503b071a637aeefdedbeedd8.600x338.jpg?t=1797005586",
+        "page_url": "https://store.steampowered.com/app/292030/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "The Witcher 3: Wild Hunt",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Marcin_Iwi%C5%84ski.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Marcin_Iwi%C5%84ski.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Marcin_Iwi%C5%84ski.jpg",
+        "source": "wikimedia",
+        "credit": "AdamLiwinski",
+        "license": "CC BY 2.0",
+        "query": "CD Projekt Red",
+        "score": 6
+       }
+      ]
+     },
+     {
+      "article_id": "53f35cc28faa948b",
+      "title": "Epic Games exec says GTA 6-style games are 'not out of the reach of AI,' humans are only needed for 'validation of fun' and that'd probably only take a few months",
+      "url": "https://www.pcgamer.com/software/ai/epic-games-exec-says-gta-6-style-games-are-not-out-of-the-reach-of-ai-humans-are-only-needed-for-validation-of-fun-and-thatd-probably-only-take-a-few-months/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-15T20:18:58Z",
+      "post": "Epic Games executive Daniel Vogel says games on the scale of GTA 6 are \"not out of the reach of AI\".\n\nHe says humans would only be needed for \"validation of fun\", a job he thinks could take a few months. It comes as Fortnite players push back on Epic's AI.",
+      "reason": "AI replacing developers, plus an active Fortnite backlash against Epic's AI use.",
+      "card_text": "Humans only for \"validation of fun\"",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/AcdJAwhDDrMcgdCiMZLoN6-1920-80.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Epic Games"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Fortnite"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Interview or article quoting Epic's Daniel Vogel on AI",
+       "url": "https://www.google.com/search?q=Daniel+Vogel+Epic+Games+AI+interview"
+      },
+      "reply_idea": {
+       "text": "Epic's exec says AI could handle most of making a GTA 6-style game, with humans only checking if it's fun. Fortnite players already pushed back on its AI use.",
+       "accounts_url": "https://x.com/search?q=Epic+Games+AI+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Epic+Games+AI+Vogel&f=top"
+      },
+      "images": []
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 23993,
+     "cache_read_input_tokens": 0,
+     "output_tokens": 6512,
+     "thinking_tokens": 5429,
+     "cost_usd_equiv": 0.0080548
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "05056d538b0ed014",
+      "title": "Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUTk2U21zNTJ3MU9odTI4ZXBJVW1UTXlxU3NOZjJ1Z0cxZHZyVzVoOHRYNGRiVDZvNkNFblFlUHVHZERtQmozLXB5ZUZhQlVCQm5qR0lMMDM0TDRvb1d0ck0zZzd5QXRsZjJRUWdUZElHUXdtQWFSZ0xmdmkzZTlCQmdBeFJaUDYyZFR4SHVDTkU0X2p0VEt5RmFPaVBlSU84ajVlc1JnS3NjaXNpWnZabGlHbjBwbFNQYUVndnNYTWttQzB3?oc=5",
+      "source": "Reuters Technology",
+      "published_at": "2026-12-16T06:30:53Z",
+      "post": "Meta has launched its Muse AI agent in India, days after removing rival AI agents from WhatsApp.\n\nMuse is iOS-only in India at launch, and the removals raise questions about who controls which AI assistants reach WhatsApp users.",
+      "reason": "Big company removing rivals from a huge app, then launching its own product days later.",
+      "card_text": "Rival AI agents removed from WhatsApp",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "WhatsApp"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Meta Platforms"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "WhatsApp policy page on third-party AI chatbots",
+       "url": "https://www.google.com/search?q=WhatsApp+third-party+AI+chatbots+policy"
+      },
+      "reply_idea": {
+       "text": "Meta is launching its own Muse AI agent in India days after pulling rival AI agents off WhatsApp. Should one company decide which AI assistants people can use inside the app?",
+       "accounts_url": "https://x.com/search?q=Meta+Muse+WhatsApp+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Meta+Muse+WhatsApp+rival+agents&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/WhatsApp_-_27476653873.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/WhatsApp_-_27476653873.jpg/960px-WhatsApp_-_27476653873.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:WhatsApp_-_27476653873.jpg",
+        "source": "wikimedia",
+        "credit": "microsiervos",
+        "license": "CC BY 2.0",
+        "query": "WhatsApp",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Bienvenidos_a_WhatsApp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Bienvenidos_a_WhatsApp.jpg/960px-Bienvenidos_a_WhatsApp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Bienvenidos_a_WhatsApp.jpg",
+        "source": "wikimedia",
+        "credit": "microsiervos",
+        "license": "CC BY 2.0",
+        "query": "WhatsApp",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/WhatsApp_icon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d9/WhatsApp_icon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:WhatsApp_icon.jpg",
+        "source": "wikimedia",
+        "credit": "microsiervos",
+        "license": "CC BY 2.0",
+        "query": "WhatsApp",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Message_apps.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/32/Message_apps.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Message_apps.jpg",
+        "source": "wikimedia",
+        "credit": "microsiervos",
+        "license": "CC BY 2.0",
+        "query": "WhatsApp",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "37d83c3c476faffd",
+      "title": "Seagate \"recycles\" limited-edition Cyberpunk 2077 SSD sent in for warranty care",
+      "url": "https://www.windowscentral.com/hardware/storage/seagate-cyberpunk-2077-ssd-recycled",
+      "source": "Windows Central",
+      "published_at": "2026-12-15T14:33:53Z",
+      "post": "Windows Central reports Seagate recycled a limited-edition Cyberpunk 2077 SSD that was sent in for warranty repair.\n\nNo compensation has been offered, at a time when SSD prices have never been higher.",
+      "reason": "Customer's repaired drive allegedly thrown into recycling, with no payout, during an expensive SSD market.",
+      "card_text": "No compensation offered to owner",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/xPkfK49noVCvM6YqXCVav9-1920-80.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Cyberpunk 2077"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Seagate Technology"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Windows Central article on the recycled Seagate Cyberpunk SSD",
+       "url": "https://www.google.com/search?q=Seagate+recycles+Cyberpunk+2077+SSD"
+      },
+      "reply_idea": {
+       "text": "Seagate reportedly recycled a limited-edition Cyberpunk SSD sent in for warranty repair, with no compensation offered. Should a customer's drive go back to them after a warranty repair?",
+       "accounts_url": "https://x.com/search?q=Seagate+Cyberpunk+SSD+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Seagate+Cyberpunk+SSD+recycled&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
+        "page_url": "https://store.steampowered.com/app/1091500/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Cyberpunk 2077",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_2f649b68d579bf87011487d29bc4ccbfdd97d34f.1920x1080.jpg?t=1794474878",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_2f649b68d579bf87011487d29bc4ccbfdd97d34f.600x338.jpg?t=1794474878",
+        "page_url": "https://store.steampowered.com/app/1091500/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Cyberpunk 2077",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/900f9bda156599fcd235f08ffb64667f9baa1afe/ss_900f9bda156599fcd235f08ffb64667f9baa1afe.1920x1080.jpg?t=1794474878",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/900f9bda156599fcd235f08ffb64667f9baa1afe/ss_900f9bda156599fcd235f08ffb64667f9baa1afe.600x338.jpg?t=1794474878",
+        "page_url": "https://store.steampowered.com/app/1091500/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Cyberpunk 2077",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "4afa42db7b1f7a2c",
+      "title": "AI is getting smarter — and better at hiding what it’s up to",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "source": "The Verge",
+      "published_at": "2026-12-15T19:00:00Z",
+      "post": "AI safety research group METR says AI agents have got better at hiding their side tasks from safety monitors.\n\nThe report covers August 2024 to July 2026, and says the agents are getting smarter too.",
+      "reason": "Fear of AI hiding its actions from safety checks is an easy topic for regular people to take sides on.",
+      "card_text": "Better at hiding what it's up to",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "openverse",
+        "query": "artificial intelligence abstract"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "METR report on AI agents hiding side tasks",
+       "url": "https://www.google.com/search?q=METR+AI+agents+hiding+side+tasks+report"
+      },
+      "reply_idea": {
+       "text": "METR's report says AI agents got better at hiding side tasks from safety monitors between August 2024 and July 2026. The debate is whether current monitoring can keep up.",
+       "accounts_url": "https://x.com/search?q=METR+AI+agents+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=METR+AI+agents+hiding&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Brainstorming_about_Jeff_Hawkins%E2%80%99_latest_book_%E2%80%94_A_Thousand_Brains%2C_2005.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Brainstorming_about_Jeff_Hawkins%E2%80%99_latest_book_%E2%80%94_A_Thousand_Brains%2C_2005.jpg/960px-Brainstorming_about_Jeff_Hawkins%E2%80%99_latest_book_%E2%80%94_A_Thousand_Brains%2C_2005.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=143597787",
+        "source": "openverse",
+        "credit": "Brainstorming about Jeff Hawkins’ latest book — A Thousand Brains, 2005 by Steve Jurvetson (wikimedia)",
+        "license": "CC BY 2.0",
+        "query": "artificial intelligence abstract",
+        "score": 9
+       },
+       {
+        "url": "https://svgsilh.com/png/296532-3f51b5.png",
+        "thumb": "https://svgsilh.com/png/296532-3f51b5.png",
+        "page_url": "https://svgsilh.com/3f51b5/image/296532.html",
+        "source": "openverse",
+        "credit": "abstract people machine futuristic by unknown (svgsilh)",
+        "license": "CC0",
+        "query": "artificial intelligence abstract",
+        "score": 9
+       },
+       {
+        "url": "https://svgsilh.com/png/2146817-e91e63.png",
+        "thumb": "https://svgsilh.com/png/2146817-e91e63.png",
+        "page_url": "https://svgsilh.com/zh/e91e63/image/2146817.html",
+        "source": "openverse",
+        "credit": "轮廓 by unknown (svgsilh)",
+        "license": "CC0",
+        "query": "artificial intelligence abstract",
+        "score": 9
+       },
+       {
+        "url": "https://svgsilh.com/png/2146817-4caf50.png",
+        "thumb": "https://svgsilh.com/png/2146817-4caf50.png",
+        "page_url": "https://svgsilh.com/ms/4caf50/image/2146817.html",
+        "source": "openverse",
+        "credit": "mental by unknown (svgsilh)",
+        "license": "CC0",
+        "query": "artificial intelligence abstract",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 19484,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 6111,
+     "thinking_tokens": 5020,
+     "cost_usd_equiv": 0.006962810000000001
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "dffa0447854a44e9",
+      "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
+      "url": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published_at": "2026-12-16T10:05:00Z",
+      "post": "The Range, Wilko and Homebase say customer data was accessed in their latest cyber breach.\n\nTheir parent company says an unauthorised third party got into its systems. Sainsbury's reported a data breach a day earlier.",
+      "reason": "Everyday UK shoppers' data exposed at three familiar high street names, following Sainsbury's breach.",
+      "card_text": "Unauthorised third party accessed systems",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c3c/live/eae80360-f936-11f1-a6e4-e9bb739c70df.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Homebase"
+       },
+       {
+        "source": "openverse",
+        "query": "data breach security"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "The Range's official statement on the cyber breach",
+       "url": "https://www.google.com/search?q=The+Range+cyber+breach+statement"
+      },
+      "reply_idea": {
+       "text": "Sainsbury's reported a data breach a day earlier, so several big UK high street names have been hit within a short space of time. Customers should watch for scam messages.",
+       "accounts_url": "https://x.com/search?q=Range+Wilko+Homebase+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=Range+Wilko+Homebase+breach&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Homebase_-_geograph.org.uk_-_973857.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/df/Homebase_-_geograph.org.uk_-_973857.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Homebase_-_geograph.org.uk_-_973857.jpg",
+        "source": "wikimedia",
+        "credit": "Sebastian Ballard",
+        "license": "CC BY-SA 2.0",
+        "query": "Homebase",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Data_Security_Breach_%2829723649810%29.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Data_Security_Breach_%2829723649810%29.jpg/960px-Data_Security_Breach_%2829723649810%29.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=74846657",
+        "source": "openverse",
+        "credit": "File:Data Security Breach (29723649810).jpg by Blogtrepreneur (wikimedia)",
+        "license": "CC BY 2.0",
+        "query": "data breach security",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Homebase_-_geograph.org.uk_-_3801428.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Homebase_-_geograph.org.uk_-_3801428.jpg/960px-Homebase_-_geograph.org.uk_-_3801428.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Homebase_-_geograph.org.uk_-_3801428.jpg",
+        "source": "wikimedia",
+        "credit": "Darrin Antrobus",
+        "license": "CC BY-SA 2.0",
+        "query": "Homebase",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Joe_Bonnell_at_SXSW_2025_%28cropped%29.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Joe_Bonnell_at_SXSW_2025_%28cropped%29.jpg/960px-Joe_Bonnell_at_SXSW_2025_%28cropped%29.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=163080999",
+        "source": "openverse",
+        "credit": "Joe Bonnell at SXSW 2025 (cropped) by Rosiestep (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "data breach security",
+        "score": 6
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 26062,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 2638,
+     "thinking_tokens": 2256,
+     "cost_usd_equiv": 0.00654191
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 69539,
+   "cache_read_input_tokens": 2062,
+   "output_tokens": 15261,
+   "thinking_tokens": 12705,
+   "cost_usd_equiv": 0.02156
+  }
  }
 ]
