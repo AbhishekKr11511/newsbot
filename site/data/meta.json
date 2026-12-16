@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-15T14:35:17Z",
+ "last_run_at": "2026-12-15T18:40:25Z",
  "categories": [
   {
    "id": "gaming",
@@ -15,7 +15,9 @@
   }
  ],
  "feed_errors": [
-  "Insider Gaming: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  "AP Technology: ChunkedEncodingError: Response ended prematurely",
+  "9to5Mac: ReadTimeout: HTTPSConnectionPool(host='9to5mac.com', port=443): Read timed out. (read timeout=15)",
+  "Insider Gaming: ReadTimeout: HTTPSConnectionPool(host='insider-gaming.com', port=443): Read timed out. (read timeout=15)"
  ],
  "card": {
   "handle": "@nomicsexpress",

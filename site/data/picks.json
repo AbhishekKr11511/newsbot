@@ -21996,5 +21996,118 @@
    "thinking_tokens": 11956,
    "cost_usd_equiv": 0.020599
   }
+ },
+ {
+  "run_at": "2026-12-15T18:40:25Z",
+  "categories": {
+   "gaming": {
+    "status": "curation_failed",
+    "error": "claude CLI error: Request timed out. If the API is slow to answer, or a proxy or gateway holds responses, set API_TIMEOUT_MS above the limit in force (600000 by default).",
+    "picks": [],
+    "usage": null
+   },
+   "tech-ai": {
+    "status": "curation_failed",
+    "error": "claude CLI error: Request timed out. If the API is slow to answer, or a proxy or gateway holds responses, set API_TIMEOUT_MS above the limit in force (600000 by default).",
+    "picks": [],
+    "usage": null
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "86e5e94c01ad3482",
+      "title": "Oil prices fall to four-month low as demand worries outweigh shipping threats",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQThWa2w2VEJsZ1RtUHE5SzY1cGdTMlJvZXJXUDJUVlltYWg0RV9wajJNTG1LV2NUWXUwQ0hXRk80blJucko4bUNaVUdxZ3d1ckd3RUR2Ty1QUjN1TE1QbkFEWGNtcnppcnVOMVZ6dnBBSlhvaHhNSDYtTWFnRWhPOU1aMlNFcWpCaEVfSFNNSW04SmtMQ25MQm9BaU41RGJWMU9BSEp4b2ZITkli?oc=5",
+      "source": "Reuters Chips",
+      "published_at": "2026-12-15T18:40:25Z",
+      "post": "A cyberattack has left shelves empty and halted online shopping at Australia's Woolworths grocery stores, AP reports.\n\nIt hits ordinary shoppers in the run-up to Christmas, when grocery demand is high.",
+      "reason": "Everyday groceries, a household brand, and empty shelves that shoppers see directly. Easy to take a side on.",
+      "card_text": "Shelves empty, online shopping halted",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Woolworths Group"
+       },
+       {
+        "source": "openverse",
+        "query": "empty supermarket shelves"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Woolworths official site or app notice about the cyberattack and online shopping",
+       "url": "https://www.google.com/search?q=Woolworths+cyberattack+online+shopping+update"
+      },
+      "reply_idea": {
+       "text": "Woolworths is one of Australia's biggest grocery chains, so an attack that empties shelves reaches ordinary households fast. Online shopping has stopped too.",
+       "accounts_url": "https://x.com/search?q=Woolworths+cyberattack%2C+Woolworths+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=Woolworths+cyberattack%2C+Woolworths+shelves+empty&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Empty_supermarket_shelves_before_Hurricane_Sandy%2C_Montgomery%2C_NY.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Empty_supermarket_shelves_before_Hurricane_Sandy%2C_Montgomery%2C_NY.jpg/960px-Empty_supermarket_shelves_before_Hurricane_Sandy%2C_Montgomery%2C_NY.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=22454048",
+        "source": "openverse",
+        "credit": "Empty supermarket shelves before Hurricane Sandy, Montgomery, NY by Daniel Case (wikimedia)",
+        "license": "CC BY-SA 3.0",
+        "query": "empty supermarket shelves",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/2020-03-04_Empty_supermarket_shelves_during_toilet_paper_shortage_in_Sydney_due_to_Coronavirus_fears.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/2020-03-04_Empty_supermarket_shelves_during_toilet_paper_shortage_in_Sydney_due_to_Coronavirus_fears.jpg/960px-2020-03-04_Empty_supermarket_shelves_during_toilet_paper_shortage_in_Sydney_due_to_Coronavirus_fears.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=87817076",
+        "source": "openverse",
+        "credit": "2020-03-04 Empty supermarket shelves during toilet paper shortage in Sydney due to Coronavirus fears by Maksym Kozlenko (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "empty supermarket shelves",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/2020-03-15_Empty_supermarket_shelves_in_Australian_supermarket_03.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/2020-03-15_Empty_supermarket_shelves_in_Australian_supermarket_03.jpg/960px-2020-03-15_Empty_supermarket_shelves_in_Australian_supermarket_03.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=88199010",
+        "source": "openverse",
+        "credit": "2020-03-15 Empty supermarket shelves in Australian supermarket 03 by Maksym Kozlenko (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "empty supermarket shelves",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/2020-03-15_Empty_supermarket_shelves_in_Australian_supermarket_02.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/2020-03-15_Empty_supermarket_shelves_in_Australian_supermarket_02.jpg/960px-2020-03-15_Empty_supermarket_shelves_in_Australian_supermarket_02.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=88199011",
+        "source": "openverse",
+        "credit": "2020-03-15 Empty supermarket shelves in Australian supermarket 02 by Maksym Kozlenko (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "empty supermarket shelves",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 42,
+     "cache_creation_input_tokens": 26218,
+     "cache_read_input_tokens": 546011,
+     "output_tokens": 2497,
+     "thinking_tokens": 1935,
+     "cost_usd_equiv": 0.01796591
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 42,
+   "cache_creation_input_tokens": 26218,
+   "cache_read_input_tokens": 546011,
+   "output_tokens": 2497,
+   "thinking_tokens": 1935,
+   "cost_usd_equiv": 0.017966
+  }
  }
 ]
