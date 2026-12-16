@@ -22109,5 +22109,552 @@
    "thinking_tokens": 1935,
    "cost_usd_equiv": 0.017966
   }
+ },
+ {
+  "run_at": "2026-12-16T06:30:06Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "6f6b346106f0a84d",
+      "title": "Roblox won’t let developers opt out of new ads that could get their games taken down",
+      "url": "https://www.dexerto.com/roblox/roblox-wont-let-developers-opt-out-of-new-ads-that-could-get-their-games-taken-down-3436864/",
+      "source": "Dexerto",
+      "published_at": "2026-12-15T15:18:25Z",
+      "post": "Roblox is adding pre-roll ads to free mobile games, and developers got one day's notice.\n\nThere is no way to opt out, and devs are furious that the ads could get their games taken down.",
+      "reason": "Roblox is huge, and forced ads with no opt-out directly hit creators and players.",
+      "card_text": "One day's notice, no way to opt out",
+      "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/16/Roblox-dad.jpg?width=1080&quality=75&format=auto",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Roblox"
+       },
+       {
+        "source": "openverse",
+        "query": "mobile game ads"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Roblox developer forum post on pre-roll ads",
+       "url": "https://www.google.com/search?q=Roblox+pre-roll+ads+developers+forum"
+      },
+      "reply_idea": {
+       "text": "Developers got one day's notice before pre-roll ads hit free mobile games, with no way to opt out. Some say the ads could get their games taken down.",
+       "accounts_url": "https://x.com/search?q=Roblox+pre-roll+ads+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Roblox+pre-roll+ads&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Roblox_Logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Roblox_Logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Roblox_Logo.png",
+        "source": "wikimedia",
+        "credit": "KaiLEK54",
+        "license": "CC0",
+        "query": "Roblox",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Roblox_building_in_San_Mateo_CA_January_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Roblox_building_in_San_Mateo_CA_January_2026.jpg/960px-Roblox_building_in_San_Mateo_CA_January_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Roblox_building_in_San_Mateo_CA_January_2026.jpg",
+        "source": "wikimedia",
+        "credit": "4300streetcar",
+        "license": "CC BY 4.0",
+        "query": "Roblox",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Roblox_Blocked_by_Turkey_BTK.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Roblox_Blocked_by_Turkey_BTK.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Roblox_Blocked_by_Turkey_BTK.png",
+        "source": "wikimedia",
+        "credit": "roblox.com",
+        "license": "Public domain",
+        "query": "Roblox",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Roblox_health_bar_2006-2007.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Roblox_health_bar_2006-2007.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Roblox_health_bar_2006-2007.png",
+        "source": "wikimedia",
+        "credit": "Unknown author Unknown author",
+        "license": "Public domain",
+        "query": "Roblox",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "b762fa33fd7e5c9c",
+      "title": "Professor Layton and the New World of Steam Review: A Baffling, Illogical Mess",
+      "url": "https://www.polygon.com/professor-layton-and-the-new-world-of-steam-review/",
+      "source": "Polygon",
+      "published_at": "2026-12-15T21:03:57Z",
+      "post": "Rockstar fired 34 staff a year ago, 31 of them at Rockstar North in Scotland.\n\nThe workers took retaliatory legal action, and the case has been in the headlines ever since with no verdict yet.",
+      "reason": "GTA 6 maker and a firing dispute over retaliation is a clear side-taking story.",
+      "card_text": "34 staff fired a year ago",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/professor-layton-and-the-new-world-of-steam.webp",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Rockstar Games"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Eurogamer explainer on the Rockstar employment tribunal",
+       "url": "https://www.google.com/search?q=Rockstar+employment+tribunal+verdict"
+      },
+      "reply_idea": {
+       "text": "34 Rockstar staff were fired a year ago, 31 of them at Rockstar North in Scotland. They took retaliatory legal action, and the tribunal verdict is still pending.",
+       "accounts_url": "https://x.com/search?q=Rockstar+employment+tribunal+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Rockstar+employment+tribunal&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Biggest_Rockstar_Games_fan_ever_-_Flickr_-_Sergey_Galyonkin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Biggest_Rockstar_Games_fan_ever_-_Flickr_-_Sergey_Galyonkin.jpg/960px-Biggest_Rockstar_Games_fan_ever_-_Flickr_-_Sergey_Galyonkin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Biggest_Rockstar_Games_fan_ever_-_Flickr_-_Sergey_Galyonkin.jpg",
+        "source": "wikimedia",
+        "credit": "Sergey Galyonkin from Kyiv, Ukraine",
+        "license": "CC BY-SA 2.0",
+        "query": "Rockstar Games",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Rockstar_Games_buses_at_E3_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Rockstar_Games_buses_at_E3_2005.jpg/960px-Rockstar_Games_buses_at_E3_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Rockstar_Games_buses_at_E3_2005.jpg",
+        "source": "wikimedia",
+        "credit": "Cian Ginty",
+        "license": "Attribution",
+        "query": "Rockstar Games",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Simon_Ramsey%2C_Rockstar_Games_-_New_York_Game_Awards_2019_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Simon_Ramsey%2C_Rockstar_Games_-_New_York_Game_Awards_2019_%28cropped%29.jpg/960px-Simon_Ramsey%2C_Rockstar_Games_-_New_York_Game_Awards_2019_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Simon_Ramsey,_Rockstar_Games_-_New_York_Game_Awards_2019_(cropped).jpg",
+        "source": "wikimedia",
+        "credit": "Ken Questa",
+        "license": "CC BY-SA 4.0",
+        "query": "Rockstar Games",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Rockstar_Games%2C_Game_Developers_Choice_Awards_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Rockstar_Games%2C_Game_Developers_Choice_Awards_2019.jpg/960px-Rockstar_Games%2C_Game_Developers_Choice_Awards_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Rockstar_Games,_Game_Developers_Choice_Awards_2019.jpg",
+        "source": "wikimedia",
+        "credit": "Official GDC",
+        "license": "CC BY 2.0",
+        "query": "Rockstar Games",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "6bb7864ccda0b9dd",
+      "title": "'We seriously considered shutting the company down': 1047 Games founders lay out what went wrong with Splitgate 2, that 'Make FPS Great Again' hat, and where they go from here",
+      "url": "https://www.pcgamer.com/games/fps/we-seriously-considered-shutting-the-company-down-1047-games-founders-lay-out-what-went-wrong-with-splitgate-2-that-make-fps-great-again-hat-and-where-they-go-from-here/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-15T22:25:04Z",
+      "post": "1047 Games, the studio behind Splitgate, says it seriously considered shutting the company down.\n\nIt follows a string of failures with Splitgate 2, and the studio is now promising more games.",
+      "reason": "Splitgate 2 flop and a studio admitting it nearly closed invite fan anger and debate.",
+      "card_text": "\"We seriously considered shutting the company down\"",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/dzJKLFTFmMGxzUcBukbegk-1920-80.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Splitgate 2"
+       },
+       {
+        "source": "wikimedia",
+        "query": "1047 Games"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Splitgate 2 Steam reviews page",
+       "url": "https://www.google.com/search?q=Splitgate+2+steam+reviews"
+      },
+      "reply_idea": {
+       "text": "1047 Games says it seriously considered closing after Splitgate 2's failures. Matchmaking is coming back to Splitgate, Arena Reloaded and Empulse.",
+       "accounts_url": "https://x.com/search?q=Splitgate+2+1047+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Splitgate+2+1047+Games&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/2017-08-13_Denis_Drouin_Closing-1047_%2835866513753%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/2017-08-13_Denis_Drouin_Closing-1047_%2835866513753%29.jpg/960px-2017-08-13_Denis_Drouin_Closing-1047_%2835866513753%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:2017-08-13_Denis_Drouin_Closing-1047_(35866513753).jpg",
+        "source": "wikimedia",
+        "credit": "2017 Canada Summer Games",
+        "license": "CC BY 2.0",
+        "query": "1047 Games",
+        "score": 6
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/181020-D-SW162-1047_%2844718566954%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/181020-D-SW162-1047_%2844718566954%29.jpg/960px-181020-D-SW162-1047_%2844718566954%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:181020-D-SW162-1047_(44718566954).jpg",
+        "source": "wikimedia",
+        "credit": "Chairman of the Joint Chiefs of Staff from Washington D.C, United States",
+        "license": "Public domain",
+        "query": "1047 Games",
+        "score": 6
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Biathlon_at_the_2020_Winter_Youth_Olympics_%E2%80%93_Boys%27_individual_1047.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Biathlon_at_the_2020_Winter_Youth_Olympics_%E2%80%93_Boys%27_individual_1047.jpg/960px-Biathlon_at_the_2020_Winter_Youth_Olympics_%E2%80%93_Boys%27_individual_1047.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Biathlon_at_the_2020_Winter_Youth_Olympics_%E2%80%93_Boys%27_individual_1047.jpg",
+        "source": "wikimedia",
+        "credit": "Marcus Cyron",
+        "license": "CC BY-SA 4.0",
+        "query": "1047 Games",
+        "score": 6
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 22289,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 6052,
+     "thinking_tokens": 4989,
+     "cost_usd_equiv": 0.0074943100000000006
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "5071823acf5ef54b",
+      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+      "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published_at": "2026-12-15T18:02:43Z",
+      "post": "Anthropic co-founder Jack Clark says the so-called \"singularity\" is under way, meaning humans can no longer keep pace with AI.\n\nThe idea has long been predicted by leading figures in AI, and now one of the companies building the technology is saying it has arrived.",
+      "reason": "A major AI company's own co-founder making a huge claim that splits people between hype and fear.",
+      "card_text": "\"Singularity\" is under way",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04be/live/8c351a30-f8b7-11f1-a11e-7d1d67700488.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Anthropic"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Jack Clark"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "BBC article with Jack Clark's singularity quote",
+       "url": "https://www.google.com/search?q=Jack+Clark+singularity+Anthropic"
+      },
+      "reply_idea": {
+       "text": "Jack Clark's claim is that AI has reached the point humans can no longer keep pace with it. Anthropic builds these models, so people will debate whether that is a warning or a sales pitch.",
+       "accounts_url": "https://x.com/search?q=Anthropic+singularity+Jack+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Anthropic+singularity+Jack+Clark&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Anthropic_Logo_2.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/da/Anthropic_Logo_2.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Anthropic_Logo_2.webp",
+        "source": "wikimedia",
+        "credit": "https://brandfetch.com/anthropic.com?view=library&library=default&collection=logos&asset=idBLFXf2oS",
+        "license": "CC0",
+        "query": "Anthropic",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Jack_Clark_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Jack_Clark_2008.jpg/960px-Jack_Clark_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Jack_Clark_2008.jpg",
+        "source": "wikimedia",
+        "credit": "Johnmaxmena ( talk)John Max Mena",
+        "license": "Public domain",
+        "query": "Jack Clark",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854098999333%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854098999333%29.jpg/960px-Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854098999333%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._(54098999333).jpg",
+        "source": "wikimedia",
+        "credit": "Department for Science, Innovation and Technology",
+        "license": "CC BY 2.0",
+        "query": "Anthropic",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Jack_Clark_1983.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/47/Jack_Clark_1983.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Jack_Clark_1983.jpg",
+        "source": "wikimedia",
+        "credit": "Barry Colla",
+        "license": "Public domain",
+        "query": "Jack Clark",
+        "score": 6
+       }
+      ]
+     },
+     {
+      "article_id": "cca6f28a45f70d89",
+      "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeElQTy1xX1c2RFNwR3JmYVZfZDhWSzI5c09mX0RtanNMUGF6R0d1aG1wdmNORzZRa3ZhdFlYcmF3dXhGQlBERmhmQ2VvWm1lRVpyUm1DYi0yZGVLZjRDNmlnbjhEal96MFQxNHd0bl9WaWxaQWpSNFFwRnZuMDd2V0ltWXZjUWN5UXhEZmw2c21TZHpLcGZwcHh2dWFoVko2a20xSU5vNGFIRG90NHJYcFk5UFB4UzNaSUVfZm1JTTlpZw?oc=5",
+      "source": "Reuters Technology",
+      "published_at": "2026-12-16T05:21:07Z",
+      "post": "Nvidia CEO Huang acknowledged more affairs with foreigners, according to sources cited by Reuters.\n\nThe report comes as Nvidia faces questions over its AI chip sales to China, and Commerce Secretary Lutnick is due to testify before the Senate.",
+      "reason": "A famous CEO's personal scandal tied to a China chip fight, so people will pick sides.",
+      "card_text": "More affairs, sources say",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Nvidia"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Reuters report on Huang acknowledging more affairs",
+       "url": "https://www.google.com/search?q=Nvidia+Huang+affairs+Reuters"
+      },
+      "reply_idea": {
+       "text": "Per Reuters sources, Huang acknowledged more affairs with foreigners. It lands while Nvidia faces questions over China chip sales, so expect fights over whether it matters to the company.",
+       "accounts_url": "https://x.com/search?q=Nvidia+Huang+affairs+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Nvidia+Huang+affairs&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/NVIDIA_Headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/NVIDIA_Headquarters.jpg/960px-NVIDIA_Headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg",
+        "source": "wikimedia",
+        "credit": "Coolcaesar",
+        "license": "CC BY-SA 4.0",
+        "query": "Nvidia",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/CeBIT_2005_Nvidia_Stand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/CeBIT_2005_Nvidia_Stand.jpg/960px-CeBIT_2005_Nvidia_Stand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:CeBIT_2005_Nvidia_Stand.jpg",
+        "source": "wikimedia",
+        "credit": "Strubbl",
+        "license": "CC BY-SA 4.0",
+        "query": "Nvidia",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Nintendo_Switch_2_NVIDIA_SoC_GMLX30-A1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Nintendo_Switch_2_NVIDIA_SoC_GMLX30-A1.jpg/960px-Nintendo_Switch_2_NVIDIA_SoC_GMLX30-A1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_NVIDIA_SoC_GMLX30-A1.jpg",
+        "source": "wikimedia",
+        "credit": "Bechology",
+        "license": "CC BY 4.0",
+        "query": "Nvidia",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Nvidia_GM200_GeForce_GTX_980_Ti_die_shot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Nvidia_GM200_GeForce_GTX_980_Ti_die_shot.jpg/960px-Nvidia_GM200_GeForce_GTX_980_Ti_die_shot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Nvidia_GM200_GeForce_GTX_980_Ti_die_shot.jpg",
+        "source": "wikimedia",
+        "credit": "Flickr - Fritzchens Fritz",
+        "license": "CC0",
+        "query": "Nvidia",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "6a0e6f5eb7a5afbd",
+      "title": "India's Infosys tightens return-to-office mandate, raises minimum hours, memo shows",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQ2R0bmdGaUYzNXdyVEprcllueFdFbW5ScnE2ZkpWNEJ4OTY0ZE9iNEVsd2JiN2Y5TUhOMWVVTkJfdkp3RnhEMHV1V3ZxNXE0WVlqSXkzZnFPVXZ4VnFneXJVbngyY3FQQzM3TkxyajU1cElqYWZIMURWNnhPR2p5aF9kVDNxVko2bEpQM015WHlqbFpsWVN5YU4tTUMtd3hGVnZ0dzd2STM2SW1uM29wTklTYTZBX2lMM1N1MllRZFVDU1BOVlZVVkVZZm5EY3l6ZDVPMzF3?oc=5",
+      "source": "Reuters Technology",
+      "published_at": "2026-12-16T04:30:36Z",
+      "post": "India's Infosys is tightening its return-to-office mandate and raising minimum hours, according to a memo.\n\nThe change hits staff at one of India's biggest IT employers, and office workers will feel it directly.",
+      "reason": "Workers versus bosses over office rules, relatable to millions of employees.",
+      "card_text": "Tighter office rules, more hours",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Infosys"
+       },
+       {
+        "source": "openverse",
+        "query": "office workers desks"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Reuters report on Infosys return-to-office memo",
+       "url": "https://www.google.com/search?q=Infosys+return+to+office+memo"
+      },
+      "reply_idea": {
+       "text": "Reuters reports Infosys tightened its return-to-office mandate and raised minimum hours. Workers will argue over whether more office time means better teamwork or just more hours at a desk.",
+       "accounts_url": "https://x.com/search?q=Infosys+return+to+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Infosys+return+to+office&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Seattle_City_Light_worker_with_office_machine%2C_1954.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Seattle_City_Light_worker_with_office_machine%2C_1954.jpg/960px-Seattle_City_Light_worker_with_office_machine%2C_1954.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=25282004",
+        "source": "openverse",
+        "credit": "Seattle City Light worker with office machine, 1954 by Seattle Municipal Archives (wikimedia)",
+        "license": "CC BY 2.0",
+        "query": "office workers desks",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Portrait_of_David_Dubinsky_at_his_desk%2C_upon_assuming_the_office_of_ILGWU_president%2C_June_1938_%285279012255%29.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Portrait_of_David_Dubinsky_at_his_desk%2C_upon_assuming_the_office_of_ILGWU_president%2C_June_1938_%285279012255%29.jpg/960px-Portrait_of_David_Dubinsky_at_his_desk%2C_upon_assuming_the_office_of_ILGWU_president%2C_June_1938_%285279012255%29.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=78993224",
+        "source": "openverse",
+        "credit": "Portrait of David Dubinsky at his desk, upon assuming the office of ILGWU president, June 1938 (5279012255) by Kheel Center (wikimedia)",
+        "license": "CC BY 2.0",
+        "query": "office workers desks",
+        "score": 9
+       },
+       {
+        "url": "https://cdn.stocksnap.io/img-thumbs/960w/KSLK5TYFZI.jpg",
+        "thumb": "https://cdn.stocksnap.io/img-thumbs/960w/KSLK5TYFZI.jpg",
+        "page_url": "https://stocksnap.io/photo/man-laptop-KSLK5TYFZI",
+        "source": "openverse",
+        "credit": "Man Laptop by Kristin Hardwick (stocksnap)",
+        "license": "CC0",
+        "query": "office workers desks",
+        "score": 9
+       },
+       {
+        "url": "https://cdn.stocksnap.io/img-thumbs/960w/HYRSHH13TD.jpg",
+        "thumb": "https://cdn.stocksnap.io/img-thumbs/960w/HYRSHH13TD.jpg",
+        "page_url": "https://stocksnap.io/photo/man-laptop-HYRSHH13TD",
+        "source": "openverse",
+        "credit": "Man Laptop by Kristin Hardwick (stocksnap)",
+        "license": "CC0",
+        "query": "office workers desks",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 18042,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 6217,
+     "thinking_tokens": 5143,
+     "cost_usd_equiv": 0.00672741
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "a240c7fd0f8ba43c",
+      "title": "Government to propose mandatory £150 fee on all households to fund BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published_at": "2026-12-16T05:59:53Z",
+      "post": "The UK government will propose a mandatory £150 fee on all households to fund the BBC.\n\nThe prime minister says \"everybody will be asked to contribute\" under a new model that cuts the licence fee from £180.",
+      "reason": "Every UK household would pay it, and the BBC funding model is a fight people already have opinions on.",
+      "card_text": "£150 mandatory fee, down from £180",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7613/live/c686d6b0-f8e9-11f1-a11e-7d1d67700488.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "BBC Broadcasting House"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Official TV Licensing page showing the current licence fee",
+       "url": "https://www.google.com/search?q=TV+Licensing+current+licence+fee"
+      },
+      "reply_idea": {
+       "text": "The plan is a mandatory £150 fee on every household, replacing the £180 licence fee. Supporters say the BBC needs funding everyone shares. Critics will ask whether a fee on every home is fair.",
+       "accounts_url": "https://x.com/search?q=BBC+licence+fee+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=BBC+licence+fee+%C2%A3150&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/BBC_Broadcasting_House_-_geograph.org.uk_-_1297784.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/22/BBC_Broadcasting_House_-_geograph.org.uk_-_1297784.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:BBC_Broadcasting_House_-_geograph.org.uk_-_1297784.jpg",
+        "source": "wikimedia",
+        "credit": "Philip Halling",
+        "license": "CC BY-SA 2.0",
+        "query": "BBC Broadcasting House",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/BBC_Broadcasting_House_-_geograph.org.uk_-_5867280.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/BBC_Broadcasting_House_-_geograph.org.uk_-_5867280.jpg/960px-BBC_Broadcasting_House_-_geograph.org.uk_-_5867280.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:BBC_Broadcasting_House_-_geograph.org.uk_-_5867280.jpg",
+        "source": "wikimedia",
+        "credit": "Les Hull",
+        "license": "CC BY-SA 2.0",
+        "query": "BBC Broadcasting House",
+        "score": 6
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/BBC_Broadcasting_House_%28geograph_4148807%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/BBC_Broadcasting_House_%28geograph_4148807%29.jpg/960px-BBC_Broadcasting_House_%28geograph_4148807%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:BBC_Broadcasting_House_(geograph_4148807).jpg",
+        "source": "wikimedia",
+        "credit": "Paul Gillett",
+        "license": "CC BY-SA 2.0",
+        "query": "BBC Broadcasting House",
+        "score": 6
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Entrance_to_BBC_Broadcasting_House_%28geograph_4148799%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Entrance_to_BBC_Broadcasting_House_%28geograph_4148799%29.jpg/960px-Entrance_to_BBC_Broadcasting_House_%28geograph_4148799%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Entrance_to_BBC_Broadcasting_House_(geograph_4148799).jpg",
+        "source": "wikimedia",
+        "credit": "Paul Gillett",
+        "license": "CC BY-SA 2.0",
+        "query": "BBC Broadcasting House",
+        "score": 6
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 23228,
+     "cache_read_input_tokens": 3171,
+     "output_tokens": 2791,
+     "thinking_tokens": 2408,
+     "cost_usd_equiv": 0.006073009999999999
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 63559,
+   "cache_read_input_tokens": 5233,
+   "output_tokens": 15060,
+   "thinking_tokens": 12540,
+   "cost_usd_equiv": 0.020295
+  }
  }
 ]

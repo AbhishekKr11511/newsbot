@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-15T18:40:25Z",
+ "last_run_at": "2026-12-16T06:30:06Z",
  "categories": [
   {
    "id": "gaming",
@@ -15,9 +15,7 @@
   }
  ],
  "feed_errors": [
-  "AP Technology: ChunkedEncodingError: Response ended prematurely",
-  "9to5Mac: ReadTimeout: HTTPSConnectionPool(host='9to5mac.com', port=443): Read timed out. (read timeout=15)",
-  "Insider Gaming: ReadTimeout: HTTPSConnectionPool(host='insider-gaming.com', port=443): Read timed out. (read timeout=15)"
+  "Reuters Media: HTTPError: 404 Client Error: Not Found for url: https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=site:reuters.com+media+when:1d"
  ],
  "card": {
   "handle": "@nomicsexpress",
