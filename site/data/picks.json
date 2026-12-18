@@ -24931,5 +24931,490 @@
    "thinking_tokens": 9511,
    "cost_usd_equiv": 0.018076
   }
+ },
+ {
+  "run_at": "2026-12-18T14:30:07Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "859facbe9af29f8e",
+      "title": "China’s Sudden GTA 6 Ban On Livestreaming Platforms Linked To In-Game Taiwanese Flag",
+      "url": "https://kotaku.com/gta6-grand-theft-auto-vi-china-taiwan-flag-streaming-video-ban-2001010698",
+      "source": "Kotaku",
+      "published_at": "2026-12-18T14:00:09Z",
+      "post": "China has wiped GTA 6 streams from its livestreaming sites, roughly a week after a Taiwanese flag in the game sparked social media talk.\n\nThe ban comes as GTA 6 is already the best-selling console game of the generation.",
+      "reason": "Biggest game in the world, a censorship angle, and a clear clash between a game and a government.",
+      "card_text": "Streams wiped from Chinese platforms",
+      "image_url": "https://kotaku.com/app/uploads/2026/12/GTA-6-Taiwan-flag-from-Threads-post-1280x720.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Grand Theft Auto"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Rockstar Games"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Livestream platform page or notice about the GTA 6 ban",
+       "url": "https://www.google.com/search?q=GTA+6+China+livestream+ban+Bilibili"
+      },
+      "reply_idea": {
+       "text": "Chinese streaming sites wiped GTA 6 streams after a Taiwanese flag appeared in the game. Should platforms pull whole streams over one in-game detail?",
+       "accounts_url": "https://x.com/search?q=GTA+6+China+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=GTA+6+China+ban%2C+GTA+6+Taiwan+flag&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+        "page_url": "https://store.steampowered.com/app/3240220/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Grand Theft Auto",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Rockstar_Games_buses_at_E3_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Rockstar_Games_buses_at_E3_2005.jpg/960px-Rockstar_Games_buses_at_E3_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Rockstar_Games_buses_at_E3_2005.jpg",
+        "source": "wikimedia",
+        "credit": "Cian Ginty",
+        "license": "Attribution",
+        "query": "Rockstar Games",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/d61184a98c1cf2db2b08b2999c04b0519e3615bb/ss_d61184a98c1cf2db2b08b2999c04b0519e3615bb.1920x1080.jpg?t=1781187782",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/d61184a98c1cf2db2b08b2999c04b0519e3615bb/ss_d61184a98c1cf2db2b08b2999c04b0519e3615bb.600x338.jpg?t=1781187782",
+        "page_url": "https://store.steampowered.com/app/3240220/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Grand Theft Auto",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Biggest_Rockstar_Games_fan_ever_-_Flickr_-_Sergey_Galyonkin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Biggest_Rockstar_Games_fan_ever_-_Flickr_-_Sergey_Galyonkin.jpg/960px-Biggest_Rockstar_Games_fan_ever_-_Flickr_-_Sergey_Galyonkin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Biggest_Rockstar_Games_fan_ever_-_Flickr_-_Sergey_Galyonkin.jpg",
+        "source": "wikimedia",
+        "credit": "Sergey Galyonkin from Kyiv, Ukraine",
+        "license": "CC BY-SA 2.0",
+        "query": "Rockstar Games",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "cea3818ecc0b055f",
+      "title": "Fortnite Abruptly Cancels Planned Palworld Collaboration: ‘We Messed Something Up’",
+      "url": "https://kotaku.com/epic-fortnite-cancels-planned-palworld-collaboration-we-messed-something-up-2001010459",
+      "source": "Kotaku",
+      "published_at": "2026-12-18T11:30:04Z",
+      "post": "Fortnite has abruptly cancelled its Palworld collaboration, saying \"We messed something up.\"\n\nPalworld was removed from the Epic Games Store a few hours before the collab was due, and the partnership was announced just last week.",
+      "reason": "Two huge names, a last-minute cancellation, and a vague apology that fans will pick apart.",
+      "card_text": "\"We messed something up\"",
+      "image_url": "https://kotaku.com/app/uploads/2026/12/Palworld-Fortnite-e1797583972911-1280x721.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Palworld"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Fortnite"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Epic Games Store listing for Palworld, showing it removed",
+       "url": "https://www.google.com/search?q=Palworld+Epic+Games+Store+removed+Fortnite+collab"
+      },
+      "reply_idea": {
+       "text": "Palworld was pulled from the Epic Games Store hours before its Fortnite collab was due. The explanation so far is 'We messed something up.' Is that enough?",
+       "accounts_url": "https://x.com/search?q=Palworld+Fortnite+collab%2C+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Palworld+Fortnite+collab%2C+Palworld+Epic+Games+Store&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/191f80e09e0374234a87a87a6a258f7f9a7c1eeb/header_alt_assets_4.jpg?t=1797307552",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/191f80e09e0374234a87a87a6a258f7f9a7c1eeb/header_alt_assets_4.jpg?t=1797307552",
+        "page_url": "https://store.steampowered.com/app/1623730/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Palworld",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Fortnite_cosplayers_at_Gamescom_2017_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Fortnite_cosplayers_at_Gamescom_2017_%283%29.jpg/960px-Fortnite_cosplayers_at_Gamescom_2017_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Fortnite_cosplayers_at_Gamescom_2017_(3).jpg",
+        "source": "wikimedia",
+        "credit": "Sergey Galyonkin from Berlin, Germany",
+        "license": "CC BY-SA 2.0",
+        "query": "Fortnite",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/ss_f81b7c4f20be3b99f76a1415c4cdb9b444c99b97.1920x1080.jpg?t=1797307552",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/ss_f81b7c4f20be3b99f76a1415c4cdb9b444c99b97.600x338.jpg?t=1797307552",
+        "page_url": "https://store.steampowered.com/app/1623730/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Palworld",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Fortnite_Social_Header.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Fortnite_Social_Header.jpg/960px-Fortnite_Social_Header.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Fortnite_Social_Header.jpg",
+        "source": "wikimedia",
+        "credit": "Unknown author Unknown author",
+        "license": "Public domain",
+        "query": "Fortnite",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "28f2c2b1e822c32f",
+      "title": "PS1 classic RPG Alundra finally hits PC as a cynical cash-in mired in accusations of generative AI use and creative theft",
+      "url": "https://www.rockpapershotgun.com/ps1-classic-rpg-alundra-finally-hits-pc-as-a-cynical-cash-in-mired-in-accusations-of-generative-ai-use-and-creative-theft",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-18T13:28:00Z",
+      "post": "The PS1 RPG Alundra is back on PC as a remaster, but it is facing accusations of generative AI use and creative theft.\n\nThe people behind it aren't the original creators, Matrix Corporation, and don't seem to have been in touch with Sony.",
+      "reason": "A beloved PS1 classic, AI accusations, and original creators left out, which hits nostalgia and AI anger at once.",
+      "card_text": "Accused of generative AI use",
+      "image_url": "https://assetsio.gnwcdn.com/ss_0b0dbcb1c7f1cf7dfeb98716e3ef92d42ac3b95b.1920x1080.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Alundra"
+       },
+       {
+        "source": "wikimedia",
+        "query": "PlayStation"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Steam store page for the Alundra PC remaster",
+       "url": "https://www.google.com/search?q=Alundra+PC+remaster+Steam+store"
+      },
+      "reply_idea": {
+       "text": "Alundra's PC remaster was made by a team other than its original creators, Matrix Corporation, and is accused of generative AI use. Sony doesn't seem to have been contacted.",
+       "accounts_url": "https://x.com/search?q=Alundra+remaster+AI%2C+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Alundra+remaster+AI%2C+Alundra+PC+Steam&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5678890/54fddbbea29bb6372cdb55cd7b0a2e9dc18094a2/header.jpg?t=1797580871",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5678890/54fddbbea29bb6372cdb55cd7b0a2e9dc18094a2/header.jpg?t=1797580871",
+        "page_url": "https://store.steampowered.com/app/5678890/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Alundra",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5678890/a97c244b24ce0af06f2549e41b48a742a72c633b/ss_a97c244b24ce0af06f2549e41b48a742a72c633b.1920x1080.jpg?t=1797580871",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5678890/a97c244b24ce0af06f2549e41b48a742a72c633b/ss_a97c244b24ce0af06f2549e41b48a742a72c633b.600x338.jpg?t=1797580871",
+        "page_url": "https://store.steampowered.com/app/5678890/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Alundra",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5678890/9443062a72ac551289f2066b7ac2cfc3a21fde28/ss_9443062a72ac551289f2066b7ac2cfc3a21fde28.1920x1080.jpg?t=1797580871",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5678890/9443062a72ac551289f2066b7ac2cfc3a21fde28/ss_9443062a72ac551289f2066b7ac2cfc3a21fde28.600x338.jpg?t=1797580871",
+        "page_url": "https://store.steampowered.com/app/5678890/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Alundra",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 24059,
+     "cache_read_input_tokens": 0,
+     "output_tokens": 6246,
+     "thinking_tokens": 5078,
+     "cost_usd_equiv": 0.007935000000000001
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "378c5fc4fee3707b",
+      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+      "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+      "source": "The Verge",
+      "published_at": "2026-12-17T23:52:44Z",
+      "post": "Commerce Secretary Howard Lutnick is facing calls to quit after rejecting blame for Nvidia chip smuggling into China.\n\nHe dismissed senators' concerns as \"fake news,\" and one Republican told him: \"You're hurting your country.\"",
+      "reason": "Named official, bipartisan anger, a blunt quote, and a famous Nvidia name.",
+      "card_text": "\"You're hurting your country\"",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Howard Lutnick"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Nvidia"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Senate Banking Committee hearing video clip with Lutnick",
+       "url": "https://www.google.com/search?q=Lutnick+Senate+Banking+Committee+hearing+Nvidia"
+      },
+      "reply_idea": {
+       "text": "The fight is over who knew what and when. Senators pressed Lutnick on why Commerce delayed blacklisting Megaspeed even after four agencies urged action.",
+       "accounts_url": "https://x.com/search?q=Lutnick+Nvidia+smuggling+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Lutnick+Nvidia+smuggling+hearing&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Howard_Lutnick_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Howard_Lutnick_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Howard_Lutnick_(cropped).jpg",
+        "source": "wikimedia",
+        "credit": "The White House",
+        "license": "Public domain",
+        "query": "Howard Lutnick",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Howard_Lutnick_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Howard_Lutnick_2025_%28cropped%29.jpg/960px-Howard_Lutnick_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Howard_Lutnick_2025_(cropped).jpg",
+        "source": "wikimedia",
+        "credit": "Daniel Torok",
+        "license": "CC BY 3.0",
+        "query": "Howard Lutnick",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Howard_Lutnick_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Howard_Lutnick_2025.jpg/960px-Howard_Lutnick_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Howard_Lutnick_2025.jpg",
+        "source": "wikimedia",
+        "credit": "Daniel Torok",
+        "license": "Public domain",
+        "query": "Howard Lutnick",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Howard_Lutnick_interviewed_in_Nothing_Left_Unsaid_Podcast_%282024%29_02.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Howard_Lutnick_interviewed_in_Nothing_Left_Unsaid_Podcast_%282024%29_02.png/960px-Howard_Lutnick_interviewed_in_Nothing_Left_Unsaid_Podcast_%282024%29_02.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Howard_Lutnick_interviewed_in_Nothing_Left_Unsaid_Podcast_(2024)_02.png",
+        "source": "wikimedia",
+        "credit": "Tim Green - Nothing Left Unsaid",
+        "license": "CC BY 3.0",
+        "query": "Howard Lutnick",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "c6b4a138bbca7c6d",
+      "title": "TP-Link changed its name to Arqorem in the US",
+      "url": "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban",
+      "source": "The Verge",
+      "published_at": "2026-12-18T11:55:56Z",
+      "post": "TP-Link has changed its corporate name to Arqorem in the US.\n\nThe move comes amid a US ban on foreign routers, and the company says it wants to distance itself from its Chinese origins.",
+      "reason": "A router brand millions own, tied to a US ban, and a rename that looks like a dodge.",
+      "card_text": "\"long-term commitment to the United States\"",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "TP-Link"
+       },
+       {
+        "source": "openverse",
+        "query": "wifi router"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Arqorem name change announcement from TP-Link",
+       "url": "https://www.google.com/search?q=TP-Link+Arqorem+name+change"
+      },
+      "reply_idea": {
+       "text": "The company says the rename reflects its long-term commitment to the United States. The change comes as the US bans foreign routers, so people will argue over whether it is a real change.",
+       "accounts_url": "https://x.com/search?q=TP-Link+Arqorem+name+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=TP-Link+Arqorem+name+change&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Google_WiFi_router.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Google_WiFi_router.png/960px-Google_WiFi_router.png",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=70406956",
+        "source": "openverse",
+        "credit": "Google WiFi router by https://homethods.com/ (wikimedia)",
+        "license": "CC BY 2.0",
+        "query": "wifi router",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Huawei_Wifi_Router_B610h-70a.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Huawei_Wifi_Router_B610h-70a.png/960px-Huawei_Wifi_Router_B610h-70a.png",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=83177733",
+        "source": "openverse",
+        "credit": "Huawei Wifi Router B610h-70a by Motokoka (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "wifi router",
+        "score": 9
+       },
+       {
+        "url": "https://images.rawpixel.com/image_png_1300/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA0L2pvYjcyMS0wMDgtcC5wbmc.png",
+        "thumb": "https://images.rawpixel.com/image_png_1300/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA0L2pvYjcyMS0wMDgtcC5wbmc.png",
+        "page_url": "https://www.rawpixel.com/image/6538323/png-sticker-public-domain",
+        "source": "openverse",
+        "credit": "Wifi router png sticker, object by unknown (rawpixel)",
+        "license": "CC0",
+        "query": "wifi router",
+        "score": 9
+       },
+       {
+        "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA0L2pvYjcyMS0wMDgteC5qcGc.jpg",
+        "thumb": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA0L2pvYjcyMS0wMDgteC5qcGc.jpg",
+        "page_url": "https://www.rawpixel.com/image/6538337/image-public-domain-black-technology",
+        "source": "openverse",
+        "credit": "Wifi router clipart, object illustration by unknown (rawpixel)",
+        "license": "CC0",
+        "query": "wifi router",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "bd3564bfa9b11cb7",
+      "title": "Microsoft confirms support for classic Outlook until \"at least 2035\"",
+      "url": "https://www.windowscentral.com/microsoft/windows-11/classic-outlook-support-at-least-2035-microsoft",
+      "source": "Windows Central",
+      "published_at": "2026-12-17T15:19:36Z",
+      "post": "Microsoft says classic Outlook will get support until at least 2035.\n\nIt is the latest delay of the deadline, and Windows Central suspects the reason is poor adoption numbers for the newer version.",
+      "reason": "Millions of users affected, a forced-change fight, and a deadline that keeps slipping.",
+      "card_text": "Classic Outlook support: \"at least 2035\"",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/wAoNMf4MRPpi53DGaHeoD8-1920-80.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Microsoft Outlook"
+       },
+       {
+        "source": "openverse",
+        "query": "email inbox"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Microsoft page on classic Outlook support lifecycle",
+       "url": "https://www.google.com/search?q=classic+Outlook+end+of+support+2035"
+      },
+      "reply_idea": {
+       "text": "The deadline has moved again, now to at least 2035. Windows Central suspects the real reason is poor adoption of the newer Outlook, not goodwill.",
+       "accounts_url": "https://x.com/search?q=classic+Outlook+2035+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=classic+Outlook+2035+support&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Text_predictions_in_Microsoft_Outlook_-_Android_%28August_2020%29_02.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Text_predictions_in_Microsoft_Outlook_-_Android_%28August_2020%29_02.png/960px-Text_predictions_in_Microsoft_Outlook_-_Android_%28August_2020%29_02.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Text_predictions_in_Microsoft_Outlook_-_Android_(August_2020)_02.png",
+        "source": "wikimedia",
+        "credit": "The Microsoft Corporation.",
+        "license": "Public domain",
+        "query": "Microsoft Outlook",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Office_2019-Word-Visio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Office_2019-Word-Visio.jpg/960px-Office_2019-Word-Visio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Office_2019-Word-Visio.jpg",
+        "source": "wikimedia",
+        "credit": "Microsoft",
+        "license": "Public domain",
+        "query": "Microsoft Outlook",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Screengrab_of_Merahputih.id_email_service_inbox.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Screengrab_of_Merahputih.id_email_service_inbox.png/960px-Screengrab_of_Merahputih.id_email_service_inbox.png",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=69453603",
+        "source": "openverse",
+        "credit": "Screengrab of Merahputih.id email service inbox by Akhlispurnomo (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "email inbox",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Roundcube_-_inbox_-fr.PNG",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Roundcube_-_inbox_-fr.PNG/960px-Roundcube_-_inbox_-fr.PNG",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=44912573",
+        "source": "openverse",
+        "credit": "Roundcube - inbox -fr by JackPotte (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "email inbox",
+        "score": 6
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 18480,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 5587,
+     "thinking_tokens": 4474,
+     "cost_usd_equiv": 0.0065000100000000005
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 24874,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 1190,
+     "thinking_tokens": 1136,
+     "cost_usd_equiv": 0.005580310000000001
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 67413,
+   "cache_read_input_tokens": 2062,
+   "output_tokens": 13023,
+   "thinking_tokens": 10688,
+   "cost_usd_equiv": 0.020015
+  }
  }
 ]
