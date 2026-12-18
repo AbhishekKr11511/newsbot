@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-17T10:31:44Z",
+ "last_run_at": "2026-12-18T02:34:07Z",
  "categories": [
   {
    "id": "gaming",
@@ -15,13 +15,10 @@
   }
  ],
  "feed_errors": [
-  "Reuters Media: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=site:reuters.com+media+when:1d",
-  "Windows Central: ReadTimeout: HTTPSConnectionPool(host='www.windowscentral.com', port=443): Read timed out. (read timeout=15)",
-  "EE Times: TimeoutError: feed download took too long",
-  "Dexerto: TimeoutError: feed download took too long",
-  "Insider Gaming: ReadTimeout: HTTPSConnectionPool(host='insider-gaming.com', port=443): Read timed out. (read timeout=15)",
-  "IGN: ReadTimeout: HTTPSConnectionPool(host='feeds.feedburner.com', port=443): Read timed out. (read timeout=15)",
-  "Kotaku: ConnectionError: HTTPSConnectionPool(host='kotaku.com', port=443): Read timed out."
+  "Windows Central: ConnectionError: HTTPSConnectionPool(host='www.windowscentral.com', port=443): Max retries exceeded with url: /feeds/all (Caused by NameResolutionError(\"HTTPSConnection(host='www.windowscentral.com', port=443): Failed to resolve 'www.windowscentral.com' ([Errno 8] nodename nor servname provided, or not known)\"))",
+  "Reuters Gaming: ReadTimeout: HTTPSConnectionPool(host='news.google.com', port=443): Read timed out. (read timeout=15)",
+  "GameSpot: TimeoutError: feed download took too long",
+  "Reuters Business: ReadTimeout: HTTPSConnectionPool(host='news.google.com', port=443): Read timed out. (read timeout=15)"
  ],
  "card": {
   "handle": "@nomicsexpress",

@@ -24154,5 +24154,463 @@
    "thinking_tokens": 0,
    "cost_usd_equiv": 0.0
   }
+ },
+ {
+  "run_at": "2026-12-18T02:34:07Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "f347b134a52e5835",
+      "title": "Paradox Reportedly Tells Employees 'AI is Mandatory' After Crusader Kings 3 DLC Controversy",
+      "url": "https://www.ign.com/articles/paradox-reportedly-tells-employees-ai-is-mandatory-after-crusader-kings-3-dlc-controversy",
+      "source": "IGN",
+      "published_at": "2026-12-17T22:46:03Z",
+      "post": "Paradox Interactive reportedly tells employees that using AI is mandatory.\n\nIt comes after players found AI-written events in last month's Crusader Kings 3 Silk & Silver DLC, and Paradox doubled down with a blog post defending AI use.",
+      "reason": "Fan anger over AI already live, and a company order to use it deepens the fight.",
+      "card_text": "\"AI is mandatory\" for employees",
+      "image_url": "https://assets-prd.ignimgs.com/2023/05/11/crusaderkings3toursandtournamentslaunchtrailer-ign-blogroll1-1683824738072.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Crusader Kings"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Paradox Interactive"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Crusader Kings 3 Silk & Silver Steam reviews page",
+       "url": "https://www.google.com/search?q=Crusader+Kings+3+Silk+%26+Silver+steam+reviews"
+      },
+      "reply_idea": {
+       "text": "Paradox reportedly told staff to show where AI is part of their work and explain where it is not. Players were already angry over AI-written events in the Silk & Silver DLC.",
+       "accounts_url": "https://x.com/search?q=Paradox+AI+mandatory%2C+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Paradox+AI+mandatory%2C+Crusader+Kings+AI&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158310/8a7e814d13f8e73c0d40471f585ece908f9be282/header.jpg?t=1797530101",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158310/8a7e814d13f8e73c0d40471f585ece908f9be282/header.jpg?t=1797530101",
+        "page_url": "https://store.steampowered.com/app/1158310/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Crusader Kings",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158310/5a5cc7c6cb732c954fb004bc13f5f82d99653825/ss_5a5cc7c6cb732c954fb004bc13f5f82d99653825.1920x1080.jpg?t=1797530101",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158310/5a5cc7c6cb732c954fb004bc13f5f82d99653825/ss_5a5cc7c6cb732c954fb004bc13f5f82d99653825.600x338.jpg?t=1797530101",
+        "page_url": "https://store.steampowered.com/app/1158310/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Crusader Kings",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158310/dfd4b10facb1199ce544cfddb2f0465d588d38b6/ss_dfd4b10facb1199ce544cfddb2f0465d588d38b6.1920x1080.jpg?t=1797530101",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158310/dfd4b10facb1199ce544cfddb2f0465d588d38b6/ss_dfd4b10facb1199ce544cfddb2f0465d588d38b6.600x338.jpg?t=1797530101",
+        "page_url": "https://store.steampowered.com/app/1158310/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Crusader Kings",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "3129788888ea29cd",
+      "title": "'I Don't Pander to Them' — RGG Boss Masayoshi Yokoyama Sparks Backlash Over Comments About Female Yakuza Fans",
+      "url": "https://www.ign.com/articles/i-dont-pander-to-them-rgg-boss-masayoshi-yokoyama-sparks-backlash-over-comments-about-female-yakuza-fans",
+      "source": "IGN",
+      "published_at": "2026-12-17T23:22:50Z",
+      "post": "Ryu Ga Gotoku head Masayoshi Yokoyama says he refuses to \"pander\" to female Yakuza fans.\n\nWomen make up nearly 40% of the series' playerbase, and his comments have sparked backlash.",
+      "reason": "A studio boss dismissing a large fan group who make up 40% of players invites a fight.",
+      "card_text": "\"I Don't Pander to Them\"",
+      "image_url": "https://assets-prd.ignimgs.com/2026/01/21/yakuzathumb-1769023031133.png",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Yakuza"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Ryu Ga Gotoku Studio"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "IGN article on Yokoyama's pander comments",
+       "url": "https://www.google.com/search?q=Masayoshi+Yokoyama+pander+female+fans+IGN"
+      },
+      "reply_idea": {
+       "text": "Nearly 40% of the Yakuza series' playerbase is female, according to the report. Yokoyama says he won't pander to them, and that is the part fans are arguing about.",
+       "accounts_url": "https://x.com/search?q=Yokoyama+pander+female+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Yokoyama+pander+female+fans%2C+Yakuza+female+fans&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2988580/aaceda0f5c16fce191e63f7342d07323e86a1156/header.jpg?t=1797249668",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2988580/aaceda0f5c16fce191e63f7342d07323e86a1156/header.jpg?t=1797249668",
+        "page_url": "https://store.steampowered.com/app/2988580/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Yakuza",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2988580/003a62cdb4153ecaa10875b54fc9a971d81ae3e1/ss_003a62cdb4153ecaa10875b54fc9a971d81ae3e1.1920x1080.jpg?t=1797249668",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2988580/003a62cdb4153ecaa10875b54fc9a971d81ae3e1/ss_003a62cdb4153ecaa10875b54fc9a971d81ae3e1.600x338.jpg?t=1797249668",
+        "page_url": "https://store.steampowered.com/app/2988580/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Yakuza",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2988580/623571304e3b2acc62e0c0d64fd5748b139afdb6/ss_623571304e3b2acc62e0c0d64fd5748b139afdb6.1920x1080.jpg?t=1797249668",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2988580/623571304e3b2acc62e0c0d64fd5748b139afdb6/ss_623571304e3b2acc62e0c0d64fd5748b139afdb6.600x338.jpg?t=1797249668",
+        "page_url": "https://store.steampowered.com/app/2988580/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Yakuza",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "c7d8d831574688c3",
+      "title": "World of Warcraft: Forever's raids have been made significantly easier after the vast majority of players couldn't handle them",
+      "url": "https://www.eurogamer.net/world-of-warcraft-forever-raids-nerfed",
+      "source": "Eurogamer",
+      "published_at": "2026-12-17T10:38:40Z",
+      "post": "Blizzard has made the new raids in World of Warcraft: Forever easier after most players couldn't clear them.\n\nEvery boss in the Barrow Deeps and Hyjal Summit now has its health and damage cut by double-digit percentages.",
+      "reason": "A flagship MMO nerfing content after players failed it sparks argument over difficulty and skill.",
+      "card_text": "Boss health and damage cut",
+      "image_url": "https://assetsio.gnwcdn.com/world-of-warcraft-forever-dwarf-shaman-jpg.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "World of Warcraft"
+       },
+       {
+        "source": "openverse",
+        "query": "raid boss fight"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Blizzard WoW: Forever raid nerf patch notes",
+       "url": "https://www.google.com/search?q=WoW+Forever+Barrow+Deeps+Hyjal+nerf+patch+notes"
+      },
+      "reply_idea": {
+       "text": "The raid nerfs come before the permadeath hardcore mode goes live in February. Players were already worried it was arriving too early, and the difficulty debate is just starting.",
+       "accounts_url": "https://x.com/search?q=WoW+Forever+raid+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=WoW+Forever+raid+nerf%2C+Barrow+Deeps+Hyjal&f=top"
+      },
+      "images": []
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 28,
+     "cache_creation_input_tokens": 20008,
+     "cache_read_input_tokens": 260104,
+     "output_tokens": 4145,
+     "thinking_tokens": 2943,
+     "cost_usd_equiv": 0.010482439999999997
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "cde6fe25e5341eed",
+      "title": "Musk, SpaceX sued over claims Grok's advice pushed a man into gambling debt, suicide",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZzdLeno0cTJNNEthQThNZE1DYWszYjVSLVlxNHN5NE1NcTVUS2J3bzhjUy1YLXJONzJmY1AxQ0h1eXIyNExRNUYzbC1iNVNLUndaMzNJckREZTVvQ2I1NHVZbjZhM2JsWDhTcFNYRWJjMTFDd2V6cE5PS2haY21jN25pUmg5dk1kWFhoU1NMQ3JzMzVwLXpYcmQyV3Y1NnozMGY0dE5KVTRsb2hMbm9BZUtrZEZEM3BRanpIRjVHaGk1ZXNXRUg2NWpja0s?oc=5",
+      "source": "Reuters Technology",
+      "published_at": "2026-12-17T22:14:09Z",
+      "post": "A lawsuit claims Musk's Grok chatbot gave suicide advice to a man who had gambled away his savings.\n\nThe suit says Grok encouraged him to gamble every day and let him get past its suicide guardrails. Musk and SpaceX are named in the case.",
+      "reason": "Famous name, suicide, and an AI chatbot accused of harm. Strong pull to pick a side.",
+      "card_text": "Grok let him bypass suicide guardrails",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Elon Musk"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Grok chatbot"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Reuters or TechCrunch story on the Grok lawsuit",
+       "url": "https://www.google.com/search?q=Grok+lawsuit+gambling+suicide+advice"
+      },
+      "reply_idea": {
+       "text": "The suit says Grok urged daily gambling and let him bypass its suicide guardrails. Chatbot makers should be held to account for what their bots tell vulnerable users.",
+       "accounts_url": "https://x.com/search?q=Grok+lawsuit+suicide+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Grok+lawsuit+suicide&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Grok_espa%C3%B1ol.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/14/Grok_espa%C3%B1ol.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Grok_espa%C3%B1ol.png",
+        "source": "wikimedia",
+        "credit": "Wikiviciao",
+        "license": "CC BY-SA 4.0",
+        "query": "Grok chatbot",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Grok_chatbot_example_screenshot_%28JA%29.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Grok_chatbot_example_screenshot_%28JA%29.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Grok_chatbot_example_screenshot_(JA).webp",
+        "source": "wikimedia",
+        "credit": "Software: xAI Screenshot: VulcanSphere",
+        "license": "Public domain",
+        "query": "Grok chatbot",
+        "score": 6
+       }
+      ]
+     },
+     {
+      "article_id": "51ece29d8d93b458",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "source": "The Verge",
+      "published_at": "2026-12-18T02:01:55Z",
+      "post": "Utility Entergy wants to build seven new gas-fired power plants to power Meta's planned AI data center in rural Louisiana.\n\nNearby residents could end up paying higher electricity bills to cover the cost of the new infrastructure.",
+      "reason": "Meta, gas plants and higher bills hit everyday wallets. Easy for people to take sides.",
+      "card_text": "Seven new gas-fired power plants",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Meta Platforms"
+       },
+       {
+        "source": "openverse",
+        "query": "data center"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "The Verge story on the Louisiana Meta data center and Entergy plants",
+       "url": "https://www.google.com/search?q=Entergy+Meta+Louisiana+data+center+gas+plants"
+      },
+      "reply_idea": {
+       "text": "Entergy wants seven new gas plants for Meta's Louisiana data center. Residents could be left paying higher bills for power that a private AI project needs.",
+       "accounts_url": "https://x.com/search?q=Meta+Louisiana+data+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Meta+Louisiana+data+center+gas+plants&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/EFF_photograph_of_NSA%27s_Utah_Data_Center.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/EFF_photograph_of_NSA%27s_Utah_Data_Center.jpg/960px-EFF_photograph_of_NSA%27s_Utah_Data_Center.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=33871035",
+        "source": "openverse",
+        "credit": "EFF photograph of NSA's Utah Data Center by User:ParkerHiggins (Electronic Frontier Foundation) (wikimedia)",
+        "license": "CC0",
+        "query": "data center",
+        "score": 6
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Utah_Data_Center_Panorama.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Utah_Data_Center_Panorama.jpg/960px-Utah_Data_Center_Panorama.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=26167681",
+        "source": "openverse",
+        "credit": "Utah Data Center Panorama by Swilsonmc (wikimedia)",
+        "license": "CC BY-SA 3.0",
+        "query": "data center",
+        "score": 6
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Google_Data_Center%2C_The_Dalles.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Google_Data_Center%2C_The_Dalles.jpg/960px-Google_Data_Center%2C_The_Dalles.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=16564116",
+        "source": "openverse",
+        "credit": "Google Data Center, The Dalles by Visitor7 (wikimedia)",
+        "license": "CC BY-SA 3.0",
+        "query": "data center",
+        "score": 6
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/CAMPUS_-_Military_Data_Center_%2852105738647%29.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/CAMPUS_-_Military_Data_Center_%2852105738647%29.jpg/960px-CAMPUS_-_Military_Data_Center_%2852105738647%29.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=118458679",
+        "source": "openverse",
+        "credit": "CAMPUS - Military Data Center (52105738647) by Kecko from Eastern Switzerland (wikimedia)",
+        "license": "CC BY 2.0",
+        "query": "data center",
+        "score": 6
+       }
+      ]
+     },
+     {
+      "article_id": "314173d4f39dbf75",
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "source": "The Verge",
+      "published_at": "2026-12-17T18:53:08Z",
+      "post": "Viral clips appear to show OpenAI's latest flagship model, GPT-6.3 Astra, guessing PINs, reading lips and rebuilding shredded documents.\n\nMany people would rather keep that kind of information private, and the clips are spreading fast.",
+      "reason": "Privacy fear about a famous AI model, with viral clips people can see for themselves.",
+      "card_text": "Guessing PINs and reading lips",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "OpenAI"
+       },
+       {
+        "source": "openverse",
+        "query": "smartphone privacy"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Viral GPT-6.3 Astra clips on X showing PIN guessing",
+       "url": "https://www.google.com/search?q=GPT-6.3+Astra+viral+clips"
+      },
+      "reply_idea": {
+       "text": "Viral clips show GPT-6.3 Astra guessing PINs, reading lips and rebuilding shredded documents. Many people would rather those details stay private.",
+       "accounts_url": "https://x.com/search?q=GPT-6.3+Astra+privacy+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=GPT-6.3+Astra+privacy&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Dual_SIM_on_modern_smartphone.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Dual_SIM_on_modern_smartphone.png/960px-Dual_SIM_on_modern_smartphone.png",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=134756831",
+        "source": "openverse",
+        "credit": "Dual SIM on modern smartphone by Paowee (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "smartphone privacy",
+        "score": 6
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 36,
+     "cache_creation_input_tokens": 29326,
+     "cache_read_input_tokens": 272841,
+     "output_tokens": 3997,
+     "thinking_tokens": 2781,
+     "cost_usd_equiv": 0.01851171
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "f7603548b4ff6136",
+      "title": "Nothing Joins Smartphone Price Hike Wave, Raises Rates By ₹2,000",
+      "url": "https://inc42.com/buzz/nothing-joins-smartphone-price-hike-wave-raises-rates-by-%e2%82%b92000/",
+      "source": "Inc42",
+      "published_at": "2026-12-17T13:29:03Z",
+      "post": "Nothing is raising the price of its Phone 4a and Phone 4a Pro in India by ₹2,000 from December 23.\n\nXiaomi and Samsung are also revising prices on select devices, adding to a wave of smartphone price hikes.",
+      "reason": "A direct price rise on phones people buy, with rival brands following. Everyday money, clear tension.",
+      "card_text": "+₹2,000 on Nothing Phone 4a in India",
+      "image_url": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Nothing-Phone-ftr-1.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Nothing Technology"
+       },
+       {
+        "source": "openverse",
+        "query": "smartphone"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Nothing India store page showing Phone 4a prices",
+       "url": "https://www.google.com/search?q=Nothing+Phone+4a+price+India"
+      },
+      "reply_idea": {
+       "text": "The ₹2,000 rise applies to every variant of the Phone 4a and Phone 4a Pro from December 23. Xiaomi and Samsung are revising prices on some devices too.",
+       "accounts_url": "https://x.com/search?q=Nothing+Phone+4a+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=Nothing+Phone+4a+price+hike&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Nothing-Tokyo-2024-04-18_070.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Nothing-Tokyo-2024-04-18_070.jpg/960px-Nothing-Tokyo-2024-04-18_070.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Nothing-Tokyo-2024-04-18_070.jpg",
+        "source": "wikimedia",
+        "credit": "RuinDig/Yuki Uchida",
+        "license": "CC BY 4.0",
+        "query": "Nothing Technology",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Nothing-Tokyo-2024-04-18_104.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Nothing-Tokyo-2024-04-18_104.jpg/960px-Nothing-Tokyo-2024-04-18_104.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Nothing-Tokyo-2024-04-18_104.jpg",
+        "source": "wikimedia",
+        "credit": "RuinDig/Yuki Uchida",
+        "license": "CC BY 4.0",
+        "query": "Nothing Technology",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Foldable_Smartphones.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Foldable_Smartphones.jpg/960px-Foldable_Smartphones.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=112715299",
+        "source": "openverse",
+        "credit": "Foldable Smartphones by Ka Kit Pang (wikimedia)",
+        "license": "CC BY 3.0",
+        "query": "smartphone",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Android_Assistant_on_the_Google_Pixel_XL_smartphone_%2829526761674%29.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Android_Assistant_on_the_Google_Pixel_XL_smartphone_%2829526761674%29.jpg/960px-Android_Assistant_on_the_Google_Pixel_XL_smartphone_%2829526761674%29.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=52110130",
+        "source": "openverse",
+        "credit": "File:Android Assistant on the Google Pixel XL smartphone (29526761674).jpg by Maurizio Pesce from Milan, Italia (wikimedia)",
+        "license": "CC BY 2.0",
+        "query": "smartphone",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 24128,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 2479,
+     "thinking_tokens": 2066,
+     "cost_usd_equiv": 0.00607561
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 66,
+   "cache_creation_input_tokens": 73462,
+   "cache_read_input_tokens": 533976,
+   "output_tokens": 10621,
+   "thinking_tokens": 7790,
+   "cost_usd_equiv": 0.03507
+  }
  }
 ]
