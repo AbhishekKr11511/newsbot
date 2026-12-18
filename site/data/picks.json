@@ -24612,5 +24612,324 @@
    "thinking_tokens": 7790,
    "cost_usd_equiv": 0.03507
   }
+ },
+ {
+  "run_at": "2026-12-18T10:30:07Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "777978ef61e6d7c6",
+      "title": "Sony president and CEO says there’s no need to aggressively push PS6 yet, as memory shortages continue to raise costs",
+      "url": "https://www.videogameschronicle.com/news/sony-president-and-ceo-says-theres-no-need-to-aggressively-push-ps6-yet-as-memory-shortages-continue-to-raise-costs/",
+      "source": "VGC",
+      "published_at": "2026-12-18T09:55:17Z",
+      "post": "Sony says there's no need to aggressively push the PS6 yet, as memory shortages keep raising costs.\n\nSony says the PS5 is doing \"very well\" and it will take player feedback into account.",
+      "reason": "Big brands, rising costs and a delayed next console give fans a clear side to take.",
+      "card_text": "Memory shortages keep raising costs",
+      "image_url": "https://www.videogameschronicle.com/files/2024/09/playstation-30th-annivesary-pre-orders.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "PlayStation 5"
+       },
+       {
+        "source": "openverse",
+        "query": "computer memory chips"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Sony's official PlayStation blog or news post on PS5 sales",
+       "url": "https://www.google.com/search?q=Sony+PS5+doing+very+well+Totoki+PS6"
+      },
+      "reply_idea": {
+       "text": "Sony says the PS5 is doing very well, so the PS6 push can wait. Memory shortages are still raising costs, and buyers will feel that in the price.",
+       "accounts_url": "https://x.com/search?q=PS6+Sony+memory+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=PS6+Sony+memory+shortage&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/PlayStation_5_and_DualSense_with_transparent_background.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/PlayStation_5_and_DualSense_with_transparent_background.png/960px-PlayStation_5_and_DualSense_with_transparent_background.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:PlayStation_5_and_DualSense_with_transparent_background.png",
+        "source": "wikimedia",
+        "credit": "Soberian (this retouched file) Osh33m (original photograph)",
+        "license": "CC BY-SA 4.0",
+        "query": "PlayStation 5",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Processor_board_cray-2_hg.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Processor_board_cray-2_hg.jpg/960px-Processor_board_cray-2_hg.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=1135062",
+        "source": "openverse",
+        "credit": "Processor board cray-2 hg by Hannes Grobe & Chresten Wübber, Alfred Wegener Institute for Polar and Marine Research, Bremerhaven, Germany (wikimedia)",
+        "license": "CC BY-SA 2.5",
+        "query": "computer memory chips",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/PlayStation_5_and_DualSense.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/PlayStation_5_and_DualSense.jpg/960px-PlayStation_5_and_DualSense.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:PlayStation_5_and_DualSense.jpg",
+        "source": "wikimedia",
+        "credit": "Osh33m",
+        "license": "CC BY-SA 4.0",
+        "query": "PlayStation 5",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Black_and_white_Playstation_5_base_edition_with_controller.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Black_and_white_Playstation_5_base_edition_with_controller.png/960px-Black_and_white_Playstation_5_base_edition_with_controller.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Black_and_white_Playstation_5_base_edition_with_controller.png",
+        "source": "wikimedia",
+        "credit": "Howardcorn33",
+        "license": "CC0",
+        "query": "PlayStation 5",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "ad60c777588bc05f",
+      "title": "Tabletop Simulator Claims Zero AI Assets Used During 2.0 Review Bomb",
+      "url": "https://insider-gaming.com/tabletop-simulator-claims-zero-ai-assets/",
+      "source": "Insider Gaming",
+      "published_at": "2026-12-17T21:35:13Z",
+      "post": "Tabletop Simulator says it used zero AI assets in its 2.0 update, after the game was review-bombed.\n\nPlayers had been questioning how the update was made, for a game long loved by its fans.",
+      "reason": "AI use in a beloved game and a review bomb make people pick a side fast.",
+      "card_text": "Claims zero AI assets used",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Tabletop Simulator"
+       },
+       {
+        "source": "openverse",
+        "query": "board game table"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Tabletop Simulator Steam reviews page showing the 2.0 review drop",
+       "url": "https://www.google.com/search?q=Tabletop+Simulator+2.0+Steam+reviews"
+      },
+      "reply_idea": {
+       "text": "Tabletop Simulator says zero AI assets were used in 2.0. The review bomb followed players questioning how it was made, for a game long loved by its fans.",
+       "accounts_url": "https://x.com/search?q=Tabletop+Simulator+2.0+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Tabletop+Simulator+2.0+AI&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286160/3c372d9d8ae9289bec354579ef1e4d98b39822fe/header.jpg?t=1797292067",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286160/3c372d9d8ae9289bec354579ef1e4d98b39822fe/header.jpg?t=1797292067",
+        "page_url": "https://store.steampowered.com/app/286160/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Tabletop Simulator",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Civilization_Board_Game_Table.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Civilization_Board_Game_Table.jpg/960px-Civilization_Board_Game_Table.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=18274020",
+        "source": "openverse",
+        "credit": "Civilization Board Game Table by Ervaude (wikimedia)",
+        "license": "CC BY-SA 3.0",
+        "query": "board game table",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286160/ss_203970c1dd0b8985f9f5c59767517bb7144fb6e9.1920x1080.jpg?t=1797292067",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286160/ss_203970c1dd0b8985f9f5c59767517bb7144fb6e9.600x338.jpg?t=1797292067",
+        "page_url": "https://store.steampowered.com/app/286160/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Tabletop Simulator",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Zempl%C3%ADn_Museum_in_Michalovce_-_History_permanent_exhibition_-_West_corner_tower_of_the_manor_house_-_Study_of_count_Alexander_Szt%C3%A1ray%2C_left_side%2C_chess_and_board_game_table.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Zempl%C3%ADn_Museum_in_Michalovce_-_History_permanent_exhibition_-_West_corner_tower_of_the_manor_house_-_Study_of_count_Alexander_Szt%C3%A1ray%2C_left_side%2C_chess_and_board_game_table.jpg/960px-Zempl%C3%ADn_Museum_in_Michalovce_-_History_permanent_exhibition_-_West_corner_tower_of_the_manor_house_-_Study_of_count_Alexander_Szt%C3%A1ray%2C_left_side%2C_chess_and_board_game_table.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=191770077",
+        "source": "openverse",
+        "credit": "Zemplín Museum in Michalovce - History permanent exhibition - West corner tower of the manor house - Study of count Alexander Sztáray, left side, chess and board game table by ZemplinTemplar (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "board game table",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "2c71f010c5810c2f",
+      "title": "Chinese Delta Force players are paying African gamers $154 a month to grind the game for them",
+      "url": "https://www.dexerto.com/gaming/chinese-delta-force-players-are-paying-african-gamers-154-a-month-to-grind-the-game-for-them-3437847/",
+      "source": "Dexerto",
+      "published_at": "2026-12-17T20:38:40Z",
+      "post": "Chinese-owned studios across Africa are reportedly paying young gamers $154 a month to farm Delta Force gear for players in China.\n\nThe arrangement puts paid grinding at the heart of the shooter's loot system.",
+      "reason": "A specific pay figure and paid cheating-style grinding will split players fast.",
+      "card_text": "$154 a month to farm gear",
+      "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/17/Delta-Force-players-in-Africa-1.jpg?width=1080&quality=75&format=auto",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Delta Force"
+       },
+       {
+        "source": "openverse",
+        "query": "gamer headset"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Delta Force Steam store page",
+       "url": "https://www.google.com/search?q=Delta+Force+Steam+store"
+      },
+      "reply_idea": {
+       "text": "Reports say Chinese-owned studios in Africa pay gamers $154 a month to farm Delta Force gear for players in China. Paid grinding sits at the heart of the loot system.",
+       "accounts_url": "https://x.com/search?q=Delta+Force+gear+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Delta+Force+gear+farming+Africa&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/HTC_Vive_at_Bahamut_Gamer_Party_20181216a.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/HTC_Vive_at_Bahamut_Gamer_Party_20181216a.jpg/960px-HTC_Vive_at_Bahamut_Gamer_Party_20181216a.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=75134551",
+        "source": "openverse",
+        "credit": "HTC Vive at Bahamut Gamer Party 20181216a by Solomon203 (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "gamer headset",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2507950/9fc49ea59dfef12281d3c0d5da699f2a2e6dba67/header_alt_assets_17.jpg?t=1797576480",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2507950/9fc49ea59dfef12281d3c0d5da699f2a2e6dba67/header_alt_assets_17.jpg?t=1797576480",
+        "page_url": "https://store.steampowered.com/app/2507950/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Delta Force",
+        "score": 6
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 22984,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 5641,
+     "thinking_tokens": 4567,
+     "cost_usd_equiv": 0.007427810000000001
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 15422,
+     "cache_read_input_tokens": 3246,
+     "output_tokens": 3033,
+     "thinking_tokens": 2900,
+     "cost_usd_equiv": 0.00463356
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "2241c2c0a1022e0b",
+      "title": "TikTok fined $2 billion as EU targets features that keep users scrolling",
+      "url": "https://economictimes.indiatimes.com/tech/technology/tiktok-fined-2-billion-as-eu-targets-features-that-keep-users-scrolling/articleshow/136827251.cms",
+      "source": "ET Tech",
+      "published_at": "2026-12-17T15:52:57Z",
+      "post": "The EU has fined TikTok $2 billion over features that keep users scrolling.\n\nRegulators say TikTok failed to assess the \"serious risks\" its design posed to 189 million users in the bloc, especially teens and vulnerable adults.",
+      "reason": "Huge household app, a record-size fine, and a clear fight over whether endless feeds are harmful by design.",
+      "card_text": "$2 billion fine, 189 million EU users",
+      "image_url": "https://img.etimg.com/photo/msid-136827251,imgsize-3294860.cms",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "TikTok logo"
+       },
+       {
+        "source": "openverse",
+        "query": "person scrolling phone"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "European Commission press release on the TikTok fine",
+       "url": "https://www.google.com/search?q=European+Commission+TikTok+fine+press+release"
+      },
+      "reply_idea": {
+       "text": "The EU's complaint is about how TikTok is built, not what is posted. It says the risks of its design for teens and vulnerable adults were never properly assessed. The fine is $2 billion.",
+       "accounts_url": "https://x.com/search?q=TikTok+EU+fine+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=TikTok+EU+fine+scrolling&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/TikTok_Awards_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/TikTok_Awards_logo.png/960px-TikTok_Awards_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:TikTok_Awards_logo.png",
+        "source": "wikimedia",
+        "credit": "ByteDance",
+        "license": "Public domain",
+        "query": "TikTok logo",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Tiktok_logo_text_White.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Tiktok_logo_text_White.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Tiktok_logo_text_White.jpg",
+        "source": "wikimedia",
+        "credit": "ByteDance",
+        "license": "Public domain",
+        "query": "TikTok logo",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/TikTok_Awards_2021_%28Brasil%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c2/TikTok_Awards_2021_%28Brasil%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:TikTok_Awards_2021_(Brasil).png",
+        "source": "wikimedia",
+        "credit": "TikTok",
+        "license": "Public domain",
+        "query": "TikTok logo",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 23757,
+     "cache_read_input_tokens": 3171,
+     "output_tokens": 2463,
+     "thinking_tokens": 2044,
+     "cost_usd_equiv": 0.00601481
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 62163,
+   "cache_read_input_tokens": 7448,
+   "output_tokens": 11137,
+   "thinking_tokens": 9511,
+   "cost_usd_equiv": 0.018076
+  }
  }
 ]

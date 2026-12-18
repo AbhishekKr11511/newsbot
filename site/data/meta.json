@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-18T02:34:07Z",
+ "last_run_at": "2026-12-18T10:30:07Z",
  "categories": [
   {
    "id": "gaming",
@@ -14,12 +14,7 @@
    "name": "Trending for everyone"
   }
  ],
- "feed_errors": [
-  "Windows Central: ConnectionError: HTTPSConnectionPool(host='www.windowscentral.com', port=443): Max retries exceeded with url: /feeds/all (Caused by NameResolutionError(\"HTTPSConnection(host='www.windowscentral.com', port=443): Failed to resolve 'www.windowscentral.com' ([Errno 8] nodename nor servname provided, or not known)\"))",
-  "Reuters Gaming: ReadTimeout: HTTPSConnectionPool(host='news.google.com', port=443): Read timed out. (read timeout=15)",
-  "GameSpot: TimeoutError: feed download took too long",
-  "Reuters Business: ReadTimeout: HTTPSConnectionPool(host='news.google.com', port=443): Read timed out. (read timeout=15)"
- ],
+ "feed_errors": [],
  "card": {
   "handle": "@nomicsexpress",
   "tagline": ""
