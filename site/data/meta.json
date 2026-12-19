@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-19T02:31:55Z",
+ "last_run_at": "2026-12-19T10:30:07Z",
  "categories": [
   {
    "id": "gaming",
@@ -14,13 +14,7 @@
    "name": "Trending for everyone"
   }
  ],
- "feed_errors": [
-  "Reuters Technology: ReadTimeout: HTTPSConnectionPool(host='news.google.com', port=443): Read timed out. (read timeout=15)",
-  "BBC Technology: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-  "Insider Gaming: ReadTimeout: HTTPSConnectionPool(host='insider-gaming.com', port=443): Read timed out. (read timeout=15)",
-  "Reuters World: ReadTimeout: HTTPSConnectionPool(host='news.google.com', port=443): Read timed out. (read timeout=15)",
-  "AP Business: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
- ],
+ "feed_errors": [],
  "card": {
   "handle": "@nomicsexpress",
   "tagline": ""

@@ -25535,5 +25535,333 @@
    "thinking_tokens": 6222,
    "cost_usd_equiv": 0.011955
   }
+ },
+ {
+  "run_at": "2026-12-19T10:30:07Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "77b835d8704a9da8",
+      "title": "Crusader Kings developer Paradox Interactive reportedly introduces generative AI mandate to its developers amidst fan backlash",
+      "url": "https://www.eurogamer.net/paradox-interactive-ai-mandate-amidst-fan-backlash",
+      "source": "Eurogamer",
+      "published_at": "2026-12-18T16:52:20Z",
+      "post": "Paradox Interactive, the studio behind Crusader Kings, reportedly now requires its developers to use generative AI for future work.\n\nIt follows fans spotting AI use in a recent DLC, and the move is drawing backlash.",
+      "reason": "Big studio, AI mandate for staff, and fans already angry over AI in a DLC.",
+      "card_text": "Generative AI mandate for developers",
+      "image_url": "https://assetsio.gnwcdn.com/crusader-kings-3-legends-of-the-dead.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Crusader Kings III"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Paradox Interactive"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Paradox official post or forum thread on its AI use",
+       "url": "https://www.google.com/search?q=Paradox+Interactive+generative+AI+DLC"
+      },
+      "reply_idea": {
+       "text": "Staff were reportedly told genAI use is a \"company direction\", not a \"personal choice\". Fans had already found AI in a recent Crusader Kings DLC.",
+       "accounts_url": "https://x.com/search?q=Paradox+generative+AI+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Paradox+generative+AI+mandate&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158310/8a7e814d13f8e73c0d40471f585ece908f9be282/header.jpg?t=1797612368",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158310/8a7e814d13f8e73c0d40471f585ece908f9be282/header.jpg?t=1797612368",
+        "page_url": "https://store.steampowered.com/app/1158310/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Crusader Kings III",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/E3_2011_-_Paradox_Interactive_booth_%285822671244%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/E3_2011_-_Paradox_Interactive_booth_%285822671244%29.jpg/960px-E3_2011_-_Paradox_Interactive_booth_%285822671244%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:E3_2011_-_Paradox_Interactive_booth_(5822671244).jpg",
+        "source": "wikimedia",
+        "credit": "The Conmunity - Pop Culture Geek from Los Angeles, CA, USA",
+        "license": "CC BY 2.0",
+        "query": "Paradox Interactive",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158310/5a5cc7c6cb732c954fb004bc13f5f82d99653825/ss_5a5cc7c6cb732c954fb004bc13f5f82d99653825.1920x1080.jpg?t=1797612368",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158310/5a5cc7c6cb732c954fb004bc13f5f82d99653825/ss_5a5cc7c6cb732c954fb004bc13f5f82d99653825.600x338.jpg?t=1797612368",
+        "page_url": "https://store.steampowered.com/app/1158310/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Crusader Kings III",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/E3_2011_-_Paradox_Interactive_booth_%285822671036%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/E3_2011_-_Paradox_Interactive_booth_%285822671036%29.jpg/960px-E3_2011_-_Paradox_Interactive_booth_%285822671036%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:E3_2011_-_Paradox_Interactive_booth_(5822671036).jpg",
+        "source": "wikimedia",
+        "credit": "The Conmunity - Pop Culture Geek from Los Angeles, CA, USA",
+        "license": "CC BY 2.0",
+        "query": "Paradox Interactive",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "f8ea4c4bb41cc3d5",
+      "title": "Physical Media Sales Are the Highest They've Been in Years Amid PlayStation's Decision to Kill Discs in 2028",
+      "url": "https://www.ign.com/articles/physical-media-sales-are-the-highest-theyve-been-in-years-amid-playstations-decision-to-kill-discs-in-2028",
+      "source": "IGN",
+      "published_at": "2026-12-18T22:41:12Z",
+      "post": "Sales of physical media like vinyl, CDs and DVDs are at their highest in years.\n\nIt comes as Sony plans to kill physical PlayStation game discs in 2028, and gamers are giving the company some side-eye.",
+      "reason": "Everyday consumers fight over owning discs versus downloads; PlayStation is a household name.",
+      "card_text": "Sony kills game discs in 2028",
+      "image_url": "https://assets-prd.ignimgs.com/2026/07/31/gettyimages-2186493403-1785487186283.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "PlayStation 5"
+       },
+       {
+        "source": "openverse",
+        "query": "vinyl records"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Sony's official announcement on ending physical game discs",
+       "url": "https://www.google.com/search?q=PlayStation+disc+phase+out+2028+announcement"
+      },
+      "reply_idea": {
+       "text": "Vinyl, CDs and DVDs are all selling more while Sony plans to end game discs in 2028. Owning a physical copy versus a download is the real divide here.",
+       "accounts_url": "https://x.com/search?q=PlayStation+discs+2028+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=PlayStation+discs+2028&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Vinyl_record_LP_10inch.JPG",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Vinyl_record_LP_10inch.JPG/960px-Vinyl_record_LP_10inch.JPG",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=2247321",
+        "source": "openverse",
+        "credit": "Vinyl record LP 10inch by 能無しさん (wikimedia)",
+        "license": "CC BY-SA 3.0",
+        "query": "vinyl records",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Vinyl_records_single.JPG",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Vinyl_records_single.JPG/960px-Vinyl_records_single.JPG",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=2247284",
+        "source": "openverse",
+        "credit": "Vinyl records single by 能無しさん (wikimedia)",
+        "license": "CC BY-SA 3.0",
+        "query": "vinyl records",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Vinyl_record_close_up.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Vinyl_record_close_up.jpg/960px-Vinyl_record_close_up.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=32710034",
+        "source": "openverse",
+        "credit": "Vinyl record close up by ProtoplasmaKid (wikimedia)",
+        "license": "CC BY-SA 3.0",
+        "query": "vinyl records",
+        "score": 9
+       },
+       {
+        "url": "https://cdn.stocksnap.io/img-thumbs/960w/0NOS06CDVI.jpg",
+        "thumb": "https://cdn.stocksnap.io/img-thumbs/960w/0NOS06CDVI.jpg",
+        "page_url": "https://stocksnap.io/photo/vinyl-record-0NOS06CDVI",
+        "source": "openverse",
+        "credit": "Vinyl Record by Skitter Photo (stocksnap)",
+        "license": "CC0",
+        "query": "vinyl records",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "b38a3d61589969cd",
+      "title": "Steam Goes Down Globally as Winter Sale Kicks Off",
+      "url": "https://insider-gaming.com/steam-down-globally-winter-sale-starts/",
+      "source": "Insider Gaming",
+      "published_at": "2026-12-18T22:46:25Z",
+      "post": "Steam has gone down globally just as its huge Winter Sale kicks off.\n\nThe outage could affect potentially millions of users at the very start of the sale.",
+      "reason": "Affects millions of PC players at once during the biggest sale, so almost everyone feels it.",
+      "card_text": "Steam offline as Winter Sale starts",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Valve Corporation"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Steam server status page during the outage",
+       "url": "https://www.google.com/search?q=Steam+server+status"
+      },
+      "reply_idea": {
+       "text": "Steam went down globally right as the Winter Sale started, affecting potentially millions of users. One platform carries a lot of PC gaming.",
+       "accounts_url": "https://x.com/search?q=Steam+down+Winter+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Steam+down+Winter+Sale&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Valve_Lobby_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Valve_Lobby_2016.jpg/960px-Valve_Lobby_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Valve_Lobby_2016.jpg",
+        "source": "wikimedia",
+        "credit": "Tim Eulitz",
+        "license": "CC BY 4.0",
+        "query": "Valve Corporation",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Valve_Software_%283080615755%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Valve_Software_%283080615755%29.jpg/960px-Valve_Software_%283080615755%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Valve_Software_(3080615755).jpg",
+        "source": "wikimedia",
+        "credit": "Long Zheng from Melbourne, Australia",
+        "license": "CC BY-SA 2.0",
+        "query": "Valve Corporation",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Valve_valve_%283081454798%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Valve_valve_%283081454798%29.jpg/960px-Valve_valve_%283081454798%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Valve_valve_(3081454798).jpg",
+        "source": "wikimedia",
+        "credit": "Long Zheng from Melbourne, Australia",
+        "license": "CC BY-SA 2.0",
+        "query": "Valve Corporation",
+        "score": 6
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 22910,
+     "cache_read_input_tokens": 0,
+     "output_tokens": 5281,
+     "thinking_tokens": 4276,
+     "cost_usd_equiv": 0.0072227
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 15890,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 3830,
+     "thinking_tokens": 3686,
+     "cost_usd_equiv": 0.00510351
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "3d0677e5a9280abf",
+      "title": "Flat owners complain about 'unfair' service charges",
+      "url": "https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "published_at": "2026-12-19T07:12:39Z",
+      "post": "A UK flat owner says she has been handed a backdated service charge bill of more than £4,000.\n\nFlat owners are complaining that service charges are 'unfair'.",
+      "reason": "Everyday home bill shock with a specific £4,000 figure and a clear 'unfair' fight.",
+      "card_text": "Backdated bill: over £4,000",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/54bc/live/7de02660-f875-11f1-8602-43a0ec90194e.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "openverse",
+        "query": "apartment block"
+       }
+      ],
+      "screenshot_idea": null,
+      "reply_idea": {
+       "text": "A backdated bill of over £4,000 is a big hit for any household already dealing with the cost of living. Service charges like this need clear, checkable figures.",
+       "accounts_url": "https://x.com/search?q=service+charge+unfair+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=service+charge+unfair+flat&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Apartment_block_in_Kharkiv_damaged_during_Russian_invasion.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Apartment_block_in_Kharkiv_damaged_during_Russian_invasion.jpg/960px-Apartment_block_in_Kharkiv_damaged_during_Russian_invasion.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=115597164",
+        "source": "openverse",
+        "credit": "Apartment block in Kharkiv damaged during Russian invasion by State Emergency Service of Ukraine (wikimedia)",
+        "license": "CC BY 4.0",
+        "query": "apartment block",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Petr%C5%BEalka_apartment_blocks_in_Bratislava.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Petr%C5%BEalka_apartment_blocks_in_Bratislava.jpg/960px-Petr%C5%BEalka_apartment_blocks_in_Bratislava.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=220811",
+        "source": "openverse",
+        "credit": "File:Petržalka apartment blocks in Bratislava.jpg by unknown (wikimedia)",
+        "license": "CC BY-SA 2.5",
+        "query": "apartment block",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Apartment_block_in_Kharkiv_damaged_during_Russian_invasion_%28cropped%29.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Apartment_block_in_Kharkiv_damaged_during_Russian_invasion_%28cropped%29.jpg/960px-Apartment_block_in_Kharkiv_damaged_during_Russian_invasion_%28cropped%29.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=115899014",
+        "source": "openverse",
+        "credit": "Apartment block in Kharkiv damaged during Russian invasion (cropped) by State Emergency Service of Ukraine (wikimedia)",
+        "license": "CC BY 4.0",
+        "query": "apartment block",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Flag-raising_square_of_Beijing_Asian_Games_Village_and_Huiyuan_Apartments_Block_K_%2820231110125432%29.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Flag-raising_square_of_Beijing_Asian_Games_Village_and_Huiyuan_Apartments_Block_K_%2820231110125432%29.jpg/960px-Flag-raising_square_of_Beijing_Asian_Games_Village_and_Huiyuan_Apartments_Block_K_%2820231110125432%29.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=140524750",
+        "source": "openverse",
+        "credit": "Flag-raising square of Beijing Asian Games Village and Huiyuan Apartments Block K (20231110125432) by N509FZ (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "apartment block",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 20571,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 2217,
+     "thinking_tokens": 1908,
+     "cost_usd_equiv": 0.00523321
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 59371,
+   "cache_read_input_tokens": 2062,
+   "output_tokens": 11328,
+   "thinking_tokens": 9870,
+   "cost_usd_equiv": 0.017559
+  }
  }
 ]
