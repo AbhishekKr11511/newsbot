@@ -25455,5 +25455,85 @@
    "thinking_tokens": 1919,
    "cost_usd_equiv": 0.007724
   }
+ },
+ {
+  "run_at": "2026-12-19T02:31:55Z",
+  "categories": {
+   "gaming": {
+    "status": "curation_failed",
+    "error": "claude CLI error: API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)",
+    "picks": [],
+    "usage": null
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 4,
+     "cache_creation_input_tokens": 15889,
+     "cache_read_input_tokens": 17951,
+     "output_tokens": 4544,
+     "thinking_tokens": 4387,
+     "cost_usd_equiv": 0.00595371
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "ad4acc08893b50a9",
+      "title": "WhatsApp rolls out SIM binding in India, warns users about service deactivation",
+      "url": "https://www.livemint.com/technology/whatsapp-rolls-out-sim-binding-in-india-warns-users-about-service-deactivation-11797611613857.html",
+      "source": "Mint Technology",
+      "published_at": "2026-12-18T16:33:33Z",
+      "post": "WhatsApp is rolling out SIM binding in India and warning users that their service could be deactivated.\n\nSIM binding ties the app to the SIM card in your phone, so a SIM change could cut off access.",
+      "reason": "Affects every WhatsApp user in India, with a deactivation warning and a rule change people can't avoid.",
+      "card_text": "SIM binding and deactivation warning",
+      "image_url": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech1_1734536428801_1734536438047.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "WhatsApp"
+       },
+       {
+        "source": "openverse",
+        "query": "smartphone SIM card"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "WhatsApp help page on SIM binding in India",
+       "url": "https://www.google.com/search?q=WhatsApp+SIM+binding+India"
+      },
+      "reply_idea": {
+       "text": "SIM binding ties WhatsApp to the SIM in your phone. If you swap SIMs or use a second number, check the warning before the app gets deactivated.",
+       "accounts_url": "https://x.com/search?q=WhatsApp+SIM+binding+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=WhatsApp+SIM+binding+India&f=top"
+      },
+      "images": []
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 24381,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 2230,
+     "thinking_tokens": 1835,
+     "cost_usd_equiv": 0.00600171
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 40270,
+   "cache_read_input_tokens": 18982,
+   "output_tokens": 6774,
+   "thinking_tokens": 6222,
+   "cost_usd_equiv": 0.011955
+  }
  }
 ]
