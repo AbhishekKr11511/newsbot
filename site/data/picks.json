@@ -25863,5 +25863,268 @@
    "thinking_tokens": 9870,
    "cost_usd_equiv": 0.017559
   }
+ },
+ {
+  "run_at": "2026-12-19T14:30:05Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "79824bef8ce44143",
+      "title": "BioShock co-creator Ken Levine reckons AI can remove \"incredibly tedious steps\" of game dev, but is less interested in the tech as a creative tool",
+      "url": "https://www.eurogamer.net/bioshock-ken-levine-ai-remove-tedious-steps",
+      "source": "Eurogamer",
+      "published_at": "2026-12-18T20:01:20Z",
+      "post": "RGG Studio boss Masayoshi Yokoyama says he won't change Like a Dragon to cater to its growing female fanbase.\n\nHe also said it would be \"fine\" if those fans left.",
+      "reason": "Direct insult to a growing fanbase from a named studio head; split reaction guaranteed.",
+      "card_text": "\"fine\" if they all left",
+      "image_url": "https://assetsio.gnwcdn.com/JUDAS---Geoff-Plays-Ken-Levine's-New-Game-in-Boston-0-6-screenshot.png?width=690&quality=85&format=jpg&auto=webp",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Like a Dragon"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Masayoshi Yokoyama"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Eurogamer article with Yokoyama quote on female fans",
+       "url": "https://www.google.com/search?q=Yokoyama+Like+a+Dragon+female+fans+fine"
+      },
+      "reply_idea": {
+       "text": "The studio head is effectively saying the series won't adapt for a growing part of its audience. Fans will argue whether that's a principled stance or a dismissal.",
+       "accounts_url": "https://x.com/search?q=Like+a+Dragon+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Like+a+Dragon+Yokoyama+female+fans&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2072450/header.jpg?t=1797348813",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2072450/header.jpg?t=1797348813",
+        "page_url": "https://store.steampowered.com/app/2072450/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Like a Dragon",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Vanishing_Point_Maiden_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Vanishing_Point_Maiden_2022.jpg/960px-Vanishing_Point_Maiden_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Vanishing_Point_Maiden_2022.jpg",
+        "source": "wikimedia",
+        "credit": "Nadaraikon",
+        "license": "CC BY-SA 3.0",
+        "query": "Masayoshi Yokoyama",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2072450/ss_9b4b2dcd253762e5c7fd5dc620bc57d342bbada5.1920x1080.jpg?t=1797348813",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2072450/ss_9b4b2dcd253762e5c7fd5dc620bc57d342bbada5.600x338.jpg?t=1797348813",
+        "page_url": "https://store.steampowered.com/app/2072450/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Like a Dragon",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "c2d54f8d402a90d7",
+      "title": "'We messed something up,' Epic says, as it removes Palworld from its store just 3 days after launch and cancels a planned Fortnite crossover",
+      "url": "https://www.pcgamer.com/software/platforms/we-messed-something-up-epic-says-as-it-removes-palworld-from-its-store-just-3-days-after-launch-and-cancels-a-planned-fortnite-crossover/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-18T18:10:17Z",
+      "post": "Epic Games' updated Fortnite terms make parents responsible for all use of their kids' accounts.\n\nThat covers purchases, including accounts made later.",
+      "reason": "Parents paying for kids' purchases is a money issue most families feel directly.",
+      "card_text": "Parents responsible for kids' account use",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/ZrV4Hm6F2BXLbVX54J3eTh-1920-80.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Epic Games"
+       },
+       {
+        "source": "steam",
+        "query": "Fortnite"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Epic Games updated terms of service page",
+       "url": "https://www.google.com/search?q=Epic+Games+terms+of+service+update+parents+responsible"
+      },
+      "reply_idea": {
+       "text": "Epic's new terms cover purchases and accounts made later, so parents are responsible even for accounts they didn't set up. Worth reading before it applies.",
+       "accounts_url": "https://x.com/search?q=Fortnite+terms+parents+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Fortnite+terms+parents+responsible&f=top"
+      },
+      "images": []
+     },
+     {
+      "article_id": "a11f207ae86d0962",
+      "title": "Nintendo Finally Cracks Down on Slop as Professor Layton Embraces It",
+      "url": "https://www.polygon.com/switchboard-nintendo-eshop-ai-slop-professor-layton/",
+      "source": "Polygon",
+      "published_at": "2026-12-19T12:00:17Z",
+      "post": "Nintendo has issued strict new eShop guidelines cracking down on AI slop, meaning low-quality AI-made content.\n\nMeanwhile, Level-5's Professor Layton and the New World of Steam embraces AI.",
+      "reason": "Nintendo banning AI slop while a Professor Layton game embraces AI splits fans on AI.",
+      "card_text": "Strict new eShop guidelines on AI",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/nintendoswitch2_professor_layton_and_the_new_world_of_steam_screenshot-4.png",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Professor Layton and the New World of Steam"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Nintendo"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Nintendo eShop guidelines page on AI content",
+       "url": "https://www.google.com/search?q=Nintendo+eShop+guidelines+AI+slop"
+      },
+      "reply_idea": {
+       "text": "Nintendo is drawing a line on AI slop in the eShop, but Level-5's Professor Layton game embraces AI. Players will argue about where that line should sit.",
+       "accounts_url": "https://x.com/search?q=Nintendo+AI+slop+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Nintendo+AI+slop+eShop+Professor+Layton&f=top"
+      },
+      "images": []
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 20663,
+     "cache_read_input_tokens": 0,
+     "output_tokens": 4638,
+     "thinking_tokens": 3590,
+     "cost_usd_equiv": 0.006451800000000001
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "8d3409219d68d699",
+      "title": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQS3U5U2U0TmN1ZXVMVjNOZHBrbEE3dWY3SDNaSHUwSGlSN2JrQkFPWFBtbURjZ0UtSUp5TVh6QlplZk92SnFGZHNubHJ2eE04WHl6aWRaZm9TeUVsVkhjQ1ptUXJwN2trcDR3QVJSXzljdDltV2xDdmFZSkYzcmkwa1I0TTNMc1FIOFVwZjY5U3U5S0ZkOTFrM1h3aS01N3BqRTB5T182VERqQi1uckNYaXZLU2VMejVXNmNFd1FWOE5sSG90RmM0emEyWW1IQ00?oc=5",
+      "source": "Reuters Technology",
+      "published_at": "2026-12-19T09:00:32Z",
+      "post": "Young people fear AI is taking their jobs, and Reuters says mounting evidence suggests they're right.\n\nWhether AI is already cutting into jobs is now the question for anyone starting a career.",
+      "reason": "Jobs fear is personal for every reader, and the headline says the evidence is piling up.",
+      "card_text": "Mounting evidence suggests they're right",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "openverse",
+        "query": "young job seekers"
+       }
+      ],
+      "screenshot_idea": null,
+      "reply_idea": {
+       "text": "Reuters reports mounting evidence behind young people's fears about AI and jobs. The argument now is less about whether the fear is real and more about what is already happening.",
+       "accounts_url": "https://x.com/search?q=young+people+AI+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=young+people+AI+jobs&f=top"
+      },
+      "images": []
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 15980,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 5041,
+     "thinking_tokens": 4111,
+     "cost_usd_equiv": 0.005727010000000001
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "5c8afc6285fe681e",
+      "title": "NCPCR Proposes Age-Based Restrictions On Social Media, Gaming Platforms",
+      "url": "https://inc42.com/buzz/ncpcr-proposes-age-based-restrictions-on-social-media-gaming-platforms/",
+      "source": "Inc42",
+      "published_at": "2026-12-19T12:24:00Z",
+      "post": "India's child rights body NCPCR has proposed age-based limits on children's access to social media and gaming platforms.\n\nThe proposal puts online games in the same debate as social media.",
+      "reason": "Affects every family in India and puts kids' gaming in the same fight as social media.",
+      "card_text": "Age limits for social media and gaming",
+      "image_url": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/social-media-ban-featured.png",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "openverse",
+        "query": "kids playing video game"
+       },
+       {
+        "source": "openverse",
+        "query": "child using smartphone"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "NCPCR official website page with the proposed guidelines",
+       "url": "https://www.google.com/search?q=NCPCR+guidelines+children+social+media+gaming"
+      },
+      "reply_idea": {
+       "text": "The NCPCR proposal names gaming platforms, not just social media. Parents and gamers will want to know exactly which games and ages it would cover.",
+       "accounts_url": "https://x.com/search?q=NCPCR+social+media+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=NCPCR+social+media+gaming+age&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Smartphone_Generataion.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Smartphone_Generataion.jpg/960px-Smartphone_Generataion.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=64758740",
+        "source": "openverse",
+        "credit": "Smartphone Generataion by Jaskarn SH SD (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "child using smartphone",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Smartphone_as_Child_Toy.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Smartphone_as_Child_Toy.png/960px-Smartphone_as_Child_Toy.png",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=27994684",
+        "source": "openverse",
+        "credit": "File:Smartphone as Child Toy.png by Intel Free Press (wikimedia)",
+        "license": "CC BY-SA 2.0",
+        "query": "child using smartphone",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 19138,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 3114,
+     "thinking_tokens": 2756,
+     "cost_usd_equiv": 0.00539511
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 55781,
+   "cache_read_input_tokens": 2062,
+   "output_tokens": 12793,
+   "thinking_tokens": 10457,
+   "cost_usd_equiv": 0.017574
+  }
  }
 ]
