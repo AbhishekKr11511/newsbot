@@ -26239,5 +26239,321 @@
    "thinking_tokens": 2879,
    "cost_usd_equiv": 0.010544
   }
+ },
+ {
+  "run_at": "2026-12-20T10:40:41Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "bead9eed8559dd34",
+      "title": "Pokémon Free-To-Play Game Officially Shutting Down in 2027",
+      "url": "https://www.polygon.com/pokemon-unite-shutting-down-2027/",
+      "source": "Polygon",
+      "published_at": "2026-12-20T02:15:16Z",
+      "post": "Pokémon Unite, the free MOBA, will shut down in March 2027, The Pokémon Company has confirmed.\n\nIt ends on Android, iOS and Nintendo Switch, a reminder that free-to-play games can close on a set date.",
+      "reason": "Pokémon is a huge name, and a shutdown means something taken away from players.",
+      "card_text": "Shuts down March 2027",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/pokemon_unite_-_team_up-_take_down-_-_screenshot_1.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Pokémon Unite"
+       },
+       {
+        "source": "wikimedia",
+        "query": "The Pokémon Company"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Official Pokémon Unite end-of-service notice",
+       "url": "https://www.google.com/search?q=Pok%C3%A9mon+Unite+end+of+service+2027"
+      },
+      "reply_idea": {
+       "text": "Pokémon Unite shuts down in March 2027 on Android, iOS and Switch. It's a reminder that free-to-play games can disappear on a set date.",
+       "accounts_url": "https://x.com/search?q=Pokemon+Unite+shutdown+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Pokemon+Unite+shutdown&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Entrance_of_The_Pok%C3%A9mon_Company_in_Tokyo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Entrance_of_The_Pok%C3%A9mon_Company_in_Tokyo.jpg/960px-Entrance_of_The_Pok%C3%A9mon_Company_in_Tokyo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Entrance_of_The_Pok%C3%A9mon_Company_in_Tokyo.jpg",
+        "source": "wikimedia",
+        "credit": "Syced",
+        "license": "CC BY-SA 4.0",
+        "query": "The Pokémon Company",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Logo_of_The_Pok%C3%A9mon_Company.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/55/Logo_of_The_Pok%C3%A9mon_Company.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Logo_of_The_Pok%C3%A9mon_Company.jpg",
+        "source": "wikimedia",
+        "credit": "w:The Pokémon Company",
+        "license": "Public domain",
+        "query": "The Pokémon Company",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Pok%C3%A9mon_RB_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Pok%C3%A9mon_RB_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Pok%C3%A9mon_RB_logo.png",
+        "source": "wikimedia",
+        "credit": "{{en:Game Freak}}, {{en:Nintendo}}, {{en:The Pokémon Company}}",
+        "license": "Public domain",
+        "query": "The Pokémon Company",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Pok%C3%A9mon_GS_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Pok%C3%A9mon_GS_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Pok%C3%A9mon_GS_logo.png",
+        "source": "wikimedia",
+        "credit": "Game Freak, Nintendo, The Pokémon Company",
+        "license": "Public domain",
+        "query": "The Pokémon Company",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "a6525c827fb2a4c4",
+      "title": "Indie dev quitting games after ChatGPT used to clone his game in 20 minutes",
+      "url": "https://www.dexerto.com/gaming/indie-dev-quitting-games-after-chatgpt-used-to-clone-his-game-in-20-minutes-3438299/",
+      "source": "Dexerto",
+      "published_at": "2026-12-20T10:35:19Z",
+      "post": "Indie developer Rozz Games says he will quit game development after ChatGPT was used to clone his game in 20 minutes.\n\nThe copy of SPGP Super Polygon Grand Prix was posted on GitHub for free.",
+      "reason": "AI copying an indie game in minutes and giving it away free is a fight over creators' work.",
+      "card_text": "Cloned in 20 minutes",
+      "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/20/Steam-Racer-game.jpg?width=1080&quality=75&format=auto",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "ChatGPT"
+       },
+       {
+        "source": "openverse",
+        "query": "indie game developer desk"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "GitHub page where the cloned SPGP game was posted",
+       "url": "https://www.google.com/search?q=SPGP+Super+Polygon+Grand+Prix+GitHub"
+      },
+      "reply_idea": {
+       "text": "Rozz Games says a ChatGPT clone of SPGP took 20 minutes and was posted free on GitHub. The question is what protection indie developers have when their game can be copied this fast.",
+       "accounts_url": "https://x.com/search?q=Rozz+Games+ChatGPT+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Rozz+Games+ChatGPT+clone&f=top"
+      },
+      "images": []
+     },
+     {
+      "article_id": "9414a79709a1d13b",
+      "title": "The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead",
+      "url": "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-19T22:50:57Z",
+      "post": "Xbox and Skydance have announced a new Halo movie and a Warcraft TV series.\n\nThe Halo show and Warcraft movie both went nowhere before, so the two formats are being swapped.",
+      "reason": "Two big franchises, past flops, and a swap fans will argue about.",
+      "card_text": "\"Just swap 'em around\"",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/cQ6vjk2kxQg9PjYKnYoLVV-1920-80.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Halo: The Master Chief Collection"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Warcraft"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Skydance Media"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Xbox announcement of the Halo movie and Warcraft series",
+       "url": "https://www.google.com/search?q=Xbox+Skydance+Halo+movie+Warcraft+series"
+      },
+      "reply_idea": {
+       "text": "Xbox's expanded Skydance deal gives Halo a first feature film and Warcraft a TV series. Earlier attempts at both went nowhere, so the swap is what people will debate.",
+       "accounts_url": "https://x.com/search?q=Halo+movie+Warcraft+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Halo+movie+Warcraft+series&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/976730/header.jpg?t=1791569963",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/976730/header.jpg?t=1791569963",
+        "page_url": "https://store.steampowered.com/app/976730/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Halo: The Master Chief Collection",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Day_3_at_NYCC_2015_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Day_3_at_NYCC_2015_10.jpg/960px-Day_3_at_NYCC_2015_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Day_3_at_NYCC_2015_10.jpg",
+        "source": "wikimedia",
+        "credit": "LostplanetKD73",
+        "license": "CC0",
+        "query": "Warcraft",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/976730/ss_ce40a85f9f7f3fa0f620a87f8919f3212ab8e46e.1920x1080.jpg?t=1791569963",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/976730/ss_ce40a85f9f7f3fa0f620a87f8919f3212ab8e46e.600x338.jpg?t=1791569963",
+        "page_url": "https://store.steampowered.com/app/976730/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Halo: The Master Chief Collection",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Warcraft_Wiki_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/59/Warcraft_Wiki_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Warcraft_Wiki_logo.png",
+        "source": "wikimedia",
+        "credit": "Warcraft Wiki community",
+        "license": "CC BY-SA 4.0",
+        "query": "Warcraft",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 14903,
+     "cache_read_input_tokens": 0,
+     "output_tokens": 5360,
+     "thinking_tokens": 4248,
+     "cost_usd_equiv": 0.0056608000000000006
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 11945,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 2695,
+     "thinking_tokens": 2548,
+     "cost_usd_equiv": 0.0037470100000000003
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "4c839b1315795563",
+      "title": "Iran bans sale of GTA 6 over violence and nudity",
+      "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published_at": "2026-12-20T09:37:08Z",
+      "post": "Iran's gaming regulator has banned the sale of GTA 6.\n\nIt says the game has violence, nudity and \"unconventional relationships\" unsuitable for children.",
+      "reason": "Huge brand plus a government ban, which splits people on censorship and adult choice.",
+      "card_text": "\"Unconventional relationships\"",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb19/live/fd3fb1c0-fc4c-11f1-83aa-1be806eb3ef7.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Grand Theft Auto"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Rockstar Games"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Iran"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Rockstar's official GTA 6 page",
+       "url": "https://www.google.com/search?q=GTA+6+official+Rockstar+Games+site"
+      },
+      "reply_idea": {
+       "text": "The regulator's concerns are violence, nudity and \"unconventional relationships\" being unsuitable for children. The real debate is whether a government should decide what adults can play.",
+       "accounts_url": "https://x.com/search?q=GTA+6+Iran+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=GTA+6+Iran+ban&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+        "page_url": "https://store.steampowered.com/app/3240220/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Grand Theft Auto",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Rockstar_Games_buses_at_E3_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Rockstar_Games_buses_at_E3_2005.jpg/960px-Rockstar_Games_buses_at_E3_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Rockstar_Games_buses_at_E3_2005.jpg",
+        "source": "wikimedia",
+        "credit": "Cian Ginty",
+        "license": "Attribution",
+        "query": "Rockstar Games",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Shahbanu_of_Iran.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Shahbanu_of_Iran.jpg/960px-Shahbanu_of_Iran.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Shahbanu_of_Iran.jpg",
+        "source": "wikimedia",
+        "credit": "Ghazarians",
+        "license": "Public domain",
+        "query": "Iran",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/d61184a98c1cf2db2b08b2999c04b0519e3615bb/ss_d61184a98c1cf2db2b08b2999c04b0519e3615bb.1920x1080.jpg?t=1781187782",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/d61184a98c1cf2db2b08b2999c04b0519e3615bb/ss_d61184a98c1cf2db2b08b2999c04b0519e3615bb.600x338.jpg?t=1781187782",
+        "page_url": "https://store.steampowered.com/app/3240220/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Grand Theft Auto",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 20575,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 1897,
+     "thinking_tokens": 1497,
+     "cost_usd_equiv": 0.0050740099999999995
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 47423,
+   "cache_read_input_tokens": 2062,
+   "output_tokens": 9952,
+   "thinking_tokens": 8293,
+   "cost_usd_equiv": 0.014482
+  }
  }
 ]

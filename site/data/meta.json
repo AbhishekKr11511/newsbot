@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-19T18:34:00Z",
+ "last_run_at": "2026-12-20T10:40:41Z",
  "categories": [
   {
    "id": "gaming",
@@ -15,8 +15,7 @@
   }
  ],
  "feed_errors": [
-  "Windows Central: ReadTimeout: HTTPSConnectionPool(host='www.windowscentral.com', port=443): Read timed out. (read timeout=15)",
-  "Reuters India Tech: ReadTimeout: HTTPSConnectionPool(host='news.google.com', port=443): Read timed out. (read timeout=15)"
+  "IGN: ReadTimeout: HTTPSConnectionPool(host='feeds.feedburner.com', port=443): Read timed out. (read timeout=15)"
  ],
  "card": {
   "handle": "@nomicsexpress",
