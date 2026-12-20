@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-19T14:30:05Z",
+ "last_run_at": "2026-12-19T18:34:00Z",
  "categories": [
   {
    "id": "gaming",
@@ -14,7 +14,10 @@
    "name": "Trending for everyone"
   }
  ],
- "feed_errors": [],
+ "feed_errors": [
+  "Windows Central: ReadTimeout: HTTPSConnectionPool(host='www.windowscentral.com', port=443): Read timed out. (read timeout=15)",
+  "Reuters India Tech: ReadTimeout: HTTPSConnectionPool(host='news.google.com', port=443): Read timed out. (read timeout=15)"
+ ],
  "card": {
   "handle": "@nomicsexpress",
   "tagline": ""

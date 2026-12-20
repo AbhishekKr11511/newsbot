@@ -26126,5 +26126,118 @@
    "thinking_tokens": 10457,
    "cost_usd_equiv": 0.017574
   }
+ },
+ {
+  "run_at": "2026-12-19T18:34:00Z",
+  "categories": {
+   "gaming": {
+    "status": "curation_failed",
+    "error": "claude CLI timed out after 300s",
+    "picks": [],
+    "usage": null
+   },
+   "tech-ai": {
+    "status": "curation_failed",
+    "error": "claude CLI timed out after 300s",
+    "picks": [],
+    "usage": null
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "b1d65b80abd56523",
+      "title": "Govt to call Meta over WhatsApp cutting off rival AI agents amid Muse launch: Vaishnaw",
+      "url": "https://yourstory.com/2026/12/govt-to-call-meta-over-whatsapp-cutting-off-rival-ai-agents-amid-muse-launch-vaishnaw",
+      "source": "YourStory",
+      "published_at": "2026-12-19T05:45:24Z",
+      "post": "Meta has started deactivating third-party AI assistants on WhatsApp, and India's government says it will call the company over it.\n\nThe cut-offs began December 14, two days before Meta launched its own AI assistant, Muse, on WhatsApp in India.",
+      "reason": "Huge app, government involved, and Meta's own AI launched right after rivals were cut off.",
+      "card_text": "Two days before Muse launch",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "WhatsApp"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Meta Platforms"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "WhatsApp Business Solution terms page on third-party AI providers",
+       "url": "https://www.google.com/search?q=WhatsApp+Business+Solution+terms+third-party+AI+providers"
+      },
+      "reply_idea": {
+       "text": "Third-party AI assistants were cut off on WhatsApp from December 14, two days before Meta launched its own Muse assistant in India. The government says it will call Meta over it.",
+       "accounts_url": "https://x.com/search?q=WhatsApp+Muse+AI+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=WhatsApp+Muse+AI+third-party&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/WhatsApp_-_27476653873.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/WhatsApp_-_27476653873.jpg/960px-WhatsApp_-_27476653873.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:WhatsApp_-_27476653873.jpg",
+        "source": "wikimedia",
+        "credit": "microsiervos",
+        "license": "CC BY 2.0",
+        "query": "WhatsApp",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Bienvenidos_a_WhatsApp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Bienvenidos_a_WhatsApp.jpg/960px-Bienvenidos_a_WhatsApp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Bienvenidos_a_WhatsApp.jpg",
+        "source": "wikimedia",
+        "credit": "microsiervos",
+        "license": "CC BY 2.0",
+        "query": "WhatsApp",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/WhatsApp_icon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d9/WhatsApp_icon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:WhatsApp_icon.jpg",
+        "source": "wikimedia",
+        "credit": "microsiervos",
+        "license": "CC BY 2.0",
+        "query": "WhatsApp",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Message_apps.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/32/Message_apps.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Message_apps.jpg",
+        "source": "wikimedia",
+        "credit": "microsiervos",
+        "license": "CC BY 2.0",
+        "query": "WhatsApp",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 6,
+     "cache_creation_input_tokens": 41666,
+     "cache_read_input_tokens": 20833,
+     "output_tokens": 3316,
+     "thinking_tokens": 2879,
+     "cost_usd_equiv": 0.010543630000000002
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 41666,
+   "cache_read_input_tokens": 20833,
+   "output_tokens": 3316,
+   "thinking_tokens": 2879,
+   "cost_usd_equiv": 0.010544
+  }
  }
 ]
