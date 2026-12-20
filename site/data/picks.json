@@ -26555,5 +26555,472 @@
    "thinking_tokens": 8293,
    "cost_usd_equiv": 0.014482
   }
+ },
+ {
+  "run_at": "2026-12-20T14:42:05Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "994c83d0b62bca1f",
+      "title": "Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after former Epic exec calls critics \"the low IQ crowd\"",
+      "url": "https://www.eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq",
+      "source": "Eurogamer",
+      "published_at": "2026-12-20T13:56:10Z",
+      "post": "Epic Games CEO Tim Sweeney says Kotaku's AI advice to game developers will \"lead to their ruin.\"\n\nIt follows a former Epic executive calling critics of the company's chief creative officer \"the low IQ crowd.\"",
+      "reason": "Epic's CEO attacking a major outlet, plus an insult aimed at critics, invites people to pick sides.",
+      "card_text": "\"Lead to their ruin\"",
+      "image_url": "https://assetsio.gnwcdn.com/fortnite-runners-keyart-webheader.jpeg?width=690&quality=85&format=jpg&auto=webp",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Tim Sweeney"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Epic Games"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Kotaku article with its AI advice for developers",
+       "url": "https://www.google.com/search?q=Kotaku+AI+advice+game+developers+Sweeney"
+      },
+      "reply_idea": {
+       "text": "Sweeney's \"ruin\" line is a response to Kotaku's AI advice for developers. Read the original piece before deciding who has the better argument.",
+       "accounts_url": "https://x.com/search?q=Tim+Sweeney+Kotaku+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Tim+Sweeney+Kotaku+AI&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Tim_Sweeney%2C_GDCA_2017_%28portrait_crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Tim_Sweeney%2C_GDCA_2017_%28portrait_crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Tim_Sweeney,_GDCA_2017_(portrait_crop).jpg",
+        "source": "wikimedia",
+        "credit": "Official GDC",
+        "license": "CC BY 2.0",
+        "query": "Tim Sweeney",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Tim_sweeney_GDCA_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/37/Tim_sweeney_GDCA_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Tim_sweeney_GDCA_2017.jpg",
+        "source": "wikimedia",
+        "credit": "Official GDC",
+        "license": "CC BY 2.0",
+        "query": "Tim Sweeney",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Tim_Sweeney.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Tim_Sweeney.jpg/960px-Tim_Sweeney.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Tim_Sweeney.jpg",
+        "source": "wikimedia",
+        "credit": "Yibingg",
+        "license": "CC BY-SA 4.0",
+        "query": "Tim Sweeney",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Tim_Sweeney_and_Cliff_Bleszisnki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Tim_Sweeney_and_Cliff_Bleszisnki.jpg/960px-Tim_Sweeney_and_Cliff_Bleszisnki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Tim_Sweeney_and_Cliff_Bleszisnki.jpg",
+        "source": "wikimedia",
+        "credit": "Microsoft Corporation",
+        "license": "CC BY-SA 4.0",
+        "query": "Tim Sweeney",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "7689e6831e455879",
+      "title": "Like a Dragon boss says he's \"truly sorry\" for upsetting fans, but the series will keep making games for \"grown men\"",
+      "url": "https://www.eurogamer.net/like-a-dragon-yokoyama-apology-female-fans",
+      "source": "Eurogamer",
+      "published_at": "2026-12-20T11:57:30Z",
+      "post": "RGG Studio head Masayoshi Yokoyama says he is \"truly sorry\" for upsetting fans.\n\nHe still says the series will keep making games for \"grown men\" after his comments about Like a Dragon's female players.",
+      "reason": "An apology that keeps the same target gives fans a clear side to take.",
+      "card_text": "\"Truly sorry\" but still for \"grown men\"",
+      "image_url": "https://assetsio.gnwcdn.com/like-a-dragon-infinite-wealth-ichiban-celebrating-passing-exam.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Like a Dragon"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Yakuza series"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Yokoyama's apology post from the RGG Studio channel",
+       "url": "https://www.google.com/search?q=RGG+Studio+Yokoyama+apology"
+      },
+      "reply_idea": {
+       "text": "Yokoyama apologised for upsetting fans but kept the \"grown men\" target. Is an apology without a change in direction enough? That is the argument.",
+       "accounts_url": "https://x.com/search?q=Like+a+Dragon+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Like+a+Dragon+Yokoyama+apology&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2072450/header.jpg?t=1797348813",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2072450/header.jpg?t=1797348813",
+        "page_url": "https://store.steampowered.com/app/2072450/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Like a Dragon",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2072450/ss_9b4b2dcd253762e5c7fd5dc620bc57d342bbada5.1920x1080.jpg?t=1797348813",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2072450/ss_9b4b2dcd253762e5c7fd5dc620bc57d342bbada5.600x338.jpg?t=1797348813",
+        "page_url": "https://store.steampowered.com/app/2072450/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Like a Dragon",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "f6b24f2ac66bb2c5",
+      "title": "Sony Just Gave Us the Best Christmas Present: No PS6",
+      "url": "https://www.polygon.com/patch-notes-ps6-sony-delay-holiday-2026/",
+      "source": "Polygon",
+      "published_at": "2026-12-20T13:00:17Z",
+      "post": "Sony says PlayStation 6 is not launching in 2027, and next-gen is not a priority for the company.\n\nPolygon calls the news a relief, a view not every player will share.",
+      "reason": "A console delay touches every PlayStation owner who pays for games.",
+      "card_text": "PS6 not launching in 2027",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22014577/hhargreaves_201103_ecl1040_ps5_detail_26377.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "PlayStation 5"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Sony Interactive Entertainment"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Sony's official statement on PS6 timing",
+       "url": "https://www.google.com/search?q=Sony+PS6+not+2027+statement"
+      },
+      "reply_idea": {
+       "text": "Sony says PS6 is not launching in 2027 and next-gen is not a priority. Is a longer PS5 life a win for players or a sign of a slowdown? That is the argument.",
+       "accounts_url": "https://x.com/search?q=PS6+2027+Sony+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=PS6+2027+Sony&f=top"
+      },
+      "images": []
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 15013,
+     "cache_read_input_tokens": 0,
+     "output_tokens": 4281,
+     "thinking_tokens": 3208,
+     "cost_usd_equiv": 0.0051433
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "a064e7997338f178",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "TechCrunch",
+      "published_at": "2026-12-19T20:05:57Z",
+      "post": "Anthropic is restricting some AI research, and says it expects the move to be unpopular.\n\nSome are asking whether it's about safety or about slowing down competitors.",
+      "reason": "Pits safety against competitive motives, and Anthropic itself predicts backlash.",
+      "card_text": "\"We expect this approach to be unpopular.\"",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Anthropic"
+       },
+       {
+        "source": "openverse",
+        "query": "AI research laboratory"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Anthropic's official post announcing the research restriction",
+       "url": "https://www.google.com/search?q=Anthropic+restricts+AI+research+unpopular"
+      },
+      "reply_idea": {
+       "text": "Anthropic says it expects this to be unpopular. Fair enough, but the real question is whether a safety reason and a competitive reason can both be true at once.",
+       "accounts_url": "https://x.com/search?q=Anthropic+restricting+research+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Anthropic+restricting+research+kneecap&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Summit_supercomputer_%2844552257460%29.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Summit_supercomputer_%2844552257460%29.jpg/960px-Summit_supercomputer_%2844552257460%29.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=90681285",
+        "source": "openverse",
+        "credit": "Summit supercomputer (44552257460) by Oak Ridge National Laboratory (wikimedia)",
+        "license": "CC BY 2.0",
+        "query": "AI research laboratory",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Summit_supercomputer_%2844552255940%29.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Summit_supercomputer_%2844552255940%29.jpg/960px-Summit_supercomputer_%2844552255940%29.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=90681286",
+        "source": "openverse",
+        "credit": "Summit supercomputer (44552255940) by Oak Ridge National Laboratory (wikimedia)",
+        "license": "CC BY 2.0",
+        "query": "AI research laboratory",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/ORNL_Launches_Summit_Supercomputer_%2831430047007%29.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/ORNL_Launches_Summit_Supercomputer_%2831430047007%29.jpg/960px-ORNL_Launches_Summit_Supercomputer_%2831430047007%29.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=90681301",
+        "source": "openverse",
+        "credit": "ORNL Launches Summit Supercomputer (31430047007) by Oak Ridge National Laboratory (wikimedia)",
+        "license": "CC BY 2.0",
+        "query": "AI research laboratory",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Data_flock_%28faces%29_by_Philipp_Schmitt_%26_AT%26T_Laboratories_Cambridge.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Data_flock_%28faces%29_by_Philipp_Schmitt_%26_AT%26T_Laboratories_Cambridge.jpg/960px-Data_flock_%28faces%29_by_Philipp_Schmitt_%26_AT%26T_Laboratories_Cambridge.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=130959994",
+        "source": "openverse",
+        "credit": "Data flock (faces) by Philipp Schmitt & AT&T Laboratories Cambridge by Philipp Schmitt and AT&T Laboratories Cambridge (wikimedia)",
+        "license": "CC BY 4.0",
+        "query": "AI research laboratory",
+        "score": 6
+       }
+      ]
+     },
+     {
+      "article_id": "c42d35410246bad7",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "source": "The Verge",
+      "published_at": "2026-12-20T11:59:15Z",
+      "post": "OpenAI says it has solved one of the Millennium Prize problems, maths' toughest open challenges.\n\nIt is not verified yet, but it adds to a growing run of AI maths achievements.",
+      "reason": "Famous lab claims a huge maths win that experts have failed to crack for decades.",
+      "card_text": "Millennium Prize problem claimed solved",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "OpenAI"
+       },
+       {
+        "source": "openverse",
+        "query": "mathematics chalkboard equations"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "OpenAI's post claiming the Millennium Prize problem result",
+       "url": "https://www.google.com/search?q=OpenAI+Millennium+Prize+problem+solved"
+      },
+      "reply_idea": {
+       "text": "Millennium Prize problems carry a $1 million prize and have stood for decades. The claim still needs verification by mathematicians before it counts as solved.",
+       "accounts_url": "https://x.com/search?q=OpenAI+Millennium+Prize+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=OpenAI+Millennium+Prize+problem&f=top"
+      },
+      "images": []
+     },
+     {
+      "article_id": "ec58ed4a7e9cc211",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "TechCrunch",
+      "published_at": "2026-12-19T20:43:28Z",
+      "post": "An FAA air traffic controller says the agency's rushed AI rollout has left colleagues \"confused and frustrated.\"\n\nThe whistleblower says the SMART AI system was brought in too hastily.",
+      "reason": "AI in air traffic control raises safety fears and a whistleblower is speaking out.",
+      "card_text": "\"Confused and frustrated\"",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Federal Aviation Administration"
+       },
+       {
+        "source": "openverse",
+        "query": "air traffic control tower"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "FAA page describing its SMART air traffic AI system",
+       "url": "https://www.google.com/search?q=FAA+SMART+system+air+traffic+controllers+AI"
+      },
+      "reply_idea": {
+       "text": "Air traffic controllers say the AI tool was rolled out too fast and is leaving them confused. When safety-critical jobs are involved, that is a fair question to ask.",
+       "accounts_url": "https://x.com/search?q=FAA+SMART+AI+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=FAA+SMART+AI+air+traffic+controllers&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Angel_Peak_FAA_Radar_Site_-_Dec_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Angel_Peak_FAA_Radar_Site_-_Dec_2018.jpg/960px-Angel_Peak_FAA_Radar_Site_-_Dec_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Angel_Peak_FAA_Radar_Site_-_Dec_2018.jpg",
+        "source": "wikimedia",
+        "credit": "Noah Wulf",
+        "license": "CC BY-SA 4.0",
+        "query": "Federal Aviation Administration",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Bishop_International_Airport_Air_Traffic_Control_Tower.JPG",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Bishop_International_Airport_Air_Traffic_Control_Tower.JPG/960px-Bishop_International_Airport_Air_Traffic_Control_Tower.JPG",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=17950848",
+        "source": "openverse",
+        "credit": "Bishop International Airport Air Traffic Control Tower by TomCat4680 (wikimedia)",
+        "license": "CC BY-SA 3.0",
+        "query": "air traffic control tower",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/GENERAL_VIEW%2C_LOOKING_NORTHEAST_-_Federal_Aviation_Administration_Records_Center%2C_300_West_King_Street%2C_Martinsburg%2C_Berkeley_County%2C_WV_HABS_WVA%2C2-MART%2C3-1.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/GENERAL_VIEW%2C_LOOKING_NORTHEAST_-_Federal_Aviation_Administration_Records_Center%2C_300_West_King_Street%2C_Martinsburg%2C_Berkeley_County%2C_WV_HABS_WVA%2C2-MART%2C3-1.tif/lossy-page1-960px-GENERAL_VIEW%2C_LOOKING_NORTHEAST_-_Federal_Aviation_Administration_Records_Center%2C_300_West_King_Street%2C_Martinsburg%2C_Berkeley_County%2C_WV_HABS_WVA%2C2-MART%2C3-1.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:GENERAL_VIEW,_LOOKING_NORTHEAST_-_Federal_Aviation_Administration_Records_Center,_300_West_King_Street,_Martinsburg,_Berkeley_County,_WV_HABS_WVA,2-MART,3-1.tif",
+        "source": "wikimedia",
+        "credit": "Wikimedia Commons",
+        "license": "Public domain",
+        "query": "Federal Aviation Administration",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/IND_FAA_air_traffic_control_tower.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/IND_FAA_air_traffic_control_tower.jpg/960px-IND_FAA_air_traffic_control_tower.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=179584577",
+        "source": "openverse",
+        "credit": "IND FAA air traffic control tower by AVA Navigate (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "air traffic control tower",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 11556,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 3075,
+     "thinking_tokens": 2038,
+     "cost_usd_equiv": 0.00385921
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "92e45c53925ee5ae",
+      "title": "Higher taxes, redistribution only viable answer to AI job displacement: Microsoft AI CEO Mustafa Suleyman",
+      "url": "https://www.livemint.com/technology/higher-taxes-redistribution-only-viable-answer-to-ai-job-displacement-microsoft-ai-ceo-mustafa-suleyman-11797737380213.html",
+      "source": "Mint Technology",
+      "published_at": "2026-12-20T03:29:39Z",
+      "post": "Microsoft AI CEO Mustafa Suleyman says AI will cause \"massive displacement\" of jobs in the coming years.\n\nHe says higher taxes to redistribute wealth are the \"only answer,\" and argues a universal basic income could ease the suffering.",
+      "reason": "Named tech boss, everyone's job at stake, and a clear tax-versus-jobs argument people will take sides on.",
+      "card_text": "\"Massive displacement\" of jobs",
+      "image_url": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech4_1734536476058_1734536482186.png",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Mustafa Suleyman"
+       },
+       {
+        "source": "openverse",
+        "query": "office workers"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Mint article with Suleyman's job displacement and tax quotes",
+       "url": "https://www.google.com/search?q=Mustafa+Suleyman+AI+job+displacement+higher+taxes+universal+basic+income"
+      },
+      "reply_idea": {
+       "text": "Suleyman, who leads Microsoft AI, calls job displacement \"massive\" and says higher taxes to redistribute wealth are the \"only answer.\" Is that the fix, or a bigger problem?",
+       "accounts_url": "https://x.com/search?q=Suleyman+AI+job+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=Suleyman+AI+job+displacement+taxes&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Mustafa_Suleyman_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Mustafa_Suleyman_photo.jpg/960px-Mustafa_Suleyman_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Mustafa_Suleyman_photo.jpg",
+        "source": "wikimedia",
+        "credit": "Christopher Wilson",
+        "license": "CC BY-SA 4.0",
+        "query": "Mustafa Suleyman",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Office_Worker_with_Two_Monitors.JPG",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Office_Worker_with_Two_Monitors.JPG/960px-Office_Worker_with_Two_Monitors.JPG",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=5461453",
+        "source": "openverse",
+        "credit": "Office Worker with Two Monitors by MrChrome at English Wikipedia (wikimedia)",
+        "license": "CC BY 3.0",
+        "query": "office workers",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Mustafa_Suleyman_%2829099346447%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Mustafa_Suleyman_%2829099346447%29.jpg/960px-Mustafa_Suleyman_%2829099346447%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Mustafa_Suleyman_(29099346447).jpg",
+        "source": "wikimedia",
+        "credit": "Joi Ito from Cambridge, MA, USA",
+        "license": "CC BY 2.0",
+        "query": "Mustafa Suleyman",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Japanese_office_workers_taking_a_break_to_watch_the_new_era_name_being_announced_on_TV.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Japanese_office_workers_taking_a_break_to_watch_the_new_era_name_being_announced_on_TV.jpg/960px-Japanese_office_workers_taking_a_break_to_watch_the_new_era_name_being_announced_on_TV.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=77702248",
+        "source": "openverse",
+        "credit": "Japanese office workers taking a break to watch the new era name being announced on TV by Syced (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "office workers",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 19640,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 2034,
+     "thinking_tokens": 1571,
+     "cost_usd_equiv": 0.00495551
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 46209,
+   "cache_read_input_tokens": 2062,
+   "output_tokens": 9390,
+   "thinking_tokens": 6817,
+   "cost_usd_equiv": 0.013958
+  }
  }
 ]
