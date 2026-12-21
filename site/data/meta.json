@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-20T14:42:05Z",
+ "last_run_at": "2026-12-20T18:38:22Z",
  "categories": [
   {
    "id": "gaming",
@@ -15,7 +15,14 @@
   }
  ],
  "feed_errors": [
-  "BBC Technology: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  "Reuters Media: ConnectionError: HTTPSConnectionPool(host='news.google.com', port=443): Read timed out.",
+  "AP Technology: ReadTimeout: HTTPSConnectionPool(host='news.google.com', port=443): Read timed out. (read timeout=15)",
+  "TechCrunch: TimeoutError: feed download took too long",
+  "IGN: ConnectionError: HTTPSConnectionPool(host='feeds.feedburner.com', port=443): Read timed out.",
+  "Polygon: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+  "Skill Up: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+  "ET Tech: TimeoutError: feed download took too long",
+  "AP Business: ReadTimeout: HTTPSConnectionPool(host='news.google.com', port=443): Read timed out. (read timeout=15)"
  ],
  "card": {
   "handle": "@nomicsexpress",
