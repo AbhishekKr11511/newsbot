@@ -27579,5 +27579,523 @@
    "thinking_tokens": 9639,
    "cost_usd_equiv": 0.017798
   }
+ },
+ {
+  "run_at": "2026-12-22T06:33:48Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "97d28316f04af911",
+      "title": "Hype Video About The Power Of AI To Make Video Games Accused Of Ripping Off Concept Art: ‘It’s Purely Human Plagiarism’",
+      "url": "https://kotaku.com/hype-video-about-the-power-of-ai-to-make-video-games-accused-of-ripping-off-concept-art-its-purely-human-plagiarism-2001011747",
+      "source": "Kotaku",
+      "published_at": "2026-12-21T20:30:16Z",
+      "post": "Higgsfield AI's promo video about AI making video games is accused of copying concept art.\n\nThe art looks very similar to the horror thriller Dark Days, and critics call it \"purely human plagiarism.\"",
+      "reason": "AI plus accusations of stolen artist work is a fight both gamers and artists will pick sides in.",
+      "card_text": "\"It's purely human plagiarism\"",
+      "image_url": "https://kotaku.com/app/uploads/2026/12/copies.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Higgsfield AI"
+       },
+       {
+        "source": "openverse",
+        "query": "concept art"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Higgsfield AI promo video next to Dark Days art",
+       "url": "https://www.google.com/search?q=Higgsfield+AI+promo+video+Dark+Days+concept+art"
+      },
+      "reply_idea": {
+       "text": "The promo sells AI as a tool for making games, but critics say its art looks very similar to Dark Days, a horror thriller. The original artists deserve a clear answer.",
+       "accounts_url": "https://x.com/search?q=Higgsfield+AI+plagiarism+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Higgsfield+AI+plagiarism+Dark+Days&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Ryan_Hofmann_%282026%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Ryan_Hofmann_%282026%29.png/960px-Ryan_Hofmann_%282026%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Ryan_Hofmann_(2026).png",
+        "source": "wikimedia",
+        "credit": "Joshbiever",
+        "license": "CC BY-SA 4.0",
+        "query": "Higgsfield AI",
+        "score": 6
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/The_Temple_-_Lovecraftian_Concept_Art_by_Mihail_Bila.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/The_Temple_-_Lovecraftian_Concept_Art_by_Mihail_Bila.jpg/960px-The_Temple_-_Lovecraftian_Concept_Art_by_Mihail_Bila.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=51285167",
+        "source": "openverse",
+        "credit": "The Temple - Lovecraftian Concept Art by Mihail Bila by Mihail Bila (MCrassus Art) (wikimedia)",
+        "license": "CC BY-SA 3.0",
+        "query": "concept art",
+        "score": 6
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Outer_Wilds_%22Travellers%22_concept_art.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Outer_Wilds_%22Travellers%22_concept_art.jpg/960px-Outer_Wilds_%22Travellers%22_concept_art.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=38849984",
+        "source": "openverse",
+        "credit": "Outer Wilds 'Travellers' concept art by Alex Beachum, creator of Outer Wilds (wikimedia)",
+        "license": "CC BY-SA 3.0",
+        "query": "concept art",
+        "score": 6
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Celia-hovering-airship_mango_concept-art_02.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Celia-hovering-airship_mango_concept-art_02.png/960px-Celia-hovering-airship_mango_concept-art_02.png",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=22506887",
+        "source": "openverse",
+        "credit": "File:Celia-hovering-airship mango concept-art 02.png by David Revoy / Blender Foundation (wikimedia)",
+        "license": "CC BY 3.0",
+        "query": "concept art",
+        "score": 6
+       }
+      ]
+     },
+     {
+      "article_id": "21b1d3cfddef117a",
+      "title": "IO Interactive confirms that its First Light sequel won't be related to Robert Pattinson's James Bond films: 'They're two completely different things'",
+      "url": "https://www.pcgamer.com/games/action/io-interactive-confirms-that-its-first-light-sequel-wont-be-related-to-robert-pattinsons-james-bond-films-theyre-two-completely-different-things/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-21T15:29:37Z",
+      "post": "Epic Games CEO Tim Sweeney is explaining his stance on AI after being accused of a double standard.\n\nCritics point out that you can't train AI on Fortnite, yet Epic makes Fortnite using trained AIs.",
+      "reason": "A famous CEO caught on a clear contradiction about AI, which people love to argue over.",
+      "card_text": "Can't train AI on Fortnite, yet uses it",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/wS4KMNcsxWsU3iiBDQEUbS-1920-80.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Tim Sweeney"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Fortnite"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Tim Sweeney's post on AI training and Fortnite",
+       "url": "https://www.google.com/search?q=Tim+Sweeney+AI+Fortnite+training+post"
+      },
+      "reply_idea": {
+       "text": "Epic's rule is that Fortnite can't be used to train AI, but Epic makes Fortnite with trained AI tools. Where should the line be for Epic?",
+       "accounts_url": "https://x.com/search?q=Tim+Sweeney+AI+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Tim+Sweeney+AI+hypocrisy+Fortnite&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Tim_Sweeney%2C_GDCA_2017_%28portrait_crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Tim_Sweeney%2C_GDCA_2017_%28portrait_crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Tim_Sweeney,_GDCA_2017_(portrait_crop).jpg",
+        "source": "wikimedia",
+        "credit": "Official GDC",
+        "license": "CC BY 2.0",
+        "query": "Tim Sweeney",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Tim_sweeney_GDCA_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/37/Tim_sweeney_GDCA_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Tim_sweeney_GDCA_2017.jpg",
+        "source": "wikimedia",
+        "credit": "Official GDC",
+        "license": "CC BY 2.0",
+        "query": "Tim Sweeney",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Tim_Sweeney.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Tim_Sweeney.jpg/960px-Tim_Sweeney.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Tim_Sweeney.jpg",
+        "source": "wikimedia",
+        "credit": "Yibingg",
+        "license": "CC BY-SA 4.0",
+        "query": "Tim Sweeney",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Tim_Sweeney_and_Cliff_Bleszisnki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Tim_Sweeney_and_Cliff_Bleszisnki.jpg/960px-Tim_Sweeney_and_Cliff_Bleszisnki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Tim_Sweeney_and_Cliff_Bleszisnki.jpg",
+        "source": "wikimedia",
+        "credit": "Microsoft Corporation",
+        "license": "CC BY-SA 4.0",
+        "query": "Tim Sweeney",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "75d3eb8724b07d35",
+      "title": "BioShock Creator Says AI Has No Idea What Fun Is But Is Useful For Some Elements Of Game Development",
+      "url": "https://www.gamespot.com/articles/bioshock-creator-says-ai-has-no-idea-what-fun-is-but-is-useful-for-some-elements-of-game-development/",
+      "source": "GameSpot",
+      "published_at": "2026-12-21T15:41:19Z",
+      "post": "AMD has reportedly cancelled a planned December price rise on its graphics cards.\n\nThe increase is being pushed to the new year, and it is reportedly going to be even bigger.",
+      "reason": "Gamers are already angry about GPU prices, and a bigger rise next year is a direct money hit.",
+      "card_text": "Price rise delayed to a bigger 2027 jump",
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/judasimage.png?w=300",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Advanced Micro Devices"
+       },
+       {
+        "source": "openverse",
+        "query": "graphics card"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Current AMD GPU prices on a retailer page",
+       "url": "https://www.google.com/search?q=AMD+Radeon+GPU+price+increase+2027"
+      },
+      "reply_idea": {
+       "text": "Reports say AMD's planned December GPU price rise is being moved into 2027 as an even bigger increase. Gamers who wanted to upgrade now face a tighter window.",
+       "accounts_url": "https://x.com/search?q=AMD+GPU+price+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=AMD+GPU+price+hike+2027&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/2485_Augustine_Drive_headquarters_in_Santa_Clara%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/2485_Augustine_Drive_headquarters_in_Santa_Clara%2C_California.jpg/960px-2485_Augustine_Drive_headquarters_in_Santa_Clara%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:2485_Augustine_Drive_headquarters_in_Santa_Clara,_California.jpg",
+        "source": "wikimedia",
+        "credit": "Coolcaesar",
+        "license": "CC BY-SA 4.0",
+        "query": "Advanced Micro Devices",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Nubus_graphics_card.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Nubus_graphics_card.jpg/960px-Nubus_graphics_card.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=603847",
+        "source": "openverse",
+        "credit": "Nubus graphics card by unknown (wikimedia)",
+        "license": "CC BY-SA 2.5",
+        "query": "graphics card",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/KL_Advanced_Micro_Devices_AM9080.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/KL_Advanced_Micro_Devices_AM9080.jpg/960px-KL_Advanced_Micro_Devices_AM9080.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:KL_Advanced_Micro_Devices_AM9080.jpg",
+        "source": "wikimedia",
+        "credit": "Konstantin Lanzet",
+        "license": "CC BY-SA 3.0",
+        "query": "Advanced Micro Devices",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/ASUS_GTX-650_Ti_TOP_Cu-II_PCI_Express_3.0_x16_graphics_card.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/ASUS_GTX-650_Ti_TOP_Cu-II_PCI_Express_3.0_x16_graphics_card.jpg/960px-ASUS_GTX-650_Ti_TOP_Cu-II_PCI_Express_3.0_x16_graphics_card.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=39533096",
+        "source": "openverse",
+        "credit": "ASUS GTX-650 Ti TOP Cu-II PCI Express 3.0 x16 graphics card by Dsimic (wikimedia)",
+        "license": "CC BY-SA 3.0",
+        "query": "graphics card",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 22361,
+     "cache_read_input_tokens": 0,
+     "output_tokens": 6723,
+     "thinking_tokens": 5626,
+     "cost_usd_equiv": 0.0078339
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "56fbc8fb16a5474b",
+      "title": "Anthropic expects self-improving AI to arrive by next summer, FT reports",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWUk2My1xWGlLUG1Pdmc5d3VpcjhKc25WZ1padk12dGhPS3dRczFoWXVFYlVJd18ycVdkbnE1cW95WFY3b3NjaGpRbzdPaWxFTFdFMHFObGk3eTc1SXpveldLUUItTFZNQ2c0enNPakxQdFdiVFRRYmo0MVA1cU5jazFwMWdES2ZZVFBuWFRhOEVmVVVLSGZ4dXFKOGpyQ3A4RE5PdjdueXZTckVWWmpBSldtOHF6UQ?oc=5",
+      "source": "Reuters Technology",
+      "published_at": "2026-12-22T05:19:44Z",
+      "post": "Anthropic expects self-improving AI to arrive by next summer, according to the Financial Times.\n\nThe company has also unveiled new safeguards to curb AI autonomy and self-improvement.",
+      "reason": "Big AI name, a dated prediction about AI improving itself, and a safety push that invites debate.",
+      "card_text": "Self-improving AI expected by next summer",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Anthropic"
+       },
+       {
+        "source": "openverse",
+        "query": "artificial intelligence robot"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Anthropic's announcement page on new safeguards for AI autonomy",
+       "url": "https://www.google.com/search?q=Anthropic+safeguards+AI+autonomy+self-improvement"
+      },
+      "reply_idea": {
+       "text": "The FT reports Anthropic expects self-improving AI by next summer. Anthropic has also unveiled safeguards to curb AI autonomy. Whether those keep pace is what people will argue about.",
+       "accounts_url": "https://x.com/search?q=Anthropic+self-improving+AI%2C+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Anthropic+self-improving+AI%2C+Anthropic+safeguards&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Anthropic_Logo_2.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/da/Anthropic_Logo_2.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Anthropic_Logo_2.webp",
+        "source": "wikimedia",
+        "credit": "https://brandfetch.com/anthropic.com?view=library&library=default&collection=logos&asset=idBLFXf2oS",
+        "license": "CC0",
+        "query": "Anthropic",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854098999333%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854098999333%29.jpg/960px-Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854098999333%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._(54098999333).jpg",
+        "source": "wikimedia",
+        "credit": "Department for Science, Innovation and Technology",
+        "license": "CC BY 2.0",
+        "query": "Anthropic",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/K-9_the_Robot_Dog_%28408727662%29.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/K-9_the_Robot_Dog_%28408727662%29.jpg/960px-K-9_the_Robot_Dog_%28408727662%29.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=3301252",
+        "source": "openverse",
+        "credit": "K-9 the Robot Dog (408727662) by Michael Surran (wikimedia)",
+        "license": "CC BY-SA 2.0",
+        "query": "artificial intelligence robot",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "70e02b673f88e76d",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "source": "TechCrunch",
+      "published_at": "2026-12-21T21:55:48Z",
+      "post": "Microsoft CEO Satya Nadella says AI labs created a cybersecurity crisis and are now cashing in on it.\n\nHe made the case in a personal blog essay, calling it an \"ever-increasing tax\" created by new AI models.",
+      "reason": "A famous CEO attacking the AI labs that are his industry's biggest names.",
+      "card_text": "\"Ever-increasing tax\" from new AI models",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Satya Nadella"
+       },
+       {
+        "source": "openverse",
+        "query": "cybersecurity"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Satya Nadella's personal blog essay on AI labs and cybersecurity",
+       "url": "https://www.google.com/search?q=Satya+Nadella+blog+essay+AI+labs+cybersecurity"
+      },
+      "reply_idea": {
+       "text": "Nadella's essay says AI labs created the cybersecurity crisis and are cashing in on it. The fight is over who should carry the cost of the security problems AI brings.",
+       "accounts_url": "https://x.com/search?q=Nadella+AI+labs+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Nadella+AI+labs+cybersecurity%2C+Nadella+ever-increasing+tax&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/MS-Exec-Nadella-Satya-2017-08-31-22_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/MS-Exec-Nadella-Satya-2017-08-31-22_%28cropped%29.jpg/960px-MS-Exec-Nadella-Satya-2017-08-31-22_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:MS-Exec-Nadella-Satya-2017-08-31-22_(cropped).jpg",
+        "source": "wikimedia",
+        "credit": "Brian Smale and Microsoft",
+        "license": "CC BY-SA 4.0",
+        "query": "Satya Nadella",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Satya_Nadella_Talking.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/03/Satya_Nadella_Talking.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Satya_Nadella_Talking.jpg",
+        "source": "wikimedia",
+        "credit": "Richard Morgenstein",
+        "license": "CC BY-SA 4.0",
+        "query": "Satya Nadella",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Cybersecurity_court_document_and_gavel.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Cybersecurity_court_document_and_gavel.jpg/960px-Cybersecurity_court_document_and_gavel.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=173287805",
+        "source": "openverse",
+        "credit": "Cybersecurity court document and gavel by Nick Youngson (wikimedia)",
+        "license": "CC BY-SA 3.0",
+        "query": "cybersecurity",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Comodo_Cybersecurity.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Comodo_Cybersecurity.png/960px-Comodo_Cybersecurity.png",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=90475120",
+        "source": "openverse",
+        "credit": "Comodo Cybersecurity by Comodo Cybersecurity (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "cybersecurity",
+        "score": 6
+       }
+      ]
+     },
+     {
+      "article_id": "bc8fe79b8420db00",
+      "title": "Coinbase customers’ identity verification data was exposed in a data breach",
+      "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+      "source": "The Verge",
+      "published_at": "2026-12-21T17:22:16Z",
+      "post": "Hackers accessed Coinbase customers' identity verification data stored by a third-party provider.\n\nThe exposed details include names, birth dates and government ID numbers, which Coinbase warns could be used to impersonate customers.",
+      "reason": "Government ID numbers exposed from a major crypto exchange hits everyday users directly.",
+      "card_text": "Government ID numbers exposed",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Coinbase"
+       },
+       {
+        "source": "openverse",
+        "query": "data breach"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Coinbase's official notice about the identity data breach",
+       "url": "https://www.google.com/search?q=Coinbase+data+breach+identity+verification+notice"
+      },
+      "reply_idea": {
+       "text": "Coinbase says the exposed data included names, birth dates and government ID numbers. That data can be used to impersonate customers or make phishing messages more convincing.",
+       "accounts_url": "https://x.com/search?q=Coinbase+data+breach%2C+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Coinbase+data+breach%2C+Coinbase+government+ID+exposed&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Congrats_Brian_Armstrong_on_the_Coinbase_IPO%21_%2851124145378%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Congrats_Brian_Armstrong_on_the_Coinbase_IPO%21_%2851124145378%29.jpg/960px-Congrats_Brian_Armstrong_on_the_Coinbase_IPO%21_%2851124145378%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Congrats_Brian_Armstrong_on_the_Coinbase_IPO!_(51124145378).jpg",
+        "source": "wikimedia",
+        "credit": "Steve Jurvetson from Los Altos, USA",
+        "license": "CC BY 2.0",
+        "query": "Coinbase",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Healthcare_Data_Breaches_Affecting_500_Individuals_or_More.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Healthcare_Data_Breaches_Affecting_500_Individuals_or_More.jpg/960px-Healthcare_Data_Breaches_Affecting_500_Individuals_or_More.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=164370519",
+        "source": "openverse",
+        "credit": "Healthcare Data Breaches Affecting 500 Individuals or More by Asyed49 (wikimedia)",
+        "license": "CC0",
+        "query": "data breach",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Coinbase-create-account-error.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/64/Coinbase-create-account-error.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Coinbase-create-account-error.jpg",
+        "source": "wikimedia",
+        "credit": "Xtvl.1971",
+        "license": "CC0",
+        "query": "Coinbase",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Data_breach_published_chart.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Data_breach_published_chart.png/960px-Data_breach_published_chart.png",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=107966544",
+        "source": "openverse",
+        "credit": "Data breach published chart by Svn38 (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "data breach",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 15741,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 4643,
+     "thinking_tokens": 3516,
+     "cost_usd_equiv": 0.005480210000000001
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "3b8795dd3f967b21",
+      "title": "Cyberattacks hit Europe: Portugal's biggest bank, IKEA, Fnac Darty and Spain's traffic authority affected",
+      "url": "https://www.livemint.com/technology/cyberattacks-hit-europe-portugals-biggest-bank-ikea-fnac-darty-and-spains-traffic-authority-affected-11797909493405.html",
+      "source": "Mint Technology",
+      "published_at": "2026-12-22T03:26:38Z",
+      "post": "A wave of cyberattacks has hit Europe, disrupting Portugal's largest bank and exposing customer data at IKEA and Fnac Darty.\n\nSpain's traffic authority and Luxembourg's land registry were also affected in the same wave.",
+      "reason": "Everyday shoppers and bank customers affected; IKEA and Fnac Darty are household names with exposed customer data.",
+      "card_text": "Customer data exposed at IKEA",
+      "image_url": "https://www.livemint.com/lm-img/img/2026/12/22/1600x900/logo/pexels-photo-6963944_1797909790619_bEio_1797909803418_Q8Du_baebdc41-5d80-461d-bc46-f6323ca417e3_a19V.jpeg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "IKEA"
+       },
+       {
+        "source": "openverse",
+        "query": "data breach laptop"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "IKEA official statement or news page on the data exposure",
+       "url": "https://www.google.com/search?q=IKEA+customer+data+exposed+cyberattack+December+2026"
+      },
+      "reply_idea": {
+       "text": "The wave hit a bank, a traffic authority, a land registry, IKEA and Fnac Darty in one go. Customers of those firms are the ones whose personal data is now at risk.",
+       "accounts_url": "https://x.com/search?q=Europe+cyberattacks+IKEA+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=Europe+cyberattacks+IKEA+Fnac+Darty&f=top"
+      },
+      "images": []
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 23102,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 2317,
+     "thinking_tokens": 1881,
+     "cost_usd_equiv": 0.00578941
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 61204,
+   "cache_read_input_tokens": 2062,
+   "output_tokens": 13683,
+   "thinking_tokens": 11023,
+   "cost_usd_equiv": 0.019104
+  }
  }
 ]

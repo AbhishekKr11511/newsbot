@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-22T02:33:13Z",
+ "last_run_at": "2026-12-22T06:33:48Z",
  "categories": [
   {
    "id": "gaming",
@@ -14,7 +14,11 @@
    "name": "Trending for everyone"
   }
  ],
- "feed_errors": [],
+ "feed_errors": [
+  "Reuters Chips: ChunkedEncodingError: Response ended prematurely",
+  "Skill Up: HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCZ7AeeVbyslLM_8-nVy2B8Q",
+  "Reuters World: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+ ],
  "card": {
   "handle": "@nomicsexpress",
   "tagline": ""
