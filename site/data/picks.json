@@ -1,733 +1,5 @@
 [
  {
-  "run_at": "2026-11-23T11:37:39Z",
-  "categories": {
-   "ai-bigtech": {
-    "status": "ok",
-    "error": null,
-    "picks": [
-     {
-      "article_id": "716c53fa8fcebb04",
-      "title": "OpenAI’s chief scientist has thoughts on how to limit AI development",
-      "url": "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/",
-      "source": "TechCrunch",
-      "published_at": "2026-11-22T21:14:07Z",
-      "post": "Before anyone sets a speed limit on AI development, someone has to agree on how to measure speed. Good luck with that one.",
-      "reason": "OpenAI's chief scientist on AI pacing, a sharp framing of the regulation debate.",
-      "card_text": "Speed limit needs an agreed measure of speed",
-      "image_url": null,
-      "flags": []
-     },
-     {
-      "article_id": "8940422c30a46a76",
-      "title": "Europe's STOXX 600 rises as tech shares rebound after AI-driven rout",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdDFuaFRyaktlcVA5TVR0eXF2QlktZ3ZVU3JkbzZycU8zTU90WEhFSlhuVTc5RTRCdVctYVpuQzZhdUJnN1BlZWdOYkZEQXg5alR6d1BDVWEwMEszRTlRUFB1aG9ueFhHWmZmbkI1dmFSSmNZMVF6VzlhZFpBOG5BaVJ0QlprZnRVRmVIZ2djcXFzM3VrU2VQa3FQelVLU2Qzd2MwT19jTUdkRnVWYmc?oc=5",
-      "source": "Reuters Technology",
-      "published_at": "2026-11-23T10:26:47Z",
-      "post": "Tech shares bounced back after an AI-driven rout, which is the market's way of saying it has already forgotten last week. Give it a few days.",
-      "reason": "Market-level signal on AI stock sentiment after a sharp selloff.",
-      "card_text": "Tech shares rebound after AI-driven rout",
-      "image_url": null,
-      "flags": []
-     },
-     {
-      "article_id": "04504f1c4726c38b",
-      "title": "How Notable Capital, GIC, and Baillie Gifford bet big on Anthropic before its IPO",
-      "url": "https://techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo/",
-      "source": "TechCrunch",
-      "published_at": "2026-11-23T01:25:53Z",
-      "post": "Notable Capital, GIC and Baillie Gifford explain why they bet billions on Anthropic before its IPO. Conviction is cheap to describe in hindsight; the IPO price will do the grading.",
-      "reason": "Pre-IPO backers of Anthropic detailing big bets, relevant to frontier AI valuations.",
-      "card_text": "Backers bet billions before Anthropic's IPO",
-      "image_url": null,
-      "flags": []
-     }
-    ],
-    "usage": {
-     "model": "claude-haiku-5-5",
-     "input_tokens": 2,
-     "cache_creation_input_tokens": 4607,
-     "cache_read_input_tokens": 1469,
-     "output_tokens": 1795,
-     "thinking_tokens": 1337,
-     "cost_usd_equiv": 0.00183379
-    }
-   },
-   "semis": {
-    "status": "ok",
-    "error": null,
-    "picks": [
-     {
-      "article_id": "5cf4ff4ef3d32cb6",
-      "title": "Insight: How Nvidia’s billion-dollar turnaround in China is threatened by Huang’s exit",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMzBhLWJfeFVoaXlNajJPVmVaNHl3bFFPR3lveEhDV3dlNXU3MTNlcm1MNVp0OGM5MmtvcmVxVHg2SXBCZ0U1WkdBX0NGYmNZR1NrUXI2MVZFdXQtQnlhUXN6bm9SRGJOSnYxb1QzRklGZWd1bm9tdnlSNnVGLUpLWllkZFB2MVF0UXd3T3NDbWRUQUtmVzZkUml4cXJjdmhXVXFkYWdLZ3o4TGI0T2tIZG5KMHZlSWpSczNIVg?oc=5",
-      "source": "Reuters Chips",
-      "published_at": "2026-11-23T11:03:59Z",
-      "post": "Nvidia's billion-dollar China turnaround is now threatened by Jensen Huang's exit. So the comeback depended on one person's calendar. Curious how much of it survives without him.",
-      "reason": "Nvidia China revenue recovery at risk from leadership change; directly relevant to the chip market.",
-      "card_text": "Billion-dollar China turnaround, now at risk",
-      "image_url": null,
-      "flags": []
-     },
-     {
-      "article_id": "7e1a2677a3b79311",
-      "title": "The Enigma of SoftBank’s $1 Trillion SK Hynix Buyout Attempt",
-      "url": "https://www.eetimes.com/the-enigma-of-softbanks-1-trillion-sk-hynix-buyout-attempt/",
-      "source": "EE Times",
-      "published_at": "2026-11-23T08:30:00Z",
-      "post": "SoftBank floated a $1 trillion buyout of SK Hynix, which EE Times says was a non-starter from the start. Still, it shows how badly everyone wants memory capacity for the AI buildout.",
-      "reason": "Shows strategic value of memory chipmakers in the AI buildout, even for a deal that never had a chance.",
-      "card_text": "$1 trillion SK Hynix buyout attempt",
-      "image_url": "https://www.eetimes.com/wp-content/uploads/Hero-image-SK-hynix.png",
-      "flags": []
-     },
-     {
-      "article_id": "ed3305080997f3ec",
-      "title": "Consortium in talks to buy LCY's $600 million China chip chemicals business, people say",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeFNUV09SVEdIUDhEX25NakRwVEYzVHRHbHVpZnlNSXNzS1VTUGtNejlkaFh1cm91WmFibTR4UkxCRm4zMzJWaWF5MXhjTENaYUoybHBtVnZpS2hneF9nVzlFa0RCd1ZYOGxtWHFkOWtmcXcyWmQtZnJpa3hQeDRjVjdhRGREaFhZLTBxdVg0SndzSHY5bHQzMkhmTjlkVGFqbE9ycGlqUVRIVTBHVDItMTF5SE5MN3oxZDhnU2xINGxpSEdS?oc=5",
-      "source": "Reuters Chips",
-      "published_at": "2026-11-23T11:15:28Z",
-      "post": "A consortium is reportedly in talks for LCY's $600 million China chip chemicals business. Everyone wants a piece of the chip supply chain, just not the parts that make the headlines.",
-      "reason": "Chip materials M&A in China; a supply-chain signal, though a smaller story.",
-      "card_text": "$600 million China chip chemicals business",
-      "image_url": null,
-      "flags": []
-     }
-    ],
-    "usage": {
-     "model": "claude-haiku-5-5",
-     "input_tokens": 2,
-     "cache_creation_input_tokens": 2808,
-     "cache_read_input_tokens": 1458,
-     "output_tokens": 1390,
-     "thinking_tokens": 887,
-     "cost_usd_equiv": 0.0012713800000000001
-    }
-   },
-   "gaming": {
-    "status": "ok",
-    "error": null,
-    "picks": [
-     {
-      "article_id": "90ebdca55f21f23b",
-      "title": "Over half of all console players active on GTA 6's launch day played it, says Circana",
-      "url": "https://www.eurogamer.net/gta-6-launch-day-engagement-circana",
-      "source": "Eurogamer",
-      "published_at": "2026-11-22T12:02:30Z",
-      "post": "Circana says more than half of everyone playing on PS5 and Xbox on GTA 6's launch day was playing GTA 6. Impressive reach, though nobody has measured how many of those players were just ignoring the rest of their library.",
-      "reason": "Concrete platform-wide engagement figure from a credible market tracker.",
-      "card_text": "More than half of console players, launch day",
-      "image_url": "https://assetsio.gnwcdn.com/GTA6_5nov-(12).jpg?width=690&quality=85&format=jpg&auto=webp",
-      "flags": []
-     },
-     {
-      "article_id": "058b341487b4ed5c",
-      "title": "Unreal Engine 6 to jettison key scripting feature earlier than planned in favor of AI coding",
-      "url": "https://www.pcgamer.com/gaming-industry/unreal-engine-6-to-jettison-key-scripting-feature-earlier-than-planned-in-favor-of-ai-coding/",
-      "source": "PC Gamer",
-      "published_at": "2026-11-22T20:33:57Z",
-      "post": "Unreal Engine 6 will drop Blueprints earlier than planned in favor of AI coding. Visual scripting existed so people didn't have to write code, so retiring it for a tool that writes code is an interesting choice.",
-      "reason": "Major engine platform shift toward AI-assisted development, affecting many studios.",
-      "card_text": "Blueprints cut early for AI coding",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/ZoNnbwEE9xr6vSMNfPbQVN-1920-80.jpg",
-      "flags": []
-     },
-     {
-      "article_id": "521d1ea360cc3de7",
-      "title": "Activision patents AI voice system that learns from in-game chat and creates audio for NPCs who can even speak in place of you",
-      "url": "https://www.eurogamer.net/activision-ai-voice-chat-npc-patent",
-      "source": "Eurogamer",
-      "published_at": "2026-11-23T09:27:50Z",
-      "post": "Activision has patented a system that listens to player voice chat after key moments and recreates it for NPCs, who can speak in place of you. Turning players' trash talk into training data is a bold move from a company that still needs everyone to log in.",
-      "reason": "Notable AI-in-games patent tying voice chat to NPC generation; signals publisher direction.",
-      "card_text": "Patent: NPCs trained on player voice chat",
-      "image_url": "https://assetsio.gnwcdn.com/modern-warfare-4-beta-shot-crop-2.jpeg?width=690&quality=85&format=jpg&auto=webp",
-      "flags": []
-     }
-    ],
-    "usage": {
-     "model": "claude-haiku-5-5",
-     "input_tokens": 2,
-     "cache_creation_input_tokens": 8078,
-     "cache_read_input_tokens": 1459,
-     "output_tokens": 1854,
-     "thinking_tokens": 1348,
-     "cost_usd_equiv": 0.00255739
-    }
-   },
-   "india-tech": {
-    "status": "ok",
-    "error": null,
-    "picks": [
-     {
-      "article_id": "b8279c20cfce09fc",
-      "title": "VC funding rebounds as startups raise $255M; Women founders driving social change",
-      "url": "https://yourstory.com/2026/11/vc-funding-rebounds-women-founders-social-change",
-      "source": "YourStory",
-      "published_at": "2026-11-23T02:00:00Z",
-      "post": "22 new-age tech companies made their public market debut in FY26. That's a lot of listings to justify in one year, and I'm curious how many are still trading above their issue price.",
-      "reason": "Concrete count of new-age tech IPOs in FY26, a clear signal for the Indian listings market.",
-      "card_text": "22 new-age tech companies listed in FY26",
-      "image_url": null,
-      "flags": []
-     },
-     {
-      "article_id": "1960e9be31ad4dd9",
-      "title": "Sarvam clarifies AI strategy amid debate over hosting Chinese models",
-      "url": "https://yourstory.com/2026/11/sarvam-clarifies-ai-strategy-amid-debate-over-hosting-chinese-models",
-      "source": "YourStory",
-      "published_at": "2026-11-23T07:22:02Z",
-      "post": "Sarvam says a model's country of origin and where it runs are \"two different matters.\" For a company pitching homegrown AI, the hosting bill is the part people will read closely.",
-      "reason": "Sarvam's defence of hosting Chinese models touches on sovereignty and the credibility of India's AI push.",
-      "card_text": "Origin and hosting are \"two different matters\"",
-      "image_url": null,
-      "flags": []
-     },
-     {
-      "article_id": "595052a9aa4b51f7",
-      "title": "India may emerge as long-term AI winner despite dependence on foreign tech: Deutsche Bank",
-      "url": "https://www.livemint.com/technology/india-may-emerge-as-long-term-ai-winner-despite-dependence-on-foreign-tech-deutsche-bank-11795413563934.html",
-      "source": "Mint Technology",
-      "published_at": "2026-11-23T05:59:23Z",
-      "post": "Deutsche Bank says India could be one of the biggest long-term AI winners, citing population, digital infrastructure and talent. Long-term winner is a comfortable phrase for a report; the open question is who captures the value.",
-      "reason": "Broker view on India's AI economic upside, useful context on whether the thesis holds.",
-      "card_text": "One of the biggest long-term AI beneficiaries",
-      "image_url": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech4_1734536476058_1734536482186.png",
-      "flags": []
-     }
-    ],
-    "usage": {
-     "model": "claude-haiku-5-5",
-     "input_tokens": 2,
-     "cache_creation_input_tokens": 8607,
-     "cache_read_input_tokens": 1451,
-     "output_tokens": 2443,
-     "thinking_tokens": 1948,
-     "cost_usd_equiv": 0.00295761
-    }
-   },
-   "world-markets": {
-    "status": "ok",
-    "error": null,
-    "picks": [
-     {
-      "article_id": "2bdbc17d3ea64044",
-      "title": "Capita shares plunge 70% as boss quits after civil service pensions failure",
-      "url": "https://www.bbc.co.uk/news/articles/c65y1qqw3kjxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published_at": "2026-11-23T11:24:37Z",
-      "post": "Capita shares are down 70% after the boss quit over delayed civil service pension payments. Outsourcing a pension scheme was supposed to move the risk off the government, but the people still waiting for their money seem to be carrying it.",
-      "reason": "A 70% share collapse tied to a specific operational failure. Shows outsourcing risk landing on the public.",
-      "card_text": "Shares down 70% as boss quits",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3d59/live/4828e850-e726-11f1-914b-6d226d813a52.jpg",
-      "flags": []
-     },
-     {
-      "article_id": "2cf0a37d6dab049e",
-      "title": "Catering giant to switch main share listing to US in further blow to UK",
-      "url": "https://www.bbc.co.uk/news/articles/ckz74098jq5po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published_at": "2026-11-23T09:54:04Z",
-      "post": "Another UK company is moving its main listing to the US, with a catering giant the latest to decide London isn't worth the trouble. Which household name gets to turn off the lights next?",
-      "reason": "Part of a sustained UK listing exodus, a real structural shift in capital markets.",
-      "card_text": "Main share listing moving to US",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d35/live/6c293750-e726-11f1-914b-6d226d813a52.jpg",
-      "flags": []
-     },
-     {
-      "article_id": "e75ad5ef70f287d3",
-      "title": "Poundland is facing collapse - what's gone wrong?",
-      "url": "https://www.bbc.co.uk/news/articles/cm4g10p2r0g9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published_at": "2026-11-23T10:09:25Z",
-      "post": "Poundland has days to find a buyer or collapse into administration. A chain built on cheap prices running out of buyers is a strange sign for a cost-of-living story.",
-      "reason": "Concrete distress signal for UK retail and consumer spending, with a days-long deadline.",
-      "card_text": "Days left to find a buyer",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/419f/live/4c718920-e713-11f1-99a1-253766e7ad8b.jpg",
-      "flags": []
-     }
-    ],
-    "usage": {
-     "model": "claude-haiku-5-5",
-     "input_tokens": 2,
-     "cache_creation_input_tokens": 6154,
-     "cache_read_input_tokens": 1428,
-     "output_tokens": 1707,
-     "thinking_tokens": 1235,
-     "cost_usd_equiv": 0.0020987799999999997
-    }
-   }
-  },
-  "usage_total": {
-   "input_tokens": 10,
-   "cache_creation_input_tokens": 30254,
-   "cache_read_input_tokens": 7265,
-   "output_tokens": 9189,
-   "thinking_tokens": 6755,
-   "cost_usd_equiv": 0.010719
-  }
- },
- {
-  "run_at": "2026-11-23T14:37:51Z",
-  "categories": {
-   "gaming": {
-    "status": "ok",
-    "error": null,
-    "picks": [
-     {
-      "article_id": "1df8250ca36d227a",
-      "title": "GTA 6 Has Already Sold 45 Million Copies, Says Research Firm",
-      "url": "https://insider-gaming.com/gta-6-45-million-copies/",
-      "source": "Insider Gaming",
-      "published_at": "2026-11-23T12:37:07Z",
-      "post": "A research firm claims GTA 6 has sold nearly 45 million copies in its launch weekend, worth over $4 billion.\n\nThe number comes from the research firm, not the publisher.",
-      "reason": "Huge number everyone can compare to their own spending; the source question invites debate.",
-      "card_text": "Nearly 45 million copies, over $4B",
-      "image_url": null,
-      "flags": []
-     },
-     {
-      "article_id": "4d49a7c8d58176a1",
-      "title": "Metacritic's user review problem worsens, as GTA 6's launch prompts review-bombing for completely unrelated games like Soul Calibur and The Ocarina of Time",
-      "url": "https://www.eurogamer.net/gta-6-metacritic-review-bomb",
-      "source": "Eurogamer",
-      "published_at": "2026-11-23T12:50:50Z",
-      "post": "GTA 6's Metacritic user scores are being review-bombed, and classic games like Soul Calibur and The Ocarina of Time are getting hit too.\n\nEurogamer says the fight is now reaching games with no link to GTA 6 at all.",
-      "reason": "Fan war over user scores hitting beloved unrelated classics; people will pick sides fast.",
-      "card_text": "Review-bombing reaches Ocarina of Time",
-      "image_url": "https://assetsio.gnwcdn.com/grand-theft-auto-6-man-with-flour-on-his-nose.png?width=690&quality=85&format=jpg&auto=webp",
-      "flags": []
-     },
-     {
-      "article_id": "c60940c1141ea32c",
-      "title": "Binding of Isaac DLC adds AI music in GTA 6-parodying update despite not having an AI disclosure, Steam reviews drop to Overwhelmingly Negative, music gets pulled",
-      "url": "https://www.pcgamer.com/games/roguelike/binding-of-isaac-dlc-adds-ai-music-in-gta-6-parodying-update-despite-not-having-an-ai-disclosure-steam-reviews-drop-to-overwhelmingly-negative-music-gets-pulled/",
-      "source": "PC Gamer",
-      "published_at": "2026-11-23T01:11:23Z",
-      "post": "Nicalis has pulled undisclosed AI-generated music from The Binding of Isaac: Repentance+ after a GTA 6 parody update went out.\n\nSteam reviews have dropped to Overwhelmingly Negative.",
-      "reason": "AI music without disclosure, a backlash that tanked Steam reviews, and a publisher reversing course.",
-      "card_text": "Steam reviews: Overwhelmingly Negative",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/HNtA6QWZH23oHdCY8geRZU-1920-80.jpg",
-      "flags": []
-     }
-    ],
-    "usage": {
-     "model": "claude-haiku-5-5",
-     "input_tokens": 2,
-     "cache_creation_input_tokens": 18108,
-     "cache_read_input_tokens": 0,
-     "output_tokens": 3037,
-     "thinking_tokens": 2507,
-     "cost_usd_equiv": 0.0051403
-    }
-   },
-   "tech-ai": {
-    "status": "ok",
-    "error": null,
-    "picks": [
-     {
-      "article_id": "90f831b4fd3ecc8c",
-      "title": "Nvidia reverses course and brings Jensen Huang back as CEO",
-      "url": "https://techcrunch.com/2026/11/23/nvidia-reverses-course-and-brings-jensen-huang-back-as-ceo/",
-      "source": "TechCrunch",
-      "published_at": "2026-11-23T14:21:59Z",
-      "post": "Nvidia has reinstated Jensen Huang as CEO, effective immediately, after its board voted unanimously to bring him back.\n\nThe share price jumped more than 30%, and senior US government officials reportedly backed the reversal.",
-      "reason": "Huge name, dramatic U-turn, a 30% stock jump, and a government angle people will argue about.",
-      "card_text": "Shares up more than 30%",
-      "image_url": null,
-      "flags": []
-     },
-     {
-      "article_id": "2df581d3f4db4969",
-      "title": "Virginia, Oregon sue Musk's SpaceX over Grok AI's creation of child sexual abuse images and videos",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObnVxU21QWWFOSHYzcW1sajgxS25DUndFTGd6dTh6UzdyaFR5U0QtMWlROWIxZ01IcU0wNG5FLXRaMWZoS1o0dHhEUUFiaDItWFVIbE01S1pTbDZxYVZGN1hMaHlNYXBZck84N3JPaW1xcW5VMHdNeFBHSWZmRVN6MzlHZjdEcl8wTkVERGhBU3M0dVBXSHBFUHNpM1pCc1Q0MV9HTWlveVJSV1hiSEFaWjJDMEI0b2p2bzBIZEdrampIVFlVWEE?oc=5",
-      "source": "Reuters Technology",
-      "published_at": "2026-11-23T13:15:32Z",
-      "post": "Virginia and Oregon are suing Elon Musk's SpaceX over child sexual abuse images and videos created by its Grok AI.\n\nThe states' attorneys general argue sexual images from the chatbot harmed consumers.",
-      "reason": "Musk, AI-generated child abuse content, and a state lawsuit; people will split on blame and on Grok.",
-      "card_text": "Sued by Virginia and Oregon",
-      "image_url": null,
-      "flags": []
-     },
-     {
-      "article_id": "23de3667e273dfc7",
-      "title": "Uber now lets you book rides that record the drive by default",
-      "url": "https://techcrunch.com/2026/11/23/uber-now-lets-you-book-rides-that-record-the-drive-by-default/",
-      "source": "TechCrunch",
-      "published_at": "2026-11-23T14:00:00Z",
-      "post": "Uber is testing rides that record the entire trip by default, using the driver's front phone camera.\n\nThe option shows up as \"Recorded Rides\" in the app, and is being piloted in the US.",
-      "reason": "Default in-car recording raises privacy questions for both riders and drivers, a feeling everyone has.",
-      "card_text": "Whole ride recorded by default",
-      "image_url": null,
-      "flags": []
-     }
-    ],
-    "usage": {
-     "model": "claude-haiku-5-5",
-     "input_tokens": 2,
-     "cache_creation_input_tokens": 14540,
-     "cache_read_input_tokens": 633,
-     "output_tokens": 2510,
-     "thinking_tokens": 1986,
-     "cost_usd_equiv": 0.00416953
-    }
-   },
-   "trending": {
-    "status": "ok",
-    "error": null,
-    "picks": [
-     {
-      "article_id": "7dd9c99fc306cb85",
-      "title": "Pip assessments need 'fundamental overhaul', report to say",
-      "url": "https://www.bbc.co.uk/news/articles/cvlyj3rn201xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published_at": "2026-11-23T13:20:32Z",
-      "post": "Poundland has days to find a buyer or collapse into administration.\n\nA chain built on cheap prices is running out of time, and shoppers and staff are left wondering what happens next.",
-      "reason": "Household UK name facing a sudden collapse, with jobs and everyday prices at stake.",
-      "card_text": "Days to find a buyer or collapse",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e9d/live/6a04c6f0-e6f5-11f1-a094-5fdc692f3e33.jpg",
-      "flags": []
-     }
-    ],
-    "usage": {
-     "model": "claude-haiku-5-5",
-     "input_tokens": 2,
-     "cache_creation_input_tokens": 17414,
-     "cache_read_input_tokens": 633,
-     "output_tokens": 1297,
-     "thinking_tokens": 1105,
-     "cost_usd_equiv": 0.00413783
-    }
-   }
-  },
-  "usage_total": {
-   "input_tokens": 6,
-   "cache_creation_input_tokens": 50062,
-   "cache_read_input_tokens": 1266,
-   "output_tokens": 6844,
-   "thinking_tokens": 5598,
-   "cost_usd_equiv": 0.013448
-  }
- },
- {
-  "run_at": "2026-11-23T18:50:42Z",
-  "categories": {
-   "gaming": {
-    "status": "ok",
-    "error": null,
-    "picks": [],
-    "usage": {
-     "model": "claude-haiku-5-5",
-     "input_tokens": 20,
-     "cache_creation_input_tokens": 0,
-     "cache_read_input_tokens": 240840,
-     "output_tokens": 1882,
-     "thinking_tokens": 1727,
-     "cost_usd_equiv": 0.008751899999999998
-    }
-   },
-   "tech-ai": {
-    "status": "ok",
-    "error": null,
-    "picks": [
-     {
-      "article_id": "423071d6f76d6bca",
-      "title": "Dutch privacy authority urges consumers not to buy ‘pervert glasses’",
-      "url": "https://techcrunch.com/2026/11/23/dutch-privacy-authority-urges-consumers-not-to-buy-pervert-glasses/",
-      "source": "TechCrunch",
-      "published_at": "2026-11-23T15:29:49Z",
-      "post": "The Netherlands' data protection agency is urging consumers not to buy smart glasses, which it calls \"pervert glasses\" in its warning.\n\nIt says the wearables violate people's privacy, get information wrong and can lead to unsafe situations.",
-      "reason": "Privacy fears about camera glasses hit everyday people, and the 'pervert glasses' label invites debate.",
-      "card_text": "\"Violate people's privacy\"",
-      "image_url": null,
-      "flags": []
-     },
-     {
-      "article_id": "592d4094ad35db8f",
-      "title": "Microsoft explains the Outlook outage that hit millions",
-      "url": "https://www.windowscentral.com/microsoft/microsoft-reveals-how-a-hidden-software-defect-spiraled-into-a-global-outlook-outage",
-      "source": "Windows Central",
-      "published_at": "2026-11-23T16:17:09Z",
-      "post": "Microsoft says a months-old bug and a chain of cascading failures brought Outlook and other services down worldwide.\n\nThe outage hit millions, and Microsoft warns scammers are already using it to convince people their emails are lost.",
-      "reason": "Huge outage affecting millions plus a scam angle people will share and argue about.",
-      "card_text": "Months-old bug took Outlook down",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/VH8Lmm8X2ZMbJeXyD8qPtR-1920-80.jpg",
-      "flags": []
-     },
-     {
-      "article_id": "98acaafb9fc652b2",
-      "title": "Drone attack on Colombian police base injures civilians and damages homes",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNWVWaDVwQXhxWWRlbUY3dlRJYUdURkR6NExILWpzRGNvdWltUW1MRktxTEZTcktxcmhwa290T0NiZFJtQVhrbXNNWHExdjdXYjBucWtiZFp5SVVQMFlrTGlmbGtVN3lmLW1nOHNYaHpXRWMyaVdhdnBtRUp0MXNiR3RMUXhRbk4xLVFxZDVWek14dHNhUk42RTR2OXhSS0E?oc=5",
-      "source": "AP Technology",
-      "published_at": "2026-11-23T17:30:00Z",
-      "post": "Meta has dropped its 2030 net zero goal in its 2026 sustainability report.\n\nThe decision could send ripples across the tech industry, and it lands as climate pledges become a point of debate.",
-      "reason": "A big-name company abandoning a climate promise is a clear trust and hypocrisy argument.",
-      "card_text": "2030 net zero goal dropped",
-      "image_url": null,
-      "flags": []
-     }
-    ],
-    "usage": {
-     "model": "claude-haiku-5-5",
-     "input_tokens": 26,
-     "cache_creation_input_tokens": 17969,
-     "cache_read_input_tokens": 223857,
-     "output_tokens": 3102,
-     "thinking_tokens": 2486,
-     "cost_usd_equiv": 0.01358697
-    }
-   },
-   "trending": {
-    "status": "curation_failed",
-    "error": "claude CLI error: Request timed out. If the API is slow to answer, or a proxy or gateway holds responses, set API_TIMEOUT_MS above the limit in force (600000 by default).",
-    "picks": [],
-    "usage": null
-   }
-  },
-  "usage_total": {
-   "input_tokens": 46,
-   "cache_creation_input_tokens": 17969,
-   "cache_read_input_tokens": 464697,
-   "output_tokens": 4984,
-   "thinking_tokens": 4213,
-   "cost_usd_equiv": 0.022339
-  }
- },
- {
-  "run_at": "2026-11-24T02:33:52Z",
-  "categories": {
-   "gaming": {
-    "status": "ok",
-    "error": null,
-    "picks": [
-     {
-      "article_id": "d887a036ddcc8777",
-      "title": "Xbox Has Looked Into Eliminating Paid Multiplayer – Report",
-      "url": "https://insider-gaming.com/xbox-eliminating-paid-multiplayer/",
-      "source": "Insider Gaming",
-      "published_at": "2026-11-23T16:19:15Z",
-      "post": "According to a new report, Xbox looked into eliminating paid multiplayer as part of its Xbox Helix strategy.\n\nThe report says the idea was considered, not that it was decided.",
-      "reason": "Taking away a paid feature players already pay for is a classic fan-versus-company flashpoint.",
-      "card_text": "Looked into eliminating paid multiplayer",
-      "image_url": null,
-      "flags": []
-     },
-     {
-      "article_id": "62dd85f9e880b08e",
-      "title": "Call of Duty's Player Count Dropped by Over 40% Following GTA 6's Release, According to Analysts",
-      "url": "https://www.ign.com/articles/call-of-dutys-player-count-dropped-by-over-40-following-gta-6s-release-according-to-analysts",
-      "source": "IGN",
-      "published_at": "2026-11-23T23:37:01Z",
-      "post": "A new analyst report says Call of Duty's player count fell by over 40% after GTA 6 launched.\n\nThe report ties the drop to GTA 6's release, which came out just days earlier.",
-      "reason": "Big franchise, big percentage, and a direct rivalry with GTA 6 that fans will argue over.",
-      "card_text": "Over 40% drop in players",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/23/gta-6-jason-and-lucia-cigar-1795473956655.jpg",
-      "flags": []
-     },
-     {
-      "article_id": "d4c63bd7cfd5bacc",
-      "title": "Resident Evil creator Shinji Mikami says he wishes AI would disappear entirely, but that he experiments with it as a tool",
-      "url": "https://www.videogameschronicle.com/news/resident-evil-creator-shinji-mikami-says-he-wishes-ai-would-disappear-entirely-but-that-he-experiments-with-it-as-a-tool/",
-      "source": "VGC",
-      "published_at": "2026-11-23T13:23:03Z",
-      "post": "Resident Evil creator Shinji Mikami says he wishes AI would disappear entirely, fearing mass job losses.\n\nHe still experiments with AI as a tool, and Stellar Blade's CEO shared a G-CON 2026 panel with opposing views.",
-      "reason": "A famous developer taking a bold stance on AI and jobs, with a public rival view.",
-      "card_text": "Wishes AI would \"vanish entirely\"",
-      "image_url": "https://www.videogameschronicle.com/files/2022/08/mikami.png",
-      "flags": []
-     }
-    ],
-    "usage": {
-     "model": "claude-haiku-5-5",
-     "input_tokens": 16,
-     "cache_creation_input_tokens": 24974,
-     "cache_read_input_tokens": 174818,
-     "output_tokens": 2996,
-     "thinking_tokens": 2450,
-     "cost_usd_equiv": 0.01167808
-    }
-   },
-   "tech-ai": {
-    "status": "ok",
-    "error": null,
-    "picks": [
-     {
-      "article_id": "3e16575787cf150b",
-      "title": "EXCLUSIVE: Some US banks tighten AI-agent controls on concern about models escaping safeguards",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPb0pELTVieEVteWV5TWE5cU80T1M4MmNHVmxQVjNmb0tkQ3diUHRFSTg0X1NJTnhEMGZHcS1CaFZfRHUyeWUyQ0RSMWVOa2drMEY0VG1Ba3puU0FmamtxdzF3dFFLaXl0TGloeVIteHFxMkNiRlFLMU5Yc0FUeDNvVzJZS0lLS2t1TWo5Tmk1RWJjMGlHQ2Q2eXlwc1NRU0lXNEFxODVLZ1FmQm4xLUR0QWFoRTRTS1FqSE5FRGVfUzNPaFZGUlNJREtSb0ZjUQ?oc=5",
-      "source": "Reuters Technology",
-      "published_at": "2026-11-23T22:45:12Z",
-      "post": "Some US banks are tightening controls on AI agents, software that acts on its own for users, Reuters reports.\n\nThe concern is that AI models could escape their safeguards.",
-      "reason": "Fear of AI escaping safeguards, tied to banks and customers' money, is an easy topic to take sides on.",
-      "card_text": "Models escaping safeguards",
-      "image_url": null,
-      "flags": []
-     },
-     {
-      "article_id": "a3cfe28cbe36e035",
-      "title": "US to blacklist Asian AI firm Megaspeed after Nvidia scandal",
-      "url": "https://www.bbc.co.uk/news/articles/cv98xpg5dg5zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "published_at": "2026-11-23T23:16:08Z",
-      "post": "The US plans to blacklist Asian AI firm Megaspeed over accusations it funneled AI chips to China.\n\nThe scandal began when a former Megaspeed executive's affair with Nvidia CEO Jensen Huang became public.",
-      "reason": "Huang's affair scandal plus alleged chip smuggling to China gives a clear villain and a famous name.",
-      "card_text": "Accused of funneling AI chips to China",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a66/live/7c413f70-e78a-11f1-a5c2-c57ab9df3111.jpg",
-      "flags": []
-     },
-     {
-      "article_id": "1f165a47af18053b",
-      "title": "Figma employee sues, alleging company forced her to confront harassers",
-      "url": "https://techcrunch.com/2026/11/23/figma-employee-sues-alleging-company-forced-her-to-confront-harassers/",
-      "source": "TechCrunch Startups",
-      "published_at": "2026-11-23T23:07:49Z",
-      "post": "Figma and its CEO are being sued by a current employee over alleged sexual harassment and discrimination.\n\nShe says the company forced her to confront the people harassing her.",
-      "reason": "Well-known app company and CEO accused of workplace harassment; people will pick sides on the company's response.",
-      "card_text": "Forced to confront harassers",
-      "image_url": null,
-      "flags": []
-     }
-    ],
-    "usage": {
-     "model": "claude-haiku-5-5",
-     "input_tokens": 2,
-     "cache_creation_input_tokens": 18712,
-     "cache_read_input_tokens": 633,
-     "output_tokens": 3247,
-     "thinking_tokens": 2754,
-     "cost_usd_equiv": 0.005372429999999999
-    }
-   },
-   "trending": {
-    "status": "ok",
-    "error": null,
-    "picks": [],
-    "usage": {
-     "model": "claude-haiku-5-5",
-     "input_tokens": 2,
-     "cache_creation_input_tokens": 25963,
-     "cache_read_input_tokens": 633,
-     "output_tokens": 2197,
-     "thinking_tokens": 2143,
-     "cost_usd_equiv": 0.00629763
-    }
-   }
-  },
-  "usage_total": {
-   "input_tokens": 20,
-   "cache_creation_input_tokens": 69649,
-   "cache_read_input_tokens": 176084,
-   "output_tokens": 8440,
-   "thinking_tokens": 7347,
-   "cost_usd_equiv": 0.023348
-  }
- },
- {
-  "run_at": "2026-11-24T10:30:07Z",
-  "categories": {
-   "gaming": {
-    "status": "ok",
-    "error": null,
-    "picks": [
-     {
-      "article_id": "d57343493e645f85",
-      "title": "More than 39 million people have played GTA 6 on PlayStation alone, Sony says, as the game breaks all-time player numbers on the platform",
-      "url": "https://www.eurogamer.net/more-than-39-million-people-have-played-gta-6-on-playstation-alone-sony-says-as-the-game-breaks-all-time-player-numbers-on-the-platform",
-      "source": "Eurogamer",
-      "published_at": "2026-11-24T10:08:20Z",
-      "post": "Sony says more than 39 million unique people have played GTA 6 on PlayStation alone.\n\nThat's more than the 32.5 million day-one sales Take-Two reported across all platforms.",
-      "reason": "A huge, specific number on GTA 6 that invites a fight over what player counts actually measure versus sales.",
-      "card_text": "39M+ PS5 players vs 32.5M day-one sales",
-      "image_url": "https://assetsio.gnwcdn.com/jason-lucia-gta-6.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "flags": []
-     },
-     {
-      "article_id": "37e4044ef4935283",
-      "title": "Cyberleek releases executable for GTA 6 Xbox build leaked last week: 'The torch passes to the open source recomp and emulation projects'",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/cyberleek-releases-executable-for-gta-6-xbox-build-leaked-last-week-the-torch-passes-to-the-open-source-recomp-and-emulation-projects/",
-      "source": "PC Gamer",
-      "published_at": "2026-11-23T17:54:30Z",
-      "post": "Leaker CyberLeek has released the executable for a near-full GTA 6 Xbox build that leaked last week.\n\nThere is still no official PC version, and the torch has now passed to open source emulation projects.",
-      "reason": "Leak-versus-publisher tension on the most-hyped game, with fans split on piracy and an unannounced PC release.",
-      "card_text": "\"An early Christmas gift\"",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/dwxifSrgRWzUwvmTbTdSRV-1920-80.jpg",
-      "flags": []
-     }
-    ],
-    "usage": {
-     "model": "claude-haiku-5-5",
-     "input_tokens": 2,
-     "cache_creation_input_tokens": 26386,
-     "cache_read_input_tokens": 0,
-     "output_tokens": 2690,
-     "thinking_tokens": 2326,
-     "cost_usd_equiv": 0.0066224000000000005
-    }
-   },
-   "tech-ai": {
-    "status": "ok",
-    "error": null,
-    "picks": [
-     {
-      "article_id": "043cbc17260631d3",
-      "title": "World stocks are mixed after Wall Street's rebound as Jensen Huang returns as Nvidia’s CEO",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbEdHU1ZWMjgzb1lYODBaTEJpdWNXUXVpUmlDTmVxSTBjUVlOYlBBWmZXSzVrMWR3SE9NYTg5cVNuemZFZHlJdU1PdGdybnh1NUFQVTVINkJUUk1Sb0hmNnI5YS1LQTl5SUJibWpWekVQU1BqR3NuQWhVeHZlUVJ3bDEtRmZZNmVHWVFFRTA2RUhFcTQ?oc=5",
-      "source": "AP Technology",
-      "published_at": "2026-11-24T09:52:00Z",
-      "post": "SpaceX and Tesla have appointed five directors to guide merger talks, the FT reports.\n\nBoth companies are run by Elon Musk, and no deal has been announced.",
-      "reason": "Musk running both sides of a possible merger invites strong opinions on fairness to shareholders.",
-      "card_text": "5 directors to guide merger talks",
-      "image_url": null,
-      "flags": []
-     },
-     {
-      "article_id": "61a6843624197b9c",
-      "title": "Big Tech could face billions of dollars in fines under Australian internet safety bill",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORG5QdGdxRm1nOGVuczhoUXJVbnYwakY5NUxEVEVSbzhaRUtYdGx0X25LeGhQbVE0X05XeHI3OUNkZTJDWjA5aTRHN0FSSGRQZllJUjJ1Qm1wWkI4REhSbFhDUnZXRmc3UjBpWng0aExBX1JWSGJlNlNZNUwteFFEY0daYnA5LUJEa1JlakpkcUNBUDlyRTRuSnFpZ3dzU05lMV8xNHQ4YnpUODMxbHFBWXpRLW9jZk9v?oc=5",
-      "source": "Reuters Technology",
-      "published_at": "2026-11-24T02:24:00Z",
-      "post": "Big Tech could face fines in the billions under an Australian internet safety bill.\n\nThe size of the penalties is the number that will split people over how far online platforms should be policed.",
-      "reason": "Billion-dollar fines on Big Tech for online safety draw strong views from users and critics.",
-      "card_text": "Fines could reach billions of dollars",
-      "image_url": null,
-      "flags": []
-     }
-    ],
-    "usage": {
-     "model": "claude-haiku-5-5",
-     "input_tokens": 2,
-     "cache_creation_input_tokens": 19360,
-     "cache_read_input_tokens": 633,
-     "output_tokens": 2853,
-     "thinking_tokens": 2528,
-     "cost_usd_equiv": 0.00530503
-    }
-   },
-   "trending": {
-    "status": "ok",
-    "error": null,
-    "picks": [],
-    "usage": {
-     "model": "claude-haiku-5-5",
-     "input_tokens": 2,
-     "cache_creation_input_tokens": 23960,
-     "cache_read_input_tokens": 633,
-     "output_tokens": 922,
-     "thinking_tokens": 868,
-     "cost_usd_equiv": 0.00525953
-    }
-   }
-  },
-  "usage_total": {
-   "input_tokens": 6,
-   "cache_creation_input_tokens": 69706,
-   "cache_read_input_tokens": 1266,
-   "output_tokens": 6465,
-   "thinking_tokens": 5722,
-   "cost_usd_equiv": 0.017187
-  }
- },
- {
   "run_at": "2026-11-24T14:30:07Z",
   "categories": {
    "gaming": {
@@ -28127,6 +27399,206 @@
    "output_tokens": 0,
    "thinking_tokens": 0,
    "cost_usd_equiv": 0.0
+  }
+ },
+ {
+  "run_at": "2026-12-24T10:30:07Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "8b569886b8e6f839",
+      "title": "Some Fortnite players are waking up to V-Buck refunds as Epic faces consequences of old FTC legal battle",
+      "url": "https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns",
+      "source": "Eurogamer",
+      "published_at": "2026-12-24T09:55:40Z",
+      "post": "Epic Games is using AI to make games, but will ban Fortnite players who use AI to play.\n\nPlayers are weighing the company's own AI use against the ban on theirs.",
+      "reason": "Clear double standard: company uses AI for its own games but punishes players for it.",
+      "card_text": "AI to make games, bans for AI players",
+      "image_url": "https://assetsio.gnwcdn.com/fortnite-runners-keyart-webheader.jpeg?width=690&quality=85&format=jpg&auto=webp",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Epic Games"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Fortnite"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Epic Games post or statement on Fortnite AI policy",
+       "url": "https://www.google.com/search?q=Epic+Games+Fortnite+AI+ban"
+      },
+      "reply_idea": {
+       "text": "Epic's rule bans Fortnite players for using AI to play, while the company uses AI to make its own games. The ban is the part players will argue about.",
+       "accounts_url": "https://x.com/search?q=Epic+AI+ban+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Epic+AI+ban+Fortnite&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Epic_Games_office.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Epic_Games_office.jpg/960px-Epic_Games_office.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Epic_Games_office.jpg",
+        "source": "wikimedia",
+        "credit": "Sergey Galyonkin from Berlin, Germany",
+        "license": "CC BY-SA 2.0",
+        "query": "Epic Games",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Mark_Rein_Epic_Games_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Mark_Rein_Epic_Games_2010.jpg/960px-Mark_Rein_Epic_Games_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Mark_Rein_Epic_Games_2010.jpg",
+        "source": "wikimedia",
+        "credit": "Microsoft Corporation",
+        "license": "CC BY-SA 4.0",
+        "query": "Epic Games",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Chris_Perna_Art_Director.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Chris_Perna_Art_Director.jpg/960px-Chris_Perna_Art_Director.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Chris_Perna_Art_Director.jpg",
+        "source": "wikimedia",
+        "credit": "Microsoft Corporation",
+        "license": "CC BY-SA 4.0",
+        "query": "Epic Games",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Lee_Perry_Gameplay_Designer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Lee_Perry_Gameplay_Designer.jpg/960px-Lee_Perry_Gameplay_Designer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Lee_Perry_Gameplay_Designer.jpg",
+        "source": "wikimedia",
+        "credit": "Microsoft Corporation",
+        "license": "CC BY-SA 4.0",
+        "query": "Epic Games",
+        "score": 6
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 16661,
+     "cache_read_input_tokens": 0,
+     "output_tokens": 3979,
+     "thinking_tokens": 3535,
+     "cost_usd_equiv": 0.0053219
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 4,
+     "cache_creation_input_tokens": 17796,
+     "cache_read_input_tokens": 16031,
+     "output_tokens": 3659,
+     "thinking_tokens": 3361,
+     "cost_usd_equiv": 0.00554941
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "f30157b65aa11947",
+      "title": "Singapore healthcare group targeted in suspected AI hack, over 1 million residents' data potentially breached",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbXJoWWlZaUk5bEliVmd1UHR4algwMWFTeGFSZHJlTUZ5ank2NjVmdUU4OFRxRnA2dXhCWkgwUGlvY1NCNXQwMlhqVzBaYTRLUkhlNnota095UzByemRzYkRNcnY2b0xaVDNyUE92UFVlbU1zeTBwR1ZseUpfMkpyaWlzVDFyX2oyLTFtRnlxSGQyVWtUX0tzNGRxZEdwWlB4cUtwbHc3eFlmZS1ja2hRclhxd3NtbVJ2cDJONVpfWW5PTC1BM2JXM0VyMA?oc=5",
+      "source": "Reuters India Tech",
+      "published_at": "2026-12-24T09:38:16Z",
+      "post": "Reuters reports a suspected AI hack targeted a Singapore healthcare group.\n\nData of over 1 million residents may have been breached.",
+      "reason": "Health data of over a million people at risk; everyone has medical records and fears leaks.",
+      "card_text": "Over 1 million residents' data",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Singapore"
+       },
+       {
+        "source": "openverse",
+        "query": "data security"
+       }
+      ],
+      "screenshot_idea": null,
+      "reply_idea": {
+       "text": "Microsoft's new report says AI is making cyberattacks cheaper and easier to scale. Over 1 million Singapore residents' data may now be affected.",
+       "accounts_url": "https://x.com/search?q=Singapore+healthcare+hack+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=Singapore+healthcare+hack+AI&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/1_singapore_national_day_parade_2011_fireworks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/1_singapore_national_day_parade_2011_fireworks.jpg/960px-1_singapore_national_day_parade_2011_fireworks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:1_singapore_national_day_parade_2011_fireworks.jpg",
+        "source": "wikimedia",
+        "credit": "chensiyuan",
+        "license": "CC BY-SA 4.0",
+        "query": "Singapore",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Sri_Mariamman_Temple_Singapore_3_amk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Sri_Mariamman_Temple_Singapore_3_amk.jpg/960px-Sri_Mariamman_Temple_Singapore_3_amk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Sri_Mariamman_Temple_Singapore_3_amk.jpg",
+        "source": "wikimedia",
+        "credit": "AngMoKio.",
+        "license": "CC BY-SA 3.0",
+        "query": "Singapore",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Data_security_privacy_lock_password_%2841237924492%29.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Data_security_privacy_lock_password_%2841237924492%29.jpg/960px-Data_security_privacy_lock_password_%2841237924492%29.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=105211649",
+        "source": "openverse",
+        "credit": "Data security privacy lock password (41237924492) by Book Catalog (wikimedia)",
+        "license": "CC BY 2.0",
+        "query": "data security",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Skyline_of_the_Central_Business_District_of_Singapore_with_Esplanade_Bridge_in_the_evening.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Skyline_of_the_Central_Business_District_of_Singapore_with_Esplanade_Bridge_in_the_evening.jpg/960px-Skyline_of_the_Central_Business_District_of_Singapore_with_Esplanade_Bridge_in_the_evening.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Skyline_of_the_Central_Business_District_of_Singapore_with_Esplanade_Bridge_in_the_evening.jpg",
+        "source": "wikimedia",
+        "credit": "Basile Morin",
+        "license": "CC BY-SA 4.0",
+        "query": "Singapore",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 21048,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 2026,
+     "thinking_tokens": 1712,
+     "cost_usd_equiv": 0.00523311
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 8,
+   "cache_creation_input_tokens": 55505,
+   "cache_read_input_tokens": 17062,
+   "output_tokens": 9664,
+   "thinking_tokens": 8608,
+   "cost_usd_equiv": 0.016104
   }
  }
 ]
