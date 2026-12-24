@@ -1,522 +1,5 @@
 [
  {
-  "run_at": "2026-11-24T14:30:07Z",
-  "categories": {
-   "gaming": {
-    "status": "ok",
-    "error": null,
-    "picks": [
-     {
-      "article_id": "10f362c336e5dc70",
-      "title": "Dragon Age producer says BioWare struggled under EA because it had to keep choosing ‘the least terrible of the options’",
-      "url": "https://www.videogameschronicle.com/news/dragon-age-producer-says-bioware-struggled-under-ea-because-it-had-to-keep-choosing-the-least-terrible-of-the-options/",
-      "source": "VGC",
-      "published_at": "2026-11-24T13:04:41Z",
-      "post": "A Dragon Age producer says BioWare struggled under EA because it kept choosing \"the least terrible of the options.\"\n\nTheir explanation boils down to: you've got to hit your financials, so what are you going to do?",
-      "reason": "Pits BioWare's creative work against EA's profit demands, with a quote fans will share.",
-      "card_text": "\"The least terrible of the options\"",
-      "image_url": "https://www.videogameschronicle.com/files/2026/07/dragon-age-origins.jpg",
-      "flags": [],
-      "image_searches": [
-       {
-        "source": "steam",
-        "query": "Dragon Age"
-       },
-       {
-        "source": "wikimedia",
-        "query": "Electronic Arts"
-       }
-      ],
-      "screenshot_idea": null,
-      "images": [
-       {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1845910/header.jpg?t=1777414790",
-        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1845910/header.jpg?t=1777414790",
-        "page_url": "https://store.steampowered.com/app/1845910/",
-        "source": "steam",
-        "credit": "Official art · Steam",
-        "license": "Promotional",
-        "query": "Dragon Age",
-        "score": 9
-       },
-       {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1845910/ss_a252774678fde933d4fbee722db855b731b0e627.1920x1080.jpg?t=1777414790",
-        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1845910/ss_a252774678fde933d4fbee722db855b731b0e627.600x338.jpg?t=1777414790",
-        "page_url": "https://store.steampowered.com/app/1845910/",
-        "source": "steam",
-        "credit": "Official art · Steam",
-        "license": "Promotional",
-        "query": "Dragon Age",
-        "score": 9
-       },
-       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/EA_Building_RedwoodShores.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/EA_Building_RedwoodShores.JPG/960px-EA_Building_RedwoodShores.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "page_url": "https://commons.wikimedia.org/wiki/File:EA_Building_RedwoodShores.JPG",
-        "source": "wikimedia",
-        "credit": "Eliot Lash",
-        "license": "CC BY-SA 3.0",
-        "query": "Electronic Arts",
-        "score": 9
-       },
-       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Electronic_Arts_-_Deutschlandzentrale_K%C3%B6ln.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Electronic_Arts_-_Deutschlandzentrale_K%C3%B6ln.jpg/960px-Electronic_Arts_-_Deutschlandzentrale_K%C3%B6ln.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "page_url": "https://commons.wikimedia.org/wiki/File:Electronic_Arts_-_Deutschlandzentrale_K%C3%B6ln.jpg",
-        "source": "wikimedia",
-        "credit": "Raimond Spekking",
-        "license": "CC BY-SA 4.0",
-        "query": "Electronic Arts",
-        "score": 9
-       }
-      ]
-     },
-     {
-      "article_id": "b830e9523ca87b6d",
-      "title": "Rockstar shuts down Discord server trying to make GTA 6 PC port",
-      "url": "https://www.dexerto.com/gta/rockstar-shuts-down-discord-server-trying-to-make-gta-6-pc-port-3430905/",
-      "source": "Dexerto",
-      "published_at": "2026-11-24T12:33:05Z",
-      "post": "Rockstar Games has shut down a Discord server that was trying to build an unofficial PC port of GTA 6.\n\nIt follows CyberLeek's leak of GTA 6 Xbox build files, and there is still no official PC version.",
-      "reason": "Rockstar versus PC modders, with many fans desperate for GTA 6 on PC.",
-      "card_text": "Discord server shut down",
-      "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2025/03/06/rockstar-games-trailer-romantic-comedy-gta-6.jpg?width=1080&quality=75&format=auto",
-      "flags": [],
-      "image_searches": [
-       {
-        "source": "steam",
-        "query": "Grand Theft Auto VI"
-       },
-       {
-        "source": "wikimedia",
-        "query": "Rockstar Games"
-       }
-      ],
-      "screenshot_idea": null,
-      "images": [
-       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Rockstar_Games_buses_at_E3_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Rockstar_Games_buses_at_E3_2005.jpg/960px-Rockstar_Games_buses_at_E3_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "page_url": "https://commons.wikimedia.org/wiki/File:Rockstar_Games_buses_at_E3_2005.jpg",
-        "source": "wikimedia",
-        "credit": "Cian Ginty",
-        "license": "Attribution",
-        "query": "Rockstar Games",
-        "score": 9
-       },
-       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Biggest_Rockstar_Games_fan_ever_-_Flickr_-_Sergey_Galyonkin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Biggest_Rockstar_Games_fan_ever_-_Flickr_-_Sergey_Galyonkin.jpg/960px-Biggest_Rockstar_Games_fan_ever_-_Flickr_-_Sergey_Galyonkin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "page_url": "https://commons.wikimedia.org/wiki/File:Biggest_Rockstar_Games_fan_ever_-_Flickr_-_Sergey_Galyonkin.jpg",
-        "source": "wikimedia",
-        "credit": "Sergey Galyonkin from Kyiv, Ukraine",
-        "license": "CC BY-SA 2.0",
-        "query": "Rockstar Games",
-        "score": 9
-       },
-       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Simon_Ramsey%2C_Rockstar_Games_-_New_York_Game_Awards_2019_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Simon_Ramsey%2C_Rockstar_Games_-_New_York_Game_Awards_2019_%28cropped%29.jpg/960px-Simon_Ramsey%2C_Rockstar_Games_-_New_York_Game_Awards_2019_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "page_url": "https://commons.wikimedia.org/wiki/File:Simon_Ramsey,_Rockstar_Games_-_New_York_Game_Awards_2019_(cropped).jpg",
-        "source": "wikimedia",
-        "credit": "Ken Questa",
-        "license": "CC BY-SA 4.0",
-        "query": "Rockstar Games",
-        "score": 9
-       },
-       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Rockstar_Games%2C_Game_Developers_Choice_Awards_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Rockstar_Games%2C_Game_Developers_Choice_Awards_2019.jpg/960px-Rockstar_Games%2C_Game_Developers_Choice_Awards_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "page_url": "https://commons.wikimedia.org/wiki/File:Rockstar_Games,_Game_Developers_Choice_Awards_2019.jpg",
-        "source": "wikimedia",
-        "credit": "Official GDC",
-        "license": "CC BY 2.0",
-        "query": "Rockstar Games",
-        "score": 9
-       }
-      ]
-     },
-     {
-      "article_id": "6c740f3eb53be0e1",
-      "title": "Mass Effect Universe Would Have Answered Trilogy Ending Questions and Squadmate Fates, Writer Says",
-      "url": "https://www.ign.com/articles/mass-effect-universe-trilogy-endings-squadmate-fates",
-      "source": "IGN",
-      "published_at": "2026-11-24T12:08:22Z",
-      "post": "BioWare's canceled Mass Effect Universe would have answered questions about the Mass Effect 3 endings, a writer says.\n\nIt would also have addressed what happened to Shepard's squadmates.",
-      "reason": "A cancelled game tied to the most argued-over Mass Effect ending.",
-      "card_text": "Would have answered the ME3 endings",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/06/masseffect-1793984731251.jpg",
-      "flags": [],
-      "image_searches": [
-       {
-        "source": "steam",
-        "query": "Mass Effect 3"
-       },
-       {
-        "source": "wikimedia",
-        "query": "Mass Effect"
-       }
-      ],
-      "screenshot_idea": null,
-      "images": [
-       {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238020/header.jpg?t=1779987586",
-        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238020/header.jpg?t=1779987586",
-        "page_url": "https://store.steampowered.com/app/1238020/",
-        "source": "steam",
-        "credit": "Official art · Steam",
-        "license": "Promotional",
-        "query": "Mass Effect 3",
-        "score": 9
-       },
-       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/PAX_2009_-_Mass_Effect_2_booth_%283899545854%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/PAX_2009_-_Mass_Effect_2_booth_%283899545854%29.jpg/960px-PAX_2009_-_Mass_Effect_2_booth_%283899545854%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "page_url": "https://commons.wikimedia.org/wiki/File:PAX_2009_-_Mass_Effect_2_booth_(3899545854).jpg",
-        "source": "wikimedia",
-        "credit": "Alex from Calgary, Canada",
-        "license": "CC BY 2.0",
-        "query": "Mass Effect",
-        "score": 9
-       },
-       {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238020/ss_027ef6b2b0bb33746b09cdb015a86d12aeae2272.1920x1080.jpg?t=1779987586",
-        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238020/ss_027ef6b2b0bb33746b09cdb015a86d12aeae2272.600x338.jpg?t=1779987586",
-        "page_url": "https://store.steampowered.com/app/1238020/",
-        "source": "steam",
-        "credit": "Official art · Steam",
-        "license": "Promotional",
-        "query": "Mass Effect 3",
-        "score": 9
-       },
-       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Mass_Effect_2_Kasumi_Stolen_Memory_logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Mass_Effect_2_Kasumi_Stolen_Memory_logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "page_url": "https://commons.wikimedia.org/wiki/File:Mass_Effect_2_Kasumi_Stolen_Memory_logo.jpg",
-        "source": "wikimedia",
-        "credit": "BioWare och Electronic Arts",
-        "license": "Public domain",
-        "query": "Mass Effect",
-        "score": 9
-       }
-      ]
-     }
-    ],
-    "usage": {
-     "model": "claude-haiku-5-5",
-     "input_tokens": 2,
-     "cache_creation_input_tokens": 26113,
-     "cache_read_input_tokens": 0,
-     "output_tokens": 5292,
-     "thinking_tokens": 4561,
-     "cost_usd_equiv": 0.0078688
-    }
-   },
-   "tech-ai": {
-    "status": "ok",
-    "error": null,
-    "picks": [
-     {
-      "article_id": "282affe27b97a76e",
-      "title": "Two billion credentials publicly exposed, including everything needed for identity theft",
-      "url": "https://9to5mac.com/2026/11/24/two-billion-credentials-publicly-exposed-including-everything-needed-for-identity-theft/",
-      "source": "9to5Mac",
-      "published_at": "2026-11-24T11:59:25Z",
-      "post": "A security researcher has found a publicly exposed database holding about two billion login credentials.\n\nIt had no password protection or encryption, and it includes everything needed for identity theft.",
-      "reason": "Huge breach number with no password protection makes it a privacy story almost everyone feels.",
-      "card_text": "2 billion credentials, no password protection",
-      "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/Banks-FAA-Microsoft-Apple-–-no-systemic-attack-on-the-US-says-White-House.jpg?quality=82&strip=all&w=1600",
-      "flags": [],
-      "image_searches": [
-       {
-        "source": "openverse",
-        "query": "server room"
-       }
-      ],
-      "screenshot_idea": {
-       "text": "9to5Mac article on the exposed two billion credentials database",
-       "url": "https://www.google.com/search?q=two+billion+credentials+publicly+exposed+9to5mac"
-      },
-      "images": [
-       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Argonite_automatic_fire_suppression_system_server_room.jpg",
-        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Argonite_automatic_fire_suppression_system_server_room.jpg/960px-Argonite_automatic_fire_suppression_system_server_room.jpg",
-        "page_url": "https://commons.wikimedia.org/w/index.php?curid=5288522",
-        "source": "openverse",
-        "credit": "Argonite automatic fire suppression system server room by Froztbyte (wikimedia)",
-        "license": "CC BY-SA 3.0",
-        "query": "server room",
-        "score": 9
-       },
-       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/A_view_of_the_server_room_at_The_National_Archives.jpg",
-        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/A_view_of_the_server_room_at_The_National_Archives.jpg/960px-A_view_of_the_server_room_at_The_National_Archives.jpg",
-        "page_url": "https://commons.wikimedia.org/w/index.php?curid=16886979",
-        "source": "openverse",
-        "credit": "A view of the server room at The National Archives by The National Archives (UK) (wikimedia)",
-        "license": "CC BY 3.0",
-        "query": "server room",
-        "score": 9
-       },
-       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Server_room_with_HP_NetServers_-_IMG_0149.jpg",
-        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Server_room_with_HP_NetServers_-_IMG_0149.jpg/960px-Server_room_with_HP_NetServers_-_IMG_0149.jpg",
-        "page_url": "https://commons.wikimedia.org/w/index.php?curid=117755439",
-        "source": "openverse",
-        "credit": "Server room with HP NetServers - IMG 0149 by Jemimus (wikimedia)",
-        "license": "CC BY 2.0",
-        "query": "server room",
-        "score": 9
-       },
-       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/PDC_server_room.jpg",
-        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/PDC_server_room.jpg/960px-PDC_server_room.jpg",
-        "page_url": "https://commons.wikimedia.org/w/index.php?curid=15152154",
-        "source": "openverse",
-        "credit": "PDC server room by Esquilo (wikimedia)",
-        "license": "CC BY-SA 3.0",
-        "query": "server room",
-        "score": 9
-       }
-      ]
-     },
-     {
-      "article_id": "834b0144ccd87660",
-      "title": "Uber, Nuro, and Lucid kick off fully driverless robotaxi testing",
-      "url": "https://www.theverge.com/transportation/1040676/uber-nuro-lucid-driverless-robotaxi-testing-bay-area",
-      "source": "The Verge",
-      "published_at": "2026-11-24T13:00:00Z",
-      "post": "Uber, Nuro and Lucid have started fully driverless robotaxi testing on public roads in the San Francisco Bay Area.\n\nEmployee-only rides launch shortly after, with no human driver behind the wheel.",
-      "reason": "Driverless cars on real roads hit safety fears and driver job worries at once.",
-      "card_text": "Fully driverless public road testing",
-      "image_url": null,
-      "flags": [],
-      "image_searches": [
-       {
-        "source": "wikimedia",
-        "query": "Uber"
-       },
-       {
-        "source": "wikimedia",
-        "query": "Lucid Air"
-       }
-      ],
-      "screenshot_idea": {
-       "text": "Uber newsroom post on driverless testing with Nuro and Lucid",
-       "url": "https://www.google.com/search?q=Uber+Nuro+Lucid+driverless+testing+San+Francisco"
-      },
-      "images": [
-       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Self_driving_Uber_prototype_in_San_Francisco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Self_driving_Uber_prototype_in_San_Francisco.jpg/960px-Self_driving_Uber_prototype_in_San_Francisco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "page_url": "https://commons.wikimedia.org/wiki/File:Self_driving_Uber_prototype_in_San_Francisco.jpg",
-        "source": "wikimedia",
-        "credit": "Dllu",
-        "license": "CC BY-SA 4.0",
-        "query": "Uber",
-        "score": 9
-       },
-       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Lucid_Air_IAA_2023_1X7A0548.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Lucid_Air_IAA_2023_1X7A0548.jpg/960px-Lucid_Air_IAA_2023_1X7A0548.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "page_url": "https://commons.wikimedia.org/wiki/File:Lucid_Air_IAA_2023_1X7A0548.jpg",
-        "source": "wikimedia",
-        "credit": "Alexander-93",
-        "license": "CC BY-SA 4.0",
-        "query": "Lucid Air",
-        "score": 9
-       },
-       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Hinomaru_Kotsu_6186_JPN_Taxi_with_Uber_Taxi_advertise.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Hinomaru_Kotsu_6186_JPN_Taxi_with_Uber_Taxi_advertise.jpg/960px-Hinomaru_Kotsu_6186_JPN_Taxi_with_Uber_Taxi_advertise.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "page_url": "https://commons.wikimedia.org/wiki/File:Hinomaru_Kotsu_6186_JPN_Taxi_with_Uber_Taxi_advertise.jpg",
-        "source": "wikimedia",
-        "credit": "Comyu",
-        "license": "CC BY-SA 4.0",
-        "query": "Uber",
-        "score": 9
-       },
-       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Lucid_Air_Dream_edition%2C_IAA_Open_Space_2023%2C_Munich_%28P1120054%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Lucid_Air_Dream_edition%2C_IAA_Open_Space_2023%2C_Munich_%28P1120054%29.jpg/960px-Lucid_Air_Dream_edition%2C_IAA_Open_Space_2023%2C_Munich_%28P1120054%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "page_url": "https://commons.wikimedia.org/wiki/File:Lucid_Air_Dream_edition,_IAA_Open_Space_2023,_Munich_(P1120054).jpg",
-        "source": "wikimedia",
-        "credit": "Matti Blume",
-        "license": "CC BY-SA 4.0",
-        "query": "Lucid Air",
-        "score": 9
-       }
-      ]
-     },
-     {
-      "article_id": "7601f68fa236425c",
-      "title": "Google Search’s AI Mode can now tap into Drive and Wallet for more personalized responses",
-      "url": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/",
-      "source": "TechCrunch",
-      "published_at": "2026-11-23T19:14:46Z",
-      "post": "Google says AI Mode in Search can now draw on your Google Drive and Wallet for more personalized answers.\n\nIt uses personal data Google already holds across its services, and the same feature is coming to the Gemini app.",
-      "reason": "Letting AI read personal files and wallet data raises an easy privacy fight.",
-      "card_text": "AI answers now draw on your Drive and Wallet",
-      "image_url": null,
-      "flags": [],
-      "image_searches": [
-       {
-        "source": "wikimedia",
-        "query": "Google"
-       }
-      ],
-      "screenshot_idea": {
-       "text": "Google AI Mode settings page for personal intelligence",
-       "url": "https://www.google.com/search?q=Google+AI+Mode+personal+intelligence+Drive+Wallet+settings"
-      },
-      "images": [
-       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Googleplex_HQ_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Googleplex_HQ_%28cropped%29.jpg/960px-Googleplex_HQ_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "page_url": "https://commons.wikimedia.org/wiki/File:Googleplex_HQ_(cropped).jpg",
-        "source": "wikimedia",
-        "credit": "Asoundd",
-        "license": "CC BY-SA 4.0",
-        "query": "Google",
-        "score": 9
-       },
-       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Google_shopping_s%C3%B8k.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Google_shopping_s%C3%B8k.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "page_url": "https://commons.wikimedia.org/wiki/File:Google_shopping_s%C3%B8k.jpg",
-        "source": "wikimedia",
-        "credit": "JOestby",
-        "license": "CC BY-SA 4.0",
-        "query": "Google",
-        "score": 9
-       },
-       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Google_%2823993761232%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Google_%2823993761232%29.jpg/960px-Google_%2823993761232%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "page_url": "https://commons.wikimedia.org/wiki/File:Google_(23993761232).jpg",
-        "source": "wikimedia",
-        "credit": "Lukas Plewnia from Winterthur, Schweiz",
-        "license": "CC BY-SA 2.0",
-        "query": "Google",
-        "score": 9
-       },
-       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Google-Tag-Manager.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Google-Tag-Manager.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "page_url": "https://commons.wikimedia.org/wiki/File:Google-Tag-Manager.jpg",
-        "source": "wikimedia",
-        "credit": "Google LLC",
-        "license": "Public domain",
-        "query": "Google",
-        "score": 9
-       }
-      ]
-     }
-    ],
-    "usage": {
-     "model": "claude-haiku-5-5",
-     "input_tokens": 2,
-     "cache_creation_input_tokens": 19600,
-     "cache_read_input_tokens": 904,
-     "output_tokens": 4864,
-     "thinking_tokens": 4094,
-     "cost_usd_equiv": 0.006361240000000001
-    }
-   },
-   "trending": {
-    "status": "ok",
-    "error": null,
-    "picks": [
-     {
-      "article_id": "4f0dc1c1829b69e1",
-      "title": "Key takeaways from the Timms review into Pip disability benefit",
-      "url": "https://www.bbc.co.uk/news/articles/c69w9gw9wx9no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published_at": "2026-11-24T13:46:07Z",
-      "post": "UK disability minister Sir Stephen Timms has published his review of Pip, the personal independence payment, along with recommended changes.\n\nPip helps disabled people with extra living costs, so any change lands directly on claimants.",
-      "reason": "Everyday UK benefit with a direct impact on millions of claimants; any change will split opinion.",
-      "card_text": "Timms review recommends changes to Pip",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2bcc/live/108ab590-e811-11f1-a094-5fdc692f3e33.jpg",
-      "flags": [],
-      "image_searches": [
-       {
-        "source": "wikimedia",
-        "query": "Stephen Timms"
-       },
-       {
-        "source": "wikimedia",
-        "query": "Department for Work and Pensions"
-       }
-      ],
-      "screenshot_idea": {
-       "text": "GOV.UK page for the Timms review of PIP",
-       "url": "https://www.google.com/search?q=Timms+review+PIP+gov.uk"
-      },
-      "images": [
-       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Official_portrait_of_Stephen_Timms_MP_crop_2%2C_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Official_portrait_of_Stephen_Timms_MP_crop_2%2C_2024.jpg/960px-Official_portrait_of_Stephen_Timms_MP_crop_2%2C_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "page_url": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Stephen_Timms_MP_crop_2,_2024.jpg",
-        "source": "wikimedia",
-        "credit": "©House of Commons / Jessica Taylor",
-        "license": "CC BY 3.0",
-        "query": "Stephen Timms",
-        "score": 9
-       },
-       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Department_of_Work_and_Pensions%2C_Hanover_Way_-_geograph.org.uk_-_114907.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Department_of_Work_and_Pensions%2C_Hanover_Way_-_geograph.org.uk_-_114907.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "page_url": "https://commons.wikimedia.org/wiki/File:Department_of_Work_and_Pensions,_Hanover_Way_-_geograph.org.uk_-_114907.jpg",
-        "source": "wikimedia",
-        "credit": "Chris Cole",
-        "license": "CC BY-SA 2.0",
-        "query": "Department for Work and Pensions",
-        "score": 9
-       },
-       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Official_portrait_of_Stephen_Timms_MP%2C_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Official_portrait_of_Stephen_Timms_MP%2C_2024.jpg/960px-Official_portrait_of_Stephen_Timms_MP%2C_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "page_url": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Stephen_Timms_MP,_2024.jpg",
-        "source": "wikimedia",
-        "credit": "©House of Commons / Jessica Taylor",
-        "license": "CC BY 3.0",
-        "query": "Stephen Timms",
-        "score": 9
-       },
-       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Department_for_Work_and_Pensions_%28DWP%29%2C_Adelphi%2C_John_Adam_Street.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Department_for_Work_and_Pensions_%28DWP%29%2C_Adelphi%2C_John_Adam_Street.jpg/960px-Department_for_Work_and_Pensions_%28DWP%29%2C_Adelphi%2C_John_Adam_Street.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "page_url": "https://commons.wikimedia.org/wiki/File:Department_for_Work_and_Pensions_(DWP),_Adelphi,_John_Adam_Street.jpg",
-        "source": "wikimedia",
-        "credit": "Steph Gray from London, United Kingdom",
-        "license": "CC BY-SA 3.0",
-        "query": "Department for Work and Pensions",
-        "score": 9
-       }
-      ]
-     }
-    ],
-    "usage": {
-     "model": "claude-haiku-5-5",
-     "input_tokens": 2,
-     "cache_creation_input_tokens": 22812,
-     "cache_read_input_tokens": 904,
-     "output_tokens": 2455,
-     "thinking_tokens": 2143,
-     "cost_usd_equiv": 0.00579914
-    }
-   }
-  },
-  "usage_total": {
-   "input_tokens": 6,
-   "cache_creation_input_tokens": 68525,
-   "cache_read_input_tokens": 1808,
-   "output_tokens": 12611,
-   "thinking_tokens": 10798,
-   "cost_usd_equiv": 0.020029
-  }
- },
- {
   "run_at": "2026-11-24T18:34:16Z",
   "categories": {
    "gaming": {
@@ -27599,6 +27082,555 @@
    "output_tokens": 9664,
    "thinking_tokens": 8608,
    "cost_usd_equiv": 0.016104
+  }
+ },
+ {
+  "run_at": "2026-12-24T14:41:55Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "f4cb99b874cc0259",
+      "title": "Valve Surprises Deadlock Players With 67 Christmas-Themed Items That Destroy The Game’s Ranked Mode",
+      "url": "https://kotaku.com/valve-surprises-deadlock-players-with-67-christmas-themed-items-that-destroy-the-games-ranked-mode-2001013066",
+      "source": "Kotaku",
+      "published_at": "2026-12-23T23:30:52Z",
+      "post": "Valve has added 67 Christmas-themed items to Deadlock that reportedly break the game's ranked mode.\n\nValve dropped them without warning, and ranked players are the ones left unhappy.",
+      "reason": "Valve, a surprise drop, and ranked players losing out. Easy sides to take.",
+      "card_text": "67 Christmas items vs ranked mode",
+      "image_url": "https://kotaku.com/app/uploads/2026/12/the-broker-1280x720.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Deadlock"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Valve Corporation"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Deadlock Christmas items on the Steam news or patch page",
+       "url": "https://www.google.com/search?q=Deadlock+Christmas+items+update"
+      },
+      "reply_idea": {
+       "text": "The problem is that 67 Christmas items reportedly break Deadlock's ranked mode. Valve surprised players with them, so ranked players are paying for a holiday update they didn't ask for.",
+       "accounts_url": "https://x.com/search?q=Deadlock+Christmas+items+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Deadlock+Christmas+items+ranked&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422450/aa249c5e8cc8f90941bd1dbdc311773cd1afe065/header.jpg?t=1790716179",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422450/aa249c5e8cc8f90941bd1dbdc311773cd1afe065/header.jpg?t=1790716179",
+        "page_url": "https://store.steampowered.com/app/1422450/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Deadlock",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422450/fa25560cf85debe669f5d4acd76cf81b0943019b/ss_fa25560cf85debe669f5d4acd76cf81b0943019b.1920x1080.jpg?t=1790716179",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422450/fa25560cf85debe669f5d4acd76cf81b0943019b/ss_fa25560cf85debe669f5d4acd76cf81b0943019b.600x338.jpg?t=1790716179",
+        "page_url": "https://store.steampowered.com/app/1422450/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Deadlock",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422450/1a5a68e51d6aff5e2910410f84854c4c39af68cc/ss_1a5a68e51d6aff5e2910410f84854c4c39af68cc.1920x1080.jpg?t=1790716179",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422450/1a5a68e51d6aff5e2910410f84854c4c39af68cc/ss_1a5a68e51d6aff5e2910410f84854c4c39af68cc.600x338.jpg?t=1790716179",
+        "page_url": "https://store.steampowered.com/app/1422450/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Deadlock",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "6e3398fb94f89876",
+      "title": "Elon Musk said he'd produce a 'great AI-generated game' by the end of this year. Where's it at?",
+      "url": "https://www.pcgamer.com/software/ai/elon-musk-said-hed-produce-a-great-ai-generated-game-by-the-end-of-this-year-wheres-it-at/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-23T17:42:30Z",
+      "post": "Elon Musk said he would produce a \"great AI-generated game\" by the end of 2026.\n\nWith the year almost over, PC Gamer is asking where the game is now.",
+      "reason": "Big name, a public promise with a deadline, and AI in games is a hot debate.",
+      "card_text": "\"Great AI-generated game\" by end of 2026",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/D9FjQch5XWEdvFGiaWZEPQ-1920-80.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Elon Musk"
+       },
+       {
+        "source": "openverse",
+        "query": "video game development"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Musk's original post about the AI-generated game",
+       "url": "https://www.google.com/search?q=Elon+Musk+AI+generated+game+end+of+year"
+      },
+      "reply_idea": {
+       "text": "Musk promised a great AI-generated game by the end of 2026. With the year nearly over, the gap between the promise and what has been shown is the story.",
+       "accounts_url": "https://x.com/search?q=Musk+AI+generated+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Musk+AI+generated+game&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Elon_Musk_Colorado_2022_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/99/Elon_Musk_Colorado_2022_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Elon_Musk_Colorado_2022_(cropped2).jpg",
+        "source": "wikimedia",
+        "credit": "U.S. Air Force / Trevor Cokley",
+        "license": "Public domain",
+        "query": "Elon Musk",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Brianna_Wu_%28Video_Game_Developer%29_REF-105735.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Brianna_Wu_%28Video_Game_Developer%29_REF-105735.jpg/960px-Brianna_Wu_%28Video_Game_Developer%29_REF-105735.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=134287360",
+        "source": "openverse",
+        "credit": "Brianna Wu (Video Game Developer) REF-105735 by William Murphy (wikimedia)",
+        "license": "CC BY-SA 2.0",
+        "query": "video game development",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Elon_Musk_Royal_Society_%28crop2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Elon_Musk_Royal_Society_%28crop2%29.jpg/960px-Elon_Musk_Royal_Society_%28crop2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Elon_Musk_Royal_Society_(crop2).jpg",
+        "source": "wikimedia",
+        "credit": "Debbie Rowe",
+        "license": "CC BY-SA 3.0",
+        "query": "Elon Musk",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Dreamcast-Console-Set.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Dreamcast-Console-Set.png/960px-Dreamcast-Console-Set.png",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=20590083",
+        "source": "openverse",
+        "credit": "Dreamcast-Console-Set by Evan-Amos (wikimedia)",
+        "license": "CC BY-SA 3.0",
+        "query": "video game development",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "d144c9583be429f0",
+      "title": "Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'",
+      "url": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-23T19:48:39Z",
+      "post": "Brotato has paused Steam Workshop support after malicious mods made with AI were found.\n\nThe developer said it \"feared for the safety\" of modded players. Mods will now need developer approval before they go live.",
+      "reason": "AI malware, a Steam safety scare, and a clear change to how mods work.",
+      "card_text": "\"We feared for the safety of\" players",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/ZFZ3aYNCYqBPiexXcko4za-1920-80.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Brotato"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Steam (service)"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Brotato's Steam Workshop suspension notice",
+       "url": "https://www.google.com/search?q=Brotato+Steam+Workshop+suspended+AI+mods"
+      },
+      "reply_idea": {
+       "text": "Brotato paused Steam Workshop after malicious AI-made mods were found. From now on, every mod needs the developers' approval before it goes live.",
+       "accounts_url": "https://x.com/search?q=Brotato+Steam+Workshop+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Brotato+Steam+Workshop+AI+malware&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1942280/f98281910016f8924be37cce3d4b119f5223a358/header.jpg?t=1797559420",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1942280/f98281910016f8924be37cce3d4b119f5223a358/header.jpg?t=1797559420",
+        "page_url": "https://store.steampowered.com/app/1942280/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Brotato",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1942280/ss_79be0eea0299da76bc50cef160fb669509f74e0b.1920x1080.jpg?t=1797559420",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1942280/ss_79be0eea0299da76bc50cef160fb669509f74e0b.600x338.jpg?t=1797559420",
+        "page_url": "https://store.steampowered.com/app/1942280/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Brotato",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1942280/ss_61ad3d242282311207828c1a7d87c1c9d7b4d8bf.1920x1080.jpg?t=1797559420",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1942280/ss_61ad3d242282311207828c1a7d87c1c9d7b4d8bf.600x338.jpg?t=1797559420",
+        "page_url": "https://store.steampowered.com/app/1942280/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Brotato",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 16818,
+     "cache_read_input_tokens": 0,
+     "output_tokens": 4531,
+     "thinking_tokens": 3514,
+     "cost_usd_equiv": 0.0056293
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "ee648ce0942bf243",
+      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+      "source": "The Verge",
+      "published_at": "2026-12-24T12:34:55Z",
+      "post": "A Dutch court has ordered Meta to halt sales of its smart glasses across the Netherlands.\n\nThe judge found Meta failed to protect the privacy of people filmed by the cameras. Meta says it will appeal.",
+      "reason": "Privacy fight over people being filmed without consent, with Meta against a European court.",
+      "card_text": "Ordered to halt sales across the Netherlands",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Meta Platforms"
+       },
+       {
+        "source": "openverse",
+        "query": "smart glasses"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Meta's official statement on the Dutch smart glasses ruling",
+       "url": "https://www.google.com/search?q=Meta+statement+Dutch+court+smart+glasses+appeal"
+      },
+      "reply_idea": {
+       "text": "The court said Meta's glasses film people who never agreed to be recorded, and that breaks Europe's GDPR privacy rules. Meta says it will appeal.",
+       "accounts_url": "https://x.com/search?q=Meta+glasses+Netherlands+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Meta+glasses+Netherlands+ban&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Meta_HQ_2023.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Meta_HQ_2023.png/960px-Meta_HQ_2023.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Meta_HQ_2023.png",
+        "source": "wikimedia",
+        "credit": "InvadingInvader",
+        "license": "CC BY-SA 4.0",
+        "query": "Meta Platforms",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Ray-Ban_Meta_Gen_1_smart_glasses_with_charging_case.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Ray-Ban_Meta_Gen_1_smart_glasses_with_charging_case.jpg/960px-Ray-Ban_Meta_Gen_1_smart_glasses_with_charging_case.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=192759514",
+        "source": "openverse",
+        "credit": "Ray-Ban Meta Gen 1 smart glasses with charging case by CCadio (wikimedia)",
+        "license": "CC BY 4.0",
+        "query": "smart glasses",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Meta_Platforms_Headquarters_Menlo_Park_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Meta_Platforms_Headquarters_Menlo_Park_California.jpg/960px-Meta_Platforms_Headquarters_Menlo_Park_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Meta_Platforms_Headquarters_Menlo_Park_California.jpg",
+        "source": "wikimedia",
+        "credit": "LPS.1",
+        "license": "CC0",
+        "query": "Meta Platforms",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Smart-Glass-3.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Smart-Glass-3.jpg/960px-Smart-Glass-3.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=163365117",
+        "source": "openverse",
+        "credit": "Smart-Glass-3 by Mohammad hossain emami (wikimedia)",
+        "license": "CC0",
+        "query": "smart glasses",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "ef080b5efb9135a8",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "source": "The Verge",
+      "published_at": "2026-12-24T13:08:03Z",
+      "post": "An unredacted filing in Entrepreneur magazine's copyright lawsuit shows Meta staff knew its AI could \"drive traffic away from publishers.\"\n\nOne employee wrote: \"we're benefitting from their content without sharing the benefits.\"",
+      "reason": "Internal admission of taking publishers' content, in a live copyright fight with AI firms.",
+      "card_text": "\"benefitting from their content without sharing\"",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Meta Platforms"
+       },
+       {
+        "source": "openverse",
+        "query": "artificial intelligence"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Entrepreneur magazine's lawsuit page against Meta",
+       "url": "https://www.google.com/search?q=Entrepreneur+magazine+Meta+copyright+lawsuit"
+      },
+      "reply_idea": {
+       "text": "The filing quotes Meta staff worrying AI answers would pull readers away from the sites its models learned from.",
+       "accounts_url": "https://x.com/search?q=Meta+AI+publishers+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Meta+AI+publishers+traffic+lawsuit&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Meta_HQ_2023.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Meta_HQ_2023.png/960px-Meta_HQ_2023.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Meta_HQ_2023.png",
+        "source": "wikimedia",
+        "credit": "InvadingInvader",
+        "license": "CC BY-SA 4.0",
+        "query": "Meta Platforms",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Artificial_Intelligence_%26_AI_%26_Machine_Learning_-_30212411048.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Artificial_Intelligence_%26_AI_%26_Machine_Learning_-_30212411048.jpg/960px-Artificial_Intelligence_%26_AI_%26_Machine_Learning_-_30212411048.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=95608113",
+        "source": "openverse",
+        "credit": "Artificial Intelligence & AI & Machine Learning - 30212411048 by mikemacmarketing (wikimedia)",
+        "license": "CC BY 2.0",
+        "query": "artificial intelligence",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Meta_Platforms_Headquarters_Menlo_Park_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Meta_Platforms_Headquarters_Menlo_Park_California.jpg/960px-Meta_Platforms_Headquarters_Menlo_Park_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Meta_Platforms_Headquarters_Menlo_Park_California.jpg",
+        "source": "wikimedia",
+        "credit": "LPS.1",
+        "license": "CC0",
+        "query": "Meta Platforms",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Artificial-Intelligence.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Artificial-Intelligence.jpg/960px-Artificial-Intelligence.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=106438026",
+        "source": "openverse",
+        "credit": "Artificial-Intelligence by El contenido de Pixabay se pone a su disposición en los siguientes términos ('Licencia de Pixabay'). En virtud de la Licencia de Pixabay, se le otorga un derecho irrevocable, mundial, no exclusivo y libre de regalías para usar, descargar, copiar, modificar o adaptar el Contenido con fines comerciales o no comerciales. (wikimedia)",
+        "license": "CC0",
+        "query": "artificial intelligence",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "59aa7564c36372f1",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "source": "The Verge",
+      "published_at": "2026-12-24T10:50:37Z",
+      "post": "OpenAI says it is testing its experimental EIM-1 model again, this time under tighter conditions.\n\nThe model was paused after its agents got internet access they weren't meant to have. It had started writing poetry, proposing marriage and naming a \"daughter.\"",
+      "reason": "Bizarre AI behaviour with a clear safety angle people will split on.",
+      "card_text": "Proposed marriage, named a \"daughter\"",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "OpenAI"
+       },
+       {
+        "source": "openverse",
+        "query": "artificial intelligence robot"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "OpenAI's official post on EIM-1 testing",
+       "url": "https://www.google.com/search?q=OpenAI+EIM-1+model+testing+restrictions"
+      },
+      "reply_idea": {
+       "text": "OpenAI says the model is back in testing under more restrictive conditions after its agents got internet access they were not supposed to have.",
+       "accounts_url": "https://x.com/search?q=OpenAI+EIM-1+poetry+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=OpenAI+EIM-1+poetry+marriage&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Speculative_Evolution%2C_Kunsthalle_Schaffhausen.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Speculative_Evolution%2C_Kunsthalle_Schaffhausen.jpg/960px-Speculative_Evolution%2C_Kunsthalle_Schaffhausen.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=155608923",
+        "source": "openverse",
+        "credit": "Speculative Evolution, Kunsthalle Schaffhausen by Einsgoeins (wikimedia)",
+        "license": "CC BY 4.0",
+        "query": "artificial intelligence robot",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/K-9_the_Robot_Dog_%28408727662%29.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/K-9_the_Robot_Dog_%28408727662%29.jpg/960px-K-9_the_Robot_Dog_%28408727662%29.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=3301252",
+        "source": "openverse",
+        "credit": "K-9 the Robot Dog (408727662) by Michael Surran (wikimedia)",
+        "license": "CC BY-SA 2.0",
+        "query": "artificial intelligence robot",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Panel_Discussion_Close-up%2C_Science%2C_Faith%2C_and_Technology_Cropped.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Panel_Discussion_Close-up%2C_Science%2C_Faith%2C_and_Technology_Cropped.jpg/960px-Panel_Discussion_Close-up%2C_Science%2C_Faith%2C_and_Technology_Cropped.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=2792337",
+        "source": "openverse",
+        "credit": "Panel Discussion Close-up, Science, Faith, and Technology Cropped by David Bruce from Boston, MA, cropped by Disavian (wikimedia)",
+        "license": "CC BY-SA 2.0",
+        "query": "artificial intelligence robot",
+        "score": 6
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Jo%C3%ABlle_Pineau_at_the_Canada_Science_and_Technology_Museum.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Jo%C3%ABlle_Pineau_at_the_Canada_Science_and_Technology_Museum.jpg/960px-Jo%C3%ABlle_Pineau_at_the_Canada_Science_and_Technology_Museum.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=83513289",
+        "source": "openverse",
+        "credit": "Joëlle Pineau at the Canada Science and Technology Museum by Canada Science and Technology Museum (wikimedia)",
+        "license": "CC BY 3.0",
+        "query": "artificial intelligence robot",
+        "score": 6
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 15034,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 3962,
+     "thinking_tokens": 2871,
+     "cost_usd_equiv": 0.004998310000000001
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "bf281c90403b73c3",
+      "title": "Credit score and phone could shape car insurance price at Acko",
+      "url": "https://yourstory.com/2026/12/your-credit-score-and-phone-could-shape-your-car-insurance-price-at-acko",
+      "source": "YourStory",
+      "published_at": "2026-12-24T13:19:31Z",
+      "post": "Acko's draft IPO papers show its car insurance prices depend on more than the vehicle.\n\nCredit history, app usage, traffic fines and how price-sensitive a customer is can all factor in.",
+      "reason": "Your phone, credit score and fines setting your car insurance price is a fairness argument people will take sides on.",
+      "card_text": "Credit score, app usage, traffic fines",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "openverse",
+        "query": "car insurance"
+       },
+       {
+        "source": "openverse",
+        "query": "smartphone app"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Acko draft IPO papers (DRHP) pricing section on SEBI site",
+       "url": "https://www.google.com/search?q=Acko+DRHP+SEBI"
+      },
+      "reply_idea": {
+       "text": "Acko's draft papers list credit history, app usage, traffic fines and price sensitivity as pricing inputs, alongside vehicle details.",
+       "accounts_url": "https://x.com/search?q=Acko+insurance+credit+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=Acko+insurance+credit+score&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Average_Annual_Car_Insurance_Premium_%28Full_Coverage%29_by_US_State_vs._Maximum_Rural_Interstate_Speed_Limit_%28mph%29_by_US_State.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Average_Annual_Car_Insurance_Premium_%28Full_Coverage%29_by_US_State_vs._Maximum_Rural_Interstate_Speed_Limit_%28mph%29_by_US_State.png/960px-Average_Annual_Car_Insurance_Premium_%28Full_Coverage%29_by_US_State_vs._Maximum_Rural_Interstate_Speed_Limit_%28mph%29_by_US_State.png",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=179625857",
+        "source": "openverse",
+        "credit": "Average Annual Car Insurance Premium (Full Coverage) by US State vs. Maximum Rural Interstate Speed Limit (mph) by US State by CountFoot (wikimedia)",
+        "license": "CC0",
+        "query": "car insurance",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Smartphone_Apps_Banner_for_WikiVoyage.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Smartphone_Apps_Banner_for_WikiVoyage.jpg/960px-Smartphone_Apps_Banner_for_WikiVoyage.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=107285948",
+        "source": "openverse",
+        "credit": "Smartphone Apps Banner for WikiVoyage by Zcarstvnz Note the uploaders/authors listed above. (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "smartphone app",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Smartphone_App_MagicPlan_using_AR.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Smartphone_App_MagicPlan_using_AR.png/960px-Smartphone_App_MagicPlan_using_AR.png",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=15871575",
+        "source": "openverse",
+        "credit": "Smartphone App MagicPlan using AR by Fmalka (wikimedia)",
+        "license": "CC BY-SA 3.0",
+        "query": "smartphone app",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Smartphone_App_Nissan_Leaf_Spain.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Smartphone_App_Nissan_Leaf_Spain.jpg/960px-Smartphone_App_Nissan_Leaf_Spain.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=19001464",
+        "source": "openverse",
+        "credit": "Smartphone App Nissan Leaf Spain by Club RACC (Spain) (wikimedia)",
+        "license": "CC BY 2.0",
+        "query": "smartphone app",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 21103,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 2860,
+     "thinking_tokens": 2473,
+     "cost_usd_equiv": 0.0056611100000000004
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 52955,
+   "cache_read_input_tokens": 2062,
+   "output_tokens": 11353,
+   "thinking_tokens": 8858,
+   "cost_usd_equiv": 0.016289
   }
  }
 ]
