@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-24T18:45:36Z",
+ "last_run_at": "2026-12-25T10:40:11Z",
  "categories": [
   {
    "id": "gaming",
@@ -15,8 +15,12 @@
   }
  ],
  "feed_errors": [
-  "Insider Gaming: ReadTimeout: HTTPSConnectionPool(host='insider-gaming.com', port=443): Read timed out. (read timeout=15)",
-  "IGN: ReadTimeout: HTTPSConnectionPool(host='feeds.feedburner.com', port=443): Read timed out. (read timeout=15)"
+  "TechCrunch: TimeoutError: feed download took too long",
+  "EE Times: TimeoutError: feed download took too long",
+  "Dexerto: TimeoutError: feed download took too long",
+  "VGC: TimeoutError: feed download took too long",
+  "IGN: ReadTimeout: HTTPSConnectionPool(host='feeds.feedburner.com', port=443): Read timed out. (read timeout=15)",
+  "Skill Up: ReadTimeout: HTTPSConnectionPool(host='www.youtube.com', port=443): Read timed out. (read timeout=15)"
  ],
  "card": {
   "handle": "@nomicsexpress",
