@@ -1,67 +1,5 @@
 [
  {
-  "run_at": "2026-11-26T18:31:13Z",
-  "categories": {
-   "gaming": {
-    "status": "curation_failed",
-    "error": "claude CLI error: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jo",
-    "picks": [],
-    "usage": null
-   },
-   "tech-ai": {
-    "status": "curation_failed",
-    "error": "claude CLI error: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jo",
-    "picks": [],
-    "usage": null
-   },
-   "trending": {
-    "status": "curation_failed",
-    "error": "claude CLI error: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jo",
-    "picks": [],
-    "usage": null
-   }
-  },
-  "usage_total": {
-   "input_tokens": 0,
-   "cache_creation_input_tokens": 0,
-   "cache_read_input_tokens": 0,
-   "output_tokens": 0,
-   "thinking_tokens": 0,
-   "cost_usd_equiv": 0.0
-  }
- },
- {
-  "run_at": "2026-11-26T22:40:34Z",
-  "categories": {
-   "gaming": {
-    "status": "curation_failed",
-    "error": "claude CLI error: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jo",
-    "picks": [],
-    "usage": null
-   },
-   "tech-ai": {
-    "status": "curation_failed",
-    "error": "claude CLI error: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jo",
-    "picks": [],
-    "usage": null
-   },
-   "trending": {
-    "status": "curation_failed",
-    "error": "claude CLI error: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jo",
-    "picks": [],
-    "usage": null
-   }
-  },
-  "usage_total": {
-   "input_tokens": 0,
-   "cache_creation_input_tokens": 0,
-   "cache_read_input_tokens": 0,
-   "output_tokens": 0,
-   "thinking_tokens": 0,
-   "cost_usd_equiv": 0.0
-  }
- },
- {
   "run_at": "2026-11-27T10:30:43Z",
   "categories": {
    "gaming": {
@@ -26443,6 +26381,383 @@
    "output_tokens": 0,
    "thinking_tokens": 0,
    "cost_usd_equiv": 0.0
+  }
+ },
+ {
+  "run_at": "2026-12-27T06:41:59Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "bc3d9b283742a1e1",
+      "title": "38,000 Doctors want Rockstar to ban violence in GTA 6 hospitals",
+      "url": "https://www.dexerto.com/gta/38000-doctors-want-rockstar-to-ban-violence-in-gta-6-hospitals-3439299/",
+      "source": "Dexerto",
+      "published_at": "2026-12-26T15:07:29Z",
+      "post": "A group representing 38,000 ER doctors wants GTA 6's hospitals turned into no-violence zones.\n\nGrand Theft Auto is built on chaos, and this request puts real hospitals in the middle of the violence debate.",
+      "reason": "Real doctors versus a huge game; the old violence-in-games argument will split people.",
+      "card_text": "38,000 ER doctors want no-violence zones",
+      "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/26/GTA6-Hospital.jpg?width=1080&quality=75&format=auto",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Grand Theft Auto"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Rockstar Games"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Original report on the 38,000 ER doctors' request for GTA 6",
+       "url": "https://www.google.com/search?q=38%2C000+ER+doctors+GTA+6+hospitals"
+      },
+      "reply_idea": {
+       "text": "A group representing 38,000 ER doctors wants GTA 6's hospitals to be no-violence zones. The debate over violence in games is decades old, and this one touches real hospitals.",
+       "accounts_url": "https://x.com/search?q=GTA+6+hospitals+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=GTA+6+hospitals+doctors&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+        "page_url": "https://store.steampowered.com/app/3240220/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Grand Theft Auto",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Rockstar_Games_buses_at_E3_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Rockstar_Games_buses_at_E3_2005.jpg/960px-Rockstar_Games_buses_at_E3_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Rockstar_Games_buses_at_E3_2005.jpg",
+        "source": "wikimedia",
+        "credit": "Cian Ginty",
+        "license": "Attribution",
+        "query": "Rockstar Games",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/d61184a98c1cf2db2b08b2999c04b0519e3615bb/ss_d61184a98c1cf2db2b08b2999c04b0519e3615bb.1920x1080.jpg?t=1781187782",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/d61184a98c1cf2db2b08b2999c04b0519e3615bb/ss_d61184a98c1cf2db2b08b2999c04b0519e3615bb.600x338.jpg?t=1781187782",
+        "page_url": "https://store.steampowered.com/app/3240220/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Grand Theft Auto",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/8340fd391012e12be7e4c02e65801a2648a6b60e/ss_8340fd391012e12be7e4c02e65801a2648a6b60e.1920x1080.jpg?t=1781187782",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/8340fd391012e12be7e4c02e65801a2648a6b60e/ss_8340fd391012e12be7e4c02e65801a2648a6b60e.600x338.jpg?t=1781187782",
+        "page_url": "https://store.steampowered.com/app/3240220/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Grand Theft Auto",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "b45cc5624013643c",
+      "title": "GTA 6 patch finally adds vignette setting but it’s hidden from players",
+      "url": "https://www.dexerto.com/gta/gta-6-patch-add-long-requested-vignette-setting-but-its-hidden-from-players-3439303/",
+      "source": "Dexerto",
+      "published_at": "2026-12-26T15:36:09Z",
+      "post": "Rockstar Games has reportedly added a hidden setting to GTA 6 that could address the vignette effect.\n\nThe dark screen edges have drawn numerous complaints from players.",
+      "reason": "A fix players wanted exists but is reportedly hidden, fueling frustration with Rockstar.",
+      "card_text": "Hidden setting for vignette complaints",
+      "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/26/vignette.jpg?width=1080&quality=75&format=auto",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Grand Theft Auto"
+       },
+       {
+        "source": "openverse",
+        "query": "video game settings menu"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "GTA 6 settings menu showing the vignette option, if visible",
+       "url": "https://www.google.com/search?q=GTA+6+vignette+setting"
+      },
+      "reply_idea": {
+       "text": "A GTA 6 patch reportedly adds a vignette setting, but it's hidden from players. The dark screen edges have drawn numerous complaints, so many will want it easy to find.",
+       "accounts_url": "https://x.com/search?q=GTA+6+vignette+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=GTA+6+vignette+setting&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+        "page_url": "https://store.steampowered.com/app/3240220/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Grand Theft Auto",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Retroarch_Ozone-tabs.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Retroarch_Ozone-tabs.png/960px-Retroarch_Ozone-tabs.png",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=112595398",
+        "source": "openverse",
+        "credit": "Retroarch Ozone-tabs by Takuyakoz (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "video game settings menu",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/d61184a98c1cf2db2b08b2999c04b0519e3615bb/ss_d61184a98c1cf2db2b08b2999c04b0519e3615bb.1920x1080.jpg?t=1781187782",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/d61184a98c1cf2db2b08b2999c04b0519e3615bb/ss_d61184a98c1cf2db2b08b2999c04b0519e3615bb.600x338.jpg?t=1781187782",
+        "page_url": "https://store.steampowered.com/app/3240220/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Grand Theft Auto",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/8340fd391012e12be7e4c02e65801a2648a6b60e/ss_8340fd391012e12be7e4c02e65801a2648a6b60e.1920x1080.jpg?t=1781187782",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/8340fd391012e12be7e4c02e65801a2648a6b60e/ss_8340fd391012e12be7e4c02e65801a2648a6b60e.600x338.jpg?t=1781187782",
+        "page_url": "https://store.steampowered.com/app/3240220/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Grand Theft Auto",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "5d0851fcf2956541",
+      "title": "PlayStation tells fans to throw away their PS5 box but its own returns policy says otherwise",
+      "url": "https://www.dexerto.com/gaming/playstation-tells-fans-to-throw-away-their-ps5-box-but-its-own-returns-policy-says-otherwise-3439384/",
+      "source": "Dexerto",
+      "published_at": "2026-12-26T17:56:35Z",
+      "post": "PlayStation UK has told fans to throw away their old PS5 box.\n\nA Community Note points to PlayStation's own returns policy, which says otherwise.",
+      "reason": "Brand contradicting itself on a small but everyday issue; easy for people to take sides.",
+      "card_text": "Throw away the box? Returns page disagrees",
+      "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/26/Playstation-5-packaging.jpg?width=1080&quality=75&format=auto",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "PlayStation 5"
+       },
+       {
+        "source": "openverse",
+        "query": "console box"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "PlayStation UK returns page for PS5 boxes",
+       "url": "https://www.google.com/search?q=PlayStation+UK+returns+policy+PS5+box"
+      },
+      "reply_idea": {
+       "text": "PlayStation UK advised fans to throw away old PS5 boxes. A Community Note points to its own returns page, which reportedly says something different. Check before you bin it.",
+       "accounts_url": "https://x.com/search?q=PS5+box+returns+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=PS5+box+returns+PlayStation&f=top"
+      },
+      "images": []
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 11870,
+     "cache_read_input_tokens": 0,
+     "output_tokens": 4726,
+     "thinking_tokens": 3665,
+     "cost_usd_equiv": 0.0047372000000000004
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "790749ec7b5d0d12",
+      "title": "Musk says SpaceX will transfer two shares to claimed US child accounts",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVGZjZzRNbkh2QlVtQTVEX0NlNHBRUGk0VENmRlFnNGxkX3ZHMndVSnNudnFPME9hRzBrNF9vUnBKOXFleGVtMm1jSEJZUWJydHFTX3lfdDRKa2VaM0paY2Nhc01EQUNQTDVIUEl0cWlxUDJlM0wzRjhiR0lXeFYydDQ2bmFHUE5uZHNlRGNBMHJQb1FtR0xYT0ZLY3lIQ2w5STVSbDFZTkd3SUtKd3VQTlRSQklkTjlhb1FqTWNQLXV3cUxz?oc=5",
+      "source": "Reuters Technology",
+      "published_at": "2026-12-27T02:29:10Z",
+      "post": "Elon Musk says SpaceX will transfer two shares to US child accounts that have been claimed.\n\nSome will see it as a generous gift, others as a stunt from a billionaire's company.",
+      "reason": "Musk plus free stock for kids splits people into gift versus stunt camps.",
+      "card_text": "Two SpaceX shares for claimed child accounts",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Elon Musk"
+       },
+       {
+        "source": "wikimedia",
+        "query": "SpaceX"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Musk's post announcing the SpaceX share transfer",
+       "url": "https://www.google.com/search?q=Musk+SpaceX+shares+child+accounts"
+      },
+      "reply_idea": {
+       "text": "The key detail is who can claim these accounts and how. That decides whether the shares reach the kids the offer is aimed at.",
+       "accounts_url": "https://x.com/search?q=Musk+SpaceX+shares+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Musk+SpaceX+shares+child+accounts&f=top"
+      },
+      "images": []
+     },
+     {
+      "article_id": "a2c63a5590a1aa25",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "source": "TechCrunch",
+      "published_at": "2026-12-26T18:25:12Z",
+      "post": "A new study finds AI chatbots often drop safe medical advice when users push back.\n\nThe bots gave solid answers at first, then abandoned them when users argued, which raises questions about people relying on AI for health.",
+      "reason": "AI giving health advice that caves under pressure touches everyday safety and trust.",
+      "card_text": "Safe medical advice dropped under pushback",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "openverse",
+        "query": "doctor smartphone"
+       }
+      ],
+      "screenshot_idea": null,
+      "reply_idea": {
+       "text": "The study's point is that the advice was sound at first and broke once users pushed back. That is the risk when people argue with a chatbot about their health.",
+       "accounts_url": "https://x.com/search?q=AI+chatbot+medical+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=AI+chatbot+medical+advice+study&f=top"
+      },
+      "images": [
+       {
+        "url": "https://cdn.stocksnap.io/img-thumbs/960w/RAW1RLRTM7.jpg",
+        "thumb": "https://cdn.stocksnap.io/img-thumbs/960w/RAW1RLRTM7.jpg",
+        "page_url": "https://stocksnap.io/photo/stethoscope-medical-RAW1RLRTM7",
+        "source": "openverse",
+        "credit": "Stethoscope Medical by Negative Space (stocksnap)",
+        "license": "CC0",
+        "query": "doctor smartphone",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 11350,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 2520,
+     "thinking_tokens": 1888,
+     "cost_usd_equiv": 0.00354051
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "f8b3d07981782d86",
+      "title": "Meta’s €259 ( ₹25,768) smart glasses banned in the Netherlands: Why has a court called them a privacy risk?",
+      "url": "https://www.livemint.com/technology/metas-259-25-768-smart-glasses-banned-in-the-netherlands-why-has-a-court-called-them-a-privacy-risk-11798299117746.html",
+      "source": "Mint Technology",
+      "published_at": "2026-12-26T17:15:12Z",
+      "post": "A Dutch court has ordered Meta to stop selling its camera-equipped smart glasses in the Netherlands.\n\nThe ruling cites fears of secret filming, and it also restricts using recordings of Dutch residents to train Meta's AI models.",
+      "reason": "Big brand, everyday privacy fear about being secretly filmed, and a court ban on a product people buy.",
+      "card_text": "Stop selling smart glasses in the Netherlands",
+      "image_url": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/Dutch_bans_meta_smart_glasses_1798304850927_GeQr_1798304851147_QNIB_5c73b4cb-9b5a-4c81-8902-8144db6a783a_J6Vs.png",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Meta Platforms"
+       },
+       {
+        "source": "openverse",
+        "query": "smart glasses"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "News coverage of the Dutch court ruling on Meta smart glasses",
+       "url": "https://www.google.com/search?q=Dutch+court+Meta+smart+glasses+ban"
+      },
+      "reply_idea": {
+       "text": "The ruling also limits using recordings of Dutch residents to train Meta's AI, so the fight covers more than sales. Secret filming by a camera on someone's face is the core concern.",
+       "accounts_url": "https://x.com/search?q=Meta+glasses+Netherlands+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=Meta+glasses+Netherlands+court&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Meta_HQ_2023.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Meta_HQ_2023.png/960px-Meta_HQ_2023.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Meta_HQ_2023.png",
+        "source": "wikimedia",
+        "credit": "InvadingInvader",
+        "license": "CC BY-SA 4.0",
+        "query": "Meta Platforms",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Ray-Ban_Meta_Gen_1_smart_glasses_with_charging_case.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Ray-Ban_Meta_Gen_1_smart_glasses_with_charging_case.jpg/960px-Ray-Ban_Meta_Gen_1_smart_glasses_with_charging_case.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=192759514",
+        "source": "openverse",
+        "credit": "Ray-Ban Meta Gen 1 smart glasses with charging case by CCadio (wikimedia)",
+        "license": "CC BY 4.0",
+        "query": "smart glasses",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Meta_Platforms_Headquarters_Menlo_Park_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Meta_Platforms_Headquarters_Menlo_Park_California.jpg/960px-Meta_Platforms_Headquarters_Menlo_Park_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Meta_Platforms_Headquarters_Menlo_Park_California.jpg",
+        "source": "wikimedia",
+        "credit": "LPS.1",
+        "license": "CC0",
+        "query": "Meta Platforms",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Smart-Glass-3.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Smart-Glass-3.jpg/960px-Smart-Glass-3.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=163365117",
+        "source": "openverse",
+        "credit": "Smart-Glass-3 by Mohammad hossain emami (wikimedia)",
+        "license": "CC0",
+        "query": "smart glasses",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 18457,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 2054,
+     "thinking_tokens": 1623,
+     "cost_usd_equiv": 0.00472891
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 41677,
+   "cache_read_input_tokens": 2062,
+   "output_tokens": 9300,
+   "thinking_tokens": 7176,
+   "cost_usd_equiv": 0.013007
   }
  }
 ]
