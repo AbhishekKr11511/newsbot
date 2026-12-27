@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-26T02:33:50Z",
+ "last_run_at": "2026-12-26T14:31:06Z",
  "categories": [
   {
    "id": "gaming",
@@ -15,15 +15,11 @@
   }
  ],
  "feed_errors": [
-  "TechCrunch AI: TimeoutError: feed download took too long",
-  "TechCrunch Startups: TimeoutError: feed download took too long",
-  "9to5Mac: ReadTimeout: HTTPSConnectionPool(host='9to5mac.com', port=443): Read timed out. (read timeout=15)",
+  "Reuters Chips: ReadTimeout: HTTPSConnectionPool(host='news.google.com', port=443): Read timed out. (read timeout=15)",
   "EE Times: TimeoutError: feed download took too long",
-  "Dexerto: TimeoutError: feed download took too long",
-  "VGC: TimeoutError: feed download took too long",
-  "Insider Gaming: TimeoutError: feed download took too long",
+  "PC Gamer: ValueError: feed too large",
   "Kotaku: ReadTimeout: HTTPSConnectionPool(host='kotaku.com', port=443): Read timed out. (read timeout=15)",
-  "Skill Up: HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCZ7AeeVbyslLM_8-nVy2B8Q"
+  "Skill Up: TimeoutError: feed download took too long"
  ],
  "card": {
   "handle": "@nomicsexpress",
