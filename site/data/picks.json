@@ -26897,5 +26897,315 @@
    "thinking_tokens": 8679,
    "cost_usd_equiv": 0.014049
   }
+ },
+ {
+  "run_at": "2026-12-28T06:30:06Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "1c56bf93629bf924",
+      "title": "Yuji Naka Responds To Alleged Sonic The Hedgehog Source Code Leak: ‘So Embarrassing’",
+      "url": "https://kotaku.com/yuji-naka-responds-to-alleged-sonic-the-hedgehog-source-code-leak-so-embarrassing-2001013938",
+      "source": "Kotaku",
+      "published_at": "2026-12-27T21:02:35Z",
+      "post": "Yuji Naka says an alleged Sonic the Hedgehog source code leak is \"so embarrassing\".\n\nFans have been shown what could have been Sonic's own rock and roll animal band, which seems to confirm the files are real.",
+      "reason": "Famous franchise, a leak, and a creator reacting with embarrassment. Fans will debate whether the files are real.",
+      "card_text": "\"So embarrassing\"",
+      "image_url": "https://kotaku.com/app/uploads/2026/12/sonicthehedgehogband.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Yuji Naka"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Sonic the Hedgehog"
+       }
+      ],
+      "screenshot_idea": null,
+      "reply_idea": {
+       "text": "Naka's 'so embarrassing' reply is being read as a sign the files are real. Fans are focused on what could have been Sonic's rock and roll animal band.",
+       "accounts_url": "https://x.com/search?q=Sonic+source+code+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Sonic+source+code+leak%2C+Yuji+Naka&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Sonic_the_Hedgehog_1991_logo.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/91/Sonic_the_Hedgehog_1991_logo.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Sonic_the_Hedgehog_1991_logo.webp",
+        "source": "wikimedia",
+        "credit": "Sega / Sonic Team",
+        "license": "Public domain",
+        "query": "Sonic the Hedgehog",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Sonic_the_Hedgehog_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Sonic_the_Hedgehog_logo.png/960px-Sonic_the_Hedgehog_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Sonic_the_Hedgehog_logo.png",
+        "source": "wikimedia",
+        "credit": "Sega",
+        "license": "Public domain",
+        "query": "Sonic the Hedgehog",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/WW_Chicago_2011_-_Sonic_the_Hedgehog_%288168360292%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/WW_Chicago_2011_-_Sonic_the_Hedgehog_%288168360292%29.jpg/960px-WW_Chicago_2011_-_Sonic_the_Hedgehog_%288168360292%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:WW_Chicago_2011_-_Sonic_the_Hedgehog_(8168360292).jpg",
+        "source": "wikimedia",
+        "credit": "GabboT",
+        "license": "CC BY-SA 2.0",
+        "query": "Sonic the Hedgehog",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Sonic_The_Hedgehog_logo_%282006%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Sonic_The_Hedgehog_logo_%282006%29.png/960px-Sonic_The_Hedgehog_logo_%282006%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Sonic_The_Hedgehog_logo_(2006).png",
+        "source": "wikimedia",
+        "credit": "Sega",
+        "license": "Public domain",
+        "query": "Sonic the Hedgehog",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "3b27f3580c797dbf",
+      "title": "YouTube under fire as suggestive Minecraft channels rack up millions of views",
+      "url": "https://www.dexerto.com/uncategorized/youtube-under-fire-as-suggestive-minecraft-channels-rack-up-millions-of-views-3439526/",
+      "source": "Dexerto",
+      "published_at": "2026-12-27T21:35:19Z",
+      "post": "YouTube is under fire for channels posting sexually suggestive Minecraft videos that have racked up millions of views.\n\nCreators and viewers want them taken down, and YouTube has already removed one video that called one of these channels out.",
+      "reason": "Kids' favourite game, sexual content, and a platform accused of slow action. Strong split on moderation.",
+      "card_text": "Millions of views on suggestive Minecraft videos",
+      "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/27/minecraft-but-suggestive-content-youtube.jpg?width=1080&quality=75&format=auto",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Minecraft"
+       },
+       {
+        "source": "wikimedia",
+        "query": "YouTube"
+       }
+      ],
+      "screenshot_idea": null,
+      "reply_idea": {
+       "text": "These channels take the 'Minecraft, but' challenge format and add a sexual spin. YouTube removed a creator's video that called one of them out.",
+       "accounts_url": "https://x.com/search?q=suggestive+Minecraft+YouTube%2C+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=suggestive+Minecraft+YouTube%2C+Minecraft+but+channels&f=top"
+      },
+      "images": []
+     },
+     {
+      "article_id": "2d0a7add6e65c8b1",
+      "title": "SypherPK defends Fortnite’s AI use but admits it could cost him his career",
+      "url": "https://www.dexerto.com/gaming/sypherpk-defends-fortnites-ai-use-but-admits-it-could-cost-him-his-career-3439437/",
+      "source": "Dexerto",
+      "published_at": "2026-12-27T15:58:20Z",
+      "post": "SypherPK says he still backs Epic Games' use of AI and calls people opposed to it a \"victim mentality\".\n\nHe also admits the stance could cost him his career.",
+      "reason": "AI in a major game, a creator doubling down, and a career risk. People already have strong views on AI.",
+      "card_text": "\"Victim mentality\"",
+      "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2025/02/26/Fortnite-SypherPK-loadout.jpg?width=1080&quality=75&format=auto",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Fortnite"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Epic Games"
+       }
+      ],
+      "screenshot_idea": null,
+      "reply_idea": {
+       "text": "SypherPK is doubling down on defending Epic's AI use and admits it could cost him his career. Calling critics 'victim mentality' is the part people are arguing over.",
+       "accounts_url": "https://x.com/search?q=SypherPK+AI+Fortnite%2C+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=SypherPK+AI+Fortnite%2C+Epic+Games+AI+victim+mentality&f=top"
+      },
+      "images": []
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 13036,
+     "cache_read_input_tokens": 0,
+     "output_tokens": 5324,
+     "thinking_tokens": 4327,
+     "cost_usd_equiv": 0.0052694000000000005
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "176ea3f75694c5c3",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published_at": "2026-12-28T03:37:58Z",
+      "post": "Singapore has become the first country to charge Megaspeed in a case linked to Nvidia chips.\n\nThe firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Nvidia CEO Jensen Huang.",
+      "reason": "Nvidia chip smuggling plus a CEO-linked affair is a scandal people will pick sides on.",
+      "card_text": "Ex-executive's affair with Jensen Huang",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Jensen Huang"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Nvidia"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "BBC report on Singapore charging Megaspeed",
+       "url": "https://www.google.com/search?q=Singapore+charges+Megaspeed+Nvidia+BBC"
+      },
+      "reply_idea": {
+       "text": "Singapore is the first country to charge Megaspeed over alleged Nvidia chip smuggling. The case also involves an ex-executive's affair with Jensen Huang.",
+       "accounts_url": "https://x.com/search?q=Megaspeed+Nvidia+Singapore+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Megaspeed+Nvidia+Singapore+charged&f=top"
+      },
+      "images": []
+     },
+     {
+      "article_id": "aae453975d2f71dc",
+      "title": "Malaysia's Maybank restricts web banking in Singapore after cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeHRMQ2ozenh5WG91X19OYk8wdmlGWUgyckpiWUhtU2JTMkhDOTBnOUJUOF9pM1U4cXN2UEVqcjI3YlBhSTNFUUVYTnZadnZHX25zYVpuTVdCZFcyWjlNT1VxV2FDT3FncUZBVjNFd3BYRTIzSVpzWXFidC1WWUtuSHdTLTkwWThpQlhzS1BXcjRGS09wZ1huM3F5dFlVZnJvaWk2NGNHMTFMdjVFWDl6R2plaFR5bWoyeGZqRzc2MA?oc=5",
+      "source": "Reuters Technology",
+      "published_at": "2026-12-28T02:46:21Z",
+      "post": "Malaysia's Maybank has restricted web banking in Singapore after a cyberattack.\n\nIt follows a run of cyber incidents at telecoms and banks this month, including Vodafone UK's breach just before Christmas.",
+      "reason": "Customers locked out of banking after a cyberattack hits everyday money and worry.",
+      "card_text": "Web banking restricted in Singapore",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Maybank"
+       },
+       {
+        "source": "openverse",
+        "query": "online banking app"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Maybank Singapore notice on web banking restriction",
+       "url": "https://www.google.com/search?q=Maybank+Singapore+web+banking+restricted+cyberattack"
+      },
+      "reply_idea": {
+       "text": "Maybank has restricted web banking in Singapore after a cyberattack. Vodafone UK and Indian banks also reported cyber incidents in recent days, so bank security is back in focus.",
+       "accounts_url": "https://x.com/search?q=Maybank+cyberattack+web+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Maybank+cyberattack+web+banking&f=top"
+      },
+      "images": []
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 12100,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 3400,
+     "thinking_tokens": 2632,
+     "cost_usd_equiv": 0.00413051
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "4a92055775de70c9",
+      "title": "Axis Bank Joins Growing List Of Indian Banks Hit By Cyberattacks",
+      "url": "https://inc42.com/buzz/axis-bank-joins-growing-list-of-indian-banks-hit-by-cyberattacks/",
+      "source": "Inc42",
+      "published_at": "2026-12-28T05:40:35Z",
+      "post": "Axis Bank has disclosed a cybersecurity incident, one of India's major private banks.\n\nIt joins several Indian financial institutions that have reported security incidents in recent weeks.",
+      "reason": "Bank cyberattacks touch everyday money; a growing list of Indian banks hit gives a wave story.",
+      "card_text": "Latest Indian bank to report a cyberattack",
+      "image_url": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2025/05/India-cyberattack-featured.png",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Axis Bank"
+       },
+       {
+        "source": "openverse",
+        "query": "online banking security"
+       }
+      ],
+      "screenshot_idea": null,
+      "reply_idea": {
+       "text": "Axis Bank joins Maybank, Vodafone UK and Rogers among firms hit by cyber incidents this month. Customers' money and personal data are what is at stake.",
+       "accounts_url": "https://x.com/search?q=Axis+Bank+cyberattack+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=Axis+Bank+cyberattack&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Diff%C3%A9rents_mod%C3%A8les_de_lecteurs_de_cartes_bancaires.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Diff%C3%A9rents_mod%C3%A8les_de_lecteurs_de_cartes_bancaires.jpg/960px-Diff%C3%A9rents_mod%C3%A8les_de_lecteurs_de_cartes_bancaires.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=41572842",
+        "source": "openverse",
+        "credit": "Différents modèles de lecteurs de cartes bancaires by M0tty (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "online banking security",
+        "score": 6
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Handelsbanken_security_token_device.JPG",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Handelsbanken_security_token_device.JPG/960px-Handelsbanken_security_token_device.JPG",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=18454050",
+        "source": "openverse",
+        "credit": "File:Handelsbanken security token device.JPG by Oxiq (wikimedia)",
+        "license": "CC0",
+        "query": "online banking security",
+        "score": 6
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Smile_Security_Device_%283654506300%29.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Smile_Security_Device_%283654506300%29.jpg/960px-Smile_Security_Device_%283654506300%29.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=168762944",
+        "source": "openverse",
+        "credit": "Smile Security Device (3654506300) by Mark Hillary (wikimedia)",
+        "license": "CC BY 2.0",
+        "query": "online banking security",
+        "score": 6
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 21426,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 2358,
+     "thinking_tokens": 2005,
+     "cost_usd_equiv": 0.00547471
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 46562,
+   "cache_read_input_tokens": 2062,
+   "output_tokens": 11082,
+   "thinking_tokens": 8964,
+   "cost_usd_equiv": 0.014875
+  }
  }
 ]
