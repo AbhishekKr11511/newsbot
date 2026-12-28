@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-27T14:35:48Z",
+ "last_run_at": "2026-12-28T02:30:07Z",
  "categories": [
   {
    "id": "gaming",
@@ -15,17 +15,7 @@
   }
  ],
  "feed_errors": [
-  "BBC Technology: ReadTimeout: HTTPSConnectionPool(host='feeds.bbci.co.uk', port=443): Read timed out. (read timeout=15)",
-  "TechCrunch: ConnectionError: ('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer'))",
-  "The Verge: ChunkedEncodingError: (\"Connection broken: BrokenPipeError(32, 'Broken pipe')\", BrokenPipeError(32, 'Broken pipe'))",
-  "9to5Mac: ConnectionError: HTTPSConnectionPool(host='9to5mac.com', port=443): Read timed out.",
-  "Dexerto: ReadTimeout: HTTPSConnectionPool(host='www.dexerto.com', port=443): Read timed out. (read timeout=15)",
-  "IGN: ReadTimeout: HTTPSConnectionPool(host='feeds.feedburner.com', port=443): Read timed out. (read timeout=15)",
-  "GameSpot: TimeoutError: feed download took too long",
-  "PC Gamer: ValueError: feed too large",
-  "Kotaku: TimeoutError: feed download took too long",
-  "Reuters Business: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-  "AP Top Stories: ReadTimeout: HTTPSConnectionPool(host='news.google.com', port=443): Read timed out. (read timeout=15)"
+  "PC Gamer: ValueError: feed too large"
  ],
  "card": {
   "handle": "@nomicsexpress",

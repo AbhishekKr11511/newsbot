@@ -1,36 +1,5 @@
 [
  {
-  "run_at": "2026-11-27T18:44:14Z",
-  "categories": {
-   "gaming": {
-    "status": "curation_failed",
-    "error": "claude CLI error: Failed to authenticate: OAuth session expired and could not be refreshed",
-    "picks": [],
-    "usage": null
-   },
-   "tech-ai": {
-    "status": "curation_failed",
-    "error": "claude CLI error: Failed to authenticate: OAuth session expired and could not be refreshed",
-    "picks": [],
-    "usage": null
-   },
-   "trending": {
-    "status": "curation_failed",
-    "error": "claude CLI error: Failed to authenticate: OAuth session expired and could not be refreshed",
-    "picks": [],
-    "usage": null
-   }
-  },
-  "usage_total": {
-   "input_tokens": 0,
-   "cache_creation_input_tokens": 0,
-   "cache_read_input_tokens": 0,
-   "output_tokens": 0,
-   "thinking_tokens": 0,
-   "cost_usd_equiv": 0.0
-  }
- },
- {
   "run_at": "2026-11-28T06:31:23Z",
   "categories": {
    "gaming": {
@@ -26525,6 +26494,408 @@
    "output_tokens": 5891,
    "thinking_tokens": 4768,
    "cost_usd_equiv": 0.014108
+  }
+ },
+ {
+  "run_at": "2026-12-28T02:30:07Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "f7d8504cc4385525",
+      "title": "Marbles on Stream review-bombed as streamers quit over AI disclosure",
+      "url": "https://www.dexerto.com/uncategorized/marbles-on-stream-review-bombed-as-streamers-quit-over-ai-disclosure-3439510/",
+      "source": "Dexerto",
+      "published_at": "2026-12-27T19:39:16Z",
+      "post": "Marbles on Stream is facing a boycott and a wave of negative Steam reviews after its developer said it uses generative AI for some of its artwork.\n\nSome streamers have quit the game over the disclosure.",
+      "reason": "AI art plus review-bombing and a streamer boycott, a classic fans vs developer fight.",
+      "card_text": "Negative Steam reviews after AI art reveal",
+      "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/27/marbles-on-stream-review-bombed.jpg?width=1080&quality=75&format=auto",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Marbles on Stream"
+       },
+       {
+        "source": "openverse",
+        "query": "video game controller"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Steam reviews page for Marbles on Stream",
+       "url": "https://www.google.com/search?q=Marbles+on+Stream+steam+reviews"
+      },
+      "reply_idea": {
+       "text": "The boycott started after the developer disclosed generative AI for some artwork. The real argument is whether disclosing it is enough, or whether players should know before they buy.",
+       "accounts_url": "https://x.com/search?q=Marbles+on+Stream+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Marbles+on+Stream+AI&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1170970/e966c8c9129a9de75b3e26ac27c892e7cd4c5e77/header.jpg?t=1793132119",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1170970/e966c8c9129a9de75b3e26ac27c892e7cd4c5e77/header.jpg?t=1793132119",
+        "page_url": "https://store.steampowered.com/app/1170970/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Marbles on Stream",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Mahjong_video_game_control_panel_2023-04-13.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Mahjong_video_game_control_panel_2023-04-13.jpg/960px-Mahjong_video_game_control_panel_2023-04-13.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=131318457",
+        "source": "openverse",
+        "credit": "Mahjong video game control panel 2023-04-13 by Asanagi (wikimedia)",
+        "license": "CC0",
+        "query": "video game controller",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1170970/ss_3739c6a281ceb85db692fd51427b16379d0a0426.1920x1080.jpg?t=1793132119",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1170970/ss_3739c6a281ceb85db692fd51427b16379d0a0426.600x338.jpg?t=1793132119",
+        "page_url": "https://store.steampowered.com/app/1170970/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Marbles on Stream",
+        "score": 9
+       },
+       {
+        "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvdXB3azYyMDU2Mzk2LXdpa2ltZWRpYS1pbWFnZS1rb3dvMmg1Zy5qcGc.jpg",
+        "thumb": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvdXB3azYyMDU2Mzk2LXdpa2ltZWRpYS1pbWFnZS1rb3dvMmg1Zy5qcGc.jpg",
+        "page_url": "https://www.rawpixel.com/image/3298255/free-photo-image-playstation-game-controller-gaming-control",
+        "source": "openverse",
+        "credit": "New video game controller exposed by unknown (rawpixel)",
+        "license": "CC0",
+        "query": "video game controller",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "ee99f5f2e54fce90",
+      "title": "GTA 6 actor says playing video games is “the definition of wasted time”",
+      "url": "https://www.dexerto.com/gta/gta-6-actor-says-playing-video-games-is-the-definition-of-wasted-time-3439453/",
+      "source": "Dexerto",
+      "published_at": "2026-12-27T17:23:02Z",
+      "post": "GTA 6 actor Michael Jai White has called playing video games as a grown man \"the definition of wasted time.\"\n\nThe remark comes from someone working on one of the most talked-about games in years.",
+      "reason": "A GTA 6 cast member slamming gaming invites gamers to push back.",
+      "card_text": "\"The definition of wasted time\"",
+      "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/27/rockstar-games.jpg?width=1080&quality=75&format=auto",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Michael Jai White"
+       },
+       {
+        "source": "steam",
+        "query": "Grand Theft Auto"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Dexerto article with Michael Jai White's quote",
+       "url": "https://www.google.com/search?q=Michael+Jai+White+GTA+6+wasted+time"
+      },
+      "reply_idea": {
+       "text": "Michael Jai White is an actor in GTA 6, and he says gaming as a grown man is \"the definition of wasted time.\" Fans will argue over whether the hobby is worth the hours.",
+       "accounts_url": "https://x.com/search?q=Michael+Jai+White+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Michael+Jai+White+wasted+time&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+        "page_url": "https://store.steampowered.com/app/3240220/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Grand Theft Auto",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/d61184a98c1cf2db2b08b2999c04b0519e3615bb/ss_d61184a98c1cf2db2b08b2999c04b0519e3615bb.1920x1080.jpg?t=1781187782",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/d61184a98c1cf2db2b08b2999c04b0519e3615bb/ss_d61184a98c1cf2db2b08b2999c04b0519e3615bb.600x338.jpg?t=1781187782",
+        "page_url": "https://store.steampowered.com/app/3240220/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Grand Theft Auto",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "48e62dbe5b23ff82",
+      "title": "Doja Cat Apologizes to Square Enix After Unleashing String of Posts Calling Studio 'Pathetic'",
+      "url": "https://www.ign.com/articles/doja-cat-apologizes-to-square-enix-after-unleashing-string-of-posts-calling-studio-pathetic",
+      "source": "IGN",
+      "published_at": "2026-12-27T21:42:41Z",
+      "post": "Doja Cat has apologized to Square Enix after calling the studio \"pathetic\" and \"embarrassing\" in a string of posts.\n\nShe says she got phished by a fake link, and one post told the company its website was \"so garbage.\"",
+      "reason": "A big pop star attacking a major publisher, then a phishing twist and apology.",
+      "card_text": "\"Pathetic\" then an apology",
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/27/doja-cat-1798407491035.png",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Doja Cat"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Square Enix"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Doja Cat's post calling Square Enix pathetic",
+       "url": "https://www.google.com/search?q=Doja+Cat+Square+Enix+apology+post"
+      },
+      "reply_idea": {
+       "text": "Doja Cat apologized after saying she got phished by a fake link while posting about Square Enix. The posts had called the studio \"pathetic\" and \"embarrassing\" before the apology.",
+       "accounts_url": "https://x.com/search?q=Doja+Cat+Square+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Doja+Cat+Square+Enix&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Doja_Cat_Hot_Pink_Party2_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/37/Doja_Cat_Hot_Pink_Party2_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Doja_Cat_Hot_Pink_Party2_(cropped).png",
+        "source": "wikimedia",
+        "credit": "LavishRuby",
+        "license": "CC BY 3.0",
+        "query": "Doja Cat",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Doja_Cat_August_2019.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/55/Doja_Cat_August_2019.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Doja_Cat_August_2019.png",
+        "source": "wikimedia",
+        "credit": "Flow Experience",
+        "license": "CC BY 3.0",
+        "query": "Doja Cat",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Doja_Cat_Hot_Pink_Party1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/99/Doja_Cat_Hot_Pink_Party1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Doja_Cat_Hot_Pink_Party1.png",
+        "source": "wikimedia",
+        "credit": "LavishRuby",
+        "license": "CC BY 3.0",
+        "query": "Doja Cat",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Doja_Cat_2019_BET_Awards2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Doja_Cat_2019_BET_Awards2.png/960px-Doja_Cat_2019_BET_Awards2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Doja_Cat_2019_BET_Awards2.png",
+        "source": "wikimedia",
+        "credit": "The Knockturnal",
+        "license": "CC BY 3.0",
+        "query": "Doja Cat",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 13053,
+     "cache_read_input_tokens": 0,
+     "output_tokens": 5377,
+     "thinking_tokens": 4307,
+     "cost_usd_equiv": 0.0052993
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "de60e71aa2c6310f",
+      "title": "Satya Nadella questions if AI is truly improving people's lives",
+      "url": "https://www.windowscentral.com/microsoft/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives-i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off",
+      "source": "Windows Central",
+      "published_at": "2026-12-28T02:03:01Z",
+      "post": "In a new article, Microsoft CEO Satya Nadella compares today's AI era to the Renaissance.\n\nHe also asks whether people are actually benefiting from it yet.",
+      "reason": "Big CEO name; the 'is AI helping people' question splits hype believers from job worriers.",
+      "card_text": "AI era compared to the Renaissance",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/hqi4iK9fnvasimrYu8yoqm-1920-80.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Satya Nadella"
+       },
+       {
+        "source": "openverse",
+        "query": "artificial intelligence"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Windows Central article where Nadella compares AI to the Renaissance",
+       "url": "https://www.google.com/search?q=Satya+Nadella+Renaissance+AI+article+Windows+Central"
+      },
+      "reply_idea": {
+       "text": "Nadella's Renaissance comparison is one thing, but the answer to whether people benefit depends on who you ask: workers, students, or the companies selling the tools.",
+       "accounts_url": "https://x.com/search?q=Satya+Nadella+AI+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Satya+Nadella+AI+Renaissance&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Artificial_Intelligence_%26_AI_%26_Machine_Learning_-_30212411048.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Artificial_Intelligence_%26_AI_%26_Machine_Learning_-_30212411048.jpg/960px-Artificial_Intelligence_%26_AI_%26_Machine_Learning_-_30212411048.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=95608113",
+        "source": "openverse",
+        "credit": "Artificial Intelligence & AI & Machine Learning - 30212411048 by mikemacmarketing (wikimedia)",
+        "license": "CC BY 2.0",
+        "query": "artificial intelligence",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Artificial-Intelligence.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Artificial-Intelligence.jpg/960px-Artificial-Intelligence.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=106438026",
+        "source": "openverse",
+        "credit": "Artificial-Intelligence by El contenido de Pixabay se pone a su disposición en los siguientes términos ('Licencia de Pixabay'). En virtud de la Licencia de Pixabay, se le otorga un derecho irrevocable, mundial, no exclusivo y libre de regalías para usar, descargar, copiar, modificar o adaptar el Contenido con fines comerciales o no comerciales. (wikimedia)",
+        "license": "CC0",
+        "query": "artificial intelligence",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Artificial_Intelligence.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Artificial_Intelligence.jpg/960px-Artificial_Intelligence.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=66321393",
+        "source": "openverse",
+        "credit": "Artificial Intelligence by Raavimohantydelhi (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "artificial intelligence",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Artificial_Intelligence%2C_AI.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Artificial_Intelligence%2C_AI.jpg/960px-Artificial_Intelligence%2C_AI.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=95608092",
+        "source": "openverse",
+        "credit": "Artificial Intelligence, AI by mikemacmarketing (wikimedia)",
+        "license": "CC BY 2.0",
+        "query": "artificial intelligence",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "6295c6ba2658e29b",
+      "title": "Trump says he won’t sign chips export control bill but it will become law without him",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa3RMaS1tNHR6NmJWeVp1WGo2SXlDZ2hLcGZCalhITFhoWDNKdlBRVjhkUzBxOGppLVEyQnJNc3VQYU4tM3FHZUdFc2ZEc3FzTUxzeGF2aWxzN2pMTzR0ZjhNWTJFVFpZQmtMTG5ZZXBqR1RGU0JXLVlBRHlRWnZyaG15QVJwaXZXazhYS0dNZzJaQWFSMUh3QQ?oc=5",
+      "source": "AP Technology",
+      "published_at": "2026-12-27T23:19:00Z",
+      "post": "Trump won't sign a bill curbing China's access to US AI chips, but it will become law anyway.\n\nA message sent on his behalf reportedly warned Republicans it could lead to \"World War III.\"",
+      "reason": "Trump plus a World War III warning over AI chips is a big name and a war fear that splits readers.",
+      "card_text": "\"could end up, literally, in World War III\"",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Donald Trump"
+       },
+       {
+        "source": "openverse",
+        "query": "computer chip"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "TechCrunch story with the World War III quote on the chip export bill",
+       "url": "https://www.google.com/search?q=Trump+chip+export+bill+World+War+III+TechCrunch"
+      },
+      "reply_idea": {
+       "text": "The bill limits China's access to top US AI chips, and the message reportedly warned it could push the US toward a war over Taiwan. Not signing it still lets it become law.",
+       "accounts_url": "https://x.com/search?q=Trump+chip+export+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Trump+chip+export+bill+World+War+III&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Donald_Trump_official_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Donald_Trump_official_portrait.jpg/960px-Donald_Trump_official_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait.jpg",
+        "source": "wikimedia",
+        "credit": "Shealeah Craighead",
+        "license": "Public domain",
+        "query": "Donald Trump",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Efficiency_improvement_of_AI_related_computer_chips.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Efficiency_improvement_of_AI_related_computer_chips.jpg/960px-Efficiency_improvement_of_AI_related_computer_chips.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=178322061",
+        "source": "openverse",
+        "credit": "Efficiency improvement of AI related computer chips by Hannah Ritchie (wikimedia)",
+        "license": "CC BY 4.0",
+        "query": "computer chip",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Kim_Jong-un_and_Donald_Trump_impersonators.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Kim_Jong-un_and_Donald_Trump_impersonators.jpg/960px-Kim_Jong-un_and_Donald_Trump_impersonators.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Kim_Jong-un_and_Donald_Trump_impersonators.jpg",
+        "source": "wikimedia",
+        "credit": "Basile Morin",
+        "license": "CC BY-SA 4.0",
+        "query": "Donald Trump",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/AST_Computer_Chip_%28cropped%29.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/AST_Computer_Chip_%28cropped%29.jpg/960px-AST_Computer_Chip_%28cropped%29.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=112977280",
+        "source": "openverse",
+        "credit": "AST Computer Chip (cropped) by SIMONIZESERVES (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "computer chip",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 11601,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 3361,
+     "thinking_tokens": 2634,
+     "cost_usd_equiv": 0.004011209999999999
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 19159,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 1792,
+     "thinking_tokens": 1738,
+     "cost_usd_equiv": 0.00473831
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 43813,
+   "cache_read_input_tokens": 2062,
+   "output_tokens": 10530,
+   "thinking_tokens": 8679,
+   "cost_usd_equiv": 0.014049
   }
  }
 ]
