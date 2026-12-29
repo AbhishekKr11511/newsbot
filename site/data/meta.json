@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-28T14:34:50Z",
+ "last_run_at": "2026-12-29T02:30:07Z",
  "categories": [
   {
    "id": "gaming",
@@ -15,15 +15,7 @@
   }
  ],
  "feed_errors": [
-  "AP Technology: ReadTimeout: HTTPSConnectionPool(host='news.google.com', port=443): Read timed out. (read timeout=15)",
-  "TechCrunch: TimeoutError: feed download took too long",
-  "TechCrunch AI: TimeoutError: feed download took too long",
-  "Windows Central: ConnectionError: HTTPSConnectionPool(host='www.windowscentral.com', port=443): Read timed out.",
-  "IGN: ReadTimeout: HTTPSConnectionPool(host='feeds.feedburner.com', port=443): Read timed out. (read timeout=15)",
-  "GameSpot: TimeoutError: feed download took too long",
-  "PC Gamer: ConnectionError: HTTPSConnectionPool(host='www.pcgamer.com', port=443): Read timed out.",
-  "Kotaku: TimeoutError: feed download took too long",
-  "Reuters World: ReadTimeout: HTTPSConnectionPool(host='news.google.com', port=443): Read timed out. (read timeout=15)"
+  "PC Gamer: ValueError: feed too large"
  ],
  "card": {
   "handle": "@nomicsexpress",

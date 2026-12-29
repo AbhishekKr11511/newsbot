@@ -1,67 +1,5 @@
 [
  {
-  "run_at": "2026-11-28T14:39:07Z",
-  "categories": {
-   "gaming": {
-    "status": "curation_failed",
-    "error": "claude CLI error: Failed to authenticate: OAuth session expired and could not be refreshed",
-    "picks": [],
-    "usage": null
-   },
-   "tech-ai": {
-    "status": "curation_failed",
-    "error": "claude CLI error: Failed to authenticate: OAuth session expired and could not be refreshed",
-    "picks": [],
-    "usage": null
-   },
-   "trending": {
-    "status": "curation_failed",
-    "error": "claude CLI error: Failed to authenticate: OAuth session expired and could not be refreshed",
-    "picks": [],
-    "usage": null
-   }
-  },
-  "usage_total": {
-   "input_tokens": 0,
-   "cache_creation_input_tokens": 0,
-   "cache_read_input_tokens": 0,
-   "output_tokens": 0,
-   "thinking_tokens": 0,
-   "cost_usd_equiv": 0.0
-  }
- },
- {
-  "run_at": "2026-11-28T18:38:51Z",
-  "categories": {
-   "gaming": {
-    "status": "curation_failed",
-    "error": "claude CLI error: Failed to authenticate: OAuth session expired and could not be refreshed",
-    "picks": [],
-    "usage": null
-   },
-   "tech-ai": {
-    "status": "curation_failed",
-    "error": "claude CLI error: Failed to authenticate: OAuth session expired and could not be refreshed",
-    "picks": [],
-    "usage": null
-   },
-   "trending": {
-    "status": "curation_failed",
-    "error": "claude CLI error: Failed to authenticate: OAuth session expired and could not be refreshed",
-    "picks": [],
-    "usage": null
-   }
-  },
-  "usage_total": {
-   "input_tokens": 0,
-   "cache_creation_input_tokens": 0,
-   "cache_read_input_tokens": 0,
-   "output_tokens": 0,
-   "thinking_tokens": 0,
-   "cost_usd_equiv": 0.0
-  }
- },
- {
   "run_at": "2026-11-29T02:32:35Z",
   "categories": {
    "gaming": {
@@ -27300,6 +27238,408 @@
    "output_tokens": 3736,
    "thinking_tokens": 3047,
    "cost_usd_equiv": 0.005084
+  }
+ },
+ {
+  "run_at": "2026-12-29T02:30:07Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "cc74ba5b5707ae58",
+      "title": "Actor Sues Rockstar Games, Alleges Dev Used His Likeness for GTA 6 Character Boobie",
+      "url": "https://www.ign.com/articles/actor-sues-rockstar-games-alleges-dev-used-his-likeness-for-gta-6-character-boobie",
+      "source": "IGN",
+      "published_at": "2026-12-29T00:02:58Z",
+      "post": "Actor George Anthony Richardson is suing Rockstar Games, alleging GTA 6 used his likeness for the character Boobie.\n\nThe lawsuit puts a real person's image into one of the year's biggest games.",
+      "reason": "Lawsuit against Rockstar over a GTA 6 character; GTA fans and actors will split on it.",
+      "card_text": "Lawsuit over GTA 6 character Boobie",
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/28/boobie-1798502014225.png",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Grand Theft Auto VI"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Rockstar Games"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Rockstar's official GTA 6 page",
+       "url": "https://www.google.com/search?q=GTA+6+Rockstar+Games+official+site"
+      },
+      "reply_idea": {
+       "text": "The suit says GTA 6's Boobie uses George Anthony Richardson's likeness. The real argument is whether actors get paid when their face or voice is reused in games.",
+       "accounts_url": "https://x.com/search?q=GTA+6+lawsuit+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=GTA+6+lawsuit+Boobie&f=top"
+      },
+      "images": []
+     },
+     {
+      "article_id": "68513164c67dba2f",
+      "title": "Sony Updates PlayStation Privacy Policy To Retroactively Allow For The ‘Developing And Training’ Of AI, And Users Seemingly Can’t Opt Out",
+      "url": "https://kotaku.com/sony-updates-playstation-privacy-policy-to-retroactively-allow-for-the-developing-and-training-of-ai-and-users-seemingly-cant-opt-out-2001014144",
+      "source": "Kotaku",
+      "published_at": "2026-12-28T15:00:02Z",
+      "post": "Sony has updated the PlayStation privacy policy to allow AI development and training using users' personal information.\n\nThe email went out on December 26, but the change took effect on September 29, and users reportedly can't opt out.",
+      "reason": "Retroactive AI data use and no opt-out hits privacy, money and AI fears at once.",
+      "card_text": "Effective Sept 29, emailed Dec 26",
+      "image_url": "https://kotaku.com/app/uploads/2026/12/Playstation-Logo-1280x720.jpeg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "PlayStation 5"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Sony"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "PlayStation privacy policy page with effective date",
+       "url": "https://www.google.com/search?q=PlayStation+privacy+policy+update+AI+training"
+      },
+      "reply_idea": {
+       "text": "The policy took effect on September 29 but the email only went out on December 26. Users should check their account privacy settings and what they agreed to.",
+       "accounts_url": "https://x.com/search?q=PlayStation+privacy+policy+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=PlayStation+privacy+policy+AI&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Sony_A77.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Sony_A77.jpg/960px-Sony_A77.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Sony_A77.jpg",
+        "source": "wikimedia",
+        "credit": "SkywalkerPL",
+        "license": "CC BY 3.0",
+        "query": "Sony",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Sony_headquaters_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Sony_headquaters_1.jpg/960px-Sony_headquaters_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Sony_headquaters_1.jpg",
+        "source": "wikimedia",
+        "credit": "Akonnchiroll",
+        "license": "CC BY-SA 4.0",
+        "query": "Sony",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/SONY_STORE_IN_SHENZHEN.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/SONY_STORE_IN_SHENZHEN.jpg/960px-SONY_STORE_IN_SHENZHEN.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:SONY_STORE_IN_SHENZHEN.jpg",
+        "source": "wikimedia",
+        "credit": "Dinkun Chen",
+        "license": "CC BY-SA 4.0",
+        "query": "Sony",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/SONY_STORE_IN_SHENZHEN_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/SONY_STORE_IN_SHENZHEN_%282%29.jpg/960px-SONY_STORE_IN_SHENZHEN_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:SONY_STORE_IN_SHENZHEN_(2).jpg",
+        "source": "wikimedia",
+        "credit": "Dinkun Chen",
+        "license": "CC BY-SA 4.0",
+        "query": "Sony",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "982f9b2a3868c56b",
+      "title": "Pokémon Winds And Waves Leak Sends The Turn-Based Combat Debate Into Overdrive",
+      "url": "https://kotaku.com/pokemon-winds-waves-leaks-battle-system-turn-based-real-time-champions-2001014206",
+      "source": "Kotaku",
+      "published_at": "2026-12-28T19:34:49Z",
+      "post": "Gameplay for Pokémon Winds and Waves has leaked over Christmas, reigniting the turn-based battle debate.\n\nGame Freak has said it plans to move on from turn-based battles, but hasn't said when.",
+      "reason": "Pokémon fans are split on turn-based combat, and a leak plus a vague timeline fuels the argument.",
+      "card_text": "Plans to move on from turn-based battles",
+      "image_url": "https://kotaku.com/app/uploads/2026/02/image-53-1280x720.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Pokémon"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Game Freak"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Game Freak statement on Pokémon Winds and Waves",
+       "url": "https://www.google.com/search?q=Pok%C3%A9mon+Winds+and+Waves+Game+Freak+statement"
+      },
+      "reply_idea": {
+       "text": "Game Freak has said it plans to move on from turn-based battles but hasn't given a date. The question is whether Pokémon should change its core combat now or keep it.",
+       "accounts_url": "https://x.com/search?q=Pokemon+Winds+and+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Pokemon+Winds+and+Waves+turn-based&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Game_Freaks_3833.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Game_Freaks_3833.jpg/960px-Game_Freaks_3833.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Game_Freaks_3833.jpg",
+        "source": "wikimedia",
+        "credit": "Chris Light",
+        "license": "CC BY-SA 4.0",
+        "query": "Game Freak",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Pok%C3%A9mon_video_game_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/39/Pok%C3%A9mon_video_game_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Pok%C3%A9mon_video_game_logo.png",
+        "source": "wikimedia",
+        "credit": "Pokémon, Nintendo/ Creatures Inc./ GAME FREAK Inc.",
+        "license": "Public domain",
+        "query": "Game Freak",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/GitarFreaks_and_DrumMania_V_cabinets_and_player.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/GitarFreaks_and_DrumMania_V_cabinets_and_player.jpg/960px-GitarFreaks_and_DrumMania_V_cabinets_and_player.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:GitarFreaks_and_DrumMania_V_cabinets_and_player.jpg",
+        "source": "wikimedia",
+        "credit": "David Monniaux",
+        "license": "CC BY-SA 3.0",
+        "query": "Game Freak",
+        "score": 6
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 14895,
+     "cache_read_input_tokens": 0,
+     "output_tokens": 5097,
+     "thinking_tokens": 4014,
+     "cost_usd_equiv": 0.0055277
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "66ee4a1eac5e0a8a",
+      "title": "UK watchdog tells consumers not to share bank details with AI agents",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVUxuSlJnS1lQNkg1X2FFNUJNVUVlUi1NbktOMUZvR3U2blFrRW5BZ1JkSVhRdk01cGhDUUdMYlgtSEZqbzVybC1TZjJxZWsyQXNWbHo1cEFhd1hzQ3VRVGJIQzFpRE5RR0lCVWZtWjRhNTI3dDYwTFZPQzFDemlKaUJ5Mk1oS21NZFUtRDlFM3dlbGNzekl6eDFJc1UxcHhZdlB6RGkyY1VXdjJrbFlGQkN3Z2xkNm9NUFE?oc=5",
+      "source": "Reuters Technology",
+      "published_at": "2026-12-29T01:37:11Z",
+      "post": "The UK's watchdog has told consumers not to share their bank details with AI agents.\n\nAI agents are tools that can act on a user's behalf, so the warning is about giving them access to money.",
+      "reason": "AI plus money in ordinary bank accounts. People will argue over whether AI tools should touch their finances.",
+      "card_text": "Don't share bank details with AI agents",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "openverse",
+        "query": "online banking phone"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "UK watchdog consumer warning on AI agents and bank details",
+       "url": "https://www.google.com/search?q=UK+watchdog+AI+agents+bank+details+warning"
+      },
+      "reply_idea": {
+       "text": "AI agents can be set up to act on your behalf, which is why this warning matters. Check what access any tool asks for before linking a bank account.",
+       "accounts_url": "https://x.com/search?q=UK+watchdog+AI+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=UK+watchdog+AI+agents+bank+details&f=top"
+      },
+      "images": []
+     },
+     {
+      "article_id": "7d5900fe487769fe",
+      "title": "Personal data compromised in recent cyberattacks on Wyoming’s state servers",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLXh0SUNabG5TYmw1Zzc4Y2dVd2tPRUtXc3U3bi1jcm8ybkZlaEhnTWJkVmxvZ0Jvd05Wck9NR1AyQ25seENEdVZIVHYydHMyZnBqV2FwM09xNFhCdG9jRC1reV84V2p0VEthbC1ubTE5dVIzcl96VHJYQl9nWkpBU1FGV3h2VkZZclBTZzRKVVR2VmpKTllEb1IwNV9kRVNNNjdDRlhCcw?oc=5",
+      "source": "AP Technology",
+      "published_at": "2026-12-28T23:39:00Z",
+      "post": "Personal data has been compromised in recent cyberattacks on Wyoming's state servers.\n\nSeveral attacks on the state's systems have now exposed people's personal information.",
+      "reason": "Personal data exposed by government hackers affects ordinary people and raises trust questions.",
+      "card_text": "Personal data compromised in state attacks",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Wyoming"
+       },
+       {
+        "source": "openverse",
+        "query": "server room"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Wyoming state government notice on the cyberattack",
+       "url": "https://www.google.com/search?q=Wyoming+state+servers+cyberattack+personal+data"
+      },
+      "reply_idea": {
+       "text": "Government systems hold a lot of personal data people never chose to hand over. Breaches like this one show how much is at risk when those servers are hit.",
+       "accounts_url": "https://x.com/search?q=Wyoming+state+servers+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Wyoming+state+servers+cyberattack+data&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/American_bison_in_Yellowstone_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/American_bison_in_Yellowstone_National_Park.jpg/960px-American_bison_in_Yellowstone_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:American_bison_in_Yellowstone_National_Park.jpg",
+        "source": "wikimedia",
+        "credit": "Frank Schulenburg",
+        "license": "CC BY-SA 4.0",
+        "query": "Wyoming",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Argonite_automatic_fire_suppression_system_server_room.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Argonite_automatic_fire_suppression_system_server_room.jpg/960px-Argonite_automatic_fire_suppression_system_server_room.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=5288522",
+        "source": "openverse",
+        "credit": "Argonite automatic fire suppression system server room by Froztbyte (wikimedia)",
+        "license": "CC BY-SA 3.0",
+        "query": "server room",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Oregon_National_Historic_Trail_in_Wyoming.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Oregon_National_Historic_Trail_in_Wyoming.jpg/960px-Oregon_National_Historic_Trail_in_Wyoming.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Oregon_National_Historic_Trail_in_Wyoming.jpg",
+        "source": "wikimedia",
+        "credit": "Bureau of Land Management",
+        "license": "Public domain",
+        "query": "Wyoming",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/A_view_of_the_server_room_at_The_National_Archives.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/A_view_of_the_server_room_at_The_National_Archives.jpg/960px-A_view_of_the_server_room_at_The_National_Archives.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=16886979",
+        "source": "openverse",
+        "credit": "A view of the server room at The National Archives by The National Archives (UK) (wikimedia)",
+        "license": "CC BY 3.0",
+        "query": "server room",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "1f4ea2d56ec3246e",
+      "title": "Standard Chartered hit by second online banking outage this month across Asia, Africa",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVmtwc0RYeXh2dk8tU2NjMExhNUZzaTI2UXo0OTJFTllyVmpGNE5hczYtVEpZQ3dUSlNwMFNDcm4yMEZlTWpvdUFYaHZIS1NuVEVsMklOdkxDbGFINUtmMFpoa1VhU2VkOUtEVmpxU3pieHg2UmREaVcxeVZmU0tkellEVTFEYXhub3VmekE5Y1hzVEUxdUstc1daYUMzbkw0aTExMnJ4a3prUFJHZjdFOVRQV2pqSWtnb19sSXNRb2phSUhaZG5jM0g4Unk?oc=5",
+      "source": "Reuters Technology",
+      "published_at": "2026-12-29T00:41:35Z",
+      "post": "Standard Chartered has been hit by a second online banking outage this month.\n\nThe disruption spans Asia and Africa, and it follows cyber incidents at Maybank and Axis Bank this month.",
+      "reason": "Second bank outage in a month hits everyday customers who depend on banking apps.",
+      "card_text": "Second online banking outage this month",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Standard Chartered"
+       },
+       {
+        "source": "openverse",
+        "query": "bank app smartphone"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Standard Chartered online banking status or outage page",
+       "url": "https://www.google.com/search?q=Standard+Chartered+online+banking+outage"
+      },
+      "reply_idea": {
+       "text": "Two online banking outages in one month across Asia and Africa is a lot for customers who rely on the app to pay bills and move money.",
+       "accounts_url": "https://x.com/search?q=Standard+Chartered+outage+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Standard+Chartered+outage+banking&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/50_Schweizer_Franken_mit_animierten_L%C3%B6wenzahnsamen.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/50_Schweizer_Franken_mit_animierten_L%C3%B6wenzahnsamen.jpg/960px-50_Schweizer_Franken_mit_animierten_L%C3%B6wenzahnsamen.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=118244975",
+        "source": "openverse",
+        "credit": "50 Schweizer Franken mit animierten Löwenzahnsamen by SchmiAlf (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "bank app smartphone",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 13824,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 5197,
+     "thinking_tokens": 4200,
+     "cost_usd_equiv": 0.00537381
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "8c8d645c681d8679",
+      "title": "Apple flaw being actively exploited, says CERT-In",
+      "url": "https://yourstory.com/2026/12/apple-flaw-being-actively-exploited-says-cert-in",
+      "source": "YourStory",
+      "published_at": "2026-12-28T10:00:15Z",
+      "post": "India's cyber agency CERT-In says an Apple flaw is being actively exploited, meaning hackers are already using it.\n\nIt affects iPhones and iPads on software older than iOS and iPadOS 27.3.1, and devices stuck on 27.3 need a newer update.",
+      "reason": "Everyone with an iPhone is affected, and the flaw is already being used by hackers.",
+      "card_text": "Software older than iOS 27.3.1",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Apple iPhone"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Apple Inc."
+       }
+      ],
+      "screenshot_idea": {
+       "text": "CERT-In advisory on the Apple flaw",
+       "url": "https://www.google.com/search?q=CERT-In+advisory+Apple+iOS+27.3.1+actively+exploited"
+      },
+      "reply_idea": {
+       "text": "CERT-In says this Apple flaw is already being actively exploited, so the update is not optional. Check Settings, General, Software Update on iPhone or iPad.",
+       "accounts_url": "https://x.com/search?q=Apple+flaw+actively+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=Apple+flaw+actively+exploited+iOS&f=top"
+      },
+      "images": []
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 18685,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 2179,
+     "thinking_tokens": 1757,
+     "cost_usd_equiv": 0.00483701
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 47404,
+   "cache_read_input_tokens": 2062,
+   "output_tokens": 12473,
+   "thinking_tokens": 9971,
+   "cost_usd_equiv": 0.015739
   }
  }
 ]
