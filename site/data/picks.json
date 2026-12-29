@@ -1,36 +1,5 @@
 [
  {
-  "run_at": "2026-11-29T02:32:35Z",
-  "categories": {
-   "gaming": {
-    "status": "curation_failed",
-    "error": "claude CLI error: Failed to authenticate: OAuth session expired and could not be refreshed",
-    "picks": [],
-    "usage": null
-   },
-   "tech-ai": {
-    "status": "curation_failed",
-    "error": "claude CLI error: Failed to authenticate: OAuth session expired and could not be refreshed",
-    "picks": [],
-    "usage": null
-   },
-   "trending": {
-    "status": "curation_failed",
-    "error": "claude CLI error: Failed to authenticate: OAuth session expired and could not be refreshed",
-    "picks": [],
-    "usage": null
-   }
-  },
-  "usage_total": {
-   "input_tokens": 0,
-   "cache_creation_input_tokens": 0,
-   "cache_read_input_tokens": 0,
-   "output_tokens": 0,
-   "thinking_tokens": 0,
-   "cost_usd_equiv": 0.0
-  }
- },
- {
   "run_at": "2026-11-29T10:32:35Z",
   "categories": {
    "gaming": {
@@ -27640,6 +27609,438 @@
    "output_tokens": 12473,
    "thinking_tokens": 9971,
    "cost_usd_equiv": 0.015739
+  }
+ },
+ {
+  "run_at": "2026-12-29T06:30:05Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "ecd45945eb368163",
+      "title": "Breakingviews - COMMENTARY: Dealmakers will find flimsy allure in vertical M&A",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQllxTVVFcVA0cWs0eFFpSEY2UlhDX0FLMlVYa01tQ2I1R0gwTkMyU3o0WnpodGZucE44QXdTYXJOcjE0UzNHZ1QwNUlCWWRjbnF1RzlveG5JOFhWd1lyZHlJdjlnbTZjM21sSXJlWGhvRlZRVXRTS0ZYMkstMXNTUFRlSlM2M3dpaDdzaFRLZ2lvQmFmZWl1Z0hRbTlSS1RDR2xXNXhwd28zams?oc=5",
+      "source": "Reuters Gaming",
+      "published_at": "2026-12-28T07:03:19Z",
+      "post": "PlayStation UK has told fans it's fine to throw away their PS5 boxes.\n\nThe advice was corrected by the company's own returns policy.",
+      "reason": "Big brand, a contradiction between advice and policy, and a PS5 owner's real money at stake.",
+      "card_text": "Advice corrected by its own returns policy",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "PlayStation 5"
+       },
+       {
+        "source": "openverse",
+        "query": "cardboard box"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "PlayStation UK returns policy page",
+       "url": "https://www.google.com/search?q=PlayStation+UK+returns+policy"
+      },
+      "reply_idea": {
+       "text": "PlayStation UK's advice to bin PS5 boxes was corrected by its own returns policy. Worth checking the policy before you throw anything out.",
+       "accounts_url": "https://x.com/search?q=PS5+boxes+returns+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=PS5+boxes+returns+policy&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/St_Louis_Missouri_pizza_in_cardboard_box.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/St_Louis_Missouri_pizza_in_cardboard_box.jpg/960px-St_Louis_Missouri_pizza_in_cardboard_box.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=83008539",
+        "source": "openverse",
+        "credit": "St Louis Missouri pizza in cardboard box by Dale Cruse from San Francisco, CA, USA (wikimedia)",
+        "license": "CC BY 2.0",
+        "query": "cardboard box",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Cardboard_Boxes_and_their_History.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Cardboard_Boxes_and_their_History.jpg/960px-Cardboard_Boxes_and_their_History.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=50509715",
+        "source": "openverse",
+        "credit": "Cardboard Boxes and their History by Creativity103 (wikimedia)",
+        "license": "CC BY 2.0",
+        "query": "cardboard box",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Zimoun_2013_318_prepared_dc_motors_cork_balls_cardboard_boxes_1_800px.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Zimoun_2013_318_prepared_dc_motors_cork_balls_cardboard_boxes_1_800px.jpg/960px-Zimoun_2013_318_prepared_dc_motors_cork_balls_cardboard_boxes_1_800px.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=28857845",
+        "source": "openverse",
+        "credit": "File:Zimoun 2013 318 prepared dc motors cork balls cardboard boxes 1 800px.jpg by Zimoun (wikimedia)",
+        "license": "CC BY-SA 3.0",
+        "query": "cardboard box",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Medical_mercury_thermometer_with_velvet-lined_cardboard_box_-_focus_stack_%282020-05-25%29.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Medical_mercury_thermometer_with_velvet-lined_cardboard_box_-_focus_stack_%282020-05-25%29.jpg/960px-Medical_mercury_thermometer_with_velvet-lined_cardboard_box_-_focus_stack_%282020-05-25%29.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=90830646",
+        "source": "openverse",
+        "credit": "Medical mercury thermometer with velvet-lined cardboard box - focus stack (2020-05-25) by Franz van Duns (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "cardboard box",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "eb4d06d59ed641a3",
+      "title": "GTA 6 Actor Calls Gaming 'Wasted Time' and Has No Plans to Play Rockstar's Latest Title Himself",
+      "url": "https://www.ign.com/articles/gta-6-actor-calls-gaming-wasted-time-and-has-no-plans-to-play-rockstars-latest-title-himself",
+      "source": "IGN",
+      "published_at": "2026-12-28T18:14:43Z",
+      "post": "GTA 6 actor Michael Jai White says gaming is \"wasted time\" and he has no plans to play the game himself.\n\nHe plays Kordell, one of the antagonists in chapter four, and the comment has ruffled feathers.",
+      "reason": "A GTA 6 cast member insulting gaming splits gamers and invites instant replies.",
+      "card_text": "\"To me, that's the definition of wasted time\"",
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/28/etnve4new6dncgqs4eohwt-1798481412703.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Grand Theft Auto VI"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Michael Jai White"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Kotaku article quoting Michael Jai White on wasted time",
+       "url": "https://www.google.com/search?q=Michael+Jai+White+GTA+6+wasted+time"
+      },
+      "reply_idea": {
+       "text": "Michael Jai White plays Kordell in GTA 6's chapter four. Calling gaming wasted time is a bold line from someone who is in the game.",
+       "accounts_url": "https://x.com/search?q=Michael+Jai+White+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Michael+Jai+White+wasted+time&f=top"
+      },
+      "images": []
+     },
+     {
+      "article_id": "7d3592cec74a5197",
+      "title": "One of GTA 6's Best Missions Is Officially Getting Backlash From Doctors IRL",
+      "url": "https://www.polygon.com/gta-6-hospital-violence-acep-letter/",
+      "source": "Polygon",
+      "published_at": "2026-12-28T20:17:52Z",
+      "post": "The American College of Emergency Physicians is urging Rockstar to make hospitals in GTA 6 safe zones.\n\nDoctors are pushing back on one of GTA 6's best missions and want health care workers supported.",
+      "reason": "Doctors versus one of the year's biggest games, with a clear ask for Rockstar to respond.",
+      "card_text": "Hospitals as GTA 6 safe zones",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/vs-youtube-1gta6-mission20-dischargetimeps5pro4k-youtube-3-26-1.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Grand Theft Auto VI"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Rockstar Games"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "ACEP statement on GTA 6 hospitals",
+       "url": "https://www.google.com/search?q=American+College+of+Emergency+Physicians+GTA+6"
+      },
+      "reply_idea": {
+       "text": "The American College of Emergency Physicians wants hospitals in GTA 6 to be safe zones, and says health care workers should be supported.",
+       "accounts_url": "https://x.com/search?q=GTA+6+hospitals+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=GTA+6+hospitals+doctors&f=top"
+      },
+      "images": []
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 15352,
+     "cache_read_input_tokens": 0,
+     "output_tokens": 5207,
+     "thinking_tokens": 4131,
+     "cost_usd_equiv": 0.0056741
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "15b7a4e9afcab762",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "source": "The Verge",
+      "published_at": "2026-12-28T15:13:10Z",
+      "post": "Trump says he won't sign a bill limiting China's access to advanced AI chips, but he will let it become law.\n\nHe calls the bill \"misguided\" in a Truth Social post.",
+      "reason": "President publicly trashes a bill while letting it pass, on AI and China; people will pick sides.",
+      "card_text": "\"Misguided\" AI chip bill, won't sign",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Donald Trump"
+       },
+       {
+        "source": "openverse",
+        "query": "computer chip"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Trump's Truth Social post on the AI export control bill",
+       "url": "https://www.google.com/search?q=Trump+Truth+Social+AI+export+control+bill+misguided"
+      },
+      "reply_idea": {
+       "text": "The bill limits China's access to advanced AI chips. Trump calls it misguided, but says he won't block it from becoming law either.",
+       "accounts_url": "https://x.com/search?q=Trump+AI+chip+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Trump+AI+chip+export+bill&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Donald_Trump_official_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Donald_Trump_official_portrait.jpg/960px-Donald_Trump_official_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait.jpg",
+        "source": "wikimedia",
+        "credit": "Shealeah Craighead",
+        "license": "Public domain",
+        "query": "Donald Trump",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Efficiency_improvement_of_AI_related_computer_chips.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Efficiency_improvement_of_AI_related_computer_chips.jpg/960px-Efficiency_improvement_of_AI_related_computer_chips.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=178322061",
+        "source": "openverse",
+        "credit": "Efficiency improvement of AI related computer chips by Hannah Ritchie (wikimedia)",
+        "license": "CC BY 4.0",
+        "query": "computer chip",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Kim_Jong-un_and_Donald_Trump_impersonators.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Kim_Jong-un_and_Donald_Trump_impersonators.jpg/960px-Kim_Jong-un_and_Donald_Trump_impersonators.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Kim_Jong-un_and_Donald_Trump_impersonators.jpg",
+        "source": "wikimedia",
+        "credit": "Basile Morin",
+        "license": "CC BY-SA 4.0",
+        "query": "Donald Trump",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/AST_Computer_Chip_%28cropped%29.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/AST_Computer_Chip_%28cropped%29.jpg/960px-AST_Computer_Chip_%28cropped%29.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=112977280",
+        "source": "openverse",
+        "credit": "AST Computer Chip (cropped) by SIMONIZESERVES (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "computer chip",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "24aa254149a06849",
+      "title": "The AI race to where?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "source": "The Verge",
+      "published_at": "2026-12-28T12:00:00Z",
+      "post": "According to The Verge, AI writing is now everywhere, from fan fiction sites to newspaper opinion pages.\n\nPublishers are pulling books whose authors have been credibly accused of using AI.",
+      "reason": "Fans and readers have strong feelings about AI-written books, fiction and opinion columns.",
+      "card_text": "Publishers pulling books over AI use",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "openverse",
+        "query": "stack of books"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "The Verge's year-end essay on AI and the written word",
+       "url": "https://www.google.com/search?q=The+Verge+the+year+AI+broke+our+faith+in+the+written+world"
+      },
+      "reply_idea": {
+       "text": "Publishers are pulling books over credible claims of AI use, and AI writing is turning up on fan fiction sites and newspaper opinion pages. Readers have a right to know who wrote what.",
+       "accounts_url": "https://x.com/search?q=AI+writing+publishers+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=AI+writing+publishers+pulling+books&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Stack_of_books.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Stack_of_books.jpg/960px-Stack_of_books.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=16761312",
+        "source": "openverse",
+        "credit": "Stack of books by Nipunbayas (wikimedia)",
+        "license": "CC BY-SA 3.0",
+        "query": "stack of books",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Mel_nest_stack_of_books.JPG",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Mel_nest_stack_of_books.JPG/960px-Mel_nest_stack_of_books.JPG",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=46426512",
+        "source": "openverse",
+        "credit": "Mel nest stack of books by Doug Coldwell (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "stack of books",
+        "score": 9
+       },
+       {
+        "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4NTQxMjY0LWltYWdlLWt6MmU5ZW03LmpwZw.jpg",
+        "thumb": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4NTQxMjY0LWltYWdlLWt6MmU5ZW03LmpwZw.jpg",
+        "page_url": "https://www.rawpixel.com/image/6113312/photo-image-public-domain-vintage-person",
+        "source": "openverse",
+        "credit": "Woman holding stack old books by unknown (rawpixel)",
+        "license": "CC0",
+        "query": "stack of books",
+        "score": 9
+       },
+       {
+        "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIzLTAzL2ZsMTQ3OTk1NTk3NTEtaW1hZ2UuanBn.jpg",
+        "thumb": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIzLTAzL2ZsMTQ3OTk1NTk3NTEtaW1hZ2UuanBn.jpg",
+        "page_url": "https://www.rawpixel.com/image/8734275/stack-book",
+        "source": "openverse",
+        "credit": "Stack of book by unknown (rawpixel)",
+        "license": "CC0",
+        "query": "stack of books",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "ceb80ababb200ff3",
+      "title": "The year AI broke our faith in the written world",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "source": "The Verge",
+      "published_at": "2026-12-28T12:30:00Z",
+      "post": "TechCrunch says AI hasn't caused a job apocalypse yet, but it is squeezing junior programmers.\n\nThe outlook for 2027 is more security holes to patch.",
+      "reason": "Jobs and AI anxiety; junior developers feel the squeeze directly.",
+      "card_text": "AI squeezing junior programmers",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "openverse",
+        "query": "software developer laptop"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "TechCrunch piece on AI and 2027 workers",
+       "url": "https://www.google.com/search?q=TechCrunch+AI%27s+gift+to+workers+in+2027+security+holes"
+      },
+      "reply_idea": {
+       "text": "AI hasn't caused a job apocalypse yet, but junior programmers are feeling the squeeze, per TechCrunch. The 2027 upside is more security holes to patch, and more work for cyber defenders.",
+       "accounts_url": "https://x.com/search?q=AI+junior+programmers+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=AI+junior+programmers+jobs&f=top"
+      },
+      "images": [
+       {
+        "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4NjYxMDAyLWltYWdlLWt6MmVhdTJkLmpwZw.jpg",
+        "thumb": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4NjYxMDAyLWltYWdlLWt6MmVhdTJkLmpwZw.jpg",
+        "page_url": "https://www.rawpixel.com/image/6113542/photo-image-public-domain-logo-laptop",
+        "source": "openverse",
+        "credit": "Programmer writing code laptop, location by unknown (rawpixel)",
+        "license": "CC0",
+        "query": "software developer laptop",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 14198,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 5277,
+     "thinking_tokens": 4246,
+     "cost_usd_equiv": 0.00548861
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "a4f8abe55cb7795c",
+      "title": "Cost of living increases raise debt concerns",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgg05kpddmo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "published_at": "2026-12-29T06:28:44Z",
+      "post": "One charity says it expects \"record numbers of clients coming to register for help\" as the cost of living keeps rising.\n\nThe story raises fresh concerns about household debt.",
+      "reason": "Everyday money pressure hits almost everyone; people will share their own debt stories.",
+      "card_text": "\"Record numbers of clients coming to register for help\"",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/74af/live/7a744830-02d4-11f2-abcf-c1c05d62fe1b.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "openverse",
+        "query": "household bills"
+       }
+      ],
+      "screenshot_idea": null,
+      "reply_idea": {
+       "text": "Charities warning of record numbers seeking help shows how many households are already stretched. The argument is whether wages and benefits are keeping up with prices.",
+       "accounts_url": "https://x.com/search?q=cost+of+living+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=cost+of+living+debt+charity&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Impact_of_a_commodity_price_shock_on_average_household_energy_bills_in_advanced_economies_in_2030_by_scenario.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Impact_of_a_commodity_price_shock_on_average_household_energy_bills_in_advanced_economies_in_2030_by_scenario.png/960px-Impact_of_a_commodity_price_shock_on_average_household_energy_bills_in_advanced_economies_in_2030_by_scenario.png",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=118115243",
+        "source": "openverse",
+        "credit": "Impact of a commodity price shock on average household energy bills in advanced economies in 2030 by scenario by International Energy Agency (wikimedia)",
+        "license": "CC BY 4.0",
+        "query": "household bills",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Stone_Mill%2C_Stone_%28home_of_HOVIS%29_-_geograph.org.uk_-_668689.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Stone_Mill%2C_Stone_%28home_of_HOVIS%29_-_geograph.org.uk_-_668689.jpg/960px-Stone_Mill%2C_Stone_%28home_of_HOVIS%29_-_geograph.org.uk_-_668689.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=13208844",
+        "source": "openverse",
+        "credit": "Stone Mill, Stone (home of HOVIS) - geograph.org.uk - 668689 by Chris Allen (wikimedia)",
+        "license": "CC BY-SA 2.0",
+        "query": "household bills",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Wealth_inequality_stats_from_Federal_Reserve.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Wealth_inequality_stats_from_Federal_Reserve.png/960px-Wealth_inequality_stats_from_Federal_Reserve.png",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=92345286",
+        "source": "openverse",
+        "credit": "Wealth inequality stats from Federal Reserve by BL Archive (wikimedia)",
+        "license": "CC0",
+        "query": "household bills",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 19931,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 1817,
+     "thinking_tokens": 1510,
+     "cost_usd_equiv": 0.00490521
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 49481,
+   "cache_read_input_tokens": 2062,
+   "output_tokens": 12301,
+   "thinking_tokens": 9887,
+   "cost_usd_equiv": 0.016068
   }
  }
 ]

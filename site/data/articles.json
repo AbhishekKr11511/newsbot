@@ -1,5 +1,815 @@
 [
  {
+  "id": "a4f8abe55cb7795c",
+  "title": "Cost of living increases raise debt concerns",
+  "url": "https://www.bbc.co.uk/news/articles/cwkgg05kpddmo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Business",
+  "category": "trending",
+  "published_at": "2026-12-29T06:28:44Z",
+  "summary": "One charity says it is expecting \"record numbers of clients coming to register for help\".",
+  "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/74af/live/7a744830-02d4-11f2-abcf-c1c05d62fe1b.jpg"
+ },
+ {
+  "id": "abe041eca6d981b5",
+  "title": "The Papers: Trump's 'Cuban missile crisis' condemned",
+  "url": "https://www.bbc.co.uk/news/articles/c62334k5g27yo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC News",
+  "category": "trending",
+  "published_at": "2026-12-29T06:13:22Z",
+  "summary": "Tuesday's papers are dominated by Donald Trump's air strikes on Cuba, and his warnings that more action may come.",
+  "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/edc5/live/d234cf20-032b-11f2-b462-6bbda1ac84cb.jpg"
+ },
+ {
+  "id": "63a06d1c825ec91e",
+  "title": "Romania’s dancing bears pound the streets as ancient ritual returns for New Year",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONEFpWkMyOVRoRmxnc2ZjN0NHanNRRHBiSmladWo0alZZQUhqM29fNGlEVXdyNnpLMjBUOUJneWVpOFJUQTRWbk9SOWVVYnFWbmZVS1g3Y2Jjd29FV3NJZTluRWFlVlp3RWNYYkF3N2owQjRBemNCM0p2cVhydHlVSmRPTnRSWm4xNThPc19hX3ZDaUpQT0k4T0VRRkR4X0F5Z1E?oc=5",
+  "source": "AP Business",
+  "category": "trending",
+  "published_at": "2026-12-29T06:00:00Z",
+  "summary": "Romania’s dancing bears pound the streets as ancient ritual returns for New Year AP News",
+  "image_url": null
+ },
+ {
+  "id": "66183d43c07ac73c",
+  "title": "Small boat arrivals fell in 2026 - what might be behind the drop?",
+  "url": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC News",
+  "category": "trending",
+  "published_at": "2026-12-29T05:48:49Z",
+  "summary": "The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to \"smash the gangs\".",
+  "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b7c/live/559ae600-02ce-11f2-abcf-c1c05d62fe1b.jpg"
+ },
+ {
+  "id": "5e665f1a1df350ec",
+  "title": "Jeevansathi Hit By Cyber Incident Amid Spate Of Attacks On Indian Firms",
+  "url": "https://inc42.com/buzz/jeevansathi-hit-by-cyber-incident-amid-spate-of-attacks-on-indian-firms/",
+  "source": "Inc42",
+  "category": "trending",
+  "published_at": "2026-12-29T05:38:47Z",
+  "summary": "Naukri parent Info Edge disclosed cybersecurity incidents at its matrimonial platform Jeevansathi and HR tech subsidiary Zwayam Digital, adding to…",
+  "image_url": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/11/Cyberattack-ft.png"
+ },
+ {
+  "id": "11f1f5022f5a4054",
+  "title": "Oil prices rise as Hormuz tanker attacks revive supply concern",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
+  "published_at": "2026-12-29T05:32:16Z",
+  "summary": "Oil prices rise as Hormuz tanker attacks revive supply concern Reuters",
+  "image_url": null
+ },
+ {
+  "id": "240b8d0790caeed3",
+  "title": "Perfios Aims Big AI Win With Small Models",
+  "url": "https://inc42.com/features/perfios-aims-big-ai-win-with-small-models/",
+  "source": "Inc42",
+  "category": "trending",
+  "published_at": "2026-12-29T05:30:30Z",
+  "summary": "Indian banking is fast gearing up for an AI-driven future. They are increasingly deploying AI to assess creditworthiness, process loan…",
+  "image_url": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Perfios-AI-Strategy-Feature.jpg"
+ },
+ {
+  "id": "4269ed84af5cf665",
+  "title": "Ecommerce’s New Middleman Problem",
+  "url": "https://inc42.com/features/ecommerces-new-middleman-problem/",
+  "source": "Inc42",
+  "category": "trending",
+  "published_at": "2026-12-29T05:30:29Z",
+  "summary": "An online shopper who wants a kurta under ₹2,000 can now ask an AI assistant to shortlist options suitable for…",
+  "image_url": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/ftr-2-2.jpg"
+ },
+ {
+  "id": "f4fdd8e0cc93d5ae",
+  "title": "This 17-year-old from Mumbai has developed AI glasses that read, describe, and identify for the visually impaired",
+  "url": "https://yourstory.com/2026/10/this-17-year-old-from-mumbai-has-developed-ai-glasses-that-read-describe-and-identify-for-the-visually-impaired",
+  "source": "YourStory",
+  "category": "trending",
+  "published_at": "2026-12-29T05:30:00Z",
+  "summary": "This 17-year-old from Mumbai has developed AI glasses that read, describe, and identify for the visually impaired Seventeen-year-old Mumbai-based innovator Ali Khorakiwala has developed AI-powered smart glasses designed to help visually impaired individuals perform everyday activities with gr",
+  "image_url": null
+ },
+ {
+  "id": "97d895bcb72a1aaf",
+  "title": "Is the US attack on Cuba legal?",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04czV2eDNlSk9JRURDdGdtSVhFQ1YtQ1Zsd2tDVzRjQm01N3pYM3IyNTV5eTBRUTg4bzRZaHdoN0RRUmU4S3ozVUppbUg3Wk5DY0VlMTYyelN4bGliY2VuMTZwN19SSmJWQzZQRXlNN0lzenI4bUQ2aFpsckNUbE0?oc=5",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
+  "published_at": "2026-12-29T05:21:28Z",
+  "summary": "Is the US attack on Cuba legal? Reuters",
+  "image_url": null
+ },
+ {
+  "id": "3f8415b382f35efb",
+  "title": "Russia's Putin admits Finland missile incursion, blames technical fault",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc09QNjA0eG9LaGZTbVUyRkhtZ3NIMF9UZ090Ny1MS2xPTnY5ZUNJVFc1RGplM19DU0NQS2hRbjNZREZuWThxUmhBeWdxSU5IOE9JZGh1QnNyN0ZkeGhuVzRxQlpRdjhFRGM2MzViOFJ6Ny1UMzVEMnFDc01TbzBiR054UTZ1cy1xR2F0cElYY1RoYjVpRHVLMFpPWEFmWHlIVjFUVHdWelNqa3lXZFhMdkFjOEVBOXdoNlg5ZEN6LUU2MC0tS3Zfbw?oc=5",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
+  "published_at": "2026-12-29T05:19:52Z",
+  "summary": "Russia's Putin admits Finland missile incursion, blames technical fault Reuters",
+  "image_url": null
+ },
+ {
+  "id": "4a29f4e016f58d9a",
+  "title": "What we know so far about US attack on Cuba",
+  "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC News",
+  "category": "trending",
+  "published_at": "2026-12-29T05:18:53Z",
+  "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+  "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg"
+ },
+ {
+  "id": "e6d6fedf328e387e",
+  "title": "China's foreign minister opposes US use of force against Cuba",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2MS0tN0Z6YWRScERBc3VBaFlFOHBjM2hOdjdLTlNNYVVBWjFXczlDOVlwem9Pek9UZmtMQU5KRTRMaUI0SHp5VnFwdm1UNjlndmFuZ3FzYWIza3pzaHROLXN4NUZTd0E?oc=5",
+  "source": "Reuters Chips",
+  "category": "trending",
+  "published_at": "2026-12-29T05:16:22Z",
+  "summary": "China's foreign minister opposes US use of force against Cuba Reuters",
+  "image_url": null
+ },
+ {
+  "id": "94016d5918e6463c",
+  "title": "Tata trusts face legal action unless governance dispute settled, regulator email shows",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUjQ0RmhlbVczYmJ5SkJ1TFlIQnE3d3dXWGJ0MHZrZmJyWFh4akJWOHhlbGItVm5sYzRQWlc5T1JwQXd6bm5NM29iOTdZU0dJcmtrN1d4Q1UwR09FMkZUTHlBbzhOTlR2Zmp2Uzg0RUFOYnRlTXZtN05FOHZhbkdnRklHMHpZRldJM05ZSjljMWl1anFZN2lsNG1JMDFMQjdmOHFDWERwQWFjZ3VoUTVIcHZvdGlNN3RSZHduVFZSc2hTQmg0cFE?oc=5",
+  "source": "Reuters Chips",
+  "category": "trending",
+  "published_at": "2026-12-29T05:11:57Z",
+  "summary": "Tata trusts face legal action unless governance dispute settled, regulator email shows Reuters",
+  "image_url": null
+ },
+ {
+  "id": "2ed07183df615c8c",
+  "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+  "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+  "source": "BBC News",
+  "category": "trending",
+  "published_at": "2026-12-29T05:11:42Z",
+  "summary": "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border.",
+  "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5e8c/live/11fef7b0-033c-11f2-b462-6bbda1ac84cb.jpg"
+ },
+ {
+  "id": "369490abaa10ea71",
+  "title": "US attack on Cuba divides Washington's allies",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWXFvV2d2dy1JbDQ2blNscnI2eDJROTJYbE41dGhRdFdGSkp0OWxUa3ZrQnRub0NSQUotalVwTGx6TVo2T1h4UTFGNWVBTVpDWHcwd0NKeHl3QWdBY2lVazJyTFhieWdkZkl5TndNdkZCem1jaDNUZDNsa05vcGVodGFRLTBkZ2xkMVN4dEo1V052eTg?oc=5",
+  "source": "Reuters Media",
+  "category": "tech-ai",
+  "published_at": "2026-12-29T05:10:10Z",
+  "summary": "US attack on Cuba divides Washington's allies Reuters",
+  "image_url": null
+ },
+ {
+  "id": "fd8f0398f1ee15c3",
+  "title": "Gold rises on bargain-hunting; Fed minutes in focus",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzlOR0lBbU9PZ1ppODd2R3BRalNsU0VkRUtUNDNPYzNFSWhRREVuVlA4YklzZ3l5UEtDQzRCREcta0dmTUhoR21WMlBPSUpKSFo1UHJsTGlQNlJkRW5TRENJT2pKbWljSjltSzBTVnRZcXc5Q3B6Z0tabXdjQlJ6SnY0cVpncjNlQ1d5LVVuVkpleV8xOVhjaDFNTWZXVjBxT3A2cW8wSVU?oc=5",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
+  "published_at": "2026-12-29T05:08:26Z",
+  "summary": "Gold rises on bargain-hunting; Fed minutes in focus Reuters",
+  "image_url": null
+ },
+ {
+  "id": "5b1e65be9d64606b",
+  "title": "South Korea December exports seen rising 87.9% as chip boom endures: Reuters poll",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaHlrcmhyTXVzdHV5cWRiQm5jaFR1NThtdFl2M20tdjBPRFJHbThUN0R3bFFGU2g2allGSjl2MTI0RkpXODhGUmRPNFplTTQzbkdCNzVOZm9wcy1mLVFSV2c1LXlUTVBYWUFSZWhQTDlaeWVDems2NngzbVBZWFZxeHI1VWg4UGlkcjNqVWEyamdMOFFaZkF2QURZOTBGWlBrVU9MTTFsajRSOWtmRjFyTUFFazNlZkM3?oc=5",
+  "source": "Reuters Chips",
+  "category": "trending",
+  "published_at": "2026-12-29T05:06:33Z",
+  "summary": "South Korea December exports seen rising 87.9% as chip boom endures: Reuters poll Reuters",
+  "image_url": null
+ },
+ {
+  "id": "c40af2b43fc975b9",
+  "title": "China says it opposes US action against Cuba",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObU5QQ1M5R3paWVBZc01NZFJiX21DUjAtQzhVRGlKX3lhc25CUzNmWTBZdzJVZHFqelM1M18zM1dXV0JSQ3FqRmhoRG5qZk5xakpDbWR3V3V4MnZHWXRkTEF6MzJOV0pFSjZEUE9QcnEzS2h4U3E0b0dSZHZZTjY1SFZtelNKc3Jza0RJWTZPcksxN18ySWFZ?oc=5",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
+  "published_at": "2026-12-29T05:05:04Z",
+  "summary": "China says it opposes US action against Cuba Reuters",
+  "image_url": null
+ },
+ {
+  "id": "79e31d23b34c3acc",
+  "title": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMDlNckRiNEdEWlNON0pfeEl4aWpTYWpkV1NHZ0hTV0Z3QmZvSGFCWHlYMGZDUnZ5cTNsQ0x0QlNFVGVnYWdRQkwyOHJjUTZqXy02TldCU1dCSV9lQzlFTE16U0J1SXp6N3pfU3ZhVWwxaDd2aTZPdHdsWUswbnBzUDZsUE4tc0RzcmxtR3luWmh1cFBXQjRxUFA5aU53b3o1XzZyZ1JwMGlPekI3UzJCem1pYUl1eGZtNGc?oc=5",
+  "source": "Reuters Media",
+  "category": "tech-ai",
+  "published_at": "2026-12-29T05:04:54Z",
+  "summary": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role Reuters",
+  "image_url": null
+ },
+ {
+  "id": "2d11e964d57ce670",
+  "title": "Dollar stands strong, yen stays weak after US strikes on Cuba",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
+  "published_at": "2026-12-29T05:04:07Z",
+  "summary": "Dollar stands strong, yen stays weak after US strikes on Cuba Reuters",
+  "image_url": null
+ },
+ {
+  "id": "37656bffe8029e94",
+  "title": "Asia shares rise as Cuba refrains from retaliation",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzdtTGxvbzF3R25xM0d0MUgwSGgwNVdhYkcxQU1tdjJvN3pMMFFzNk5NbEJQUHlYbFI0aGRFMUdCQVJtRGw4eWJqMWNfSW1yTW1ONVl6ZzNQTGZ4ekNhcDdOMWN4RDktRDBvOWZVb293Y21ZQmZtMC1LZGRpdGFWN3VEOA?oc=5",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
+  "published_at": "2026-12-29T05:03:17Z",
+  "summary": "Asia shares rise as Cuba refrains from retaliation Reuters",
+  "image_url": null
+ },
+ {
+  "id": "c8e2b140c61a374e",
+  "title": "US hits Cuban military plant that officials said in April made fuel-saving stoves, repaired fishing boats",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaURMUXZ6NHYtWVo2V0FLSGljYXh2cXR6MXNMaVVYY3NCLXctTTBUWjBEdEVvNVF0RFNEdE5JVUtqcDdMNGFSQXNFVXFPZjZkcjdnak5MOENlQlc0WXJBbVZSWXBaYTJtR2ZhQnlINnkzbF9wQndRMzhmUkpFWWdUMHVmWGdnWTM2YXpQdUVqd2c2Y015VEk0N2xiZkNqdUdlOUVZVzBhbmVpc3NYaXA0SUlxYTZRclEwai1wMEcxWQ?oc=5",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
+  "published_at": "2026-12-29T05:02:35Z",
+  "summary": "US hits Cuban military plant that officials said in April made fuel-saving stoves, repaired fishing boats Reuters",
+  "image_url": null
+ },
+ {
+  "id": "6be7871c87fb83e6",
+  "title": "Samantha Morton says being in The Odyssey 'has changed my life'",
+  "url": "https://www.bbc.co.uk/news/articles/cm3ww8xqgqjlo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC News",
+  "category": "trending",
+  "published_at": "2026-12-29T04:56:34Z",
+  "summary": "\"I feel like the cat who's got the cream,\" says the actress, who's been nominated for a Golden Globe for her role.",
+  "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c549/live/4e5ff2b0-034e-11f2-8c1c-01b222fc9154.jpg"
+ },
+ {
+  "id": "5f6b6d75c9291316",
+  "title": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXFnSzlNNDFHM3p1WWEzd28tNlFRQndXX1ItT0YyRHlvTWk2dzhFWTRLN0RnaGRESk9QX0NQbUxwUU0xem83VE52R2JXQkNieWpiQk1CdEVjY0VibVhtbl9pMURVS1NaYXYzT2tESlNnQm92dDJuSGEyUFI2aWFpSmx4b1NqRkVDMHhTMUk0S3lDTkZYRnMyV1F2ajZpUkVfT2hQazVnMFZrd2E3aHZxVjBlSnJmbUF2?oc=5",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
+  "published_at": "2026-12-29T04:49:56Z",
+  "summary": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows Reuters",
+  "image_url": null
+ },
+ {
+  "id": "1f4ea2d56ec3246e",
+  "title": "Standard Chartered restores online, mobile banking after month's second outage",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVmtwc0RYeXh2dk8tU2NjMExhNUZzaTI2UXo0OTJFTllyVmpGNE5hczYtVEpZQ3dUSlNwMFNDcm4yMEZlTWpvdUFYaHZIS1NuVEVsMklOdkxDbGFINUtmMFpoa1VhU2VkOUtEVmpxU3pieHg2UmREaVcxeVZmU0tkellEVTFEYXhub3VmekE5Y1hzVEUxdUstc1daYUMzbkw0aTExMnJ4a3prUFJHZjdFOVRQV2pqSWtnb19sSXNRb2phSUhaZG5jM0g4Unk?oc=5",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
+  "published_at": "2026-12-29T04:47:27Z",
+  "summary": "Standard Chartered restores online, mobile banking after month's second outage Reuters",
+  "image_url": null
+ },
+ {
+  "id": "9131663ecef84ac4",
+  "title": "Putin expresses regret over Russian missile entering Finnish airspace",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12YXZEdGlMTXcyaVFmdVpYamVOR3pHWURyVmFqWC14azdrLWxSU0xQRGNRNlpXMjN0eU15c0VVc3U3RlQ4TExNNmdmRUV6eGxFVFJGMFlXRV9fbnJwNkptRmFFczBpNk0?oc=5",
+  "source": "Reuters Chips",
+  "category": "trending",
+  "published_at": "2026-12-29T04:46:17Z",
+  "summary": "Putin expresses regret over Russian missile entering Finnish airspace Reuters",
+  "image_url": null
+ },
+ {
+  "id": "c3d7a9549010aaf5",
+  "title": "Chinese chip designer Alkaidsemi, battery materials maker Kunlun rise in Hong Kong debuts",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVnhPVWtJNE1KVGFNODJsWEVxcF92VGhWQk80TFc1X0xDY1hIUmZJUmkwV1d2c3hZYVltaFh5d2dWYVJ5d2V3UEVUMm9BbGtlTWVZRDUxNG0xdGMwVlY5Rk1XWXh3UzFoZ296bHVLV18yb2lDdUZXRktPVDh3VGJyMVVseWV4Q3AtSDQzcWlaR3A4cFZVdkJ5Q0dkbFBJR1BwNTRJSk9RaWN1NWdHUnY4aUdXOFVfNEpScDdKZDQ5R3p3ZkROdWc?oc=5",
+  "source": "Reuters Chips",
+  "category": "trending",
+  "published_at": "2026-12-29T04:45:40Z",
+  "summary": "Chinese chip designer Alkaidsemi, battery materials maker Kunlun rise in Hong Kong debuts Reuters",
+  "image_url": null
+ },
+ {
+  "id": "0e0c091f7dffc550",
+  "title": "Women’s hockey",
+  "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8ybFp3NVhRUy1hQmZCNjdFQ0JrQjRjaENiQlV4VTZCQUFpUW85QzFyVlVZa3JzUm1ELVVjYndCMk45Q2RpejNUSjNqczY?oc=5",
+  "source": "AP Top Stories",
+  "category": "trending",
+  "published_at": "2026-12-29T04:44:14Z",
+  "summary": "Women’s hockey AP News",
+  "image_url": null
+ },
+ {
+  "id": "49dd48df9a1c04f3",
+  "title": "Indian shares muted in thin trade, oil prices in focus",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZFlhZEdTYTNhRTlxc1VoajRrb2JnZk9Uc1F4TmRTZzVoVzlzbVJfWS1PVzNEZmpkcFI5YXVzTUp5dGdOWUZEaEdvZkZ1UHdFZjNxbzRycF9UMVU3X3pFVjY5V21VRmQ2Qzd6RTVkeFE5Zm5nSnRCNl9UWENkRmNqUUs5UlhOcXRha0FBZi05SFpaZ2pSeGRTM01yQVJtOFZyd3l1U09OY3hRcWhPdF9QelV0eW4tOTA?oc=5",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
+  "published_at": "2026-12-29T04:34:31Z",
+  "summary": "Indian shares muted in thin trade, oil prices in focus Reuters",
+  "image_url": null
+ },
+ {
+  "id": "a2968adec511813f",
+  "title": "Louisiana",
+  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE53WUVZLXJKc0lzV0UyQ3M5U2wzbVVpMDZkT21RUGYwQ0pIT2RUN2hyMF93UEVPMFRTeGlPZFJzaHlQY0xudzk4?oc=5",
+  "source": "AP Top Stories",
+  "category": "trending",
+  "published_at": "2026-12-29T04:34:20Z",
+  "summary": "Louisiana AP News",
+  "image_url": null
+ },
+ {
+  "id": "17f3f7bc71508b9e",
+  "title": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
+  "published_at": "2026-12-29T04:33:43Z",
+  "summary": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana Reuters",
+  "image_url": null
+ },
+ {
+  "id": "12c4c1b8094fa187",
+  "title": "China",
+  "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE14cmpvQUJHVjlsSjVVdzJUM0J1eXhnTU1ZLVRkS1IzOGRsOGRwaG5ER2ZITExjOTJ2MjI3Qk94V3J5QQ?oc=5",
+  "source": "AP Top Stories",
+  "category": "trending",
+  "published_at": "2026-12-29T04:32:22Z",
+  "summary": "China AP News",
+  "image_url": null
+ },
+ {
+  "id": "498636b12983f284",
+  "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5",
+  "source": "Reuters Media",
+  "category": "tech-ai",
+  "published_at": "2026-12-29T04:28:28Z",
+  "summary": "Iran says no talks with US unless sanctions lifted, naval blockade ended Reuters",
+  "image_url": null
+ },
+ {
+  "id": "c5250f312cb9be51",
+  "title": "- AP News",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZkhQc3hQbUlTaGQtQ3FrMU5RQlRRcVZncXRPVjlVNmFtTy1yMXlRXzNvX1YtNWNLdlh4U1NHV25WWTdmcXBTT25xRnphVklxU0R0cXpXVnpXU1hGbzBOYkxUY3k4X2RLS0dYRlVPT2xrQzZ6N25BT3pUSFNyZTBGSjdzZTRfa3NaaTR4aUMxX3U?oc=5",
+  "source": "AP Top Stories",
+  "category": "trending",
+  "published_at": "2026-12-29T04:21:48Z",
+  "summary": "AP News",
+  "image_url": null
+ },
+ {
+  "id": "ee21cd25361e1849",
+  "title": "US prepared for Cuba retaliation that never came",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ3VYYlNkVmJEaXM5NU1wMzJlNVpMVzZ0anVKMVJ2SWRxS3NsVlpxdVdpRU5xWk5QT3Z4NjVyTjMybDVaS3JKNVBXRDdHSXhtLXpYbW96akpFdk10T2Z5Q1Q1YVlFbGxJLWgtbFltQjNsWW1RWVVIclRrMEZCdTNoNHV1OTVrOEt1MXp0MmdMNHUtaW9wOGI2Sk1Bcw?oc=5",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
+  "published_at": "2026-12-29T04:21:18Z",
+  "summary": "US prepared for Cuba retaliation that never came Reuters",
+  "image_url": null
+ },
+ {
+  "id": "5a63917aec50fe35",
+  "title": "Thousands of Cubans march in Havana to oppose US attack",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOS285aGF6Y2RBQVRXYUVZOXBiM09fM29lMmxnaEduUUlJWUhwcUNsclQzUGFxbV9FbzdYVzlTMXJ2dVB3QVhrRndraWhIVkVrTE9UblJja3hxdHE2NHpEV0VfMTVwck9IYmE3VUhQRm9KakZudzRURnl3STBrakk2OFdZcHQyQ1Z5VFNxd3laaWhFbFNPQnpYTXBDUnAwQQ?oc=5",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
+  "published_at": "2026-12-29T04:17:59Z",
+  "summary": "Thousands of Cubans march in Havana to oppose US attack Reuters",
+  "image_url": null
+ },
+ {
+  "id": "61b490c7e36a9898",
+  "title": "World News: Top & Breaking World News Today",
+  "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1PRFY2SmRjOGtzcEdoNlUzaU5aR2c4MnhydnlTTm9ZR3lOaEFNbzVhZGd3Zmh2S0IySTVERXRBX3pfTjA?oc=5",
+  "source": "AP Top Stories",
+  "category": "trending",
+  "published_at": "2026-12-29T04:17:02Z",
+  "summary": "World News: Top & Breaking World News Today AP News",
+  "image_url": null
+ },
+ {
+  "id": "7ab001776a168d29",
+  "title": "Asian shares advance despite losses in U.S. technology stocks after strikes on Cuba",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOG5oR3N3ZnRqaU5oQVdOWldqOVdZdGdNZi14U19aSzAyVnZvQU03SnFiVy1YUHZIMEJTcDQ4eU9ZUnFMSWR0M3dYekNkRlN3WjR2UWlnY29yVW5yOVBuUnJlS29hdWN0UGdVd0F0dGRLUE9EYlpxak9iM0hJSTd5eHNpV2ZxWFZtREsweTc5WHNYSFlxZExRZVdB?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-12-29T04:17:00Z",
+  "summary": "Asian shares advance despite losses in U.S. technology stocks after strikes on Cuba AP News",
+  "image_url": null
+ },
+ {
+  "id": "794613d01f348faa",
+  "title": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeDBIR3BzcDJpdlFiMHN0dHdPUlRXU2VhTE5fWjEtQUtlUjBycjNIRnVGdTBIMUxCQU9KLVU5ZmdmaXJnVDh4TmIzU2pWVENLN3l1Nm8wTjM3RHN5U0V1bExKc2E3dUc3TWFackZRQ0JUMzdOX1c3SGNfMlpSUk1pb3JldUpuUkxvZnE0VGdnNzJYX3J0QXdtX0NJOWF1clNoMmtDa1prZmVnMDJaUWF5LWhQTWRPS2I3WmVnV3I2aDVudjVxbVNtdQ?oc=5",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
+  "published_at": "2026-12-29T04:13:32Z",
+  "summary": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups Reuters",
+  "image_url": null
+ },
+ {
+  "id": "f6d1885dfdc32f69",
+  "title": "Trump's Taiwan remarks raise concerns over US policy shift",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMUxEVF90S245NHNYeU15YXNiR1pNMXJRcWZGbVR0aDJ5OFRFQ2dLeFBYVWt4QXBrUEYxOEJsYW1DRF9VYVB1dXo4aDZxRlJiUnhWVWx2bGxiYXZiM3VKTWFVRFk4alZhQnFKMDNVem1pVDhIeFdTZlM5cVotWktCRXhnTVlabmUxdkQ1VDFYMGxWSDNMLWltOTZwRWFncWMweDlnZllpSk8?oc=5",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
+  "published_at": "2026-12-29T04:09:29Z",
+  "summary": "Trump's Taiwan remarks raise concerns over US policy shift Reuters",
+  "image_url": null
+ },
+ {
+  "id": "4174ee083a657bd3",
+  "title": "Trump's Cuba strikes defy voters' midterm rebuke",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWG53Nnd5c1M2V2IzdDRzVTQ2NFZGTlhrVnRzbWx4S1NETHEydlBPOVRGZ1RGWUhJUUdqQW1LY3YxeDFGMjg0a0RXTHJVUTNvczBJdWt3djRuLTgtYUJIT3lIMEtldmhJUXhwcDhPbkNzaTlrek0xTTBpdGZiZTRFeUZKS1FpQ3kyd29wc1l3T05YcFRDYWw1SHp5VFpPZw?oc=5",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
+  "published_at": "2026-12-29T04:07:57Z",
+  "summary": "Trump's Cuba strikes defy voters' midterm rebuke Reuters",
+  "image_url": null
+ },
+ {
+  "id": "820bda70ac72c880",
+  "title": "D&D’s 2026 Releases Review: The Promise and Problems of 5.5e’s New Era",
+  "url": "https://www.polygon.com/dnd-dungeons-dragons-2026-releases-review-new-era/",
+  "source": "Polygon",
+  "category": "gaming",
+  "published_at": "2026-12-29T04:00:20Z",
+  "summary": "2026 was a turning point for D&D's 5.5 edition, with a new release model and books highlighting both the game's strengths and issues.",
+  "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/dungeons-dragons-world-of-warcraft-bronze-dragons.jpg"
+ },
+ {
+  "id": "19e7685120ec664b",
+  "title": "Pickleball surges in Asia with online cool, personal connections and financial incentives",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWmlMLXhCcHI0RElyTWFDOFRqOS13Q0dGUkFXdm1TZ2x5OFRPQUJKbUJpVm9uanp5S2NlTjk5ZzZrNTBVdVZkamdUaTIyNU9tckZVZUlkU0dhSDk0a2xSQ0dMYjhVZmxXUUktYkFWZzJwcVVtbHZ5cTVfalIxcnZuRERoX2VSYkIwYjBieHpvTEhKNVpWLUU0NEVYRU5hck1sdllwRXp1VmRpRlhjLWFsMDJ5WE9wVUJ0N2VRdGdn?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-12-29T03:53:00Z",
+  "summary": "Pickleball surges in Asia with online cool, personal connections and financial incentives AP News",
+  "image_url": null
+ },
+ {
+  "id": "e88a26492cb952b5",
+  "title": "Cuban Americans mark US strikes on Cuba with a mix of celebration and concern",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPajZKcmg4NHoxNlYzSFM3VVJ2WE15UDFjNWZHZVdoZXM5U3pMd0NEdHZZZ05JbkFqVEFsWlYtWlFVNDhYSXlIZUZWVVZ5dnF2Q2g2UlVrRnV0d2dERkpJaURQczlVTjR3X010X1AyZHdNSDhWbm5SS3FDcWY1VjRsdC1EV1RPTU0yS1VrekZVM0xPam5YV0dGQzNpUUgyWHNfZG5oQWZwSm5rWG9EZDRlcA?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-12-29T03:51:00Z",
+  "summary": "Cuban Americans mark US strikes on Cuba with a mix of celebration and concern AP News",
+  "image_url": null
+ },
+ {
+  "id": "225ce08cfcd32317",
+  "title": "India's Venkatesh wins world chess rapid title ahead of Carlsen",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSmFsT2d6UUw3Z3ZQOWlaT2R1UHJpeWxkOVpPbEdKOGxQdndFUHJHU1BNX1FzMEJMamVfVEVNdDFKeEowa1c2MlRmTENvWFNFQ3NDQ2RueEptUVV3UlNuMUJJbWZVc1BsWUQxcFZFSUV2LVNRZXlHSDk3d2RNaXhrZjByVHB6MmUxTHBTeHlhTHZDVWZCX1c3NC1mN2NacGcwVFZtMg?oc=5",
+  "source": "Reuters Media",
+  "category": "tech-ai",
+  "published_at": "2026-12-29T03:48:24Z",
+  "summary": "India's Venkatesh wins world chess rapid title ahead of Carlsen Reuters",
+  "image_url": null
+ },
+ {
+  "id": "45911be4b465c0b5",
+  "title": "Eight shy of 1,000 goals, Ronaldo is feeling the pressure",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWGFvY19yWFlPaTJwNkVQcVktNkVqdkQ3TXFvWjhHZGZ3dXNjekxVMkhiVTlMZ20zd3ZqN21LekNCVXk3Tk9FZlVzT2xWUVRvU2FISVE4b3pzaXVKaklEUmFKVTg5eHpabGZELVdsNmZrcGg2cDUtS2pjZ2szRURPNVd4aXZjc25qSzlHTHVhZlUxdHV6WmVuWklsUy1UT28?oc=5",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
+  "published_at": "2026-12-29T03:47:27Z",
+  "summary": "Eight shy of 1,000 goals, Ronaldo is feeling the pressure Reuters",
+  "image_url": null
+ },
+ {
+  "id": "43af4aebedbec499",
+  "title": "RJ Barrett helps Raptors run away from Pelicans in second half",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWUZmV285UHhIaExXbTVWaldwS19VYlNMWDFITGN0d0RLNUxKVF9wa1k4VWJyRERKTEpaekk2azZ6Tno0Rlh6ZGJHWkFxQmpCRVpsT3lNUDcyRXh0cTg3Q1FqcVhmWHh2ZmU5c01oUjNyQ0VuVXluaUJmM01HNHhxbUh1QTNhc2FaeTE2VFhIYmcwWkVnYlV1NTZqeGNsakZuazJESFdOZGJpVURPcFZsWDFNYw?oc=5",
+  "source": "Reuters India Tech",
+  "category": "trending",
+  "published_at": "2026-12-29T03:39:37Z",
+  "summary": "RJ Barrett helps Raptors run away from Pelicans in second half Reuters",
+  "image_url": null
+ },
+ {
+  "id": "d17fb8af45bfdca9",
+  "title": "NHL Scores, News & Stats | Latest NHL News",
+  "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE95bFRBdmVKUk5rWWVXSkN6WVgzRzA2S3RDQ1o3eDYxWFBISC1MSXdadkNXMy1LdU5yTEYtbDZ4SQ?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-12-29T03:39:05Z",
+  "summary": "NHL Scores, News & Stats | Latest NHL News AP News",
+  "image_url": null
+ },
+ {
+  "id": "46f99d55ffbce6ea",
+  "title": "Michigan",
+  "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9BTWtOdGNlc2xxQVVTcnE5b0FuUy1HT056Xy1VWk5pQWJ6TEgwT2pkUnZaN2JIcEE3Z242STNLOGR0VjRIdFE?oc=5",
+  "source": "AP Top Stories",
+  "category": "trending",
+  "published_at": "2026-12-29T03:33:42Z",
+  "summary": "Michigan AP News",
+  "image_url": null
+ },
+ {
+  "id": "e4793305de255b75",
+  "title": "Woman shot by Oregon police officer in a parking lot was unarmed, investigators say",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ1ptcnBuZTBUTThRSTRmMUZ3cjZ3WXBMdXBRbEdvSGJjLVpvOWZqRjhiaGl3RFRxbWc2V3o5U25oOEZnZFR5aUhOM0JYQUJTSzd6THZYT3pnWEdZOVJKRE9TVk11SVl0RXZWaFdyTUhySm4wN2lDVEJoSEJsV1A1QkVWZ005bE5sbGVRSHpLZzhhdkVRdjUzbVk5N3hqV1E?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-12-29T03:33:00Z",
+  "summary": "Woman shot by Oregon police officer in a parking lot was unarmed, investigators say AP News",
+  "image_url": null
+ },
+ {
+  "id": "6c948dfbd973e988",
+  "title": "Eight shy of 1,000 goals, Ronaldo is feeling the pressure",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1VdkloNkNfUC1XeVpUUEJUN3A3RWgtcDNvb3NhakdjcHhyMFlvdGxod1drUWpUWHpfSzJrSS1jVElEWUhjdEtiX1dmRkVjajdtdWFNS3RsX1FoMEdJdmRtX2V0V0x0U3c?oc=5",
+  "source": "Reuters India Tech",
+  "category": "trending",
+  "published_at": "2026-12-29T03:30:42Z",
+  "summary": "Eight shy of 1,000 goals, Ronaldo is feeling the pressure Reuters",
+  "image_url": null
+ },
+ {
+  "id": "2514b17e6123b301",
+  "title": "WGRFF.PK",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42STJiZ1V4ZkphMW4xYUJWeTkzRi1aNERHaFZId2VvV3JndTVEOUhBV3czc1VIRFlNZ2RjZmp6eThBUERMNTZmbnV5TElUMUhuZFVfb29jNy1seEdKRjZZT3JQdmlfcTRfZ0s3Qkg5VmlaVVYzRDdQVl9yQlR3dw?oc=5",
+  "source": "Reuters Gaming",
+  "category": "gaming",
+  "published_at": "2026-12-29T03:27:48Z",
+  "summary": "WGRFF.PK Reuters",
+  "image_url": null
+ },
+ {
+  "id": "eacb80d8118664a2",
+  "title": "DaKari Spear, No. 16 Texas Tech roll past winless MVSU",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdmpqMGlKNWpEcVNTczBtLWRxTk0tNzlBeHh4eXJuZ3FEbldKNzFLXzZHRnFoMXlqMWctRC16QnZWaHp5SHdKcWpHV3lPTFl5Q3pSME9uNHNqc0Y4Yk91d3U3RWtHSmNPWmViaDZ5cmR0cmhjVE1aVmZNSGRSVVBpUnQweWxXRVllQ1JocGlSYUJCN01ZaUhxbXFaNzU3UFNJVkR6Uy1nSzUtWkdEZzZsZg?oc=5",
+  "source": "Reuters India Tech",
+  "category": "trending",
+  "published_at": "2026-12-29T03:27:20Z",
+  "summary": "DaKari Spear, No. 16 Texas Tech roll past winless MVSU Reuters",
+  "image_url": null
+ },
+ {
+  "id": "6b4c3d8f84da882a",
+  "title": "- AP News",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUFZDbGZvU191dmZRUDRNMXhOV3NiRzBSTGMwN3lFc25KVWtMYVJtNy16bnVaMHJJMmg2czJuaFd0RmpHdUdKczRkSVdpNnUtX1BpT1lWTUM0bXppQ01YMWl5VjdSbmRFb2tUQk1MNjRzb3dzYmdna2hqSFpwTFE4aU52TUE0YTVhakJ1R09tSmFQcGVpYW9RczZNRzVlQ3VIQ282bW53RQ?oc=5",
+  "source": "AP Top Stories",
+  "category": "trending",
+  "published_at": "2026-12-29T03:27:08Z",
+  "summary": "AP News",
+  "image_url": null
+ },
+ {
+  "id": "573abfe4f80d1b77",
+  "title": "Eight shy of 1,000 goals, Ronaldo is feeling the pressure",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORVRKSmtFZGplV2VoNEVfN0pDWUZkc0hhZFFQN3BReG9QLTB6NnlyMUxOM1QtYWxYd3l6Q3F1RVRGNm8xaVVaM2VBWmhINlZ2TGZiTzVKa0VUOTFTNzlOdmY4c3g5ekdCVXJkU0RGX0hRRUV5YWVjbjlWbUpwV1MtTEVkWFlGYzBWeEpFS1Y5dG9rdHhs?oc=5",
+  "source": "Reuters Chips",
+  "category": "trending",
+  "published_at": "2026-12-29T03:26:08Z",
+  "summary": "Eight shy of 1,000 goals, Ronaldo is feeling the pressure Reuters",
+  "image_url": null
+ },
+ {
+  "id": "cf976172bb882b06",
+  "title": "Will Wade coaches No. 4 LSU to dominant win over Washington State",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNN2lqR2ViT0lPdWpDRWw3SUx0SkxwanNXUWxlMzV4MWZlZTQxSjhDRmt0aVFFOEU3cmZWMHlySVhGaHlNN0RMMTU5WHRtblFCeFh2YTJaQWszSVZrVl9nUURfckxwQVVieVhJR0FPVS1YdWJ2V2duRl9JMXZnWjQzWTF1UjEzVnd4UWctLUgxRnRaNjZyU21VSzBlVjZXNmZFdkhiNGJGM1FSUlM3RmVTQTJDSFZlUUoyZ3lYUA?oc=5",
+  "source": "Reuters India Tech",
+  "category": "trending",
+  "published_at": "2026-12-29T03:24:56Z",
+  "summary": "Will Wade coaches No. 4 LSU to dominant win over Washington State Reuters",
+  "image_url": null
+ },
+ {
+  "id": "44ade87bdb9031b0",
+  "title": "Booker scores 18 points as No. 3 Texas defeats Harvard 76-60",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZU9ZSnM1Z3BiREU1ZkhjOVZ1UE1CVGZrUVdHdUhyZWZ5QjNPc3JURURxdnlRbTd6ZElHb1UxSWxUOWJ4LV9MaFd1WTZqZS1CT0VFUHhMbVFVaDdmMXp6NThKdmhtX2tEVFpEMVdEOGNEUFlHZGJRbWpwb3lQRTBOYTd4ZF9WR0VlUlF0VDFUazZXeTFY?oc=5",
+  "source": "AP Business",
+  "category": "trending",
+  "published_at": "2026-12-29T03:23:00Z",
+  "summary": "Booker scores 18 points as No. 3 Texas defeats Harvard 76-60 AP News",
+  "image_url": null
+ },
+ {
+  "id": "6620453c2c56d3c0",
+  "title": "Be vigilant for end-of-year heart attack spike, NHS warns",
+  "url": "https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC News",
+  "category": "trending",
+  "published_at": "2026-12-29T03:21:17Z",
+  "summary": "NHS warns festive period seems to increase risk - and sets out the signs to look out for.",
+  "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4db3/live/65c41b00-fee6-11f1-b462-6bbda1ac84cb.jpg"
+ },
+ {
+  "id": "71590ce3ea7fc40d",
+  "title": "Australia News | Latest News in Australia",
+  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA2Z1ZJQUp6cVJsZ2pvbzUtTVYya1pwb2JhQmJIZzQ2WklKdldZRlRXSW1meHZWYnM4SVhSd3lCaGZ5WDFNQXA4?oc=5",
+  "source": "AP Top Stories",
+  "category": "trending",
+  "published_at": "2026-12-29T03:19:07Z",
+  "summary": "Australia News | Latest News in Australia AP News",
+  "image_url": null
+ },
+ {
+  "id": "0ea459a1b7f4f7aa",
+  "title": "Plane crashes in Nigeria, killing 4",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQmJ0WHBPTnhhZU9vSHJnN1RuVWNxU0hsQmFDdWdTaldvcENzM2J4SXpNRHphUGhwWEFfdnAzQk9QOWtINUoxN1VRVDBhVE1wM3Z2djFaTXBIVjhEQnhLZXNvVklvVmsxbEZOV1NNMGg4MHpHcEZ2ci1NVVg2djZlaUNya2c3V054SURLbTVvS3Y5V2lhNnVwcnVEVlNLZVJM?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-12-29T03:19:00Z",
+  "summary": "Plane crashes in Nigeria, killing 4 AP News",
+  "image_url": null
+ },
+ {
+  "id": "23f5d29305450985",
+  "title": "House Democrats to seek block on further US military action in Cuba",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GVHF5R3ZMMW9jdDZOT2c3NlhxWWNxUUllVTY3MWlUek85ZjFTelpOMEFDbFdCUmNSalI1alJZUUV6YXlLTmJobWk0U3V6R2lPZzZXVTc3Ukl0RnNhMk9VclduMnhsdGM?oc=5",
+  "source": "Reuters Chips",
+  "category": "trending",
+  "published_at": "2026-12-29T03:16:59Z",
+  "summary": "House Democrats to seek block on further US military action in Cuba Reuters",
+  "image_url": null
+ },
+ {
+  "id": "91a7534f0bc8ff21",
+  "title": "Ant Group-founded AI firm Robbyant raises $840 million in funding round",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSktwR3FRM05xR1I1R085dVpRZFptUGppOTV3cHV2TS1oWkFma0ZHUWRVUFFQOG80VmQtS21IcENPci1nOVVteWJWWU1UMzIxZWg4ZUhLWHl1a0pGRm9tbVFWQnBWTVlpaWViTHp3eU5LTlR2ZUc1WVdkejlIbkFkek5rQ0xiUXJVMFFPQ0RrbXpzdHMwU0pOc3dxQWhlZVhnLXRWdExiOWlweDFYdWYwOXRSZWNtQW9iTl9rcENFWQ?oc=5",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
+  "published_at": "2026-12-29T03:13:40Z",
+  "summary": "Ant Group-founded AI firm Robbyant raises $840 million in funding round Reuters",
+  "image_url": null
+ },
+ {
+  "id": "0a07b0313c6e3972",
+  "title": "AI-driven cyber threats make urgent encryption upgrades critical, warn Salesforce CEO Marc Benioff",
+  "url": "https://www.livemint.com/technology/aidriven-cyber-threats-make-urgent-encryption-upgrades-critical-warn-salesforce-ceo-marc-benioff-11798514011559.html",
+  "source": "Mint Technology",
+  "category": "trending",
+  "published_at": "2026-12-29T03:13:31Z",
+  "summary": "Organisations must urgently strengthen cybersecurity systems and prepare to replace existing encryption methods as artificial intelligence (AI) makes it easier for attackers to identify and exploit vulnerabilities, Salesforce Chairman and CEO Marc Benioff and US Pacific Command chief Admiral Samuel…",
+  "image_url": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech3_1734536499109_1734536513984.jpg"
+ },
+ {
+  "id": "d05427ae00ef15c5",
+  "title": "Special educational needs reform rollout 'patchy', minister says",
+  "url": "https://www.bbc.co.uk/news/articles/cqn00l7z008zo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC News",
+  "category": "trending",
+  "published_at": "2026-12-29T03:11:34Z",
+  "summary": "Councils say a \"chronic short supply\" of speech and language therapists could undermine the plans.",
+  "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/173c/live/5ebe2340-fe1a-11f1-8a12-ff4890b186c7.jpg"
+ },
+ {
+  "id": "6d7533d0bd3d217c",
+  "title": "Mississippi State beats Campbell with big second half",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNC1DeTZzSkpacl9tX1VnUWVzNG50aEZaN0RRbVlxNUdlN0ZhRUlUajVLQnZKNGkwRDE5M2ZlMzVmV0lXS0diVS0ycWVKQTNZb1dxSEtYTjl0cExiY19ZZTI2SnNrQ3JiVWxzSmJoVzZva29vWHlPRTgyRGVFbGs5ajVwbmx6d2szU2x5YWUwSXdteWpXS3dfSkhFaGdXQzQtcjF4ZHNiQ0J0ZTVVOVFfMEZn?oc=5",
+  "source": "Reuters India Tech",
+  "category": "trending",
+  "published_at": "2026-12-29T03:11:27Z",
+  "summary": "Mississippi State beats Campbell with big second half Reuters",
+  "image_url": null
+ },
+ {
+  "id": "e3bb988be37b72a3",
+  "title": "Las poblaciones de pingüinos en la Antártida han afrontado otro año difícil; la escasez inusual de hielo marino ejerce presión sobre sus colonias.",
+  "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNVllzNjhlR0dMdm5vZTVxVGhOekQxejVhN1cxN1RyZnBnRWQ5bDFVb05zbTRBMGNfV1ZZaVBoQ29FT1M0NGREejZkWlNrWkJjRklrVjNHcUpaMWIyc0F6dV9aa2lTUndYLVBqbVllRVU0VjR5Y1lJQV8wdnM4cERhNHhrcC1iT2N3R2pSN0dxV081N2pZN3RXdUpNaGR0ZnNnQ2prRlFxVFRtbkdzSndaOF9YQXdoSmJxMXVpb05WZmZGQUFGd3hKZTB0ano4UnJNN0lMVlNueXJoSU5jNXhtR3BQZTBGdGNmd24yZllHUEFvUmhpSFhuenA1ZUFBOVVjeU9RdnQ3MzBaR0ROdHdDMGotU2p5c1VlOFlucE5kY2lPdmJLMTN0NXB3?oc=5",
+  "source": "AP Business",
+  "category": "trending",
+  "published_at": "2026-12-29T03:05:00Z",
+  "summary": "Las poblaciones de pingüinos en la Antártida han afrontado otro año difícil; la escasez inusual de hielo marino ejerce presión sobre sus colonias. AP News",
+  "image_url": null
+ },
+ {
+  "id": "71420952d393e9e4",
+  "title": "Italia y un programa de la ONU llevan a refugiados a Europa de forma segura, brindándoles formación y empleo",
+  "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOd3FyendzazNrZjVtOHJUME1VOS0zOHY5ekdCdUJRa2hCMDh3a2F4UXoxOEJubjg2TXQwRXZDT1htWUJPRHI4NmVmWEZYLXZmVmgybUxPZ0R4LXpWSkFFQTAyQkwtdGljaU9TTEtPMGs3RlNQYmdhc3dxanRqNDRCTUdCcFF0Umk5cG5WbkFNSXpSTGJvUDFfYUYwSTU3RmJ5NldJSlo1UUJJMVFrMUh4T2pTVVM5clVYMWM1SUxoeTF6cHl0aU5LcWlYOU4xSXd3LS1nS3dVZUd1LWE3VmFfQXl5NjRpUEk1bmFWSlNweU9DY2MwdmhwNg?oc=5",
+  "source": "AP Business",
+  "category": "trending",
+  "published_at": "2026-12-29T03:05:00Z",
+  "summary": "Italia y un programa de la ONU llevan a refugiados a Europa de forma segura, brindándoles formación y empleo AP News",
+  "image_url": null
+ },
+ {
+  "id": "c17062c692b7e686",
+  "title": "US lawmakers, experts question Trump's claim of \"deadly threat\" from Cuba",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNmo1a2RXU2x3aUo3UHhTYzB4ZVZUeFMxYUVZTDZ6X1NkRnl3TlBId2tkaXZxSVVGWUVWUVk4VHdFRkd5Z1VkQTA2U1BEcGJIYWZJVl9SaGVFYTQ0Y0ZKZ21GWGhkZWFPcnFhSURTeFYxYlZnOHlTb05GQ29xTDRPdHNlWTlncWpxcG51WE1SaHowTlN5WnI1eHJ2cjNBekJja190VlpGUXAza3BZS0NLNWJkdWc?oc=5",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
+  "published_at": "2026-12-29T03:01:44Z",
+  "summary": "US lawmakers, experts question Trump's claim of \"deadly threat\" from Cuba Reuters",
+  "image_url": null
+ },
+ {
+  "id": "22b07103046d16f9",
+  "title": "- AP News",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWE1GN01VS3p5UXpFVzhzMXNfS3B3MThMQnJFS09Qb1duS0ZTb0NKbXc4SmRfTWpOa0VPS08xN2lxc0Z4VHVuakFLenhqbTdRY25NcHdhajhoUEM1MFZ5TjRKUkNOdmFub2EtQnlWNjdHTHk5VUM4VEZQQUttM3ZUcVFGb1BKOV8wSDVKU1Y1Q1d3X3hoNW50eFNB?oc=5",
+  "source": "AP Top Stories",
+  "category": "trending",
+  "published_at": "2026-12-29T03:00:10Z",
+  "summary": "AP News",
+  "image_url": null
+ },
+ {
+  "id": "35755b5eb23e3130",
+  "title": "Lundell scores in OT, Panthers beat Predators to move into 1st place in Atlantic",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMGR6ajQycFBRcWlKRmgySlVfN1FrWTYzRDlQYUVkZ3UtWHMyQmRsSExFZWZsejFPV0p6dHU5VGJuZzh5X2g1TDlHWm1FazFOYm54d29zcWdtZXk1WE5MT2pWekozSDJpZm9RNkRELUM2RFA3dlo0MWl3WGZnand5NWUtekdJX2NaRDBuVQ?oc=5",
+  "source": "AP Business",
+  "category": "trending",
+  "published_at": "2026-12-29T03:00:00Z",
+  "summary": "Lundell scores in OT, Panthers beat Predators to move into 1st place in Atlantic AP News",
+  "image_url": null
+ },
+ {
+  "id": "ca3990e9d23e759e",
+  "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
+  "url": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC News",
+  "category": "trending",
+  "published_at": "2026-12-29T02:51:30Z",
+  "summary": "The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.",
+  "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e00f/live/9efd5c20-0309-11f2-857b-116d6e26972c.jpg"
+ },
+ {
+  "id": "3646a00a56f4a25e",
+  "title": "Slumping Blazers aim for revenge on Nets",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYUVhSGZ1d296MEZ4V3d4bW9PWjBkY3EtY1M5a1p1bFJqOE1DbVRnaGRybUZ3aFYwc2FUUHg1clhrY0F2bGpWVVNBeUt3ZVE4WlFUSFl5ekhEcEdkam5vdWdSQTJMdVM3ZGdpRF94QXdaek1paGFtLVVYQmJjXzA0XzNCbE5qZmZrRWoxNms5eDJDT1RNa1hn?oc=5",
+  "source": "Reuters India Tech",
+  "category": "trending",
+  "published_at": "2026-12-29T02:49:38Z",
+  "summary": "Slumping Blazers aim for revenge on Nets Reuters",
+  "image_url": null
+ },
+ {
+  "id": "7817a304305e9ffd",
+  "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+  "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC News",
+  "category": "trending",
+  "published_at": "2026-12-29T02:49:28Z",
+  "summary": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
+  "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dfba/live/dd2b73a0-02e7-11f2-93fb-ad5532332e86.jpg"
+ },
+ {
+  "id": "9b9cdc2756a89d8b",
+  "title": "Mikayla Blakes, Mia Woolfolk guide No. 13 Vanderbilt women over Little Rock 98-46",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSnktaU9IT2JjZ2U1ak5NVWEwN05RZ2VXUFlHX2UySm1UbDIwNXdpUWFDNWMyZk9sbGJZX2tKZ0I5T0VHUmNMaW50cTcwUWxncmdYeDgwR2VBcGZ1SV9UQmhENTN6elNOc29SNTZoeXliNnRvVzU3XzVVdFVWT3AwOGkwNzk0QjlGalJQNkQ1X1hQQQ?oc=5",
+  "source": "AP Business",
+  "category": "trending",
+  "published_at": "2026-12-29T02:47:00Z",
+  "summary": "Mikayla Blakes, Mia Woolfolk guide No. 13 Vanderbilt women over Little Rock 98-46 AP News",
+  "image_url": null
+ },
+ {
+  "id": "a10a61a146bf3800",
+  "title": "What to know about how new US chip export curbs would impact China and the world",
+  "url": "https://economictimes.indiatimes.com/tech/technology/what-to-know-about-how-new-us-chip-export-curbs-would-impact-china-and-the-world/articleshow/137126030.cms",
+  "source": "ET Tech",
+  "category": "trending",
+  "published_at": "2026-12-29T02:40:17Z",
+  "summary": "The new measures are set to become law on Jan. 1 after they were overwhelmingly passed by both houses of Congress, though US President Donald Trump did not sign the legislation. They introduce tracking mechanisms for advanced chips and toughen limits on exports of chipmaking equipment and services…",
+  "image_url": "https://img.etimg.com/photo/msid-137126030,imgsize-11922752.cms"
+ },
+ {
+  "id": "2aa57b6e159536b3",
+  "title": "Year Of Hiring Reset, UNMANND Nets $5 Mn & More",
+  "url": "https://inc42.com/buzz/year-of-hiring-reset-unmannd-nets-5-mn-more/",
+  "source": "Inc42",
+  "category": "trending",
+  "published_at": "2026-12-29T02:34:10Z",
+  "summary": "The 2027 Startup Hiring Reset The Indian startup hiring landscape is undergoing a major shift. Founders are aggressively using AI…",
+  "image_url": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/FTR-Daily-Brief-76.png"
+ },
+ {
+  "id": "9a8f2317ffd0e17c",
+  "title": "- AP News",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRWVEOGVSd195YmdTTmdyT0RaZFQ1Slp4TGtrWll0RW9mc295bXlDTV9BTnhoNll1WVY4ZWJ0ZE5VNXptNFM1bnAtejFTYUk3WHdxZmRsV0RrcU9tdTdhZGVaZ3RsaE9lQTVGSW1kLURTQ0lfV195b2VKM0JOUTBNOGJ3bHNkMkYtVXV3VnUxR09QdTV0dHQ4OVhOWnFNSnBzMTBoWUkyZw?oc=5",
+  "source": "AP Top Stories",
+  "category": "trending",
+  "published_at": "2026-12-29T02:28:16Z",
+  "summary": "AP News",
+  "image_url": null
+ },
+ {
+  "id": "dbf06332b3db4c15",
+  "title": "Ohio",
+  "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE8xOXluQWtwTGprc2dkRnBmUEJuU1BmWjlsNFNmb1pZRF9NYTJySnF0WTVnTDZDZEZETXZHQkpZdWU?oc=5",
+  "source": "AP Top Stories",
+  "category": "trending",
+  "published_at": "2026-12-29T02:18:39Z",
+  "summary": "Ohio AP News",
+  "image_url": null
+ },
+ {
+  "id": "abd8d895ce7329ee",
+  "title": "Georgia",
+  "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9XdjNTUWRyQTJJYmk3TXhzNFBYOUxUa3lac3hJYzlrSXN1bmR5N1UzOUVLb0Rha1pWcXdobU1wVzFIa2RL?oc=5",
+  "source": "AP Top Stories",
+  "category": "trending",
+  "published_at": "2026-12-29T02:18:37Z",
+  "summary": "Georgia AP News",
+  "image_url": null
+ },
+ {
+  "id": "703f70d569343d1e",
+  "title": "Houthi-run Saba says at least 15 killed in Saudi strike on Yemen's Mocha",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV21raHNRM2VLTFpoX2h1MWhSc2FsdGRzc2lCMG5ra0JBM1lpMTk1Y3djNXBoVjNxeDVEVHVfeGg5bDR4elkyM29kamJMbHF5cVJIMUFOeVFYNC11aHE1S1gxcld6LXhJNjJ5cXd2UWwxY2U3ejJLb0xzNTdQelhjSlZreWpJS25WQ0M4Z1JaMjBoZXpsNUZZbURhUmdVeUd3MGV1dTd6WV9ZckpyWjZ1aThMQ1dNbGZqWWtibE9na3dXQmxheGtGcg?oc=5",
+  "source": "Reuters Media",
+  "category": "tech-ai",
+  "published_at": "2026-12-29T02:18:37Z",
+  "summary": "Houthi-run Saba says at least 15 killed in Saudi strike on Yemen's Mocha Reuters",
+  "image_url": null
+ },
+ {
   "id": "9a3330d5e5a41bdb",
   "title": "Kam Williams' season-high 21 points highlights No. 25 Kentucky's 73-60 victory over Gardner-Webb",
   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNXFKYVVrRFZBSHkzNTZjVDBYaDZjdlgybHhaMXdNZVRFZ3J5WmJnWER0RkdCMlFYTjVyQzlNOHZQZndVMUEyU2p0ZjRmUXZoX3l0eHl4cGdySWluYUMwVGl3YWVpaDFzNUxya2xicERrS0wwTG4yUDBXRmFpYXlGcS1DbUduZ180RzdIck5NTk8?oc=5",
@@ -10,13 +820,43 @@
   "image_url": null
  },
  {
-  "id": "c3d7a9549010aaf5",
-  "title": "Chinese chip designer Alkaidsemi, battery materials maker Kunlun rise in Hong Kong debuts",
-  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVnhPVWtJNE1KVGFNODJsWEVxcF92VGhWQk80TFc1X0xDY1hIUmZJUmkwV1d2c3hZYVltaFh5d2dWYVJ5d2V3UEVUMm9BbGtlTWVZRDUxNG0xdGMwVlY5Rk1XWXh3UzFoZ296bHVLV18yb2lDdUZXRktPVDh3VGJyMVVseWV4Q3AtSDQzcWlaR3A4cFZVdkJ5Q0dkbFBJR1BwNTRJSk9RaWN1NWdHUnY4aUdXOFVfNEpScDdKZDQ5R3p3ZkROdWc?oc=5",
+  "id": "abe61b84ae67d32f",
+  "title": "Weather, Hurricanes and Storms | Latest News & Updates",
+  "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5GMXV4dG1uemVFQU4tR1liSktIVXRORUNuQkRUbnl1TTZGdmJqaUpMYlVHMmxad1otUDhrU0RmRURzWWxY?oc=5",
+  "source": "AP Top Stories",
+  "category": "trending",
+  "published_at": "2026-12-29T02:12:27Z",
+  "summary": "Weather, Hurricanes and Storms | Latest News & Updates AP News",
+  "image_url": null
+ },
+ {
+  "id": "b2860aea721fb412",
+  "title": "Kunlun New Energy Materials Technology (Yichang) Co., Ltd. (3917.HK) | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBSZW5FT1h1SDVTSHVIbUpEV2l2NURNSnJtNXR1LVZIUXl0UGFyUzhfWVdoZklhVWRSeXBmLVdGTnRxTTJfSXREUnhDbU9nQTZqNi1iWGdzVjN2ay1GLU5V?oc=5",
   "source": "Reuters Chips",
   "category": "trending",
   "published_at": "2026-12-29T02:09:35Z",
-  "summary": "Chinese chip designer Alkaidsemi, battery materials maker Kunlun rise in Hong Kong debuts Reuters",
+  "summary": "Kunlun New Energy Materials Technology (Yichang) Co., Ltd. (3917.HK) | Stock Price & Latest News Reuters",
+  "image_url": null
+ },
+ {
+  "id": "d746febdb5cb6a2f",
+  "title": "Alkaidsemi (Shanghai) Technologies Corporation",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQR2JuWFdyV1dpaERJMnB6by1PSFU2QVFfTzVhQVI5YkE5UmowU2pUODV0ZEYycXZHVlVpZzJvWUJEbENJRXZ4dG4xNEJjSDNzZTlZRUpkaDY3alFRRU5jdm1LRHBDWnVEdVUwREp1M0staGR3b3FMTngyTFdETm9lS01KTQ?oc=5",
+  "source": "Reuters Chips",
+  "category": "trending",
+  "published_at": "2026-12-29T02:09:35Z",
+  "summary": "Alkaidsemi (Shanghai) Technologies Corporation Reuters",
+  "image_url": null
+ },
+ {
+  "id": "8aaf30a0a794c476",
+  "title": "Kunlun New Energy Materials Technology (Yichang) Co., Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOS3Z5R2d6eVBPWTlaYnB0NjJ3TkZFVjRMRTZPbHFzaG50TnhGUmVjX3FJLU1FQWtkTXlKSVRPVlFaT245VHo5VEJhN0JSWHRETjNyODNMNUZweWJIeHotbnhLbmpUX3JfN09xd3NzeUd1U2dUdjVNLTJsVU94TUJhNzJzN3gtVnlxbEM5Q0FrMA?oc=5",
+  "source": "Reuters Chips",
+  "category": "trending",
+  "published_at": "2026-12-29T02:09:35Z",
+  "summary": "Kunlun New Energy Materials Technology (Yichang) Co., Ltd. Reuters",
   "image_url": null
  },
  {
@@ -27,6 +867,26 @@
   "category": "trending",
   "published_at": "2026-12-29T02:05:00Z",
   "summary": "Founded in May 2024, Carrum Mobility has scaled to nearly 6,000 vehicles across seven cities, generating Rs 234 crore in revenue in FY26, with an EBITDA of Rs 57.6 crore.",
+  "image_url": null
+ },
+ {
+  "id": "a016afa8f45897eb",
+  "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-12-29T02:04:00Z",
+  "summary": "US strikes Cuba in a major escalation leading to a diplomatic rupture AP News",
+  "image_url": null
+ },
+ {
+  "id": "f7a8287ff8b0d4d3",
+  "title": "Demonstrators descend on Cuban embassies in Latin American countries after US strikes Havana shipyard",
+  "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNVHRLb0txSVg5QVJzUWxCZl9ZZk1sQ0doTzZvc04wSENPc1lXUlFqRGxnMzhwaDA3bVBXMmVQQWR2aUFCRHdCd05RTFhIVlotRUVVb1BQaHY1YTJwVU9mOWQ4NFI5WTNCc1lnM042RXotbWFuYjYyclktY1AzSnVGTFJqay1xRjkyUHhJeGlRcmRtVFJWbFF2bzNlbmFsaEFYbW1oTTdwWDVZVDQ1V1RlNVlULVVLMVZsTUxsQ1ZSVy1VdWEzdDhtRHR2N0hTSURoQWhSMURVVEEwTFlBU1R4MDFHc1ZxTkRlX2puQjZILWM?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-12-29T02:02:00Z",
+  "summary": "Demonstrators descend on Cuban embassies in Latin American countries after US strikes Havana shipyard AP News",
   "image_url": null
  },
  {
@@ -50,6 +910,16 @@
   "image_url": null
  },
  {
+  "id": "9bb411d8bfd9b083",
+  "title": "JOE REEDY",
+  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9HUGdBbk9WS2ctMnFBN1ZGekZfYVJmMm41Ym94Wk04dXBaaERjd1p2WEcyaXhfbm14Ri1KcDdVSWRzSXNkM2VwdVBfbw?oc=5",
+  "source": "AP Business",
+  "category": "trending",
+  "published_at": "2026-12-29T01:45:44Z",
+  "summary": "JOE REEDY AP News",
+  "image_url": null
+ },
+ {
   "id": "7b5397fcf82c7446",
   "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
   "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
@@ -60,13 +930,33 @@
   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/566d/live/72dc7640-fd5e-11f1-bba1-1dc7aaef0ea9.jpg"
  },
  {
-  "id": "17f3f7bc71508b9e",
-  "title": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana",
-  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
+  "id": "c4793b052bb97e45",
+  "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+  "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC News",
+  "category": "trending",
+  "published_at": "2026-12-29T01:41:10Z",
+  "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+  "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e046/live/4a9dc1c0-0326-11f2-a1dd-dbf9f6fdb878.jpg"
+ },
+ {
+  "id": "9fa5d91ec936d983",
+  "title": "Australia's NEXTDC rebuffs Goodman-Digital Realty proposal, tells them to pay up for control",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQUUzWGtEZGhQN2tPQnNGemkyb3NCemJvSS1hdGRYT0p3Z0tzTVZxUWd0N0p6blR4U2diUV9nMlRwUG4taW1sU05wR0huM2ticEpHMnhJRUd3TXhTN29mSk84SGwtNVc1THZtWHlJUVYwanM1MTI2STAtYm9OUXJTa2tLb1FLQzA1ZGp1X3ZxZ25HZDBuSlB1cVEzaVpaUXRuc1VMZi1CczVGeGd5RWgtODNLRmd2U3NobmhGS04xRVJXV2xYMFJ1VHJR?oc=5",
   "source": "Reuters Technology",
   "category": "tech-ai",
-  "published_at": "2026-12-29T01:41:40Z",
-  "summary": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana Reuters",
+  "published_at": "2026-12-29T01:40:56Z",
+  "summary": "Australia's NEXTDC rebuffs Goodman-Digital Realty proposal, tells them to pay up for control Reuters",
+  "image_url": null
+ },
+ {
+  "id": "5668c7ec7d5fa31c",
+  "title": "College football | Latest News & Updates",
+  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBscF9PZzh5MHFsTGlQMzFZMkRHaDdBbmdwSFhoMGhRb0pwZzB2b2FDNXZNcUlLVnl6WlpTWFVsRXNmQlphSFd1WTdPSWQ0VUlr?oc=5",
+  "source": "AP Top Stories",
+  "category": "trending",
+  "published_at": "2026-12-29T01:37:26Z",
+  "summary": "College football | Latest News & Updates AP News",
   "image_url": null
  },
  {
@@ -110,6 +1000,16 @@
   "image_url": null
  },
  {
+  "id": "0cfa0e8c98cd579f",
+  "title": "Avalanche look to regroup against Blues before Winter Classic",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWHRFY043SzRtOHlOVnplb2Y3ZmxzMEM3c0dxVzhsdkQtZ3RwWW9ZR3pORXhDbG10ZS02dGVGTWU2b09hWTg5WUxzT0JEZzhqZkdFRHZxVHBMWjJJeTJqdm1hNXJHOEJ4N1JjMVlGbWxkbzQwZmNfblpqSHhQNmkyQWVEbHo5QlZEVVQxU1RzcWlDU0dIMkxfZklpR1Y5aWxWS3J0c1dOZ3Q1SndqQVRn?oc=5",
+  "source": "Reuters India Tech",
+  "category": "trending",
+  "published_at": "2026-12-29T01:21:08Z",
+  "summary": "Avalanche look to regroup against Blues before Winter Classic Reuters",
+  "image_url": null
+ },
+ {
   "id": "22410978ac2e2688",
   "title": "Cuba",
   "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5nVndxMHU3SEdlUkRVZ2FkUFd0TndMczhpQ0FZR1hrWkY3ZXA2LXB5VGlEeHUtV3hHcXJlZEsxRkY?oc=5",
@@ -120,23 +1020,23 @@
   "image_url": null
  },
  {
+  "id": "a557688269385ed5",
+  "title": "- Reuters",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLTU2VFJiMktGM3o3LUVDR2c5dGNDTjNwbnR0WWxWNVNObHplWWdSWWpWeWlORlJVVWZXa21QbGoyRzJUa3JKMGczLUl4OHZzZ1V1X2pGb3ZZNGUwR3lieTFPSXR3VFJ2V1dhRThKdnBzQzJsZG5MbFBnT2VlZzlfWXRJcjJUaFNnQVNIQnpEdUIyNExKVkJtRndLc3Joa190RDdvUXd4M3FNdENfN2RrVERiUQ?oc=5",
+  "source": "Reuters Chips",
+  "category": "trending",
+  "published_at": "2026-12-29T01:12:34Z",
+  "summary": "Reuters",
+  "image_url": null
+ },
+ {
   "id": "8fd471f4879a5a6b",
   "title": "Israel",
   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9NOEllM0V6d2pNSU82SmxCRmNYRWxZaWJ0bC1XNFRZMUNlRFZIRC1rT2ZHUG12Mmw5dUg5ZHRxS3dHN1U?oc=5",
   "source": "AP Top Stories",
   "category": "trending",
-  "published_at": "2026-12-29T01:07:10Z",
+  "published_at": "2026-12-29T01:11:53Z",
   "summary": "Israel AP News",
-  "image_url": null
- },
- {
-  "id": "19e7685120ec664b",
-  "title": "Pickleball surges in Asia with online cool, personal connections and financial incentives",
-  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWmlMLXhCcHI0RElyTWFDOFRqOS13Q0dGUkFXdm1TZ2x5OFRPQUJKbUJpVm9uanp5S2NlTjk5ZzZrNTBVdVZkamdUaTIyNU9tckZVZUlkU0dhSDk0a2xSQ0dMYjhVZmxXUUktYkFWZzJwcVVtbHZ5cTVfalIxcnZuRERoX2VSYkIwYjBieHpvTEhKNVpWLUU0NEVYRU5hck1sdllwRXp1VmRpRlhjLWFsMDJ5WE9wVUJ0N2VRdGdn?oc=5",
-  "source": "AP Business",
-  "category": "trending",
-  "published_at": "2026-12-29T01:00:00Z",
-  "summary": "Pickleball surges in Asia with online cool, personal connections and financial incentives AP News",
   "image_url": null
  },
  {
@@ -145,14 +1045,64 @@
   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWtkZkFaeDhfMTBqOHdpRHdrXzczMDN0SWU0YlFLNlJxMnhBbHFSM3hhckFIUmpXaE1JUWhPTVgtR2x0WEtEcGhseEQwV0xvakFTRkwxdUV4TGRpVUR3UnB0RlJ0Sm0wVS1leUhfanIyTTROQS1XdFh3T3BTWVVYUlBWUW9pVUV2V0RfZG96RFN2MFk3TUV1VDVxTU5OenVJd0ZYeGFvcGczeGR4WU1XakVEZ0VFUTlBX1piYQ?oc=5",
   "source": "Reuters Chips",
   "category": "trending",
-  "published_at": "2026-12-29T00:47:23Z",
+  "published_at": "2026-12-29T01:10:51Z",
   "summary": "Reuters",
+  "image_url": null
+ },
+ {
+  "id": "82f150fbbb5ce777",
+  "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+  "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC News",
+  "category": "trending",
+  "published_at": "2026-12-29T01:01:47Z",
+  "summary": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.",
+  "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee53/live/c304cdb0-0322-11f2-b462-6bbda1ac84cb.jpg"
+ },
+ {
+  "id": "e1246a89abf2f298",
+  "title": "Li-Cycle Holdings Corp (LICYQ.PK) | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03eEdWbjhNQTNrX01JalRhMjBTUFR1RHhKekY3YlhjVVdURlhQSjE4clByZDJ5dV9wRU5HMEx5N2tsc0daYjZlc0pZdS1NQ2pOYVMxbkRwcEl1R0lKSUhCUFYwNFNCcDQ4T3IxVFhBcks?oc=5",
+  "source": "Reuters India Tech",
+  "category": "trending",
+  "published_at": "2026-12-29T00:55:59Z",
+  "summary": "Li-Cycle Holdings Corp (LICYQ.PK) | Stock Price & Latest News Reuters",
+  "image_url": null
+ },
+ {
+  "id": "42c62ed676bae8d0",
+  "title": "South Carolina",
+  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5CbW84eHNuSXFMa3MxX2Y3eUx5TzVubHA3MUVaOUJDVjdnMGdBQUtiNDRUT05pOWt6cEQyd3IzV0NSRjBwd0EzZzJ3anVRUQ?oc=5",
+  "source": "AP Top Stories",
+  "category": "trending",
+  "published_at": "2026-12-29T00:53:45Z",
+  "summary": "South Carolina AP News",
+  "image_url": null
+ },
+ {
+  "id": "6d3de0c4e24d16be",
+  "title": "Wall Street ends lower as Cuba attack dampens risk appetite",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBuazV4SWRUaUc2T2JXM1doQnRFUUVJY3NMY1FkM2MwYUpPRC02ZEk1Ukc2bF9SSjVXa2M1VzRkd1VGaFd2ZHhDQ0dtV0NITUI5Zl83SFQ5bUI1SGdYa0o1QUo1U3U2amM?oc=5",
+  "source": "Reuters India Tech",
+  "category": "trending",
+  "published_at": "2026-12-29T00:46:18Z",
+  "summary": "Wall Street ends lower as Cuba attack dampens risk appetite Reuters",
   "image_url": null
  },
  {
   "id": "d78292d4cea05a13",
   "title": "Wall Street ends lower as Cuba attack dampens risk appetite",
   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE85Mk9wQndNcHZjempBOFRFaWhUNWhWQ2kzQzRrM3hkUmNWenpKNEttM1drMVJPRWFJcnNac1VSUmRJcHUzSURGaFlFOHM0S3lBa2VZN2szM1UzWUJwNGtyYnNXUjJFY3hoLUgxUWJhOEpiOHY0T3AwVHNfZFEyQQ?oc=5",
+  "source": "Reuters Chips",
+  "category": "trending",
+  "published_at": "2026-12-29T00:46:17Z",
+  "summary": "Wall Street ends lower as Cuba attack dampens risk appetite Reuters",
+  "image_url": null
+ },
+ {
+  "id": "9f0d1329ce9384a9",
+  "title": "Wall Street ends lower as Cuba attack dampens risk appetite",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91Mno1VVJNLVFSNzFIWTFmVmJMZy10MGdaX0ExRnJPMW04aml2c1QzUUY5QnFzbnJSWDZDalllV0RrWFJMVnlqY2x3bGl1ajNyeVQya3BveUxrWm56RVJXSzlMSTEyMmJTZ2FMZWdqSV95TXdyT0x5aXp3?oc=5",
   "source": "Reuters Chips",
   "category": "trending",
   "published_at": "2026-12-29T00:46:17Z",
@@ -170,16 +1120,6 @@
   "image_url": null
  },
  {
-  "id": "1f4ea2d56ec3246e",
-  "title": "Standard Chartered hit by second online banking outage this month across Asia, Africa",
-  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVmtwc0RYeXh2dk8tU2NjMExhNUZzaTI2UXo0OTJFTllyVmpGNE5hczYtVEpZQ3dUSlNwMFNDcm4yMEZlTWpvdUFYaHZIS1NuVEVsMklOdkxDbGFINUtmMFpoa1VhU2VkOUtEVmpxU3pieHg2UmREaVcxeVZmU0tkellEVTFEYXhub3VmekE5Y1hzVEUxdUstc1daYUMzbkw0aTExMnJ4a3prUFJHZjdFOVRQV2pqSWtnb19sSXNRb2phSUhaZG5jM0g4Unk?oc=5",
-  "source": "Reuters Technology",
-  "category": "tech-ai",
-  "published_at": "2026-12-29T00:41:35Z",
-  "summary": "Standard Chartered hit by second online banking outage this month across Asia, Africa Reuters",
-  "image_url": null
- },
- {
   "id": "5a7f507d60e246bb",
   "title": "American Air suspends Cuba flights through the New Year after US strikes",
   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQejFPVEhCYXBwYjRCeEFfTlBISE5UMl90YkxaSXQ1WEc1YXJHMkJKanpHTDNfYWkxR29yVy1Qa1RxRzA0ZE9KN0oyckR1bEVDR2FSc0FqTm9lUmd6cGJ1ZU5veG1IeFM3R0h3Q0RqdmhxUHBGZ3R0RjQ1NU5sSUhqeGRWRm9ZWHdJODZZSzhDS2tJb1pVTnZJVnFNUFdyczdOMndacG1R?oc=5",
@@ -190,13 +1130,23 @@
   "image_url": null
  },
  {
-  "id": "5668c7ec7d5fa31c",
-  "title": "College football | Latest News & Updates",
-  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBscF9PZzh5MHFsTGlQMzFZMkRHaDdBbmdwSFhoMGhRb0pwZzB2b2FDNXZNcUlLVnl6WlpTWFVsRXNmQlphSFd1WTdPSWQ0VUlr?oc=5",
-  "source": "AP Top Stories",
+  "id": "d534b270b331c78c",
+  "title": "MARK ANDERSON",
+  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1hYlNpRFBmQnZpbXFCOFpoVldTT2dEcVp2Tk9uWWxaZU1yWEJiT0Q0bDY2UWE2MmQwc0tMZmpuYk9sMDVGLWotdUI5TlRJUUxf?oc=5",
+  "source": "AP Business",
   "category": "trending",
-  "published_at": "2026-12-29T00:27:13Z",
-  "summary": "College football | Latest News & Updates AP News",
+  "published_at": "2026-12-29T00:30:57Z",
+  "summary": "MARK ANDERSON AP News",
+  "image_url": null
+ },
+ {
+  "id": "c3668c3860647ecc",
+  "title": "Protests erupt after US strikes on Cuba",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSWluR0w2N3A0NW12MGlMN1pKME5VaGJwRDEtVXB1TkRfaDMwU3hpQzB4MlUtU1BSc2pva3dnd2pYc3pESmMzeE4yUlRJMk1CSlcwdUZCLVBfX1JBYi1XX2NZT2JxQTc4djdhT2J2dlBacVRkLWs3d0lsRnJMb0hOdnZSU2JxTnpfN1ZyOG9DV2JNMGExRlpWbkR6WnQ?oc=5",
+  "source": "Reuters Media",
+  "category": "tech-ai",
+  "published_at": "2026-12-29T00:24:00Z",
+  "summary": "Protests erupt after US strikes on Cuba Reuters",
   "image_url": null
  },
  {
@@ -220,6 +1170,16 @@
   "image_url": null
  },
  {
+  "id": "72884ff634cf7779",
+  "title": "How Canada is turning its cultural hits into a soft power play",
+  "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC News",
+  "category": "trending",
+  "published_at": "2026-12-29T00:08:40Z",
+  "summary": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.",
+  "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df7d/live/0e3efce0-fa51-11f1-8842-a7f17367fb32.jpg"
+ },
+ {
   "id": "35a1b714ec8c69cc",
   "title": "Putin admits Russian missile crossed into Finland last week in an ‘unintentional’ incident",
   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWWZoZ1pWZThpV09ZWmxxdTB0azBGdmd6dGJmdU16QldhVG0tcVJ4YTl3NVd2WnRwM05qTFQzdFFyTy1mYzA5ZjJXMmRmNXZsaTdWc1dKLWRnOGNYZnYzSGZvYlkyWFdRbmJkcTlpZTM5R05ORVVBcTk2QmdaQWRaaTN6VXhRZXE1cmdleTZXNXNyUQ?oc=5",
@@ -237,6 +1197,16 @@
   "category": "tech-ai",
   "published_at": "2026-12-29T00:05:25Z",
   "summary": "Australia does not support US strikes on Cuba, PM Albanese says Reuters",
+  "image_url": null
+ },
+ {
+  "id": "08d0f51f93174c22",
+  "title": "Connecticut",
+  "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0tR3FYUmlJRlpMaURWbi1lV1NrTEY2TjNUalBBRmphOTFfQVlCU1ZhUEJNMFVkcEdscVoxRzlaMlplQWtvQ3dJZUt3?oc=5",
+  "source": "AP Top Stories",
+  "category": "trending",
+  "published_at": "2026-12-29T00:03:41Z",
+  "summary": "Connecticut AP News",
   "image_url": null
  },
  {
@@ -267,7 +1237,7 @@
   "category": "trending",
   "published_at": "2026-12-29T00:02:30Z",
   "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
-  "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1451/live/4c9f2620-031d-11f2-b8b3-d573479f85cd.jpg"
+  "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1268/live/8bb72370-0332-11f2-8a55-734c9608dc39.jpg"
  },
  {
   "id": "ea0e86a5c0491647",
@@ -278,26 +1248,6 @@
   "published_at": "2026-12-29T00:02:18Z",
   "summary": "BRITAIN-REGULATION/AI (PIX):UK watchdog tells consumers not to share bank details with AI agents",
   "image_url": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech1_1734536428801_1734536438047.jpg"
- },
- {
-  "id": "08d0f51f93174c22",
-  "title": "Connecticut",
-  "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0tR3FYUmlJRlpMaURWbi1lV1NrTEY2TjNUalBBRmphOTFfQVlCU1ZhUEJNMFVkcEdscVoxRzlaMlplQWtvQ3dJZUt3?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
-  "published_at": "2026-12-28T23:58:39Z",
-  "summary": "Connecticut AP News",
-  "image_url": null
- },
- {
-  "id": "a016afa8f45897eb",
-  "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
-  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5",
-  "source": "AP Technology",
-  "category": "tech-ai",
-  "published_at": "2026-12-28T23:53:00Z",
-  "summary": "US strikes Cuba in a major escalation leading to a diplomatic rupture AP News",
-  "image_url": null
  },
  {
   "id": "92138465ccc81f59",
@@ -320,23 +1270,13 @@
   "image_url": null
  },
  {
-  "id": "ee21cd25361e1849",
-  "title": "US prepared for Cuba retaliation that never came",
-  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ3VYYlNkVmJEaXM5NU1wMzJlNVpMVzZ0anVKMVJ2SWRxS3NsVlpxdVdpRU5xWk5QT3Z4NjVyTjMybDVaS3JKNVBXRDdHSXhtLXpYbW96akpFdk10T2Z5Q1Q1YVlFbGxJLWgtbFltQjNsWW1RWVVIclRrMEZCdTNoNHV1OTVrOEt1MXp0MmdMNHUtaW9wOGI2Sk1Bcw?oc=5",
+  "id": "99de64d4db71b023",
+  "title": "New Bill Gates nonprofit received $10 billion in donations in 2025",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMThhSUxLbmFDVUlpNnBpMk00U2R5cFl4WVlzYnpvUDBDUG5UeDdNWk1CNmRKaXI1am0wS2ljZUN4Q211ZHhkMGk4WTIyT01iNXo3NFhBeWlJS1JfLXJKczVJbzZ0NGtKREM2YkVFaXA3MXVHVVNGMDlKYzJfM05kUEpKeFpHWnRMbno3Q2doNk9FSHB2NWMxNXVib3JCelpveWJZ?oc=5",
   "source": "Reuters Technology",
   "category": "tech-ai",
-  "published_at": "2026-12-28T23:49:25Z",
-  "summary": "US prepared for Cuba retaliation that never came Reuters",
-  "image_url": null
- },
- {
-  "id": "498636b12983f284",
-  "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended",
-  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5",
-  "source": "Reuters Technology",
-  "category": "tech-ai",
-  "published_at": "2026-12-28T23:42:23Z",
-  "summary": "Iran says no talks with US unless sanctions lifted, naval blockade ended Reuters",
+  "published_at": "2026-12-28T23:47:43Z",
+  "summary": "New Bill Gates nonprofit received $10 billion in donations in 2025 Reuters",
   "image_url": null
  },
  {
@@ -350,6 +1290,16 @@
   "image_url": null
  },
  {
+  "id": "2b87d9ce34085f09",
+  "title": "Trump does not rule out further military action against Cuba",
+  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5sSTd1NkxselBySVJMRktJTXd6dFZYVkRXZ0lETTd6aE5aRTdRM29DRjRuQnJINDA3bVdlRGFYTHlSckdORFQ2Xzk5ZWJrMnVBUG1hQ3hKWWFLZU13?oc=5",
+  "source": "Reuters Chips",
+  "category": "trending",
+  "published_at": "2026-12-28T23:37:59Z",
+  "summary": "Trump does not rule out further military action against Cuba Reuters",
+  "image_url": null
+ },
+ {
   "id": "e44b22371bc31b6b",
   "title": "Brad Pitt's Return to an Oscar-Winning Role Is the Biggest Movie on Netflix Right Now",
   "url": "https://www.polygon.com/brad-pitt-cliff-booth-netflix-streaming-success-december-2026/",
@@ -358,6 +1308,16 @@
   "published_at": "2026-12-28T23:37:28Z",
   "summary": "The Once Upon a Time in Hollywood follow-up starring Brad Pitt has topped Netflix’s movie chart.",
   "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/the-further-mis-adventures-of-cliff-booth-4.jpg"
+ },
+ {
+  "id": "783cf64b6323fd75",
+  "title": "Gun violence",
+  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5tWG9GY0F1alREcV9mMFBVUmFSeGkweWdZVC1QZkpjbHByWEVNeDZkVEFTUlotZDdidWJ0T1NWeGNjLTM1aWZpSXpmOA?oc=5",
+  "source": "AP Top Stories",
+  "category": "trending",
+  "published_at": "2026-12-28T23:34:36Z",
+  "summary": "Gun violence AP News",
+  "image_url": null
  },
  {
   "id": "a63a4ba6ae514044",
@@ -377,6 +1337,16 @@
   "category": "tech-ai",
   "published_at": "2026-12-28T23:32:00Z",
   "summary": "Trump signs a law upping compensation for medically retired veterans with combat-related injuries AP News",
+  "image_url": null
+ },
+ {
+  "id": "d686f4cb79b506b6",
+  "title": "TUGA Innovations Inc (TUGAF.PK) | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhVG90SFhGallxUkI0ZTJuRWhNVWdaaEhUakRCZFFsMlRiUk1QaDU1VkQ4aVVjRjBLdHFGMXFmd3VHcS1yLW9Mc3M2OGNYdEdVekJyRGlEd1l0bERuODdsLV9uOEczX0FYcDRVckZncFI?oc=5",
+  "source": "Reuters India Tech",
+  "category": "trending",
+  "published_at": "2026-12-28T23:31:11Z",
+  "summary": "TUGA Innovations Inc (TUGAF.PK) | Stock Price & Latest News Reuters",
   "image_url": null
  },
  {
@@ -420,13 +1390,13 @@
   "image_url": null
  },
  {
-  "id": "c17062c692b7e686",
-  "title": "US lawmakers, experts question Trump's claim of \"deadly threat\" from Cuba",
-  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNmo1a2RXU2x3aUo3UHhTYzB4ZVZUeFMxYUVZTDZ6X1NkRnl3TlBId2tkaXZxSVVGWUVWUVk4VHdFRkd5Z1VkQTA2U1BEcGJIYWZJVl9SaGVFYTQ0Y0ZKZ21GWGhkZWFPcnFhSURTeFYxYlZnOHlTb05GQ29xTDRPdHNlWTlncWpxcG51WE1SaHowTlN5WnI1eHJ2cjNBekJja190VlpGUXAza3BZS0NLNWJkdWc?oc=5",
-  "source": "Reuters Technology",
+  "id": "5c3b520f89b6440e",
+  "title": "Military technology",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1iTEVUVE4yNFVqU1RlLVBLS3JZTjRKVjBXZzhyaXdkQTNfTUhPODhSa3RsMm9Rd1R2TTU3MTVDY3BRNEhMdWg1QmgzbTBQRTFmV0JHOA?oc=5",
+  "source": "AP Technology",
   "category": "tech-ai",
-  "published_at": "2026-12-28T23:18:11Z",
-  "summary": "US lawmakers, experts question Trump's claim of \"deadly threat\" from Cuba Reuters",
+  "published_at": "2026-12-28T23:18:01Z",
+  "summary": "Military technology AP News",
   "image_url": null
  },
  {
@@ -470,13 +1440,13 @@
   "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/draw-a-lie-steam.jpg"
  },
  {
-  "id": "dbf06332b3db4c15",
-  "title": "Ohio",
-  "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE8xOXluQWtwTGprc2dkRnBmUEJuU1BmWjlsNFNmb1pZRF9NYTJySnF0WTVnTDZDZEZETXZHQkpZdWU?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
-  "published_at": "2026-12-28T23:03:11Z",
-  "summary": "Ohio AP News",
+  "id": "416189dd25d79b98",
+  "title": "Indiana",
+  "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9wYzlwT0ROcXdjR1I1d3lud0dOb2RzUVZFcjFlNmJfWGdlWnY5UnRLOFJwMnFZeXhnQXc3ZUdFTHVuOGZh?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-12-28T23:03:44Z",
+  "summary": "Indiana AP News",
   "image_url": null
  },
  {
@@ -540,16 +1510,6 @@
   "image_url": null
  },
  {
-  "id": "97d895bcb72a1aaf",
-  "title": "Explainer: Is the US attack on Cuba legal?",
-  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04czV2eDNlSk9JRURDdGdtSVhFQ1YtQ1Zsd2tDVzRjQm01N3pYM3IyNTV5eTBRUTg4bzRZaHdoN0RRUmU4S3ozVUppbUg3Wk5DY0VlMTYyelN4bGliY2VuMTZwN19SSmJWQzZQRXlNN0lzenI4bUQ2aFpsckNUbE0?oc=5",
-  "source": "Reuters Technology",
-  "category": "tech-ai",
-  "published_at": "2026-12-28T22:48:22Z",
-  "summary": "Explainer: Is the US attack on Cuba legal? Reuters",
-  "image_url": null
- },
- {
   "id": "72ce0e1008ce6608",
   "title": "Lions, Giants meet on Monday night in Motown, both hoping to take step toward winning division title",
   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNV21jVWY2bDB0OW12MGpjTndzcnd0RVRwVkp6MTdpbXZuTWVWeVZGOHRkQnUtNVVOMmJweEN0djJWbk10NDVrc0VSZGdsN01DWHNmSDBLUWZaTEtpbmh1ZjYwRXhiZno0WUlJZ1l1aTdYOWcxYldRUURBWGxTMmVubVBoZnVaTjQ?oc=5",
@@ -600,16 +1560,6 @@
   "image_url": null
  },
  {
-  "id": "5c3b520f89b6440e",
-  "title": "Military technology",
-  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1iTEVUVE4yNFVqU1RlLVBLS3JZTjRKVjBXZzhyaXdkQTNfTUhPODhSa3RsMm9Rd1R2TTU3MTVDY3BRNEhMdWg1QmgzbTBQRTFmV0JHOA?oc=5",
-  "source": "AP Technology",
-  "category": "tech-ai",
-  "published_at": "2026-12-28T22:39:46Z",
-  "summary": "Military technology AP News",
-  "image_url": null
- },
- {
   "id": "c6ce5be8c285c5c2",
   "title": "Central America",
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XSWlYQmNKM2ZFVlFhdnFlRHh2ZE9MNGZseENncnBGZmRrSWs1LWtLTGE0NTRsZlUzSnVibXByR0s2d25OMG5OSWI3TERvNFU?oc=5",
@@ -617,16 +1567,6 @@
   "category": "trending",
   "published_at": "2026-12-28T22:35:15Z",
   "summary": "Central America AP News",
-  "image_url": null
- },
- {
-  "id": "45911be4b465c0b5",
-  "title": "Eight shy of 1,000 goals, Ronaldo is feeling the pressure",
-  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWGFvY19yWFlPaTJwNkVQcVktNkVqdkQ3TXFvWjhHZGZ3dXNjekxVMkhiVTlMZ20zd3ZqN21LekNCVXk3Tk9FZlVzT2xWUVRvU2FISVE4b3pzaXVKaklEUmFKVTg5eHpabGZELVdsNmZrcGg2cDUtS2pjZ2szRURPNVd4aXZjc25qSzlHTHVhZlUxdHV6WmVuWklsUy1UT28?oc=5",
-  "source": "Reuters Media",
-  "category": "tech-ai",
-  "published_at": "2026-12-28T22:34:04Z",
-  "summary": "Eight shy of 1,000 goals, Ronaldo is feeling the pressure Reuters",
   "image_url": null
  },
  {
@@ -660,20 +1600,10 @@
   "image_url": null
  },
  {
-  "id": "c8e2b140c61a374e",
-  "title": "US hit Cuban military plant that officials said in April made fuel-saving stoves, docks",
-  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaURMUXZ6NHYtWVo2V0FLSGljYXh2cXR6MXNMaVVYY3NCLXctTTBUWjBEdEVvNVF0RFNEdE5JVUtqcDdMNGFSQXNFVXFPZjZkcjdnak5MOENlQlc0WXJBbVZSWXBaYTJtR2ZhQnlINnkzbF9wQndRMzhmUkpFWWdUMHVmWGdnWTM2YXpQdUVqd2c2Y015VEk0N2xiZkNqdUdlOUVZVzBhbmVpc3NYaXA0SUlxYTZRclEwai1wMEcxWQ?oc=5",
-  "source": "Reuters Technology",
-  "category": "tech-ai",
-  "published_at": "2026-12-28T22:23:23Z",
-  "summary": "US hit Cuban military plant that officials said in April made fuel-saving stoves, docks Reuters",
-  "image_url": null
- },
- {
   "id": "6912c24793ce9ea9",
   "title": "One dead, five wounded, after shooting at Sikh temple in California",
   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSE1aSEd5UFhXOE93dGdFSmpGYk1WRlpWZkFOQTVmdVJnbWFFWS1ic3JFcTBDb1VpVmttSzlhZUdrSUxGUDFxQ2NoNnVFNFQxUjlmMnRjVkRsV2dXa2k3ZWRsSC05NUdxUkRZd3RXZmhNaHV4VkZUcUV3ZU9qcGFEMFQ2TUs3bnI0Q0tpRU5pMnJ1NTRJSFVsY0QtYmVQS240SXZDXw?oc=5",
-  "source": "Reuters Technology",
+  "source": "Reuters Media",
   "category": "tech-ai",
   "published_at": "2026-12-28T22:20:42Z",
   "summary": "One dead, five wounded, after shooting at Sikh temple in California Reuters",
@@ -720,13 +1650,13 @@
   "image_url": null
  },
  {
-  "id": "abd8d895ce7329ee",
-  "title": "Georgia",
-  "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9XdjNTUWRyQTJJYmk3TXhzNFBYOUxUa3lac3hJYzlrSXN1bmR5N1UzOUVLb0Rha1pWcXdobU1wVzFIa2RL?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
-  "published_at": "2026-12-28T22:13:35Z",
-  "summary": "Georgia AP News",
+  "id": "af87832ce0edbc49",
+  "title": "O'Neal scores career-high 27 in front of her father Shaquille to lead No. 5 Kentucky past Kent State",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTk4zNlBDZ2lzN2ZkQ3M0WlY1MGRjVEFEanFpa2hBU0NpTlZVSzJFU1pDd3RlamJ0ZkpUVXJ2aFc3LWZDUHhHVnNRbVNtR0ZQc2RBNEtoX3VndHlLMWR4ZE0xMm1JQkRoSHBtTVZRUDlMbDFMUjJBeVJNNnFyeS1vemlIYkhOWnVjMDJKTGhB?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-12-28T22:12:00Z",
+  "summary": "O'Neal scores career-high 27 in front of her father Shaquille to lead No. 5 Kentucky past Kent State AP News",
   "image_url": null
  },
  {
@@ -763,8 +1693,8 @@
   "id": "7248b072a88c4fb2",
   "title": "Two tankers struck by projectiles near Oman while transiting Hormuz, UKMTO says",
   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTU45RTZ6ZDlZNnNxX0RiWWxDbUpBSktnT0RsX2hXRWdIcDRyY3hBdXFMR0stdTYzcFJPVHFTTzhaT295SU5teUVlTkJfcUhUX3VIaWNteUFxQWoyQmhzT0V3WFdTZ1gtSExYOVYzY2p1MVU2czJ6aGVSLXl3enNLc3VkdWtvQlE1S01jeGtHWk9LTUZyX0FaRWpwMVRJcDBMSWNIbkJDTTEyVkg5NldEbGd1cWUyb1hNX2FTWjZyYXJ2QXRyRVB5cEx6MVY?oc=5",
-  "source": "Reuters World",
-  "category": "trending",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
   "published_at": "2026-12-28T21:51:53Z",
   "summary": "Two tankers struck by projectiles near Oman while transiting Hormuz, UKMTO says Reuters",
   "image_url": null
@@ -780,10 +1710,20 @@
   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd8e/live/31311a10-02be-11f2-8f7a-674c63c71558.jpg"
  },
  {
+  "id": "855cd5b30698efe9",
+  "title": "How major US stock indexes fared Monday 12/28/2026",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMERoeTZ1LWJMcVZfTlFoV1p6WFY5S0wtWmx1UU10MDBDUmpFbTlPRXlSMFpRQXFfamFtQnBmNXBvc1hnMHlWY2JoVFc2Ml9nTWJxMkM5MEdCRjZVTElpUHdoNENuODI4T3dETU5MVC14NW1mN29hb0wwd0NoaFpfLXI5N3hVb2wyMTR3OWl6VUs2QzA?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-12-28T21:42:00Z",
+  "summary": "How major US stock indexes fared Monday 12/28/2026 AP News",
+  "image_url": null
+ },
+ {
   "id": "a14a170eca6fd63b",
   "title": "Cuba strikes spur Democrats to seek limits on Trump's war powers",
   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWVhvZzkyWkJwallFSUVBUFBfeTJsR2R1MUxOcWZweGhEZi1vNFo0c0NUeFNVVWpPeUNjMjZSQTcxSmJOckstRTZlQU1pZWhvaHNEUGhNZDNRTGVIRTlZSU55d2ljVkpkcEx4RTFBRmFMaTFKOVlVZi1pNGdNM25HTS1qbkFGRnhnRFllekpEenktaGtuNE5SenU2REtsVjBsQl8xZ29rUkE0M3hCWWNJ?oc=5",
-  "source": "Reuters Technology",
+  "source": "Reuters Media",
   "category": "tech-ai",
   "published_at": "2026-12-28T21:41:01Z",
   "summary": "Cuba strikes spur Democrats to seek limits on Trump's war powers Reuters",
@@ -803,7 +1743,7 @@
   "id": "3dc5e9a9b07f9286",
   "title": "'Harry Potter' TV series brings record audience to HBO",
   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSGFkZ2IzRFhLOUE0YXkwZ2xCT0diQkgwSHY0enJEbEkxRlpmT3A2cks3TnBoTW1nbW9fanRMUVE1WWRqNDYtWFptckFnbEhmcmlHMjRpcjFlbTJTTVAwRlpKclpoZjZJVmNJajNBTWZjdzNUV2NQUklDelZpdjBUWFpqazNPeUNMaVhTYTMyTUlUNEJVQ3lwUnlSNVIweUxrT09ySFFsQ21fSlRO?oc=5",
-  "source": "Reuters Technology",
+  "source": "Reuters Media",
   "category": "tech-ai",
   "published_at": "2026-12-28T21:37:43Z",
   "summary": "'Harry Potter' TV series brings record audience to HBO Reuters",
@@ -853,7 +1793,7 @@
   "id": "f0908f23b5f3df61",
   "title": "Gunmen kill at least 18 in Nigeria village, lawmaker and residents say",
   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZUlzdXVoT3BpZk9BbnVIeEdYNGhGTURZT2s1MXhMaHNaUXdwM1JzX2theE5XQ0NCUnVZNG5kM202R1VHWjF5UGhFRmxZWV9iMGRPZ0tlSTdnZGlxbVVHVjA0c3pqYkFPbDJZaEZJYWxwcGZIdHBXLW1mdXJqdmEyY3daQWE1WlJFZERZZy1FZlcyTTJDU1hDTTZ2dHhtUEozd2hTX1liRm9NTTVM?oc=5",
-  "source": "Reuters Technology",
+  "source": "Reuters Media",
   "category": "tech-ai",
   "published_at": "2026-12-28T21:27:56Z",
   "summary": "Gunmen kill at least 18 in Nigeria village, lawmaker and residents say Reuters",
@@ -910,16 +1850,6 @@
   "image_url": null
  },
  {
-  "id": "7817a304305e9ffd",
-  "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
-  "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
-  "source": "BBC News",
-  "category": "trending",
-  "published_at": "2026-12-28T21:15:46Z",
-  "summary": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
-  "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dfba/live/dd2b73a0-02e7-11f2-93fb-ad5532332e86.jpg"
- },
- {
   "id": "f239e9f902314d5a",
   "title": "Jonathan Bennett says hosting New Year’s Eve in Times Square ‘never gets old’",
   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNanRrNmVfWWRVenlTZEJ5aTBlU2JFUzRpWkxIODBkei1rYURGUDZlRmxrOVQ4bTFqMkVqWE5XZ1NRNFRDSEN0T2haWE1FRDJheDBJTk9peDlQQWxxM1ozSlc4RjVyQzVwb09FUk03d0U3Z0tYYmRVSUdlSm5uaFZ2SUdOS1haYm1BTFJvZGxfS1hDXzRZTUZXZ0hSc0FxaFRyNzBQR25LLTRBejZjUVpocGV5NjFtQlU0d2VlRXhmc2hvVUdVaFVIdkxhVTQ?oc=5",
@@ -957,16 +1887,6 @@
   "category": "tech-ai",
   "published_at": "2026-12-28T21:09:00Z",
   "summary": "Awoken by the sounds of explosions, Cubans fear what will come next after US attack on Havana AP News",
-  "image_url": null
- },
- {
-  "id": "e88a26492cb952b5",
-  "title": "Cuban Americans mark US strikes on Cuba with a mix of celebration and concern",
-  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPajZKcmg4NHoxNlYzSFM3VVJ2WE15UDFjNWZHZVdoZXM5U3pMd0NEdHZZZ05JbkFqVEFsWlYtWlFVNDhYSXlIZUZWVVZ5dnF2Q2g2UlVrRnV0d2dERkpJaURQczlVTjR3X010X1AyZHdNSDhWbm5SS3FDcWY1VjRsdC1EV1RPTU0yS1VrekZVM0xPam5YV0dGQzNpUUgyWHNfZG5oQWZwSm5rWG9EZDRlcA?oc=5",
-  "source": "AP Technology",
-  "category": "tech-ai",
-  "published_at": "2026-12-28T21:03:00Z",
-  "summary": "Cuban Americans mark US strikes on Cuba with a mix of celebration and concern AP News",
   "image_url": null
  },
  {
@@ -1040,6 +1960,16 @@
   "image_url": "https://assets-prd.ignimgs.com/2026/12/01/paramountfall-1796157162087.jpg"
  },
  {
+  "id": "a06b910d570161c9",
+  "title": "Gadi Eisenkot",
+  "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8waVFqdTFFcXdmTlBoY0RNTWsxbzZ1M21XWFVVdHdxSkRhUnhiRTVOemh5TzlYT1NqZkc3bFA1Y1JNQWVqdjdHazRiRE8?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-12-28T20:44:35Z",
+  "summary": "Gadi Eisenkot AP News",
+  "image_url": null
+ },
+ {
   "id": "4276e806bb333806",
   "title": "8 Near-Perfect Thriller Miniseries That Hook You in the First Episode",
   "url": "https://www.polygon.com/8-near-perfect-thriller-miniseries-instant-hook/",
@@ -1057,36 +1987,6 @@
   "category": "tech-ai",
   "published_at": "2026-12-28T20:40:17Z",
   "summary": "Oil prices settle lower, shaking off US strike on Cuba Reuters",
-  "image_url": null
- },
- {
-  "id": "54550bcacedf2555",
-  "title": "Photos show Havana after US strikes on a naval shipyard and reactions in Miami and beyond",
-  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQTM1TjZFUWw2bFk4dzZGUFQ1VDUwdkx5ZkRWRTdPNEhmc01WM1J5ejFjQ1RBeHh1T3huUi1WZFpzLWhNeEtwdjgwaXVhUzY1QkZ3blpUcEpFdlRCR05OTHdEQ19FQk1saUxiWFdNRnFlUFZvb09QLW5mbzZNQVRCOWkzcHI1WGNONjlWLUtsWVByeGVjUzZibXl0U2oxNmdha3gweXVWV1BsZjFWeDhyT0g5UlhGTC1KalNYUA?oc=5",
-  "source": "AP Technology",
-  "category": "tech-ai",
-  "published_at": "2026-12-28T20:39:00Z",
-  "summary": "Photos show Havana after US strikes on a naval shipyard and reactions in Miami and beyond AP News",
-  "image_url": null
- },
- {
-  "id": "a06b910d570161c9",
-  "title": "Gadi Eisenkot",
-  "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8waVFqdTFFcXdmTlBoY0RNTWsxbzZ1M21XWFVVdHdxSkRhUnhiRTVOemh5TzlYT1NqZkc3bFA1Y1JNQWVqdjdHazRiRE8?oc=5",
-  "source": "AP Technology",
-  "category": "tech-ai",
-  "published_at": "2026-12-28T20:35:34Z",
-  "summary": "Gadi Eisenkot AP News",
-  "image_url": null
- },
- {
-  "id": "783cf64b6323fd75",
-  "title": "Gun violence",
-  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5tWG9GY0F1alREcV9mMFBVUmFSeGkweWdZVC1QZkpjbHByWEVNeDZkVEFTUlotZDdidWJ0T1NWeGNjLTM1aWZpSXpmOA?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
-  "published_at": "2026-12-28T20:33:37Z",
-  "summary": "Gun violence AP News",
   "image_url": null
  },
  {
@@ -1118,16 +2018,6 @@
   "published_at": "2026-12-28T20:29:29Z",
   "summary": "Trump warns Havana against retaliation after US strikes Reuters",
   "image_url": null
- },
- {
-  "id": "4a29f4e016f58d9a",
-  "title": "What we know so far about US attack on Cuba",
-  "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-  "source": "BBC News",
-  "category": "trending",
-  "published_at": "2026-12-28T20:28:25Z",
-  "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-  "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg"
  },
  {
   "id": "7d8793fcaf8ba007",
@@ -1163,8 +2053,8 @@
   "id": "6f00cc3da3c7dc00",
   "title": "Pennsylvania measles cases rise to 2,040 this year, state health department says",
   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSmhUWGJEWlFBWmRRdHlZdlF3Vm15UDZFMGdUVjdBOFA1dU53dk5idVpEWFhoTkhmbVNXaWdlbnp1LUs2NnE1TFp5b0dpY2lpZHpra1lMVDBDRkJNeXpnUFhLZmVoUW9QYnlKRnNqbWJrak9xdFY4MjhWdllreXUzSkcwZ0V1MHVxVXMxb1M1WWVhTUtXdHp1Y0FZSHN0N0hQVkZmV0lFM3E3Z09ocjlLdjBVUzdXQkU3UF9hWGJoeTJDdERHUlQ0?oc=5",
-  "source": "Reuters India Tech",
-  "category": "trending",
+  "source": "Reuters Media",
+  "category": "tech-ai",
   "published_at": "2026-12-28T20:19:14Z",
   "summary": "Pennsylvania measles cases rise to 2,040 this year, state health department says Reuters",
   "image_url": null
@@ -1180,6 +2070,16 @@
   "image_url": null
  },
  {
+  "id": "1728eb2cedd49ff3",
+  "title": "Clemson looks to finish season strong amid Dabo Swinney's steady stance on roster construction",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTHJmSDdmNy1iUC1CM1VkbjVTY1g0aGtYV1ZUaFMzbmpPM1gwVVhPUG9aU1VFNXlUTGJqUS1hR19rcm5RNUJSU2FVX2NDNlNUdk9jTm5KZm9HdEoyYjlHdmVXV21qZTBqQWZIS1BlSkkxSG1yTFk1N3dydEJFd25kTzVuVmplVTVHSV83MA?oc=5",
+  "source": "AP Top Stories",
+  "category": "trending",
+  "published_at": "2026-12-28T20:18:00Z",
+  "summary": "Clemson looks to finish season strong amid Dabo Swinney's steady stance on roster construction AP News",
+  "image_url": null
+ },
+ {
   "id": "7d3592cec74a5197",
   "title": "One of GTA 6's Best Missions Is Officially Getting Backlash From Doctors IRL",
   "url": "https://www.polygon.com/gta-6-hospital-violence-acep-letter/",
@@ -1188,16 +2088,6 @@
   "published_at": "2026-12-28T20:17:52Z",
   "summary": "The American College of Emergency Physicians is urging Rockstar to make GTA 6 hospitals safe zones and support health care workers.",
   "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/vs-youtube-1gta6-mission20-dischargetimeps5pro4k-youtube-3-26-1.jpg"
- },
- {
-  "id": "5f6b6d75c9291316",
-  "title": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows",
-  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXFnSzlNNDFHM3p1WWEzd28tNlFRQndXX1ItT0YyRHlvTWk2dzhFWTRLN0RnaGRESk9QX0NQbUxwUU0xem83VE52R2JXQkNieWpiQk1CdEVjY0VibVhtbl9pMURVS1NaYXYzT2tESlNnQm92dDJuSGEyUFI2aWFpSmx4b1NqRkVDMHhTMUk0S3lDTkZYRnMyV1F2ajZpUkVfT2hQazVnMFZrd2E3aHZxVjBlSnJmbUF2?oc=5",
-  "source": "Reuters Technology",
-  "category": "tech-ai",
-  "published_at": "2026-12-28T20:17:35Z",
-  "summary": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows Reuters",
-  "image_url": null
  },
  {
   "id": "63440c1542ac0b0b",
@@ -1220,14 +2110,24 @@
   "image_url": null
  },
  {
-  "id": "ca3990e9d23e759e",
-  "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
-  "url": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss",
-  "source": "BBC News",
+  "id": "a0a5a1b51a4a58e9",
+  "title": "NAACP's CEO says AI presents opportunity, but guardrails in place",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBtaWlWM2tReWlpaTZRXzROVjlWLVFsM3Q5QTVENDJBcHVCdV9jdjZCaDJUaFhJSV92UTdmeVlsLXFDbDFiVG1QcFlwSlQtLXVpUXlrbWNuMEdXTUVGbnlSR24xX0Eya1lLNVFLRkViNEVVTjlXMmdJZWhB?oc=5",
+  "source": "Reuters India Tech",
   "category": "trending",
-  "published_at": "2026-12-28T20:12:48Z",
-  "summary": "The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.",
-  "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e00f/live/9efd5c20-0309-11f2-857b-116d6e26972c.jpg"
+  "published_at": "2026-12-28T20:14:13Z",
+  "summary": "NAACP's CEO says AI presents opportunity, but guardrails in place Reuters",
+  "image_url": null
+ },
+ {
+  "id": "8e6d9e4dd2c23807",
+  "title": "Georgia Bulldogs football",
+  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9OcTRlY3dBTXFDbm9Rd3k3Ykh5SHJDTTNNZFBTNnJodWJscUxxU24teG1TQV9sSnczTXRYaGNZbFdadWdvZXpBZ2o3NWpqWFRFOWVHM0NwX1dvZ2lD?oc=5",
+  "source": "AP Top Stories",
+  "category": "trending",
+  "published_at": "2026-12-28T20:09:17Z",
+  "summary": "Georgia Bulldogs football AP News",
+  "image_url": null
  },
  {
   "id": "13209e456096c9ac",
@@ -1260,6 +2160,16 @@
   "image_url": null
  },
  {
+  "id": "b929763d7381cc63",
+  "title": "Trump hails long-threatened attack on Cuban military targets a success",
+  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5hT09pQ21ibDBJNkJsTmRtX2s2eWg0R0dnVEF5OW53RzZDXzd3TGVuLXg2QU9uWXF1MFJWaVJJZk1GdWF2ZThkM0d2NEx4MTBsNUpBdXBXdG9PSkdx?oc=5",
+  "source": "Reuters India Tech",
+  "category": "trending",
+  "published_at": "2026-12-28T20:02:41Z",
+  "summary": "Trump hails long-threatened attack on Cuban military targets a success Reuters",
+  "image_url": null
+ },
+ {
   "id": "ecdbb588dd605cf0",
   "title": "103-Minute AI-Generated Demon Slayer ‘Movie’ Earns Over A Million Views Before Being Nuked By Sony",
   "url": "https://kotaku.com/103-minute-ai-generated-demon-slayer-movie-earns-over-a-million-views-before-being-nuked-by-sony-2001014169",
@@ -1273,8 +2183,8 @@
   "id": "c2374387b75e77e3",
   "title": "Ukrainian military says it struck anti-aircraft facility in southern Russia",
   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVWlObFhRUWs5dk9aM2FFZmREWFFRbkJaRXVVbi12V19OQVhjQXBrYXcwYVNHalU1aHFLS2ZsczFiTEFOWUdINW1nU0JDT0MwOVBMajRKRHZ6VTJnMFNVYXpKcktzZ0kteU10QlNpM1BodS1Nb19oWUtUZUdrNWx3ZFZkQnlvNV8zbmQ2NU1lbGdiWC1DUVBuc0Z6LXlSNTg2OUR2RUVwTWVsaEhuSFpjRzBFd0RrSmYtdmRjTmhRblFJTEdBNHpFUUdQYUZpOXg0?oc=5",
-  "source": "Reuters Technology",
-  "category": "tech-ai",
+  "source": "Reuters World",
+  "category": "trending",
   "published_at": "2026-12-28T20:01:25Z",
   "summary": "Ukrainian military says it struck anti-aircraft facility in southern Russia Reuters",
   "image_url": null
@@ -1305,7 +2215,7 @@
   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1uRzNJRTNQSXNRbEZyYzZrSEk4dWRFMFBqV3VRNmEtSnRLUDFwOW1CNnE4RGl4THV3MWZwdEZSS2txakhkSzNYMTl6d3ZQVVhfeW1yb1hEbVhzYUsx?oc=5",
   "source": "Reuters Chips",
   "category": "trending",
-  "published_at": "2026-12-28T19:59:34Z",
+  "published_at": "2026-12-28T19:59:35Z",
   "summary": "Blast sounds captured by phone camera in Havana as US strikes Cuba Reuters",
   "image_url": null
  },
@@ -1380,6 +2290,16 @@
   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f52/live/784d5540-02ef-11f2-b462-6bbda1ac84cb.jpg"
  },
  {
+  "id": "a6e0d5a01be8ee57",
+  "title": "AP News",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlcFBzSjU2RFZOWlVjOFA2cVZ5VTFRTkhWdkVxR0VUakEzckpnaThQdkdpejhEUWpYdjVmS1NzVk9SZEQyZWhILWpOZWY0Mks3R0U1a0NKaUctY0k?oc=5",
+  "source": "AP Top Stories",
+  "category": "trending",
+  "published_at": "2026-12-28T19:46:59Z",
+  "summary": "AP News AP News",
+  "image_url": null
+ },
+ {
   "id": "cf078b090e49d7c2",
   "title": "How to hunt animals in GTA 6",
   "url": "https://www.polygon.com/gta-6-hunting-unlock-sell-how-to/",
@@ -1438,6 +2358,16 @@
   "published_at": "2026-12-28T19:41:08Z",
   "summary": "Dexter actor Michael C. Hall believes the Season 4 finale would've made for a perfect ending to the entire show.",
   "image_url": "https://assets-prd.ignimgs.com/2026/12/28/323-4-135078-02-1920x1080-23013-1920x1080-1-1798483947301.jpg"
+ },
+ {
+  "id": "72bec4fe75d2fb1f",
+  "title": "Rams don’t expect to have WR Davante Adams back for must-win game at Buccaneers",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdi12blVzcG05RVBpYnBfeDA5U2xqT2VqUUVrbFVmYkJvLUxHZm1leW4zVS1uWktYTGxhZXcyRGpsUkRjaEFoTHdMWm80eVc5WEllTjBXbldBRDN1YThnLWFOSGxsMkFNN25IZUhpN1ZyS1B0ekt5OVMwRVBERU5mSUE4dTU?oc=5",
+  "source": "AP Business",
+  "category": "trending",
+  "published_at": "2026-12-28T19:40:00Z",
+  "summary": "Rams don’t expect to have WR Davante Adams back for must-win game at Buccaneers AP News",
+  "image_url": null
  },
  {
   "id": "bba78f2792472b92",
@@ -1510,6 +2440,16 @@
   "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-vs-openai-03.jpg?quality=82&strip=all&w=1600"
  },
  {
+  "id": "257c33511c96083b",
+  "title": "Trump says the US won't be 'finished' with Cuba if talks don't go well",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYzRabE43VzQxc2tSZGpMVVRsaGlXT3I0UEhhTGRSOWpkSW10aWVrM3RDWmV6YXg2SFYyMi1KdEFmUGxIVEdQTHR5OENCLTBrV0ctOGxxNFNOV2lOYmhCZHF4a2VXUFllN2xQX2RPT1BGdmJtYUI1RmxLT3BHbU1xTHRUWGFneWY5X2k2Z1J1UTV3cDJ1MHc?oc=5",
+  "source": "Reuters India Tech",
+  "category": "trending",
+  "published_at": "2026-12-28T19:27:57Z",
+  "summary": "Trump says the US won't be 'finished' with Cuba if talks don't go well Reuters",
+  "image_url": null
+ },
+ {
   "id": "c56f5a0545b0501a",
   "title": "Everton owners at heart of crisis - but Moyes must also take blame",
   "url": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&at_campaign=rss",
@@ -1533,7 +2473,7 @@
   "id": "5e1c6d810b7d77ad",
   "title": "Zelenskiy says Russia gearing up for new mass attacks on infrastructure",
   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMGxrYmZYYmpJV2tFNGxKanhDZGt2VVdfX0Q1ZlRxYjN0bFBlNExyTUJvdXQ2ZTlPMzdKeTNURzJjRTJHdU1fdFNCaXJqVzZCSmNHQVNieGxjZVU4cW9FQ1RPclBUbDFiX2JNbWV1QnBiYmpjSTY4WjJjOUU1S2JsczVoOGJZMTFxX2pHYW9EQlJoX0pGQzdpUW1VWWFFMEQzdGVsckJTWTlLZzB1dkJ2SkJqbw?oc=5",
-  "source": "Reuters Technology",
+  "source": "Reuters Media",
   "category": "tech-ai",
   "published_at": "2026-12-28T19:21:40Z",
   "summary": "Zelenskiy says Russia gearing up for new mass attacks on infrastructure Reuters",
@@ -1550,10 +2490,20 @@
   "image_url": "https://kotaku.com/app/uploads/2026/12/Gesundheit1-1280x720.jpg"
  },
  {
+  "id": "c9503fd96df31ddf",
+  "title": "Trump administration raises bar to make companies liable on contract worker pay",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQb3VOOXNrRmRMX2R1eE5nWHE3NjQ5SnhLaG83ZTBxS2FpdC1UWmJGR202RE9namFCTHRLdUF3UGsycUJXcWVZR28zSE01eTROU3JrdW5EU2lrMVBBdTdzamQ4UjA1WVU1S1hZZEJuMlpRamphZDJRVWVBLV95ZmZRekFWX0U2d3U4NTFub21yV2ZobWFrU0RPYzZZaFBDZVkyb2poM3VxVDEwbGFnOUtySnJvem9ZNkZyMWNJS0FFalpKSzJk?oc=5",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
+  "published_at": "2026-12-28T19:19:20Z",
+  "summary": "Trump administration raises bar to make companies liable on contract worker pay Reuters",
+  "image_url": null
+ },
+ {
   "id": "7a006ff3a7f1dfca",
   "title": "ABA temporarily restored as US law school accreditor amid appeal",
   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOckNnQUIzUXZralBobzR4d2Zxazk4d0RhcmlmTFRVellaVWhqbFVMQnVXbWVMdmZidllLVE15cXJ6cmdxS3NPbC1EWGpCU3g0cjFwWmFOakRwUlZGaDhpYXNJZ0lGTVk3blEyX0s1X1VFQlN2U2QwV1ZDUHR1X3NNVVZVNFdsbXFpS0lLRzdQVnhBV08zbW84cmpNQUV2VU5SM3VDcUptRzIwTWVBUmhYeHZCQkI?oc=5",
-  "source": "Reuters Media",
+  "source": "Reuters Technology",
   "category": "tech-ai",
   "published_at": "2026-12-28T19:18:00Z",
   "summary": "ABA temporarily restored as US law school accreditor amid appeal Reuters",
@@ -1630,6 +2580,16 @@
   "image_url": null
  },
  {
+  "id": "89589d9954768648",
+  "title": "NVIDIA Corp.",
+  "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9wd3AyNnpFS1pFNUM1ekdqMFhlZVZoMDg4ZTZUQ19fMENFZWM1bk96TDFoOVZpMDRkNkJWN0dOOE8xWFVNdTI0c3ZB?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-12-28T19:08:05Z",
+  "summary": "NVIDIA Corp. AP News",
+  "image_url": null
+ },
+ {
   "id": "9001cdc464d49a31",
   "title": "Stokesian Sonny shows he can handle the heat",
   "url": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo?at_medium=RSS&at_campaign=rss",
@@ -1657,16 +2617,6 @@
   "category": "tech-ai",
   "published_at": "2026-12-28T19:04:00Z",
   "summary": "A violent eviction in a trendy Mexico City neighborhood leaves families homeless for the holidays AP News",
-  "image_url": null
- },
- {
-  "id": "89589d9954768648",
-  "title": "NVIDIA Corp.",
-  "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9wd3AyNnpFS1pFNUM1ekdqMFhlZVZoMDg4ZTZUQ19fMENFZWM1bk96TDFoOVZpMDRkNkJWN0dOOE8xWFVNdTI0c3ZB?oc=5",
-  "source": "AP Technology",
-  "category": "tech-ai",
-  "published_at": "2026-12-28T19:02:11Z",
-  "summary": "NVIDIA Corp. AP News",
   "image_url": null
  },
  {
@@ -1850,20 +2800,20 @@
   "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/28/youtuber-deported-egypt-climb-pyramid.jpg?width=1080&quality=75&format=auto"
  },
  {
-  "id": "4174ee083a657bd3",
-  "title": "Trump's Cuba strikes defy voters' midterm rebuke",
-  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWG53Nnd5c1M2V2IzdDRzVTQ2NFZGTlhrVnRzbWx4S1NETHEydlBPOVRGZ1RGWUhJUUdqQW1LY3YxeDFGMjg0a0RXTHJVUTNvczBJdWt3djRuLTgtYUJIT3lIMEtldmhJUXhwcDhPbkNzaTlrek0xTTBpdGZiZTRFeUZKS1FpQ3kyd29wc1l3T05YcFRDYWw1SHp5VFpPZw?oc=5",
-  "source": "Reuters Technology",
+  "id": "54550bcacedf2555",
+  "title": "Photos show Havana after US strikes on a naval shipyard and reactions in Miami and beyond",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQTM1TjZFUWw2bFk4dzZGUFQ1VDUwdkx5ZkRWRTdPNEhmc01WM1J5ejFjQ1RBeHh1T3huUi1WZFpzLWhNeEtwdjgwaXVhUzY1QkZ3blpUcEpFdlRCR05OTHdEQ19FQk1saUxiWFdNRnFlUFZvb09QLW5mbzZNQVRCOWkzcHI1WGNONjlWLUtsWVByeGVjUzZibXl0U2oxNmdha3gweXVWV1BsZjFWeDhyT0g5UlhGTC1KalNYUA?oc=5",
+  "source": "AP Technology",
   "category": "tech-ai",
-  "published_at": "2026-12-28T18:25:07Z",
-  "summary": "Trump's Cuba strikes defy voters' midterm rebuke Reuters",
+  "published_at": "2026-12-28T18:25:52Z",
+  "summary": "Photos show Havana after US strikes on a naval shipyard and reactions in Miami and beyond AP News",
   "image_url": null
  },
  {
   "id": "f8faccef7de1c854",
   "title": "Lufthansa cabin crew reject proposed labour deal, union says",
   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV0dqNm5ncHV5RWRiYU9BQmlZODNuTS1YbUxDLXpqV1lwTWVmUVotMFFPYzlDODh6RDIwQXVXN1V3ZEZYYlV4YTlLeHFwNkJLaTlxV3I2UzA0TDhkYkFIWUUwaWFiVnhEYThJTDl4eFVCMEF4aXJJZll1alRNbWxoLXB2M3pTYXo2MTROU2cta3hrZnNLNThwWl9lNXp3djNGUFRERUFON1g4T2gzY2FBZGFR?oc=5",
-  "source": "Reuters Media",
+  "source": "Reuters Technology",
   "category": "tech-ai",
   "published_at": "2026-12-28T18:24:16Z",
   "summary": "Lufthansa cabin crew reject proposed labour deal, union says Reuters",
@@ -1923,7 +2873,7 @@
   "id": "b3822a4ac87cc3ea",
   "title": "Cubans ran outside with their children as US strikes shook neighborhood",
   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQTJubWQ5OE12dWM3UXdEa3VOSkhNQkl6eE8tU3ljSVJrMDcyYnB6dGFraTZQMEh3ZlVZTElRRDN5b2FlZHlSMzV4eWVYZjYzc3FBU2pGREFaRkE5QW9rNDI3N213Wk04b0JqZTJyTENCX2pvOFpQaUdKUHRBTzFudW04UFdpakVmd294cG4tOVFTNGh2OWkyMUdOa3NNVjE3M1Q3Sjd3Szg1bFU?oc=5",
-  "source": "Reuters Media",
+  "source": "Reuters Technology",
   "category": "tech-ai",
   "published_at": "2026-12-28T18:08:32Z",
   "summary": "Cubans ran outside with their children as US strikes shook neighborhood Reuters",
@@ -1940,16 +2890,6 @@
   "image_url": null
  },
  {
-  "id": "416189dd25d79b98",
-  "title": "Indiana",
-  "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9wYzlwT0ROcXdjR1I1d3lud0dOb2RzUVZFcjFlNmJfWGdlWnY5UnRLOFJwMnFZeXhnQXc3ZUdFTHVuOGZh?oc=5",
-  "source": "AP Technology",
-  "category": "tech-ai",
-  "published_at": "2026-12-28T18:03:38Z",
-  "summary": "Indiana AP News",
-  "image_url": null
- },
- {
   "id": "4604130b61119bfa",
   "title": "Just unwrap a new iPhone? These are my favorite MagSafe accessories",
   "url": "https://9to5mac.com/2026/12/28/just-get-a-new-iphone-here-are-my-favorite-magsafe-accessories/",
@@ -1958,26 +2898,6 @@
   "published_at": "2026-12-28T18:02:00Z",
   "summary": "If you just unwrapped a new iPhone this holiday season, it’s time to shop for new accessories. There’s a robust ecosystem of MagSafe accessories for iPhone on the market, and these are some of my favorites. more…",
   "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/MagSafe-holiday-retouched.jpg?quality=82&strip=all&w=1500"
- },
- {
-  "id": "3f8415b382f35efb",
-  "title": "Russia's Putin admits Finland missile incursion, blames technical fault",
-  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc09QNjA0eG9LaGZTbVUyRkhtZ3NIMF9UZ090Ny1MS2xPTnY5ZUNJVFc1RGplM19DU0NQS2hRbjNZREZuWThxUmhBeWdxSU5IOE9JZGh1QnNyN0ZkeGhuVzRxQlpRdjhFRGM2MzViOFJ6Ny1UMzVEMnFDc01TbzBiR054UTZ1cy1xR2F0cElYY1RoYjVpRHVLMFpPWEFmWHlIVjFUVHdWelNqa3lXZFhMdkFjOEVBOXdoNlg5ZEN6LUU2MC0tS3Zfbw?oc=5",
-  "source": "Reuters India Tech",
-  "category": "trending",
-  "published_at": "2026-12-28T18:01:52Z",
-  "summary": "Russia's Putin admits Finland missile incursion, blames technical fault Reuters",
-  "image_url": null
- },
- {
-  "id": "225ce08cfcd32317",
-  "title": "Chess-India's Venkatesh wins world rapid title ahead of Carlsen",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSmFsT2d6UUw3Z3ZQOWlaT2R1UHJpeWxkOVpPbEdKOGxQdndFUHJHU1BNX1FzMEJMamVfVEVNdDFKeEowa1c2MlRmTENvWFNFQ3NDQ2RueEptUVV3UlNuMUJJbWZVc1BsWUQxcFZFSUV2LVNRZXlHSDk3d2RNaXhrZjByVHB6MmUxTHBTeHlhTHZDVWZCX1c3NC1mN2NacGcwVFZtMg?oc=5",
-  "source": "Reuters Media",
-  "category": "tech-ai",
-  "published_at": "2026-12-28T18:00:11Z",
-  "summary": "Chess-India's Venkatesh wins world rapid title ahead of Carlsen Reuters",
-  "image_url": null
  },
  {
   "id": "9bf2fcc0977697b7",
@@ -1997,6 +2917,16 @@
   "category": "tech-ai",
   "published_at": "2026-12-28T17:59:03Z",
   "summary": "How Trump has increased pressure on Cuba since ousting Maduro in Venezuela Reuters",
+  "image_url": null
+ },
+ {
+  "id": "9e4884162186f0d6",
+  "title": "IT Tech Packaging Inc (ITP.A) | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxZmNjR2RsOWVHbm9xZ3ZVX284dW9LMVNzYnBUUkllNVBSakFGQ1NNNzV4R3dFTmE1SklQOWxteUc2cmhVY1cwc2g1UXNaQWxmUl9iVkZyYkhEajUweFZPa2JNTW8yS2tmNTlGdA?oc=5",
+  "source": "Reuters India Tech",
+  "category": "trending",
+  "published_at": "2026-12-28T17:55:27Z",
+  "summary": "IT Tech Packaging Inc (ITP.A) | Stock Price & Latest News Reuters",
   "image_url": null
  },
  {
@@ -2020,16 +2950,6 @@
   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2b48/live/2ff4ded0-02e5-11f2-93fb-ad5532332e86.jpg"
  },
  {
-  "id": "c20f616217b96732",
-  "title": "Rubio says it is 'intolerable' for Cuba to have offensive weapons",
-  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKaHFGYWo2LVV1ZW9kaE9uMDF6T3pob0RFUzJpVmhtUUQzWTJZQkl0ejM4NlVYNWxBazhETjdUZmt2U1R2cGprSUgyVmF0eHF0a2g3ZGJLZl9PSUlPSjJlVURSUV94aVU?oc=5",
-  "source": "Reuters Chips",
-  "category": "trending",
-  "published_at": "2026-12-28T17:39:48Z",
-  "summary": "Rubio says it is 'intolerable' for Cuba to have offensive weapons Reuters",
-  "image_url": null
- },
- {
   "id": "96590d72d03df551",
   "title": "Early official tally confirms Students List candidate Saicic won Serbia presidency",
   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS0pkT2E2UENpRzBnelVqUTgxYVFtLXRQMWs4WDFTVXZIekc4RTNiNWwxT1NQTVJ6WlFuX1dEbTBZam9ELVhGdWRadDlaS1dYbXZuZkZMcHdCOVNzQjJtTGVyNmFrdzdFdTJsRkJPQnF2VGloRXZWOXRBQVRuZXdMMm9Dc1o2UzdCN1lDLWhjM1AxSjFSWVJyeEllYVpzLUlKLUE?oc=5",
@@ -2048,6 +2968,26 @@
   "published_at": "2026-12-28T17:38:40Z",
   "summary": "Petit Planet codes give you free currency like Sea Whistles and Lucasprouts. These are all the active Petit Planet codes and how to redeem them",
   "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/petit-planet-release-date-trailer-thumb.jpg"
+ },
+ {
+  "id": "82db5430bdecc172",
+  "title": "Oregon",
+  "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5KcnlkeDZHOFd1cUZ4d0Q0REFIUXNiZHNTejkwVUstQVBJRVdxd1NKaXM3a0l4TkUtbGlNWkk2cDUyZ00?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-12-28T17:37:37Z",
+  "summary": "Oregon AP News",
+  "image_url": null
+ },
+ {
+  "id": "ef3b240072d77c1a",
+  "title": "Entertainment Network (India) Ltd (ENIL.BO) | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9hczRSSkRhenFSaDU2TEVRQTB0LUJmNWx3OTVTcnJMX1F1NFRMVkNjV09nNThwcnAxa3ZRRGlkdS1vbUhjU3ppQUp0Smx4aXdFa0xhQko1eTFUeG9pa2FVeDVjZng2YjNRUHE5Y2d4MA?oc=5",
+  "source": "Reuters India Tech",
+  "category": "trending",
+  "published_at": "2026-12-28T17:35:26Z",
+  "summary": "Entertainment Network (India) Ltd (ENIL.BO) | Stock Price & Latest News Reuters",
+  "image_url": null
  },
  {
   "id": "f7792d8f654c1a4e",
@@ -2070,6 +3010,16 @@
   "image_url": null
  },
  {
+  "id": "009aa162dfa902ab",
+  "title": "TAO Synergies Inc (TAOX.O) | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE42V1hOWm5RSWxwM3FEenVzaU1MU1h5Yk1UX2FPcE9aVjdWMkN6bnJaeVlpbG5jYW5vV0tsZWN0di15MUJmaEVWR2F4T3B5R3JFN1FvSm1vWVBhN0l5b0xIeFNXUTlheHlMM0FqN3hR?oc=5",
+  "source": "Reuters India Tech",
+  "category": "trending",
+  "published_at": "2026-12-28T17:28:44Z",
+  "summary": "TAO Synergies Inc (TAOX.O) | Stock Price & Latest News Reuters",
+  "image_url": null
+ },
+ {
   "id": "7e685fa2717e86bc",
   "title": "PANL.SG Stock Analysis: Prediction, Earnings, Dividend",
   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5EdHFqd3JQTW9hLWVNSDlwTXpWUmlaUklIVmwxS0YzUnJBNThFaGNycHI4cmVZb19HLTh5a1Z3LVVoTm9jdmhsMkQ0VGZuTURXa2piWEs3NEpndmdpVzVuakE1Tlc0bmozOFZMQWxYYw?oc=5",
@@ -2080,6 +3030,16 @@
   "image_url": null
  },
  {
+  "id": "5e309cb582f7fc66",
+  "title": "India asks state-run banks to review cybersecurity preparedness after recent breaches",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYzU2ZGFaaVo4ZWlqaVN5eUN2OWZYNEx0TzBkRk9oVDdIQ2dSZnJEWnIxSzVua05xLWpqbGlQQzk2OGkybnhuQ2s5U1Riand3OF9oR045Z2x3dnlhM0hnQnJSTE5rNlN2aldiSnBfX1I1YmdqSFJLV1hqODNyclh5Q05qWk90b1ZUc294eVdNV0tyeml4QVBlNzl5NU55aERrczF5ZkpQTEEtbzVoN19lTFRVWEJmUmY1cXhMZmp3?oc=5",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
+  "published_at": "2026-12-28T17:27:45Z",
+  "summary": "India asks state-run banks to review cybersecurity preparedness after recent breaches Reuters",
+  "image_url": null
+ },
+ {
   "id": "de248d84c180d5cb",
   "title": "Several missing after apartment building collapses in Germany",
   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQTk1Qm9QUmgxdDA5QXVQZVVIVHkzdmQ3c0Q3cldRY2ZkNERhMHQtU3FjOVI1bWg0NkhPZHRMWVFXZ19WaVB6SENOX3I0bWRvVHR6bVZuV1poVTdqZE5yeHpxRENtVGZmZV9iRWl5QnNsNTF4SWtjd0RBaHQ1YUduTnlBWHVyTmk0YlFYYzNMejBPd2I0bEszX1lzNFVKM2VLU1paYWJLLWV2S3dfZ1o3TVJDXzVzQUstQnhJ?oc=5",
@@ -2087,6 +3047,16 @@
   "category": "tech-ai",
   "published_at": "2026-12-28T17:27:00Z",
   "summary": "Several missing after apartment building collapses in Germany AP News",
+  "image_url": null
+ },
+ {
+  "id": "c20f616217b96732",
+  "title": "Rubio says it is 'intolerable' for Cuba to have offensive weapons",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKaHFGYWo2LVV1ZW9kaE9uMDF6T3pob0RFUzJpVmhtUUQzWTJZQkl0ejM4NlVYNWxBazhETjdUZmt2U1R2cGprSUgyVmF0eHF0a2g3ZGJLZl9PSUlPSjJlVURSUV94aVU?oc=5",
+  "source": "Reuters Chips",
+  "category": "trending",
+  "published_at": "2026-12-28T17:26:00Z",
+  "summary": "Rubio says it is 'intolerable' for Cuba to have offensive weapons Reuters",
   "image_url": null
  },
  {
@@ -2110,6 +3080,16 @@
   "image_url": null
  },
  {
+  "id": "94fd8219d53d2502",
+  "title": "A guide to the (sometimes strange) health advice you may have seen in 2026",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbXp0MEotTzEzVDYwY0J1VWV3cENOejBWNkpFQUoxcklCaE1hV1cydlNndjE3Rk54RGJqbmR6RG01ajFEX2FlaGNDOEcxcnRRQ1dlQWlTODc1RVVtTjdXNW90TWZ4cGE2c093V0VEUkxpTlRnVF9EQ1lWR1FUQU9RYXo2U0s2bTZTbGptQ3ZFM1VxdjloeWJrM3JDQktoeGZCTTF4MmNWX0RvLWRST1RCbm1tVGhsNlpRbW5jSU9FMXlobms?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-12-28T17:24:00Z",
+  "summary": "A guide to the (sometimes strange) health advice you may have seen in 2026 AP News",
+  "image_url": null
+ },
+ {
   "id": "60f39ba471476eea",
   "title": "PlayStation Quietly Changes Privacy Policy, and Your Data Can Now Train AI",
   "url": "https://www.polygon.com/playstation-privacy-policy-ai-training-person-info/",
@@ -2127,6 +3107,16 @@
   "category": "trending",
   "published_at": "2026-12-28T17:19:57Z",
   "summary": "Breakingviews - COMMENTARY: Trump’s Cuba strike locks in a new era of danger Reuters",
+  "image_url": null
+ },
+ {
+  "id": "b44865133fd3511c",
+  "title": "Shenzhen JT Automation Equipment Co Ltd (300400.SZ) | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUaDVxQVB1N2JEOXdUOHpYeXpKQXdiaHhTd0tVSS13Z0ZSOEFYUnByNEtjcXdDT296N0p0WjNwSXowX0xvcjh4ZkU5STR6N05ENHA5MHU4OWIzdHZSMTd2S2dtRms3bUhOTDF1VThoNXdQUQ?oc=5",
+  "source": "Reuters India Tech",
+  "category": "trending",
+  "published_at": "2026-12-28T17:17:45Z",
+  "summary": "Shenzhen JT Automation Equipment Co Ltd (300400.SZ) | Stock Price & Latest News Reuters",
   "image_url": null
  },
  {
@@ -2170,16 +3160,6 @@
   "image_url": null
  },
  {
-  "id": "369490abaa10ea71",
-  "title": "US attack on Cuba divides Washington's allies",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWXFvV2d2dy1JbDQ2blNscnI2eDJROTJYbE41dGhRdFdGSkp0OWxUa3ZrQnRub0NSQUotalVwTGx6TVo2T1h4UTFGNWVBTVpDWHcwd0NKeHl3QWdBY2lVazJyTFhieWdkZkl5TndNdkZCem1jaDNUZDNsa05vcGVodGFRLTBkZ2xkMVN4dEo1V052eTg?oc=5",
-  "source": "Reuters Technology",
-  "category": "tech-ai",
-  "published_at": "2026-12-28T17:15:36Z",
-  "summary": "US attack on Cuba divides Washington's allies Reuters",
-  "image_url": null
- },
- {
   "id": "ba88e3d160239426",
   "title": "What we know so far about US strikes on Cuba",
   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWktidWwyWUhfU0ZING5zRGpfSDN1SmM5aDRVZmVhVFpzeUxUM3dMNVVlYTJHTWFsaElSa3ZzcWh2dHBPT1Y2dk5MWWkzUU9pWDBUeUhmeVM2ZFdTZU1CVG1OX1RzbE5VMWZkQ25FVlVNZ2ZIUmRURHB1enpZOVpydExkeUtnTmdkZXhZbmxLWQ?oc=5",
@@ -2193,7 +3173,7 @@
   "id": "533dd2ee8835d25e",
   "title": "Slovak PM Fico meets Putin in Kremlin, calls for more ceasefires in Ukraine",
   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdHl5djVkeGpkSG44ZjA5aE5pTDNEczBYd3ZORk1LZm1wZlppZy1OS090VUh1YmtPMmhNaXpvSEwyV0RzOU5VUXR0b2J3bldzejEzeENmUXc4ajJzclpYV200d01ocXdFYTdsa3BSWHFQQVJJa3ozTXFaLTFjWXlxTGpuM1J5a0pQOUJab2tXS2lxY1gzdGVlSGk2Rk9rRnJfcG5qNnNtVmFfdU9nalNYdmhfVnFrQXRK?oc=5",
-  "source": "Reuters Technology",
+  "source": "Reuters Media",
   "category": "tech-ai",
   "published_at": "2026-12-28T17:11:21Z",
   "summary": "Slovak PM Fico meets Putin in Kremlin, calls for more ceasefires in Ukraine Reuters",
@@ -2260,6 +3240,16 @@
   "image_url": null
  },
  {
+  "id": "2064ec140bc48003",
+  "title": "8156.HS - | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOVWQ4ZDBSN3ZzLV9wa2Y1YmdOb0FmUWhUZ3pUTlNRdUtSVlZJTkU0d2lIdG80TVBKblE3dWF4Ykp6YWJmcF9Fb1ZINVM5MWREcDRfYVdFbV9Wa0RWWDQ2UVM0NXpOcmxjbjFacHdYaw?oc=5",
+  "source": "Reuters India Tech",
+  "category": "trending",
+  "published_at": "2026-12-28T16:58:19Z",
+  "summary": "8156.HS - | Stock Price & Latest News Reuters",
+  "image_url": null
+ },
+ {
   "id": "619599d9efb838bc",
   "title": "Start small, grow on evidence: how India's food entrepreneurs are building differently",
   "url": "https://yourstory.com/2026/12/food-entrepreneurs-india-deliciae-caterspoint-cloud-kitchen-delivery-data",
@@ -2283,7 +3273,7 @@
   "id": "e77dfacae96fd28e",
   "title": "South Africa take 385-run lead over England after Bedingham's 182",
   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU1luNFJ5dzZpOXY1aDY5aXlvbG5MNFFPeWRteDdRaVVsc09YS2VscnhsMUFoc3lpdGVfMkV1ZGlJeVBmQm5WVUZJTWRXTXRtVEZnU19WWEpGNUktMVp6Z09jRDFQQzRKdlpMSGRiYk5xaUIyZ3VtTjFQbG9maVJ3MjcwbkFLYW5jU25INWg4djlpTENZUlNjbVJndVpqWk12VWc4bG04ODU?oc=5",
-  "source": "Reuters Business",
+  "source": "Reuters India Tech",
   "category": "trending",
   "published_at": "2026-12-28T16:52:18Z",
   "summary": "South Africa take 385-run lead over England after Bedingham's 182 Reuters",
@@ -2300,6 +3290,16 @@
   "image_url": null
  },
  {
+  "id": "f6c9f6088ba63532",
+  "title": "Colorado",
+  "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE55NzRWcFFacl9yS3lkM2R2SjRkYlZqa2E1QUYzOGdQU0V5US1OdlA5c1U3RmZyM0kzOGswNkVzNjhCem9OX1E?oc=5",
+  "source": "AP Top Stories",
+  "category": "trending",
+  "published_at": "2026-12-28T16:48:44Z",
+  "summary": "Colorado AP News",
+  "image_url": null
+ },
+ {
   "id": "99b8e5c8bff9add9",
   "title": "US-based Virtus secures $475 million financing for Congo copper, cobalt mines",
   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY24xdjMxeDBvaDBFMmV3WGw5NkM0QklmM3JvbUZ4Z0FmXzR1UHNxTHJCNWUwUVlON0kxcHlkbHcxODdSelBhem5sYXRVLTZ0M19BT0RWY09jWjdfSHk5Qkw5RF93RzRCdzJLcXhaWU9nQUF2YjRBOUsyU2J5T3B2ZWhWLU04aklaOU1wbXZld1lOR0t1SUNpczVWOWRTdlJlYjB4cHU2SGFpaVVMQ015aTV6M3RpMVdobnJ3Uw?oc=5",
@@ -2310,11 +3310,21 @@
   "image_url": null
  },
  {
+  "id": "55487b248c20e69b",
+  "title": "A history of US-Cuba tensions from revolution to Trump’s energy blockade",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOHR0V1Bual9Td2FQTDJ5REJrU05uZjhSRUgzejdDNEZUVzVweHdDaEtWZVJsUVhPbTVjOFp6WGdLZjNBSWpuWFdtRFpON3ZBVkktUTFMalgxaU5IMUtkc2IxNk5qaFQ5dzdFRFBUaXZoM2lZeG9EcHJrYmd6MFAwTEF0ckc3eHpuZ0J3SWtsTnVaaWZRN05CX1pSX1Y?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-12-28T16:48:00Z",
+  "summary": "A history of US-Cuba tensions from revolution to Trump’s energy blockade AP News",
+  "image_url": null
+ },
+ {
   "id": "4278026a696348e6",
   "title": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",
   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZC10RXJ3TWtUNjg3MG5SSnh4NFBidVM0QWNhSHJGWDFhRm04QmtpQmVoVXZzcTF3MUZMQjc5WU5VcHZkdEJocUc2a2VveGF4eEdMcWNmS1ZWVzBpeW1yY0FOU3pQVUxFVmQwcDNFel9NRmE2bU85a0lSNXYtWk1hLW1ZS3NuX3lJcVczM3pXaHRKU2duc2lvcncwVWxyTTVUcWhkQnEwaDU4NlBPZjItSEFmRWpaVGNOMjVUOEptR3JINVV5NVlF?oc=5",
-  "source": "Reuters Technology",
-  "category": "tech-ai",
+  "source": "Reuters Business",
+  "category": "trending",
   "published_at": "2026-12-28T16:47:57Z",
   "summary": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says Reuters",
   "image_url": null
@@ -2440,6 +3450,16 @@
   "image_url": null
  },
  {
+  "id": "be47e3a5b2598749",
+  "title": "Virginia",
+  "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1ZNE91SFYwcWcwVDY0TE1rckpKNXZPX09IX3pjOExGQnNwX21CNG1Nd3JxWnV4VWREZzNUSWtHaTdNdjAyQnc?oc=5",
+  "source": "AP Top Stories",
+  "category": "trending",
+  "published_at": "2026-12-28T16:07:33Z",
+  "summary": "Virginia AP News",
+  "image_url": null
+ },
+ {
   "id": "8d3721c87d501fa9",
   "title": "Brilliant Bedingham leaves England needing history",
   "url": "https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o?at_medium=RSS&at_campaign=rss",
@@ -2463,7 +3483,7 @@
   "id": "0c8c6cedfe6ae77c",
   "title": "President Kiir launches campaign in South Sudan's first national election",
   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSFY5Ymo3VmlOUGFoSGFWdEs5ekowVnQ4VjVBMWdSd0tacm1Sa1E5Z2ZyRGNNYzQ5cXdueEd6cFdmTlNSdFpOR1hfNmVkQjUxOHItaUlpUU9GWFFqUE5CWG5sbVo3QXJzdEllQmxLMkV4M3dVZ1UzSW1qZGdYcFZkeXdCc2N3UXdvaFZkYUlsaEZEdE1yV2hTWkt6WVR3S1R3NXNpUDYtbWFKNGpxV1FHWllnMDZ2c01acmhEOHlfaF9iVEVCVERR?oc=5",
-  "source": "Reuters Technology",
+  "source": "Reuters Media",
   "category": "tech-ai",
   "published_at": "2026-12-28T16:03:43Z",
   "summary": "President Kiir launches campaign in South Sudan's first national election Reuters",
@@ -2520,6 +3540,16 @@
   "image_url": null
  },
  {
+  "id": "230a3be572d10a30",
+  "title": "Illinois",
+  "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE51N1ZxZXlfd1NxZlZtRGI1LXBtd2dOUmQwY29icXRoVjZiWDNqdHFxcDRGcTd1SDh1VTlRaFZhZ2N5cnI1RkE?oc=5",
+  "source": "AP Top Stories",
+  "category": "trending",
+  "published_at": "2026-12-28T15:58:40Z",
+  "summary": "Illinois AP News",
+  "image_url": null
+ },
+ {
   "id": "16f692d64235f705",
   "title": "Seagate apologizes for destroying YouTuber’s $1,000 Cyberpunk SSD but he’s still calling them out",
   "url": "https://www.dexerto.com/youtube/seagate-apologizes-for-destroying-youtubers-1000-cyberpunk-ssd-but-hes-still-calling-them-out-3439721/",
@@ -2547,6 +3577,16 @@
   "category": "trending",
   "published_at": "2026-12-28T15:53:31Z",
   "summary": "Reuters",
+  "image_url": null
+ },
+ {
+  "id": "356fdc2cbbfca462",
+  "title": "Ivory Coast's trade body calls for ministry hearing over dispute with cocoa regulator",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRlNRNy16dm5MekY0NUQyV3U1dnJBMktqLXFPeFp0TVZOUFVZbzAxMl9UalViV2VfNjdmOU91T1VjRjZmTUxWMFBsRkRZS3VyTkRkOGU4cEJpcnRRU0FWelR2cGltUnQzbmpZWFBNaks0eDl5ZTJ2dHFBNXYyVlphdTEzZ1I0SDVXMnRLT1NibjdQd1QyNWFwUlN0OHp6cFJEUUdEQ3RpaEhiZFpFUHRUT2czY0xEdXo0WVE3SU1qRHNIVGRDbVJGVA?oc=5",
+  "source": "Reuters World",
+  "category": "trending",
+  "published_at": "2026-12-28T15:51:43Z",
+  "summary": "Ivory Coast's trade body calls for ministry hearing over dispute with cocoa regulator Reuters",
   "image_url": null
  },
  {
@@ -2640,6 +3680,16 @@
   "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/28/stbalke-ronaldo.jpg?width=1080&quality=75&format=auto"
  },
  {
+  "id": "e7f1d2736ca8758d",
+  "title": "The Latest in Film Reviews",
+  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE02TGdNeDJhcm4yWGFKN2NDS2xRN0VUOWJkRXJkVlVmY0tWaWNqN3dLdzltZUJFNlZNUDROeklNM1JqeEN1eC1kY0gzbw?oc=5",
+  "source": "AP Top Stories",
+  "category": "trending",
+  "published_at": "2026-12-28T15:27:08Z",
+  "summary": "The Latest in Film Reviews AP News",
+  "image_url": null
+ },
+ {
   "id": "af1e912d235b0b4f",
   "title": "Indie dev fights AI clones by putting game on Roblox before Steam",
   "url": "https://www.dexerto.com/gaming/indie-dev-fights-ai-clones-by-putting-game-on-roblox-before-steam-3439616/",
@@ -2708,6 +3758,16 @@
   "published_at": "2026-12-28T15:12:19Z",
   "summary": "McDonald’s and Burger King saw a massive surge in customers after adding collectible socks and beanies to their holiday meals.",
   "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/28/snoopy-burger-king-mcdonalds-home-alone.jpg?width=1080&quality=75&format=auto"
+ },
+ {
+  "id": "40460d961d01e170",
+  "title": "Freeze the fruit for a bold and celebratory Champagne punch",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTHd6dmZSTFcyYkVnbEI3Q3FwZFNGUzRjMzlfN0JjbFE1ZUY5VUNVUnVRaTQzTGtlZ0VxdDNGeDFEeEFGVDFKWm5pdEdjM3FtclNieDI1WXIzb0NDUHVGRy00RUVVZ1otZ0MxUVBDUEhTZDVBdUVqS3djN0stTkFSQlh6WF9vTUoxTHVfTTlVQnVhX0JCRlVnbS1jZzFSRmpVU3c?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-12-28T15:12:00Z",
+  "summary": "Freeze the fruit for a bold and celebratory Champagne punch AP News",
+  "image_url": null
  },
  {
   "id": "d08178306b5ddd17",
@@ -2840,6 +3900,16 @@
   "image_url": null
  },
  {
+  "id": "44ba60124c7d9469",
+  "title": "Maryland",
+  "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBZRGdzVEt5MGozbEdfX3ZFZ0dObnBUQmctdWtPeDB1dGhaUkhOeTBkQ2FlbktvTk5zN1JxWWNuTk9ydUp3NHc?oc=5",
+  "source": "AP Top Stories",
+  "category": "trending",
+  "published_at": "2026-12-28T14:53:51Z",
+  "summary": "Maryland AP News",
+  "image_url": null
+ },
+ {
   "id": "423bfc485cbed608",
   "title": "CM Naidu unveils AI Living Labs to boost tech skills, innovation in Andhra",
   "url": "https://www.livemint.com/technology/cm-naidu-unveils-ai-living-labs-to-boost-tech-skills-innovation-in-andhra-11798469607731.html",
@@ -2848,6 +3918,16 @@
   "published_at": "2026-12-28T14:53:27Z",
   "summary": "CM Naidu unveils AI Living Labs to boost tech skills, innovation in Andhra",
   "image_url": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech1_1734536428801_1734536438047.jpg"
+ },
+ {
+  "id": "0ae4f7d9d7e28d69",
+  "title": "NextPlat Corp (NXPL.O) | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CaUZ0N2dNQ29ZSmVuLXFfbTFqOF96U0czMU1IZnM2amZKcGhvTU50WnhVVzJRcjI2Sy14WTA0OUw1bzBJRWZTMVhzbldCYTBDOEpzTFdXNUJHb1R2d2dVakZGTVdyQkxFTlNLQmd3?oc=5",
+  "source": "Reuters India Tech",
+  "category": "trending",
+  "published_at": "2026-12-28T14:52:11Z",
+  "summary": "NextPlat Corp (NXPL.O) | Stock Price & Latest News Reuters",
+  "image_url": null
  },
  {
   "id": "9258a833ab662ffb",
@@ -2887,16 +3967,6 @@
   "category": "trending",
   "published_at": "2026-12-28T14:34:51Z",
   "summary": "Several killed in Bangladesh in violent dispersal of Hasina supporters Reuters",
-  "image_url": null
- },
- {
-  "id": "abe61b84ae67d32f",
-  "title": "Weather, Hurricanes and Storms | Latest News & Updates",
-  "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5GMXV4dG1uemVFQU4tR1liSktIVXRORUNuQkRUbnl1TTZGdmJqaUpMYlVHMmxad1otUDhrU0RmRURzWWxY?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
-  "published_at": "2026-12-28T14:34:50Z",
-  "summary": "Weather, Hurricanes and Storms | Latest News & Updates AP News",
   "image_url": null
  },
  {
@@ -3080,10 +4150,20 @@
   "image_url": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/meta-CSAM-featured-1.png"
  },
  {
+  "id": "b7b6b2f1b104fa04",
+  "title": "Contec Medical Systems Co Ltd (300869.SZ) | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9kT3JzenR3RjFPQjh0S1hQOGkybEt4d2pmWE4zTWNSVWNEZi1LRHNGUGxJOUlCd1F1TWJEZmpIekZJN3ZEdm8xNG1PSTM5WThkdVdnclgyQlpNbzZoQ3I3eGRlSUxNU0N0d0xPcERpd2JPUQ?oc=5",
+  "source": "Reuters India Tech",
+  "category": "trending",
+  "published_at": "2026-12-28T14:18:29Z",
+  "summary": "Contec Medical Systems Co Ltd (300869.SZ) | Stock Price & Latest News Reuters",
+  "image_url": null
+ },
+ {
   "id": "1f0ba247f236055e",
   "title": "Malaysia's government to stay after king intervenes to quell political turmoil",
   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdmhhNExnY2NxUlJtNmEyczBvSHBWLUxCU2JRYkRncWtxV3d2Z0JPSGVLekREWkZJQWVfVWZrSWNNeGp2ZUFuV0JaUmJWTHhIOHNnYXJCTWYybTZkbWJOSnB3dFRBOGlVMVpnMTdrb3NVWlM3UXhKX0VEMU5Oak50c203bW51WmpuQ0xWbDhLeDZvd3VyUjB1NkVRVmJQejg5T3NZaA?oc=5",
-  "source": "Reuters Media",
+  "source": "Reuters Technology",
   "category": "tech-ai",
   "published_at": "2026-12-28T14:18:14Z",
   "summary": "Malaysia's government to stay after king intervenes to quell political turmoil Reuters",
@@ -3107,16 +4187,6 @@
   "category": "tech-ai",
   "published_at": "2026-12-28T14:17:00Z",
   "summary": "Japan’s education minister resigns over fundraising scandal in blow to Takaichi AP News",
-  "image_url": null
- },
- {
-  "id": "d17fb8af45bfdca9",
-  "title": "NHL Scores, News & Stats | Latest NHL News",
-  "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE95bFRBdmVKUk5rWWVXSkN6WVgzRzA2S3RDQ1o3eDYxWFBISC1MSXdadkNXMy1LdU5yTEYtbDZ4SQ?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
-  "published_at": "2026-12-28T14:16:52Z",
-  "summary": "NHL Scores, News & Stats | Latest NHL News AP News",
   "image_url": null
  },
  {
@@ -3203,7 +4273,7 @@
   "id": "0a718084ae2c7554",
   "title": "South Africa pick full-strength squad for England ODIs",
   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS01OLVhnWmllYUoxWUZkSUs3X2JUT3dCVGxnWnpDcWlwY3FYcGwxUzdyc3RQdW5vcE4yZE1oYlZGRFF4TjBfS1NnTldnSWNDZGVmRHdwdmtHZTVzR0xuUEUydGtCZjhQSmxkMlk0amNwZThvMVNDNDVMa21qVkhsb2hMTWlCbWtRcTNxSjRIYy1KLUIwOXpfbXFmTXFpSERieGVB?oc=5",
-  "source": "Reuters India Tech",
+  "source": "Reuters World",
   "category": "trending",
   "published_at": "2026-12-28T14:00:33Z",
   "summary": "South Africa pick full-strength squad for England ODIs Reuters",
@@ -3410,6 +4480,16 @@
   "image_url": null
  },
  {
+  "id": "dee30ec32c3b4fa7",
+  "title": "Ceres Power Holdings PLC (CFJA.D) | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xTFJpTW5qalNOVGxUc2QwVHAyRVpYX1V5MkJ4dktwd1ZiQlpOeGlOMEJfTmtFNG9ZTUttb0ktVjRrU2Q2ZndpQ2RtR1RLN1lwTEJ2NWRpR3kwYUJJcjhFb0NFYkVrRjZXS1JUUHZR?oc=5",
+  "source": "Reuters India Tech",
+  "category": "trending",
+  "published_at": "2026-12-28T13:15:23Z",
+  "summary": "Ceres Power Holdings PLC (CFJA.D) | Stock Price & Latest News Reuters",
+  "image_url": null
+ },
+ {
   "id": "73272e0217a4ef54",
   "title": "رئيسة وزراء بنجلادش المخلوعة تفشل في العودة عبر الحدود مع الهند",
   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53ajhDdFE2NnlBRVJsTzhGR0NZcHRPTGNkaGw4b0pvcDVQZEIwYVdGcjJnODY4djdRTVpSV1dfT1c1Y3RfdlZyNF9fZ3N5LVpsMTQ5NFlJQkpIcDFzajVpR0lLN2pVTUU?oc=5",
@@ -3427,16 +4507,6 @@
   "category": "trending",
   "published_at": "2026-12-28T13:13:46Z",
   "summary": "مقتل شخص وإصابة 4 إثر انهيار مبنى سكني غرب ألماني Reuters",
-  "image_url": null
- },
- {
-  "id": "be47e3a5b2598749",
-  "title": "Virginia",
-  "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1ZNE91SFYwcWcwVDY0TE1rckpKNXZPX09IX3pjOExGQnNwX21CNG1Nd3JxWnV4VWREZzNUSWtHaTdNdjAyQnc?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
-  "published_at": "2026-12-28T13:08:25Z",
-  "summary": "Virginia AP News",
   "image_url": null
  },
  {
@@ -3497,6 +4567,16 @@
   "category": "tech-ai",
   "published_at": "2026-12-28T13:00:00Z",
   "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]",
+  "image_url": null
+ },
+ {
+  "id": "fee902167a8781d1",
+  "title": "Oragenics Inc (OGEN.K) | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4wMW9jN3VvbnVGdFNrcmJPdnFzYW1uQWhMbWVTOXFMdFlSb2FURXBaVGp1RVdoQlF4U25jSTJnTEZxZGlWOEtVN2hPMnpNT3J1VEZyQkF1bHQweWZncjhWX2p2SlpjWERKNl9BLW53?oc=5",
+  "source": "Reuters India Tech",
+  "category": "trending",
+  "published_at": "2026-12-28T12:55:20Z",
+  "summary": "Oragenics Inc (OGEN.K) | Stock Price & Latest News Reuters",
   "image_url": null
  },
  {
@@ -3578,16 +4658,6 @@
   "published_at": "2026-12-28T12:37:41Z",
   "summary": "Steamletter is a free Android app that alerts you when Steam, Epic, and GOG games go free to keep, with no accounts, no ads, and nothing claimed automatically.",
   "image_url": "https://cdn.mos.cms.futurecdn.net/t4svBgQ4EgZvfFEzpnTcnV-1920-80.jpg"
- },
- {
-  "id": "f6c9f6088ba63532",
-  "title": "Colorado",
-  "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE55NzRWcFFacl9yS3lkM2R2SjRkYlZqa2E1QUYzOGdQU0V5US1OdlA5c1U3RmZyM0kzOGswNkVzNjhCem9OX1E?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
-  "published_at": "2026-12-28T12:33:31Z",
-  "summary": "Colorado AP News",
-  "image_url": null
  },
  {
   "id": "85cf0b2753b06cce",
@@ -3687,16 +4757,6 @@
   "category": "trending",
   "published_at": "2026-12-28T12:09:50Z",
   "summary": "The 29.69-hectare zone in Doddaballapura will support Lam Research India’s planned production of high-purity silicon components used in semiconductor manufacturing equipment.",
-  "image_url": null
- },
- {
-  "id": "44ba60124c7d9469",
-  "title": "Maryland",
-  "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBZRGdzVEt5MGozbEdfX3ZFZ0dObnBUQmctdWtPeDB1dGhaUkhOeTBkQ2FlbktvTk5zN1JxWWNuTk9ydUp3NHc?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
-  "published_at": "2026-12-28T12:08:49Z",
-  "summary": "Maryland AP News",
   "image_url": null
  },
  {
@@ -3840,13 +4900,13 @@
   "image_url": null
  },
  {
-  "id": "230a3be572d10a30",
-  "title": "Illinois",
-  "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE51N1ZxZXlfd1NxZlZtRGI1LXBtd2dOUmQwY29icXRoVjZiWDNqdHFxcDRGcTd1SDh1VTlRaFZhZ2N5cnI1RkE?oc=5",
+  "id": "dfe2089002f08657",
+  "title": "Asia Pacific",
+  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1hYnJISVNvSkVKTlRfbE9YUFJGSWpTUmxIci1JaFBwSVpRVVdLZ091bWVBUld0VENhWDV4cXBVdFllSjI4YkgxWmFKVQ?oc=5",
   "source": "AP Top Stories",
   "category": "trending",
-  "published_at": "2026-12-28T11:48:38Z",
-  "summary": "Illinois AP News",
+  "published_at": "2026-12-28T11:49:28Z",
+  "summary": "Asia Pacific AP News",
   "image_url": null
  },
  {
@@ -3880,16 +4940,6 @@
   "image_url": null
  },
  {
-  "id": "82db5430bdecc172",
-  "title": "Oregon",
-  "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5KcnlkeDZHOFd1cUZ4d0Q0REFIUXNiZHNTejkwVUstQVBJRVdxd1NKaXM3a0l4TkUtbGlNWkk2cDUyZ00?oc=5",
-  "source": "AP Technology",
-  "category": "tech-ai",
-  "published_at": "2026-12-28T11:38:38Z",
-  "summary": "Oregon AP News",
-  "image_url": null
- },
- {
   "id": "093e964b5548f2dd",
   "title": "'Libertad!': Cheers in Miami's Little Havana after US strikes in Cuba",
   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2M2w4Tk5jZWZKb2VtQTBjSTkwTVF1YzEySkVkUVhNaWtvcUQ1VEFYaHhZZExpZF8xY3pibjRCNURmc0hlb2dEZXE0RFFLTXV2ZkhRbGhmSkVldm43SkxpdVVNY280UmM?oc=5",
@@ -3913,7 +4963,7 @@
   "id": "00693d5ef24ecd78",
   "title": "'Imagine losing everything': Severe floods, landslides hit South America",
   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IQkx6eE1mQmQ3bjZxVWcyTFZoTXhMWndhVG93Q3pjNTZ2WFk0WnB1WHBVbVdKVmVrc3RqYzc4NXEzcWgteU9PTXQwZGJLVXNZemNqbG0tTHdsbEFY?oc=5",
-  "source": "Reuters Chips",
+  "source": "Reuters India Tech",
   "category": "trending",
   "published_at": "2026-12-28T11:30:36Z",
   "summary": "'Imagine losing everything': Severe floods, landslides hit South America Reuters",
@@ -4010,6 +5060,16 @@
   "image_url": null
  },
  {
+  "id": "de3a893242e72500",
+  "title": "One Extraordinary Photo: Enduring Traditions",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZzYza2d0S3k1UzRPM3J3amF2LUdOTWdWcm1QQTBTM204LXAyczVlZWtHZUEwams0TkpZeUF0U1FjdGt6X3Q1SEhYQWZjcVVyN1BqbWU2Qm56QmdjR1RLQXUzZ3hZZUoyVEM1S3M0akhOTFNKeVZmS0hNLUFBSkN1c0gzZFA?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-12-28T11:03:00Z",
+  "summary": "One Extraordinary Photo: Enduring Traditions AP News",
+  "image_url": null
+ },
+ {
   "id": "6cb197602be078eb",
   "title": "FM Nirmala Sitharaman warns of growing digital loan fraud, says AI and darknet are making it harder for govt to contain",
   "url": "https://www.livemint.com/technology/fm-nirmala-sitharaman-warns-of-growing-digital-loan-fraud-says-ai-and-darknet-are-making-it-harder-for-govt-to-contain-11798451843924.html",
@@ -4103,7 +5163,7 @@
   "id": "c746b35727d3316a",
   "title": "Russia's Rosatom begins start-up of Turkey's Akkuyu nuclear plant",
   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdmdKRk51RWI4NmRHbWxlMDB3X2VsazB0cU5tUXdHYVdzcnNKWnM2dml3NHZkWG9PRzJ3WnY3cm5DOU8yVXRReXY2WXBFSDEydExZNVFSYVJ1dDZhTnJtYjF4TGVlRG9Zc3Bkb0pUWTQ2VENrZnRMN05RRi1HVG52TkZ2TDRfSUFZbGVZU0tReV9jb1c3U2IwRVR4M1FrOHNhNnJfSS1QenFmd19iTmFZS2dn?oc=5",
-  "source": "Reuters Media",
+  "source": "Reuters Technology",
   "category": "tech-ai",
   "published_at": "2026-12-28T10:55:43Z",
   "summary": "Russia's Rosatom begins start-up of Turkey's Akkuyu nuclear plant Reuters",
@@ -4150,6 +5210,16 @@
   "image_url": "https://www.livemint.com/lm-img/img/2026/12/28/1600x900/logo/zen1_1798452079365_kLyz_1798452091149_f5Lj_7e629c0a-bd5d-4b18-95f7-ef00a4f35f47_nspH.png"
  },
  {
+  "id": "c93e4f3ffd632b07",
+  "title": "Shemaroo Entertainment Ltd (SHEM.BO) | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjdlE1VEtqanZKWDI2Vnl5aG1xQzBUT1hHaDk1MlZ5Tk0zdi1PaE1kUldVc2dReUFtTnNtMkw0VVBVYzFNRy1IWGk3NWFadGpnVWQ2UU5RdnlBV2N3UkZWRE5pWHdmak40cmJiYThhQQ?oc=5",
+  "source": "Reuters India Tech",
+  "category": "trending",
+  "published_at": "2026-12-28T10:45:26Z",
+  "summary": "Shemaroo Entertainment Ltd (SHEM.BO) | Stock Price & Latest News Reuters",
+  "image_url": null
+ },
+ {
   "id": "03511da7900e2538",
   "title": "US court temporarily blocks border wall opposed by Native Americans",
   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSDhQaWU1TkJOSTVIc2NrYTJkbHMxRnhFeF9rbmFxUk14ajA2dVV1Uzc0ZGZhdjBENllxMWxMNnN0a1VfQzhvNVotUFI0R0IwNUxJbWRleFBSUGhiakxrY19IRzlOSmk5MmVnTjlSUldDTkRWYmNkUGJCQkRXejZBYVJMeWwyZzZYSk9SeUc0cWhjclhManVCTlpOSGpycWI4TndlS0huZUtrMHZBUHFVOUVRQWVpVGMyQTdIUA?oc=5",
@@ -4180,6 +5250,16 @@
   "image_url": null
  },
  {
+  "id": "eb596d539b12e8ee",
+  "title": "Wuhan Changjin Photonics Technology Co Ltd (688635.SS) | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rM0VXcjZDaUttUVNVUnZyczYtTE9vZ3owZWljaDNSeEZIeXdHYldIbjhleER1c21QdThUUTRDcDRQOXBPeThQb1VaUTFGekRESUVEWG9MX29KUlhBeS01WXlJY3dyeXgzR0FLVDRTTC1uQQ?oc=5",
+  "source": "Reuters India Tech",
+  "category": "trending",
+  "published_at": "2026-12-28T10:35:29Z",
+  "summary": "Wuhan Changjin Photonics Technology Co Ltd (688635.SS) | Stock Price & Latest News Reuters",
+  "image_url": null
+ },
+ {
   "id": "ef618f4bc15d5ba2",
   "title": "Global equity funds draw largest weekly inflow in five weeks",
   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQM2pqVDVsY2VxMXFXN2stOG0yTWlPcF9hT3pDQWQ5aGdDM2QtLXBBU0R1T0xmRlFrSjFoODRJX3hSdGhIT1htQUZpWXhRZS1Qd0d3a2IwX3lBWE96UGYyaUZWdGFBS3h6SEJzc1pKVFZuZGxPN3I4Z0pQUlYxRmhleW9R?oc=5",
@@ -4191,12 +5271,12 @@
  },
  {
   "id": "a1b34ca2470aa6fa",
-  "title": "Putin hosts Slovakian prime minister Fico, a rare visit to Moscow by an EU leader",
+  "title": "Putin hosts Slovakian Prime Minister Fico, a rare visit to Moscow by an EU leader",
   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPblRSUkFQSmxVYXBPOW0wb0dKRTR4Um53V1VuODVaemQzeTFXQTNjZThla01IRG11VW9mNDNPbnc1RnlwRElMZUxSTW5jMUJnYy10c1ZmRW0tczdnTHhQNnpNOUJ4VGVSQ3BqUnhVWTV5a2VOT2VYVUpNX0RiNHZQa3FER3BCMmpLdlpmWmhMTTc5MzFZX1hnM0NQRnpEbTA?oc=5",
   "source": "AP Technology",
   "category": "tech-ai",
   "published_at": "2026-12-28T10:29:00Z",
-  "summary": "Putin hosts Slovakian prime minister Fico, a rare visit to Moscow by an EU leader AP News",
+  "summary": "Putin hosts Slovakian Prime Minister Fico, a rare visit to Moscow by an EU leader AP News",
   "image_url": null
  },
  {
@@ -4313,7 +5393,7 @@
   "id": "56f9b105c6c07851",
   "title": "Upbeat dollar drags rupee to one-month low, forward premiums slide",
   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNemh3akRGSkUwdmFWZVhkQ3BCTGFJUEtpWDk2NFI3MDVETzFTV3dNU3lxdEhzWTBkLVQ2dGtxZEdmYTRwalBqeUJIQ0V3Zl85XzRQZFp3T0h3TmhQT2t2QndNOHU1Z2V1R3dxQmdmc2FVQ25XMS1BdE9KT0R4UXpQLXp1WGYyc3V2clVTb2VIRVNXNGo5bmUtcjNlc2J3cXM?oc=5",
-  "source": "Reuters Technology",
+  "source": "Reuters Media",
   "category": "tech-ai",
   "published_at": "2026-12-28T10:06:34Z",
   "summary": "Upbeat dollar drags rupee to one-month low, forward premiums slide Reuters",
@@ -4400,6 +5480,16 @@
   "image_url": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech4_1734536476058_1734536482186.png"
  },
  {
+  "id": "d25211b7ee89d09b",
+  "title": "International News",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hY3Z3M0ZYa3B2eWVoUHVxc2hEcWs3Z3huTXpmdDhSLVozTmp6Q3l0NDhZX0o4b3QzQmtJb0NVQzI1U3ZKVTVKRUJDbjE3RVFmcHpxVA?oc=5",
+  "source": "AP Top Stories",
+  "category": "trending",
+  "published_at": "2026-12-28T09:49:55Z",
+  "summary": "International News AP News",
+  "image_url": null
+ },
+ {
   "id": "42c712c787cd576e",
   "title": "South Africa",
   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5kRnlWYklYeFVXajY1dlVtV0tFQnJ4VzFrQjgyNUxBdzl1UEkzdDFPUVFsWTNCaDhwYk00MVlLSEk2QVg1LWtJWkJicw?oc=5",
@@ -4423,7 +5513,7 @@
   "id": "d2b06b384f1e39a8",
   "title": "Iran says Iraq capable of resolving tensions with armed factions",
   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVXo3RnJhOE1PenBxU0pkaUk0MmUxNEhQU0h2Qi1sSTRHWVRXRm82czFvaGh0SWJReDM4VUcwbkpGMFRHODFxbFlGWFJBU1Q2ME5IUVBlQ0tqUkZzZXR5clBJUl9Xb0YyZzREZXVBY1JReDVvMHlRVTdNaUttYmZ3cFV2SXZRck5NOEZZWWFkWnR6bjBuQnByVkNWem1WNUV3QTRsQ054MzJ4RFhKNVh6T3NaOWZZZw?oc=5",
-  "source": "Reuters India Tech",
+  "source": "Reuters World",
   "category": "trending",
   "published_at": "2026-12-28T09:43:49Z",
   "summary": "Iran says Iraq capable of resolving tensions with armed factions Reuters",
@@ -4483,8 +5573,8 @@
   "id": "3fcba2ece9b378e3",
   "title": "Berry leads Lamar against Boise State after 25-point performance",
   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNnMyYkJXdUVKUkIyRjk1bGhCaHlNMHFxblhIaVB6aDNZdGJ3MnpCZXhpNUhlMTFudllnQ013M2FNUFBsdWl6NTZQSkNmOFlQSU1GQU85UXh4R3NPUjhBTVU2dGFONlRQZG1FbVFjLUVLcGhRZzZmdVRCeU00ZFpqWXlaUjNPQTVlWTZmczJCalpraWtxdDZIWlVRLV9oZldkOC1UU191S0RwRXlDMXp5blZvYnlaTkdiN0g3alA3Nnh1cVU5N3lneXFQLUxZX3lEcXQ4?oc=5",
-  "source": "AP Business",
-  "category": "trending",
+  "source": "AP Technology",
+  "category": "tech-ai",
   "published_at": "2026-12-28T09:42:00Z",
   "summary": "Berry leads Lamar against Boise State after 25-point performance AP News",
   "image_url": null
@@ -4660,6 +5750,16 @@
   "image_url": null
  },
  {
+  "id": "2565e04cbe2b9ac9",
+  "title": "Arkansas hosts Posey and UT Rio Grande Valley",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWk1hWXJIZGxkR0R3UkZJY2tzVzNhbS1hNC1iTDFPZGQ2aFc2RHdzQ0tBemhuZEp1VXNnU0k1bmpFdnI4QWJCakE5NWR0em90ZzFTOVI5NURnY2cxeWthVVJyU3hrbHBiUDFCdDllVk1fTkZDNWFxY0NIa0EwTHROeTBtcnBZOTV3WGJSVGZCZU5aV1F4LW1uOHlmekhXcjhkemMtem84cXI5dlpmS2VJb0I3dzRjSzRveEE5MmNBXzE2QTNpNVp1Z1hQMnZLb3paRkZXU19iSEx6dw?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-12-28T09:42:00Z",
+  "summary": "Arkansas hosts Posey and UT Rio Grande Valley AP News",
+  "image_url": null
+ },
+ {
   "id": "644ae848de662e3e",
   "title": "Italy set to approve Ukraine aid decree, may hold off military supplies",
   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNa1N4WWNuMjg1QmJ2UGtfMGUwYWpYcTd5aGtzWjFDSnZQRml0OVhXMGVlbDV5czlEb1l1Ykw5ZUYyRDYtT3puS1JHc21jbjRtd2J1d3FWcm4wOHFSclE0TUxjNlItVWFFLUxXM01ENUduU1I3UEp4RUZtd2Z3WFg0YWNVdzdGNmVwUk1IMXdSVjFwU05PTVZvTWQ0M3FrWXEwMGNjdGlwUTZkaFhmQ1E?oc=5",
@@ -4700,16 +5800,6 @@
   "image_url": null
  },
  {
-  "id": "71590ce3ea7fc40d",
-  "title": "Australia News | Latest News in Australia",
-  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA2Z1ZJQUp6cVJsZ2pvbzUtTVYya1pwb2JhQmJIZzQ2WklKdldZRlRXSW1meHZWYnM4SVhSd3lCaGZ5WDFNQXA4?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
-  "published_at": "2026-12-28T09:35:36Z",
-  "summary": "Australia News | Latest News in Australia AP News",
-  "image_url": null
- },
- {
   "id": "22b376fb1ee03b01",
   "title": "Bangladesh's Hasina says she'll try to enter country again 'next month'",
   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UWVIwWkY5cGxBNXNBZW5DVFdZeGRGNU5VV2pQbEtKMlp6SUxsV2QxbHFfZW1qdmtTRS14M1FUYW9CRzFweHRNVWVNbmRfelAxNUlYY3hkc1lvYVpCNFRrTlgzT2xrdWc?oc=5",
@@ -4733,7 +5823,7 @@
   "id": "7dc2184d7c9b5eb0",
   "title": "Woods hopes to return to majors, play more tournaments in 2027",
   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUjJJemNfNU43UTJ0bEIxNGZlRDN0QkpPUG5jN05RRVRXSXlFd0tSSlBzS1N0MmJ1a0FqMVZOc2JZMmJ5X1FJNGFDNXR2UmhQcjNfZW5KYlZFN2RyYnFLZGZSRGszeEl0VkdGX2UwVFA3Qzc4VXhwY2NQUDBfeWVqemJhVXIwZUkzTnlzTTRqY05DNjhGN0RoaFJXREozaV9lTEE?oc=5",
-  "source": "Reuters India Tech",
+  "source": "Reuters Business",
   "category": "trending",
   "published_at": "2026-12-28T09:27:22Z",
   "summary": "Woods hopes to return to majors, play more tournaments in 2027 Reuters",
@@ -4787,6 +5877,16 @@
   "category": "tech-ai",
   "published_at": "2026-12-28T09:13:43Z",
   "summary": "Russia to redirect LNG supplies away from Europe as EU ban looms Reuters",
+  "image_url": null
+ },
+ {
+  "id": "2e424240828c8789",
+  "title": "Mid Atlantic Home Health Network Inc (MAHN.PK) | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9aU3NZTmIxWVBJbU5HNjBlc1hhNmJySG5pc1VkM0RPc0pCdi1ZNlh6NVBJM294SlpJOFl0cDZuQUJVMTA0bkVHYzYyQ3RoN0wzTlNySEpyYW5SQUZoM21XTnZ4bFFMNDhCQThJenhpZw?oc=5",
+  "source": "Reuters Gaming",
+  "category": "gaming",
+  "published_at": "2026-12-28T09:13:29Z",
+  "summary": "Mid Atlantic Home Health Network Inc (MAHN.PK) | Stock Price & Latest News Reuters",
   "image_url": null
  },
  {
@@ -4850,6 +5950,16 @@
   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f997/live/9c5f9d20-0214-11f2-857b-116d6e26972c.jpg"
  },
  {
+  "id": "4f6d0a86e6f989bb",
+  "title": "GlobalX Semiconductor ETF (2243.T) | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90NEliWXhSM3FyNDJSNHBFVW1nUlZNRktROTFmU2plV2hCZUNsb2N5QlZUOFlVOEVrb25WOTR0cEdIalgyeDZQM1hMZUJuQXZ2NW1jR0VGelVPbERDUHprY2I3aG5fR0RZRng0?oc=5",
+  "source": "Reuters Chips",
+  "category": "trending",
+  "published_at": "2026-12-28T09:08:03Z",
+  "summary": "GlobalX Semiconductor ETF (2243.T) | Stock Price & Latest News Reuters",
+  "image_url": null
+ },
+ {
   "id": "14fd62f33f1259c7",
   "title": "Military and defense",
   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lSjdLT3NGYzdWUDlSQW5mdVVHYmpqYUwzbHZmUzRZTmJfTUJ0aHdCY25YbWwyakd6UXR0dWlpUXB4aU41aXBRVDhWZm5lUDI4RUNQRlBR?oc=5",
@@ -4890,13 +6000,13 @@
   "image_url": "https://www.livemint.com/lm-img/img/2026/12/28/1600x900/logo/2-0-888633839-iStock-653027122-0_1679647276653_1798448355042_PzMN_10aefabd-3173-464b-9f7d-a08547603593_uRQ8.jpg"
  },
  {
-  "id": "d25211b7ee89d09b",
-  "title": "International News",
-  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hY3Z3M0ZYa3B2eWVoUHVxc2hEcWs3Z3huTXpmdDhSLVozTmp6Q3l0NDhZX0o4b3QzQmtJb0NVQzI1U3ZKVTVKRUJDbjE3RVFmcHpxVA?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
-  "published_at": "2026-12-28T09:01:41Z",
-  "summary": "International News AP News",
+  "id": "4db0e7fd0a1a5e0c",
+  "title": "Bangladesh's ousted PM Hasina heads home despite death sentence",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVzhYdDRQT0liT2s0TlRmR0xBQlF1RVVNVjBWQXhvdWV0VzdxbDRfTmpyVlJtUFNGc3hqOUdNV2RPc3lhcWQzU3hZdXV4Z3gtWE4zMjluUE1xV2lwcGtGSlI2bndBNTNBazNmMXZuQ1U2cl80NnFoVC1KdHlfQkRSai0zbjc3WEJWOE1GT1FTVTVGZjBQTnRKb0hMNlVuMXZpd1dDelF3N2ZfX2RsclQtWWFlRnNkclpk?oc=5",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
+  "published_at": "2026-12-28T08:54:55Z",
+  "summary": "Bangladesh's ousted PM Hasina heads home despite death sentence Reuters",
   "image_url": null
  },
  {
@@ -4917,16 +6027,6 @@
   "category": "trending",
   "published_at": "2026-12-28T08:52:52Z",
   "summary": "Cybersecurity dominated discussions at recent meetings of the Payments Regulatory Board and the sub-committee of the Financial Stability and Development Council at the Reserve Bank of India, he said.",
-  "image_url": null
- },
- {
-  "id": "55487b248c20e69b",
-  "title": "A history of US-Cuba tensions from revolution to Trump’s energy blockade",
-  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOHR0V1Bual9Td2FQTDJ5REJrU05uZjhSRUgzejdDNEZUVzVweHdDaEtWZVJsUVhPbTVjOFp6WGdLZjNBSWpuWFdtRFpON3ZBVkktUTFMalgxaU5IMUtkc2IxNk5qaFQ5dzdFRFBUaXZoM2lZeG9EcHJrYmd6MFAwTEF0ckc3eHpuZ0J3SWtsTnVaaWZRN05CX1pSX1Y?oc=5",
-  "source": "AP Technology",
-  "category": "tech-ai",
-  "published_at": "2026-12-28T08:49:30Z",
-  "summary": "A history of US-Cuba tensions from revolution to Trump’s energy blockade AP News",
   "image_url": null
  },
  {
@@ -5050,6 +6150,26 @@
   "image_url": null
  },
  {
+  "id": "47fc96f69c916211",
+  "title": "Marzipan pigs are a New Year’s tradition in Germany, bringing good luck for 2027",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRFlyVFR1OHk1WkJyOVE2bWRacTNNSjVFN3d2VFBOTENlbjVmN2pJT0lfbVlJWmdFOGFITlpGMzlWSkw5V2hoU2UxVVB4THBvQmxxbjVveHllLUZKcmtRajM3VHBnRWJ6MnlHMVhmQXB0WmNpYVhWbUlzbEtWVTR6ckdzMU1ZRlBJYVl3ZHYxazhUSy1SeTJjc1pYb0hBVDdOLXNpSkxPQ0JrbHdkZV9mM200WWZQVTc1UTBVcWFMNmtueWU2QnowRUlzMmdyamh1dEE?oc=5",
+  "source": "AP Technology",
+  "category": "tech-ai",
+  "published_at": "2026-12-28T08:17:00Z",
+  "summary": "Marzipan pigs are a New Year’s tradition in Germany, bringing good luck for 2027 AP News",
+  "image_url": null
+ },
+ {
+  "id": "08628e8da0c6b567",
+  "title": "Prism Medico and Pharmacy Ltd (PRIE.BO) | Stock Price & Latest News",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAwbVQyVVhKeVJnWjJJUVdMLXBLc2RGZmx0Q3VIUDY1NUlBSTJfSnRfV19mVEJKVHZrZlAzd1gxbUJkTHpNbVNLMjl4VjBrbDdpTmVRaFlVdmlRVWJYTF9JSjFQd2M0NkZyamFfcFRSSQ?oc=5",
+  "source": "Reuters India Tech",
+  "category": "trending",
+  "published_at": "2026-12-28T08:14:56Z",
+  "summary": "Prism Medico and Pharmacy Ltd (PRIE.BO) | Stock Price & Latest News Reuters",
+  "image_url": null
+ },
+ {
   "id": "d739f2878b211503",
   "title": "PlayStation Tells Fans It's OK to Throw Away PS5 Boxes, Immediately Told Its Own Return Policy Suggests the Opposite",
   "url": "https://www.ign.com/articles/playstation-tells-fans-its-ok-to-throw-away-ps5-boxes-immediately-told-its-own-return-policy-suggests-the-opposite",
@@ -5083,8 +6203,8 @@
   "id": "ef767ed3521acea4",
   "title": "India RBI measures on debt to draw foreign money, lower borrowing costs for firms, analysts say",
   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUkk5ZlhWWXJoVGk2bEdJOWg2cmJGcDJTRnVub1FoQnM2c21PUDlKeUJJdmZhdUo5anRmWHNHTjhRbFVjOGNzQVl6TXI0cmNWaW1uSERZU0FzSnhxYnFOWUJlenZVRXBYZmxfTG96a2QxWUZXMF9hM3ZEdWowTm95QzM2SEtfRllOdkVOOUY0OHdMeld4bnUySmQ1X29HelNLNWtMM1BVbXktSzVmb01lSGphcU5qelV2WTF2Y0p1SGZSQkNyUkE?oc=5",
-  "source": "Reuters India Tech",
-  "category": "trending",
+  "source": "Reuters Technology",
+  "category": "tech-ai",
   "published_at": "2026-12-28T08:07:40Z",
   "summary": "India RBI measures on debt to draw foreign money, lower borrowing costs for firms, analysts say Reuters",
   "image_url": null
@@ -5103,7 +6223,7 @@
   "id": "f45c4ce5fbcf9567",
   "title": "Planisware SA (PLNW.PA) | Stock Price & Latest News",
   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1VDQ1TXRJVnphMmlSNDhKQm5OWURhdnB6aFJOUUd6dXhiMDljVVJuZGZCT3JGNDBoZmdtYl91eENVNVJYNVZHZGh1RmhMSVo0Si1OT29NdHY0NC0zZkU4?oc=5",
-  "source": "Reuters Chips",
+  "source": "Reuters India Tech",
   "category": "trending",
   "published_at": "2026-12-28T07:51:49Z",
   "summary": "Planisware SA (PLNW.PA) | Stock Price & Latest News Reuters",
@@ -5280,6 +6400,16 @@
   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0355/live/ddbfed10-0287-11f2-a653-03741b38f2e3.jpg"
  },
  {
+  "id": "5f6760ff32bcdd68",
+  "title": "Deadly stampede occurs ahead of French rapper Tiakola’s concert in Cameroon",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMlA3eHBaUGJQdE50UE5ld1FOZ0xsMDVrUUtCVzcwTHktc2hlaW1sQWdfYm5GTVlFbzVfWFRMeGoyYWt0RjlHU2ZIcFRIY0tHWVByRWY5cXZLQXgzMndJc1JheDE1Tm1KUVpBdmdlbnpKNDJYTDczVFMyT3VJekdQM25DeEdJdGQ0NVd4TEMwV3BFcDBON01pNkg3NGllSEJFbTZiUGp4YmV5cUxraDdhd3BpUU1NNmdXdWIydDZzV3VHLVVJM2dXV3E2dkw?oc=5",
+  "source": "AP Business",
+  "category": "trending",
+  "published_at": "2026-12-28T07:07:00Z",
+  "summary": "Deadly stampede occurs ahead of French rapper Tiakola’s concert in Cameroon AP News",
+  "image_url": null
+ },
+ {
   "id": "307caa792d8c417c",
   "title": "Eternal Crosses ₹500 Cr In Christmas Orders Across Blinkit, Zomato & District",
   "url": "https://inc42.com/buzz/eternal-logs-seventh-day-with-%e2%82%b9500-cr-in-order-value-on-christmas/",
@@ -5333,7 +6463,7 @@
   "id": "7ff11bb96dc485a3",
   "title": "South African rand starts year's final week softer as dollar firms, gold slips",
   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZVpCUXVIczlxVWgySm02XzNtclduNllWcVU4bnMyR09vNVVOdEp4N1d6VnhsbnZaX0dZTGs0aHdBU1FZTFktU3BVN1AwOTdCV3F0M2Q2c20ybkVWVDVOdk5KQmFpeWxBczktNVpsRXVsMjdoZWtHZjZnc2s0WE5Kbml6UlM3VV9jeEw1eklHWDlPQzBVSEt0ODJRODZydDUweDY5S1dBbTZnVVpNWVh3VVcwNGk0YTY3NDcwdzFKMA?oc=5",
-  "source": "Reuters India Tech",
+  "source": "Reuters World",
   "category": "trending",
   "published_at": "2026-12-28T06:54:39Z",
   "summary": "South African rand starts year's final week softer as dollar firms, gold slips Reuters",
@@ -5373,8 +6503,8 @@
   "id": "3976b7cb628f436f",
   "title": "Philippines extends pork import ban, allows limited exemptions",
   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU3NXY044SlJjQlljQkdfY0EwSlJ0dUFCS0xVRVV0Ylp0OWNJN3QyOWlNRXhfeE16TmpiUWxKMFVuRnR4ZGNUY0o5ZmZLSzFjaElhcUpLRnNtbnlpVXNJTVpfUHhPWXgySDZQOWhoanluN0RtLVlFZ1l2bDJUbFJra3E5UGVOMm44Q2JuNGdpMUJMTF95Mnl2UVB0S2NEd2oxZnpESW9FR0J3ZnZpUjgzRDRCZWZwTUcx?oc=5",
-  "source": "Reuters Technology",
-  "category": "tech-ai",
+  "source": "Reuters Chips",
+  "category": "trending",
   "published_at": "2026-12-28T06:49:20Z",
   "summary": "Philippines extends pork import ban, allows limited exemptions Reuters",
   "image_url": null
@@ -5393,8 +6523,8 @@
   "id": "4a0aa9d3647ea03a",
   "title": "Russia won't agree to a permanent ceasefire, Lavrov tells TASS",
   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdWVJTFVQaWE3MWZDTVVjTmdhRk83MUE4ZDNYcFJWTm1LYXMtNkxPa1VjTUdoN0ZHQnR6Y3M5WGhMUVNLYnZaWUJDX2FzdktrYXNpbkJCTWN2MXNUQWo3NHI1X2JJRV85WlRkR3NxeXBFQlA2XzJxNEpIT1dXT0RDSGV5aE1nX2tiTGExYml5TkwxUUE4R2RZMW5LU2xsSzNwUF9pakZ2TQ?oc=5",
-  "source": "Reuters Technology",
-  "category": "tech-ai",
+  "source": "Reuters World",
+  "category": "trending",
   "published_at": "2026-12-28T06:47:39Z",
   "summary": "Russia won't agree to a permanent ceasefire, Lavrov tells TASS Reuters",
   "image_url": null
@@ -5408,695 +6538,5 @@
   "published_at": "2026-12-28T06:38:00Z",
   "summary": "Women cycle through streets of Pakistani city in event promoting female empowerment AP News",
   "image_url": null
- },
- {
-  "id": "cd076ea09856d2ba",
-  "title": "The Papers: 'Mothers at risk' overnight and 'Guards cut at military bases'",
-  "url": "https://www.bbc.co.uk/news/articles/ck877d4jv8rxo?at_medium=RSS&at_campaign=rss",
-  "source": "BBC News",
-  "category": "trending",
-  "published_at": "2026-12-28T06:26:54Z",
-  "summary": "A first look at what is dominating Monday's front page headlines.",
-  "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b99b/live/67420df0-0253-11f2-83aa-1be806eb3ef7.jpg"
- },
- {
-  "id": "60f91f12cf34f814",
-  "title": "Trevor Lawrence throws for 2 TDs in return as Jaguars hang on to beat Cowboys 30-24",
-  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNckJnbFlqSWZCYmdiUVBIVnE3T2VPVm80ZTVlRmJ6a3ltbl9QVWdQNzZNSUhneGJaanRhX2hlX2dSajdRRWlFblZVa0dLek84TFR3VUlOR0ZtU1d1enVfb3pGMm5SMDhmZE44bWtrTkVaazVSQU9jd2NTSVRlb3JYNzJ4MDVrWXVnWENxSzBDQnVxNTRa?oc=5",
-  "source": "AP Technology",
-  "category": "tech-ai",
-  "published_at": "2026-12-28T06:20:00Z",
-  "summary": "Trevor Lawrence throws for 2 TDs in return as Jaguars hang on to beat Cowboys 30-24 AP News",
-  "image_url": null
- },
- {
-  "id": "47c25a2164dff1c0",
-  "title": "I was love-bombed and stalked on Snapchat",
-  "url": "https://www.bbc.co.uk/news/articles/cqd01k5xle15o?at_medium=RSS&at_campaign=rss",
-  "source": "BBC News",
-  "category": "trending",
-  "published_at": "2026-12-28T06:18:58Z",
-  "summary": "Gaia Rose Cawley says it took a conversation with university staff to realise she was experiencing abuse.",
-  "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ea7/live/a8357040-028f-11f2-8618-17d6bf156cc2.jpg"
- },
- {
-  "id": "24b1e14de32c8083",
-  "title": "Singapore charges Megaspeed with two offences under law to confiscate crime proceeds",
-  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPU2FvZDFDTVhoeV9TNzJsZV9HTUlGQzhYLTZSM3l2TVpQeEdEcHVtNG1KRDQ2V1E5eHNBREd0T3BpYTJSWlp5eWU4NVlLbzh0SE10dEtJb2RDdk5vVW9xVXpUaU1MbzF4dElmZS1YNGF2eGExUWRVWFZ2MUg3TUVWV19RQVh2ZGJ2bVVfUmJZd1h6WmtHbzI0dkJwNHV1YkNqOTFmTTBOT3ZlVmthNHRNSHE4VGZkdFY5RnQ4RHJmOTJmX2luT3c?oc=5",
-  "source": "Reuters Chips",
-  "category": "trending",
-  "published_at": "2026-12-28T06:18:01Z",
-  "summary": "Singapore charges Megaspeed with two offences under law to confiscate crime proceeds Reuters",
-  "image_url": null
- },
- {
-  "id": "cfdf2ef1d265eae4",
-  "title": "Arsenal rue lack of cutting edge in draw at battling Palace",
-  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQkhOZV9kTzdsbXBlZGRkcDNRSUdoWTNpSUZwekpQTDNRUldZd2dsbUxMZGVOVU1qTXVvcjFzLWphTGZsVXQ2V0c2ZDlPVDd5NGRNRGVHRzdjaWw1aXdhMk5QQ0N1MkZTa014ZkJPcEFHV2FxSXdSQXpnOFFmbV9LSXNIZ2ZHMkVaUFVuNzI5RGVpSFZ1XzFsQUplb3Z1dDZEQlE?oc=5",
-  "source": "Reuters India Tech",
-  "category": "trending",
-  "published_at": "2026-12-28T06:11:10Z",
-  "summary": "Arsenal rue lack of cutting edge in draw at battling Palace Reuters",
-  "image_url": null
- },
- {
-  "id": "f14d3eb7a8950748",
-  "title": "North Korean leader Kim opens new ski resort, daughter shown skiing again",
-  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWVhSXzJwTE9KSGhuQ0htaVI1di1jZV8yMGJQZ2NCQ3RLcU9yNnZfMXFTZzhJYlR2a2J3Wm5GVlladUVRdlIyVEFUM3pvQVVVVFB3X3hRRUEtOENwLXJYQ1VFdEdyRk43WUNpazFrQU1ZRzluWUNIZ0VDNnRmWGZabklKR1E0WExRU1ZDVU9ZWFVQRmZxV2JVRjY0WVZJUjFnU2RtV1lmaUFVY0dMMC1yaWFwcS1GRDF3Zk9IZEZHZXFUN1BGem5RYmJn?oc=5",
-  "source": "AP Business",
-  "category": "trending",
-  "published_at": "2026-12-28T06:09:00Z",
-  "summary": "North Korean leader Kim opens new ski resort, daughter shown skiing again AP News",
-  "image_url": null
- },
- {
-  "id": "3f4e1b539522d436",
-  "title": "AI Firms Are Service Providers, Not Intermediaries: Ashwini Vaishnaw",
-  "url": "https://inc42.com/buzz/ai-firms-are-service-providers-not-intermediaries-ashwini-vaishnaw/",
-  "source": "Inc42",
-  "category": "trending",
-  "published_at": "2026-12-28T06:02:48Z",
-  "summary": "The Centre views companies developing generative AI applications as service providers rather than intermediaries, Union Electronics and IT Minister Ashwini…",
-  "image_url": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Ashwini-Vaishnaw-Web-1.jpg"
- },
- {
-  "id": "ca1279c177e0e31a",
-  "title": "Clashes erupt between protesters and police during anti-government protest in Israel",
-  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONkJ6Vjdpd04ycVdhMWRRcnJOM0Z3WjN4aWRSdWw1U1pIVGxWVXpCTnJseERUQ2lOdFV4YXlfMWE3QkJSMkJURXVOak5VcUtsZ3QtbDEyZTdMNGdOcmI4UU9kSFZlRWM1MndoV2g2SnQ2VUlmS2pkejRpMGl4MTZZOHQ2emg0VWtFY0d5SnBCTWo3Wng1QVhES1ZtMTVFZnlCeGp2YnZUTUNJcDgtUENVcFNVYkJPclBBU2xQeGhzRHl2dER2dkxOYUxPVUhzSVdHX3pjcmV1RW1nZw?oc=5",
-  "source": "AP Business",
-  "category": "trending",
-  "published_at": "2026-12-28T06:00:00Z",
-  "summary": "Clashes erupt between protesters and police during anti-government protest in Israel AP News",
-  "image_url": null
- },
- {
-  "id": "889286237f1f1c9c",
-  "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
-  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcXFtWTB6LUh2OWpMeXFMUXJYRVdROGdUbnAyOUZLOTByc2dJQ2pPaUJXd0lEdU15YjI0SDQ1U3Y4TVpseG1CaS1kZG5mamY2bEN2d2RaX2VMYjc1dWtVal9hTkRZSGVTMDU1S2lWd2NfdGFLd2t2NWVFYXNTLUxFOWE4eTU0M1NLWDFfVkI0X2NZY3dKS3p4ZlA4UlBDMXBmTUVHaC1qa1VMMkVZa1lj?oc=5",
-  "source": "AP Technology",
-  "category": "tech-ai",
-  "published_at": "2026-12-28T05:45:00Z",
-  "summary": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips AP News",
-  "image_url": null
- },
- {
-  "id": "4a92055775de70c9",
-  "title": "Axis Bank Joins Growing List Of Indian Banks Hit By Cyberattacks",
-  "url": "https://inc42.com/buzz/axis-bank-joins-growing-list-of-indian-banks-hit-by-cyberattacks/",
-  "source": "Inc42",
-  "category": "trending",
-  "published_at": "2026-12-28T05:40:35Z",
-  "summary": "Axis Bank disclosed a cybersecurity incident yesterday, joining several Indian financial institutions that have reported security incidents in recent weeks.…",
-  "image_url": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2025/05/India-cyberattack-featured.png"
- },
- {
-  "id": "282f265a96817995",
-  "title": "Folk music as festival hero: how the Jaigarh Heritage Festival celebrates culture and community",
-  "url": "https://yourstory.com/2026/12/folk-music-jaigarh-heritage-festival-artisan-photography",
-  "source": "YourStory",
-  "category": "trending",
-  "published_at": "2026-12-28T05:38:08Z",
-  "summary": "In this photo essay series, we feature more highlights from the Jaigarh Heritage Festival in Jaipur, along with curator and artist insights.",
-  "image_url": null
- },
- {
-  "id": "c413a4bf7e3454a1",
-  "title": "Israel military denies strikes that caused large fire near Beirut",
-  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mSnV5emxCVXdqck85Z3hOdS1tQ1g2TmVsRlY0N3RyZ05EUjhzekUyMV9zdmk3S19sSnotU0tod09jZHRFcHRsQzVrVWU1LWxCT3RjU3kyY0s2ZnFHcXM1NFM0Z2d1VHc?oc=5",
-  "source": "Reuters Chips",
-  "category": "trending",
-  "published_at": "2026-12-28T05:37:30Z",
-  "summary": "Israel military denies strikes that caused large fire near Beirut Reuters",
-  "image_url": null
- },
- {
-  "id": "a5bb320af33d7eb4",
-  "title": "Agents, fintech, content: test your business creativity with Edition 263 of our weekly quiz!",
-  "url": "https://yourstory.com/2026/12/agents-fintech-content-creativity-quiz-entrepreneur-education",
-  "source": "YourStory",
-  "category": "trending",
-  "published_at": "2026-12-28T05:36:05Z",
-  "summary": "This insightful feature from YourStory tests and strengthens your business acumen! Here are 5 questions to kick off this 263rd quiz. Ready?",
-  "image_url": null
- },
- {
-  "id": "097449ae20f949db",
-  "title": "Japanese education minister resigns over fundraising scandal, second cabinet exit",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcVZ3SlAyT0RmY25jRndDMlhibUxkV1ZFdUp2aUdwa09KcW1uQzJLVHFWbmVSOWFiNVJtOW1EdVNCZnpPUlhicmtwR1Y1NlJ0WmZST2xuNW9FRTQ0RDFiRW1ZSkdUSW1naEVVdkFmNGVJaTJ3Sk5CUnl2VTNVRVRodDJpbllpdEJaUUZ6d2pwMFJMUkRXU1hGZkxn?oc=5",
-  "source": "Reuters Technology",
-  "category": "tech-ai",
-  "published_at": "2026-12-28T05:31:43Z",
-  "summary": "Japanese education minister resigns over fundraising scandal, second cabinet exit Reuters",
-  "image_url": null
- },
- {
-  "id": "87709830d18c62ee",
-  "title": "Investors brace for a wild 2027 as US curbs and tumbling stocks deflate Asia’s AI bubble",
-  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRnBxMlF2OVg5bm44ZWIwYjlLSzVkM0RqUE1taFJNbVRpMFRrbzZ3NVgxNnpubnZhOURZT1JLZS01SEVtbzhsR1ppRUs2dldhakt4MXlwdjRpYlNLbFo2ZFVfVW0xTHRlZXhleGJ3ZlFuNXY3TnM3eUhZM0VCM210YW9TaEh3Vll6M0E?oc=5",
-  "source": "AP Technology",
-  "category": "tech-ai",
-  "published_at": "2026-12-28T05:26:00Z",
-  "summary": "Investors brace for a wild 2027 as US curbs and tumbling stocks deflate Asia’s AI bubble AP News",
-  "image_url": null
- },
- {
-  "id": "e00fa8ac76dd50a8",
-  "title": "Texas",
-  "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE10bnA2UDhzd2JCUU9oNUNpSDhhSlhZcmUwYko1ckxUeHA0NjZ5TE55Q0VVSURBc1NOVmd1YVJNRG5PQQ?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
-  "published_at": "2026-12-28T05:18:14Z",
-  "summary": "Texas AP News",
-  "image_url": null
- },
- {
-  "id": "216bdfcb8926ecd7",
-  "title": "Sports",
-  "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5tUkV5MHdMcTdZamNZUmVsUHU1N0FSQ2daMXpzdmRQajFDanhlNGJ4QXJubmU1bmZlcEF0elRn?oc=5",
-  "source": "AP Technology",
-  "category": "tech-ai",
-  "published_at": "2026-12-28T05:12:36Z",
-  "summary": "Sports AP News",
-  "image_url": null
- },
- {
-  "id": "9fec122bba69c0da",
-  "title": "Marzipan pigs are a New Year’s tradition in Germany, bringing good luck for 2027",
-  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWHk3LWJTNmVQV1JBSlQtWjdUR2xjSFJCYzVtcFowTWxkV2pHa3h5aDN2Ylc3UlgtTWxMaDR5UXBRbEpjejh3SjQxY0tpcmNyN1JNcEsyMnJ0SkVhZHd1OGlOM3BrZDkteVF5OHFZTjJGOGRYVDYxVHJCemMySzRPSzVVNXVMTGJFOFdIaS1PaW5ISi1CMGRBZkpfWHQ3ems?oc=5",
-  "source": "AP Technology",
-  "category": "tech-ai",
-  "published_at": "2026-12-28T05:11:00Z",
-  "summary": "Marzipan pigs are a New Year’s tradition in Germany, bringing good luck for 2027 AP News",
-  "image_url": null
- },
- {
-  "id": "18bc40742d1a5394",
-  "title": "What to Stream: ‘Spider-Man: Brand New Day,’ New Year’s Eve specials, ‘Forgotten Island’",
-  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVEtIWEdOR3dybjNqeE1RYjA0MWNreUdoT3pGSnR4U20xY1dlazk3RVpDWTZYalY0S0NLSG01aGJuM0x4LS0yTi1Nb2VZV1QwOVVvTmozTDlIZlJncDd2TXRoOGoxeXdiUkwtRlQ3dU9ZSVRYYnNpeC1ObjNsX0NNQ0tLMUpwSGxYcmROYy1jTG9tX1E3R0NfNHVocGpWUjh6?oc=5",
-  "source": "AP Technology",
-  "category": "tech-ai",
-  "published_at": "2026-12-28T05:01:00Z",
-  "summary": "What to Stream: ‘Spider-Man: Brand New Day,’ New Year’s Eve specials, ‘Forgotten Island’ AP News",
-  "image_url": null
- },
- {
-  "id": "5dff61c24765782d",
-  "title": "Michigan Sportswatch Daily Listings",
-  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSHZLMm9HMExRT2ZValdVX0h1eEZMSEh2dmRDNy14NmpuaEhxVXFHVHZicFRvWXJzT2FiTHRZbU1BQTRLM3RzcVN6NjZ1d0MyNHFfUHpBb1JDWkpPT3dUTmpueFpwQV9qOWJxMnlkQ3NYaWI1elZyLWdTUE5PdENmdnM4VQ?oc=5",
-  "source": "AP Business",
-  "category": "trending",
-  "published_at": "2026-12-28T05:00:00Z",
-  "summary": "Michigan Sportswatch Daily Listings AP News",
-  "image_url": null
- },
- {
-  "id": "5b070963e8b2962f",
-  "title": "Maple Leafs fire head coach Jim Hiller; Gerard Gallant named interim",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQczdxUWxwVHFUdk5YX09tMEtwa0N3NERQaHBSXzdKT1N3V2llZEt5R1hxY1hpcXhvWG95TDh5V3dXcDlxQ1JmSEt1Yy1KX2xtbHhYZ1JCcVg4NXdvWXNYaVZiVV8wTV9jOUdyLWN3a0tFbFdMS2JMeUhEQllvU3JJQWtIVURJOTNzbktKZXA5ZXA1S24wOU1ycEZ6V2plcU5SWW9NaVVmSjd1a0JhcU5TTGxXczh4dw?oc=5",
-  "source": "Reuters Media",
-  "category": "tech-ai",
-  "published_at": "2026-12-28T04:55:41Z",
-  "summary": "Maple Leafs fire head coach Jim Hiller; Gerard Gallant named interim Reuters",
-  "image_url": null
- },
- {
-  "id": "7e29b0c8c87a7384",
-  "title": "Ukrainian drone strikes injure 9 in southern Russia, officials say",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPR2FUQ1NCOVNVRWNEMEZ5dmNkUTNYYWxoM1RnTk9CVkhjbW5PZkJsQ1k2Z0pVZU91bmpnZ2dZVXNUNzQ4Nzc0VHBSeVo4RW50b3JLSU5TUGlkb1MyOTcwdEppR24zNTQ4WTV5WTVEcml3UlNubEg5TVQxdC1VTzlMN0tDdHR2bVZJZS1ZUmhpWU5qWDVma2c5WkpOUlNhM2xrUlNNaVZGTQ?oc=5",
-  "source": "Reuters Media",
-  "category": "tech-ai",
-  "published_at": "2026-12-28T04:55:09Z",
-  "summary": "Ukrainian drone strikes injure 9 in southern Russia, officials say Reuters",
-  "image_url": null
- },
- {
-  "id": "bfbe9d1d28cd783a",
-  "title": "Amazon, Google, Infosys lead H-1B Visa approvals in FY26: Report",
-  "url": "https://yourstory.com/2026/12/amazon-google-infosys-get-most-h-1b-visa-approvals-in-fy-2026-report",
-  "source": "YourStory",
-  "category": "trending",
-  "published_at": "2026-12-28T04:45:17Z",
-  "summary": "Amazon secured 6,035 H-1B visa approvals in FY26, up from 4,644 in FY-25, while Google ranked second with 2,204, more than double its previous year's total of 1,050, according to a NFAP report.",
-  "image_url": null
- },
- {
-  "id": "e77d477b10ee1717",
-  "title": "Austin Reaves scores 40 points while playing through illness, leading Lakers past Grizzlies 110-98",
-  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQzNmVDNEbExFcm9sSVRIRWVMZHdBSnNUa1p0OXZubXpKclkxdncxQ2V5Y2x1S3JacGlXd2FJdTJCc0dwNnR6MnN6V1hjZFpaU2xhaXB3c3ZISlRaZlV2WDJVSnUwN0F3amM4S3pORHVzejdIUEVTbVA5dTc5WGRtOFUyczdYajlSZGc?oc=5",
-  "source": "AP Technology",
-  "category": "tech-ai",
-  "published_at": "2026-12-28T04:37:00Z",
-  "summary": "Austin Reaves scores 40 points while playing through illness, leading Lakers past Grizzlies 110-98 AP News",
-  "image_url": null
- },
- {
-  "id": "b4c697e84a905914",
-  "title": "Maxey erupts for 39 points as the 76ers edge the scrappy Clippers 119-117",
-  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUzdoaGItblEwMlRqRzZoQWt3UDBfUEtCamxBb3p4Ukk0OHVfM05xM2pJMWZaZnRMVURCd3VmcXBfeUVQbl9NYWR1Y2JJZks0VWFmXzg5MTJHZ2Q1TXBOdkhDX0pOWm93X1lIZmw0eHpTbWtBNTdlR2Y3SWNJaEI3WGo0Y1FNTEk?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
-  "published_at": "2026-12-28T04:35:00Z",
-  "summary": "Maxey erupts for 39 points as the 76ers edge the scrappy Clippers 119-117 AP News",
-  "image_url": null
- },
- {
-  "id": "5d0372b6ad05d3f3",
-  "title": "Maple Leafs fire coach Jim Hiller and hire Gerard Gallant as interim coach",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNLW1iLUk0TXFUa2N4d0F3VlRWZkpYelRBeUdSZXpmX1hkUUpreTNRNnRuWFVMSlhERDEtNER1eEhSZU9GNFd5M1ZxdlljUVNHT2QweHJDa2NscHhKSFAxVlJacmNrdGc0QWVtY0FVMFNEb3ROWjlicGlBM20yaWN2SW50OW41S293ckpaR1BleWx3RkZhTHFIaHFn?oc=5",
-  "source": "AP Technology",
-  "category": "tech-ai",
-  "published_at": "2026-12-28T04:33:00Z",
-  "summary": "Maple Leafs fire coach Jim Hiller and hire Gerard Gallant as interim coach AP News",
-  "image_url": null
- },
- {
-  "id": "c5252e7096623e01",
-  "title": "Public sector workers can't afford pay cuts, TUC leader warns",
-  "url": "https://www.bbc.co.uk/news/articles/c9n77mk86jr7o?at_medium=RSS&at_campaign=rss",
-  "source": "BBC News",
-  "category": "trending",
-  "published_at": "2026-12-28T04:29:56Z",
-  "summary": "Paul Nowak told the BBC that the PM would fail to give employees promised \"breathing space\", unless he \"put more money on the pockets of working people\".",
-  "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b16d/live/7e8f4170-b100-11f1-a451-6b1ff10ed362.jpg"
- },
- {
-  "id": "d089c5d38c60114c",
-  "title": "India's Yes Bank rises as Japan's SMFG aims to increase stake",
-  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObEJPNUJWRmxsLTNlSVhJMDhET0lSVUstYlhlNGZJWVMweHpVY0E2RkJOUUZrWUMtRGxScGlsZ2JCcW9CZGliaUdESTZFOG9XZ0t5TVNYUzJEWnZSU21LenRfaktjbXJuekNfN3VsWG9PVGFTM2ppbUhoTGJKNHZfYUx3VG93S3JUeUxkdlYzSGxnOFdEN3VUMzBZRVkzZUl3RWR3?oc=5",
-  "source": "Reuters Technology",
-  "category": "tech-ai",
-  "published_at": "2026-12-28T04:23:51Z",
-  "summary": "India's Yes Bank rises as Japan's SMFG aims to increase stake Reuters",
-  "image_url": null
- },
- {
-  "id": "de4674fe9ca0aa57",
-  "title": "Samsung data breach: How hackers exploited vendor to access 1,600 employee phone numbers and 145 names",
-  "url": "https://www.livemint.com/technology/tech-news/samsung-data-breach-how-hackers-used-a-vendor-to-steal-1-600-employee-phone-numbers-and-145-names-11798431272871.html",
-  "source": "Mint Technology",
-  "category": "trending",
-  "published_at": "2026-12-28T04:21:37Z",
-  "summary": "Samsung Electronics suffered a cyberattack through a third-party vendor, exposing 1,625 employee data records, including over 1,600 phone numbers and 145 names.",
-  "image_url": "https://www.livemint.com/lm-img/img/2026/12/28/1600x900/logo/South-Korea-Samsung-Data-Centers-0_1798431571672_h8eE_1798431584216_sQ8R_f6a52f23-e9db-4d56-9352-acfddccf6b58_GCsL.jpg"
- },
- {
-  "id": "858f05332924bdce",
-  "title": "Thailand approves $400 million in new investment by Delta Electronics",
-  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYkZnSXJUWUtxTkpxNmQtX1Jac19tSWZSdWExa3ZvLVlMTXY3VXhITjhPRUVyNkJzRFhySE9INjladk5fcWxtenVwZmx3RmRlbE13d0p5MW42WHp3RHVkWTFJQVlZTVAxblBUTjNua2QxM2FWWVprN1E0Y0w5d0lQRFJNd2ljNUtSbXV1MFpBTmh5TkpLNnVKb051aV9VVmRpdnRKcTNOMHRpYW5sSnlJdFMyN21LNW9SNXZZbQ?oc=5",
-  "source": "Reuters Chips",
-  "category": "trending",
-  "published_at": "2026-12-28T04:09:06Z",
-  "summary": "Thailand approves $400 million in new investment by Delta Electronics Reuters",
-  "image_url": null
- },
- {
-  "id": "b9f7bee757a447a9",
-  "title": "- AP News",
-  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYW0wVzZkZ09zTl9kbVJIcTlWT2ZWOHh6aS1vNFNfMjZzZWlGVnlYYnZzTmFJMDc1ZGFxNUNxbzBnZF85Sjl1YlhUWmVFQmxkNG52ckQ1SFA5aTBMdUxKeEhNeWRkaFpfX2RmYkJDLWNTa0FCTnJuZko0MU1qMWZWeUYyTHktSGJPdGZvNUFsOEpRaTFEc1FrS2l2UmljS2ZUQmc?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
-  "published_at": "2026-12-28T03:59:03Z",
-  "summary": "AP News",
-  "image_url": null
- },
- {
-  "id": "80d1f22e2841b140",
-  "title": "- AP News",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa0wzSm8tMW1Lb3pBNmdYSEZNV0NnRXZaTVR6UWc0Y24yMW9oOE1LR2xtTF9wQjM4QWxZeFlMQ01jN0ZZVURQR005UFg0Z0p1MWE4X29vMko4c0xEY0RDdDNza1pXdHkzUVdKejhFUnRISlFRcjNtN0laeHJYMjQ3REsyNm9wNDB6dUFCVkkyaFF4ZDA5Njd5dXBrcHB4TWhqZlprbk1vVQ?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
-  "published_at": "2026-12-28T03:56:04Z",
-  "summary": "AP News",
-  "image_url": null
- },
- {
-  "id": "acf7e31426992c95",
-  "title": "32 Years Later, Star Trek's Most Important Movie Is Officially Free on Streaming",
-  "url": "https://www.polygon.com/star-trek-generations-streaming-free-december-2026/",
-  "source": "Polygon",
-  "category": "gaming",
-  "published_at": "2026-12-28T03:55:17Z",
-  "summary": "Star Trek: Generations is streaming free on Pluto TV. Here's why the underrated Kirk and Picard crossover deserves another look.",
-  "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/msdsttr_pa117.jpg"
- },
- {
-  "id": "ed58d2c881a911d2",
-  "title": "Hymlárová scores the go-ahead goal with 5 minutes left, Frost snaps Torrent's 4-game win streak",
-  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWTAxWm9LakZfR2NaZW1kSnpYWEg5emxHajVoY0pDc2xTdDI4M1B0LXlhbTRpcFdMaWxDUldIVkJvcGNNcWZPTGhnb0FNc2g0YXppTFNudkQzQ25lLUkwZFhkdVVDam5TUmZsQ19rT0tnSDRSa3N3Y2ktcUxPZVNoZ0FrQ2pPUQ?oc=5",
-  "source": "AP Business",
-  "category": "trending",
-  "published_at": "2026-12-28T03:47:00Z",
-  "summary": "Hymlárová scores the go-ahead goal with 5 minutes left, Frost snaps Torrent's 4-game win streak AP News",
-  "image_url": null
- },
- {
-  "id": "a5d81d8ed670113e",
-  "title": "Nevada",
-  "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5wVVFia2pKcU15MFRWOGR2ZXgyVko2WWxDUTUxaTI4aVlNWWFjdDBjdGhDaGhjSUJCXzFfdkkwdmhuNlE?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
-  "published_at": "2026-12-28T03:43:10Z",
-  "summary": "Nevada AP News",
-  "image_url": null
- },
- {
-  "id": "176ea3f75694c5c3",
-  "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-  "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Technology",
-  "category": "tech-ai",
-  "published_at": "2026-12-28T03:37:58Z",
-  "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-  "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg"
- },
- {
-  "id": "acc2ebfb869d7768",
-  "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
-  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5",
-  "source": "Reuters Technology",
-  "category": "tech-ai",
-  "published_at": "2026-12-28T03:37:25Z",
-  "summary": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander Reuters",
-  "image_url": null
- },
- {
-  "id": "e4470d340be170a5",
-  "title": "US Democrats, some Republicans warn against Trump attack on Cuba",
-  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEcxNjRUNGtmeW1Hc3pBMFZNV29hQlU3Vk1XSW92SmFaS2R3QVZCN0ZFRDJNbGlZQTZzZ3ZfSDdSWGxKMlhNS2s4UEpXVEZXOFFwOVlTelJWRERybDEzRXVoWWZFX0pINVBiNVQ3cHJEY3hIMXI0dzhyZTMxWGpfZWctd3NVQ0Jva0Jpb191dkp2UE0zSkI4SVZxVXpWX25MMllBRnNzTVY?oc=5",
-  "source": "Reuters Technology",
-  "category": "tech-ai",
-  "published_at": "2026-12-28T03:37:20Z",
-  "summary": "US Democrats, some Republicans warn against Trump attack on Cuba Reuters",
-  "image_url": null
- },
- {
-  "id": "c5cd4fc8c08fbfd1",
-  "title": "Goldman Sachs Emerging Markets Hard Currency Bond Active UCITS Class EUR Hedged (Acc) ETF (GAEB.DE) | Stock Price & Latest News",
-  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYbDRtNmZaU0lHcVZ5dGZFdUgyOU1RQzd3WXZlRGE2eFQxdUY5Y0t0d0VCVkhubzVBWEd5R2owdTlIU1p0TE1vUWxvTEwyc3AweVVxYTd3MXZrdw?oc=5",
-  "source": "Reuters Markets",
-  "category": "trending",
-  "published_at": "2026-12-28T03:36:34Z",
-  "summary": "Goldman Sachs Emerging Markets Hard Currency Bond Active UCITS Class EUR Hedged (Acc) ETF (GAEB.DE) | Stock Price & Latest News Reuters",
-  "image_url": null
- },
- {
-  "id": "abf68e784e71a1f7",
-  "title": "Monday’s Time Schedule",
-  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBWYmZ1QTV5MVBGdm40QXU0aTFweFZyeVdBZGVGMTFFcFhPbGNpVWJBd1JlcUlsWEdGRl9uNURRaWxjYU95RUxxQW9EUkVMNkQtdnZKUFZXQ3pfZEJLWUs1d0hMTkdKZUo2RC1BRmNPdnJuLXNsTXM0SHRkalg?oc=5",
-  "source": "AP Technology",
-  "category": "tech-ai",
-  "published_at": "2026-12-28T03:29:00Z",
-  "summary": "Monday’s Time Schedule AP News",
-  "image_url": null
- },
- {
-  "id": "e83e96eeacaa7a9a",
-  "title": "New York Knicks",
-  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE94QmY2Q01iOWc4amE5cERpZmpmbks5WlVfelh1bThDWnZha01jbnNHeFhwZkZGOU9hZXJ0emRxeEFXblFmdXFOVEE5eFVlVUk?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
-  "published_at": "2026-12-28T03:28:35Z",
-  "summary": "New York Knicks AP News",
-  "image_url": null
- },
- {
-  "id": "4ad20b38a59937a1",
-  "title": "Hundreds mourn Hezbollah commander killed in Israeli strike",
-  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaZkRha2d2YkdLTXpaMnl1MHVDQzBldGNPNVF5Z0hrTWRPOGlFODhyRzZSZDFaLWIwVU5tRk91dGxDYzRLemFKNGtOYUZvYndLYW1ZYjJLNmlyUGRYNkJNUThZemR4Vms?oc=5",
-  "source": "Reuters Chips",
-  "category": "trending",
-  "published_at": "2026-12-28T03:26:51Z",
-  "summary": "Hundreds mourn Hezbollah commander killed in Israeli strike Reuters",
-  "image_url": null
- },
- {
-  "id": "8359c1c366c0062a",
-  "title": "AP News",
-  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPc1dQTERpbGs4Tk9NMXE2X2ttMTdfbTZVRFBnRVl4bkJHenlhZkdkb0ZVT0VabGJYSGpWMFBSWHZfaHZ2eDlOSlJPbnlPa2swUld0THlzVWJybGNVUzFheTVBZ2luNlBwZXdvVVdnb254Z28yb2Jtb3VSQTZFZ3BadVY2bTFUX1ozdXF4TmZBQjBXRUVmY1l4Nw?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
-  "published_at": "2026-12-28T03:25:55Z",
-  "summary": "AP News AP News",
-  "image_url": null
- },
- {
-  "id": "47bf10deac122979",
-  "title": "Orlando Magic",
-  "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA2TXdsOUMxSktTU2t2ekJQbjhaVUtnd291RmtLdWFtTld3ZWU1dWh5QzR5MWFnMGN1QUNWWml6bXB6QnUwOFdvd1YzMjI?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
-  "published_at": "2026-12-28T03:18:57Z",
-  "summary": "Orlando Magic AP News",
-  "image_url": null
- },
- {
-  "id": "9ecf3f5abdff3c5c",
-  "title": "Colder air to return to UK this week with chances for snow",
-  "url": "https://www.bbc.co.uk/weather/articles/cm788w68y0vdo?at_medium=RSS&at_campaign=rss",
-  "source": "BBC News",
-  "category": "trending",
-  "published_at": "2026-12-28T03:12:53Z",
-  "summary": "After very mild weather in December so far, temperatures will drop this week with some wintry hazards possible, as Simon King explains.",
-  "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bcf8/live/988bdaa0-01d9-11f2-b488-ff1f5519e1dd.jpg"
- },
- {
-  "id": "99eb4bd78fd7d06f",
-  "title": "Demonstrators march in Mexico City to show support for Cuba",
-  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5nSEhGUnVWM3gtRzZRUTlCeHpsV180T3lseEVXeUdQT0hYOUZVZjg1QlBnOVJXSUxLaGwtdHRoQ2VvUEdpWmVrUUt6WWZoN3g0ODNjaXJDaHpZUG8xbEFwRUN0RXY4MWc?oc=5",
-  "source": "Reuters Chips",
-  "category": "trending",
-  "published_at": "2026-12-28T03:12:53Z",
-  "summary": "Demonstrators march in Mexico City to show support for Cuba Reuters",
-  "image_url": null
- },
- {
-  "id": "1829b34c4596a590",
-  "title": "Serbia's student-led movement declares victory in presidential election",
-  "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-  "source": "BBC News",
-  "category": "trending",
-  "published_at": "2026-12-28T03:10:33Z",
-  "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-  "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg"
- },
- {
-  "id": "667c3056726dcec0",
-  "title": "German job market set to stay 'lacklustre' in 2027, says labour office head",
-  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPN0FsSF9HejlUWXIxaXN5dFo0YjBBdXlHcjcwN29UZEtzaEhuUXkyOUtrVHV5UDUzV0xpTlJwU1Mxbm9LYlBCWGpxSG1nNXpjc1d4NXJxUnV1R0cwQnlEMk8wTktKM19HbnRCeHJFZk1EaHBkZE1iX3g3VmxycUZ2dld5SDQ0MkxCd2N1Mk5RWUZJV3IzaGF1QnpSbkxEb2RFNk85dU81aXFFWUFQWTNqTHBXWEEyempid3BUYjR2bDZmREM0QnRsbg?oc=5",
-  "source": "Reuters Technology",
-  "category": "tech-ai",
-  "published_at": "2026-12-28T03:08:41Z",
-  "summary": "German job market set to stay 'lacklustre' in 2027, says labour office head Reuters",
-  "image_url": null
- },
- {
-  "id": "960edd011335358b",
-  "title": "MacLean scores winner, Varlamov stops 30 shots as Islanders down Senators 2-1",
-  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYnhfNnYydVA5X2dSclhlTFR3T09PQzRUNm13Zm92OV9hVWpQWEdTejEtMURoU2UtalMtbmloTFRpX2NYeTcxbktpTTdqQnprQXJwbW16VzFjTjktbWFsOEo0ZjgzaWFWeWNoSHpwZDU1QkRWV1FIVWdJaGd0QjJNaWZOZkFxZ1M3bVVudQ?oc=5",
-  "source": "AP Technology",
-  "category": "tech-ai",
-  "published_at": "2026-12-28T03:05:00Z",
-  "summary": "MacLean scores winner, Varlamov stops 30 shots as Islanders down Senators 2-1 AP News",
-  "image_url": null
- },
- {
-  "id": "7e37969d6f8213a5",
-  "title": "Professional Women’s Hockey League Glance",
-  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTXVXVGRDTFlORnhudzRRNHBfUTJ5aTAwM3RKQXZlSUJJX0c2TzhTU2ZNTkZwRGhOVGpnaHlGMmRHX0JnRlB4M0xiTHdRRUJ4WTdJLUEtMWdlcEVia2JmSGxoTm94Wlo1MU56S1BMLTRRcHhPSngtekJzaHczN2szZjNnYm9HNHhOR1BiZTJUOVF2TzdYdmt0bU5kRWllWU10N0E?oc=5",
-  "source": "AP Technology",
-  "category": "tech-ai",
-  "published_at": "2026-12-28T03:01:00Z",
-  "summary": "Professional Women’s Hockey League Glance AP News",
-  "image_url": null
- },
- {
-  "id": "0229f4127dbfdd5d",
-  "title": "Milwaukee Bucks",
-  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0ybkJra0Vmb3BGenM4akJxOUN3WWpPRGJuZ0ZaMDNyQldUX0Vqa3JqMlFFVEVISHFEdjZzSnFkd3JvdU9ESnp1bXdSNXJRLUk?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
-  "published_at": "2026-12-28T03:00:58Z",
-  "summary": "Milwaukee Bucks AP News",
-  "image_url": null
- },
- {
-  "id": "0f0824804c2b1b1c",
-  "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
-  "url": "https://economictimes.indiatimes.com/tech/technology/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies/articleshow/137095479.cms",
-  "source": "ET Tech",
-  "category": "trending",
-  "published_at": "2026-12-28T02:59:16Z",
-  "summary": "The next-generation high-bandwidth memory (HBM) chips offer improvements in both performance and power efficiency, enabling AI processors to handle complex workloads faster and more efficiently.",
-  "image_url": "https://img.etimg.com/photo/msid-137095479,imgsize-90894.cms"
- },
- {
-  "id": "7094d14639bd3305",
-  "title": "- AP News",
-  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSjRzUmExOEZFRmV3QVpnbm51ZEs3cWNjOGI3bHRoZFFfN2tIZ3Ywa2djS0NCaDBtR2o0VXRDZ1hGNEFtSDgxUE5LQmQ0c1luSy1MNUhMYTJ0N3N2LVU4QUtsVHBmU3NZSnZGSTVPakdTRVYyRUxYazQ3dzg2WHVRWXppaWFtdktMcVJObEhBenktZFhLWDdXSjd5cEZFeFlhdXc?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
-  "published_at": "2026-12-28T02:55:53Z",
-  "summary": "AP News",
-  "image_url": null
- },
- {
-  "id": "120b2d66458577f3",
-  "title": "Petrovietnam Gas starts building $1.1 billion LNG terminal",
-  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcTlIYUg3R3dpWlhzZmJ4d0JlaHBIX1Zkb2pGOUJSM3VUYktPUXlmZmJQaGRkVldTOEt2YzBHTEJTWVhWc1pJTmJEUGRKd0FhQWZvc3lsT2hLemFrbHhqbGJsVVFxcjdQSDN0WGRuTlVxaFhYU01JczFTbXVhRUxYQlViemRpVGNKZU9GdDhOZi1mMzlQMlBlTHZLb2kxVzRoWFdrb2xJeTE2MHpy?oc=5",
-  "source": "Reuters Technology",
-  "category": "tech-ai",
-  "published_at": "2026-12-28T02:53:33Z",
-  "summary": "Petrovietnam Gas starts building $1.1 billion LNG terminal Reuters",
-  "image_url": null
- },
- {
-  "id": "5d27972c47141e96",
-  "title": "China's Leapmotor targets sales of 1.4 million vehicles in 2027",
-  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObzZTeFRnNWpobWpxNWN2d3VyX01PcFhiTGdLR0I3cXBVQUFwSDMxaUVXdXhzOWxTaUZfYjYzTGVYMEZiNVNYYUQzeTJXTFdqd0pPTUU1VHBZbGxGN21jalF0WDlhNFZwbG13NmtPWk1vZk9vODRFMnBlM0xrcHIxM0VOU0NwX3RTVW9nWXFZZTFmYm9NV2ZtYU9PY2VKZkNFRXI0OV9ud19taURGT1d3?oc=5",
-  "source": "Reuters Gaming",
-  "category": "gaming",
-  "published_at": "2026-12-28T02:52:33Z",
-  "summary": "China's Leapmotor targets sales of 1.4 million vehicles in 2027 Reuters",
-  "image_url": null
- },
- {
-  "id": "006179c24b1c6302",
-  "title": "Poitras, Khunsnutdinov lead the Bruins to a 4-1 victory over the Devils",
-  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUTFHVnlKUkE3WlhIeHV1S0lHRDZMSWpzVlIwWlpuZ1ZobDJuSHItbGNONm1QZFpmUlA5WV9RbVRKc0tfX3gycFFuby1LMDFFR2hDdE9pVkNKMGY4UThMUFdaU05FdlZUSjRkblhKYkRBR0pEc2wxR1JvSlIzOTdRYmxQb3RRdw?oc=5",
-  "source": "AP Business",
-  "category": "trending",
-  "published_at": "2026-12-28T02:49:00Z",
-  "summary": "Poitras, Khunsnutdinov lead the Bruins to a 4-1 victory over the Devils AP News",
-  "image_url": null
- },
- {
-  "id": "aae453975d2f71dc",
-  "title": "Malaysia's Maybank restricts web banking in Singapore after cyberattack",
-  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeHRMQ2ozenh5WG91X19OYk8wdmlGWUgyckpiWUhtU2JTMkhDOTBnOUJUOF9pM1U4cXN2UEVqcjI3YlBhSTNFUUVYTnZadnZHX25zYVpuTVdCZFcyWjlNT1VxV2FDT3FncUZBVjNFd3BYRTIzSVpzWXFidC1WWUtuSHdTLTkwWThpQlhzS1BXcjRGS09wZ1huM3F5dFlVZnJvaWk2NGNHMTFMdjVFWDl6R2plaFR5bWoyeGZqRzc2MA?oc=5",
-  "source": "Reuters Technology",
-  "category": "tech-ai",
-  "published_at": "2026-12-28T02:46:21Z",
-  "summary": "Malaysia's Maybank restricts web banking in Singapore after cyberattack Reuters",
-  "image_url": null
- },
- {
-  "id": "cd45b74f0bfad4b2",
-  "title": "Steven Spielberg Officially Taking on New Genre for Next Movie",
-  "url": "https://www.polygon.com/steven-spielberg-new-movie-western-heart-in-winter/",
-  "source": "Polygon",
-  "category": "gaming",
-  "published_at": "2026-12-28T02:45:17Z",
-  "summary": "Steven Spielberg’s first Western, The Heart in Winter, has assembled a star-studded cast and is targeting a 2028 release.",
-  "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/15274354/1063442460.jpg.jpg"
- },
- {
-  "id": "d12c2973a197e404",
-  "title": "US asked Iran for direct talks, says senior Iranian official",
-  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWThzMHpGdDNFNk5uaENJbVgwem5GNGNqRlJXa3JmaGdpOUd1S0ZDM2daN2tLMmRaVEI2a0JMeHVzai16azBfLTRTQUo0Rmh6d0Q0YkxpU212dlJ4RmhMbnA5LWZzTXFjTU8xUEZ0TDFTTmZuU2FfcUZzYUxlTGJLaGItYTAyS3IyRzZkNW9WbVJuVkZHdVlsRWUxdW9GWlhEekNPMHpXUFp3TmNjakE?oc=5",
-  "source": "Reuters Technology",
-  "category": "tech-ai",
-  "published_at": "2026-12-28T02:42:00Z",
-  "summary": "US asked Iran for direct talks, says senior Iranian official Reuters",
-  "image_url": null
- },
- {
-  "id": "a419d32cb1efe4d6",
-  "title": "Tyler Herro scores 13 points in return to starting lineup for Bucks against the Magic",
-  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTXhHMkNSYktjQl84RjRfSXNWTnVia25faTdTS1pSNU9Sb0JMZ2YzNnRnQmd1UmIyaFdMU3ZHZHU0UWNFLUlvcXozNTIzSGtOc0Q3RlR5LWkyek05R1FOUkt5a0g2MmVJUXhpb2lkc0NqLTkxd0FUYTBDQkgtRzIwSjRhR2JFVkUyamZpYQ?oc=5",
-  "source": "AP Business",
-  "category": "trending",
-  "published_at": "2026-12-28T02:42:00Z",
-  "summary": "Tyler Herro scores 13 points in return to starting lineup for Bucks against the Magic AP News",
-  "image_url": null
- },
- {
-  "id": "c842f38c923dda8c",
-  "title": "Mount Fuji's 'doctors' monitor the volcano's vital signs",
-  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeUZXX0Q2cG1YbTg3eVpjWEVmS25OMEN2bk5ib0pnQ2FVVTVvTUgzTmpCNkJGNU9fS1JiblYzSUR2dklMcXd4em9yTGt4MXlvQ0tTbTVGVm9qZWhvZ3dHUW44RHMxdkhydlJqMl9seFFMdGNCSjlHOUFtNnNZV2xDSTdodi0zYmVPV0xQT25ScWViZEFYRWVjdE1XY2pjcmlDRjZ5MlE0R0k?oc=5",
-  "source": "Reuters Technology",
-  "category": "tech-ai",
-  "published_at": "2026-12-28T02:40:15Z",
-  "summary": "Mount Fuji's 'doctors' monitor the volcano's vital signs Reuters",
-  "image_url": null
- },
- {
-  "id": "6ed6be43d7bdb297",
-  "title": "Is there room in the Mac desktop lineup for an even cheaper model?",
-  "url": "https://9to5mac.com/2026/12/27/should-apple-consider-making-an-even-cheaper-mac-desktop-mac-neo/",
-  "source": "9to5Mac",
-  "category": "tech-ai",
-  "published_at": "2026-12-28T02:39:52Z",
-  "summary": "When Apple introduced the redesigned M4 Mac mini in late 2024, it came in at a stellar pricetag: $499 for education, and $599 for everyone else. That was with 16GB of unified memory, and 256GB of storage. It was an incredible deal for any Apple computer. Now, because of the memory crisis, the M6 Ma…",
-  "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2025/11/Mac-mini-FI.jpg?quality=82&strip=all&w=1600"
- },
- {
-  "id": "cf16df39a0a4fe9b",
-  "title": "Raiders’ Maxx Crosby inactive for 16-10 home finale win over Titans with shoulder injury",
-  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdVQ5NDNNZkp4MW9KZTA5NFNOWktTUTBWRU9QVE5JTi1lWTdpR2xfVTVSTGFLMkhuZEI2YnhVRXVrTDRnWlNaUHB1R1hPUlFXVDhOS1NXVjdVM1JiTkxzWUR5VUxPTlNGb0tFNDgwVFBGeEI0NGNGMFpNR3ZMeDlLdnYyeDF5UFJQWjlSWWVEV0hfQUQ2RjUtN3B3S0tVbE9SMXIwNUVINGRMYTVLaUhobUNYd25UNlFPLWR3dA?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
-  "published_at": "2026-12-28T02:39:00Z",
-  "summary": "Raiders’ Maxx Crosby inactive for 16-10 home finale win over Titans with shoulder injury AP News",
-  "image_url": null
- },
- {
-  "id": "f09206ecdc1646ee",
-  "title": "Singapore cyber breach led to unauthorised transfers, says Malayan Banking",
-  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVVRCNXF0NERKUlZJMTFxLUc1MjJvZkZXR3gzYlFYS1Y5WklPWVk5b0dEdmxfcXF6dmJjd0MyWEF5QVFaenZRLVdUaGpzXzRtOXpObDFnTG5jSFJUSlhSWFZfelBfdHBlRi1GUEpyYWVRX3VVeWtwWkFaTFIzM093RkN0cW9jV2cxaUI5dE5NRnlteFNNRF9QNkV3dDlqY0NNajhSMnJ4WVNBZWpHSkpFM01vUEpGeFpsMkpqNkF1WHpLaWFjcmZj?oc=5",
-  "source": "Reuters Technology",
-  "category": "tech-ai",
-  "published_at": "2026-12-28T02:37:31Z",
-  "summary": "Singapore cyber breach led to unauthorised transfers, says Malayan Banking Reuters",
-  "image_url": null
- },
- {
-  "id": "b01de2b0c5b0495d",
-  "title": "- AP News",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcW5ybEJxdGhoMXJlVzVFdXREaHdtbzFsU013eUlMQ29hc0syNzdId2d6dzB0UzViSkhjNFBHZXVWa05FRFdvVmpzeFFUZHFKdFZqTGltcmJFekZjLXdyRzkwb3hqY1ItVGJPTmdNdEw1QS03U3loUlM4cFk4eERMVmNQenpSZGgxVHBLQWJjdXZZXzVlWjNSTGU4U29DY0pHcW96blpLUQ?oc=5",
-  "source": "AP Top Stories",
-  "category": "trending",
-  "published_at": "2026-12-28T02:35:24Z",
-  "summary": "AP News",
-  "image_url": null
- },
- {
-  "id": "b7e76b273b3ebc2f",
-  "title": "Petroecuador resumes crude oil exports from Esmeraldas refinery after emergency",
-  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNGNhQ2pHdk5fWExFcDdmUjFGT3BOLXlSYjdXRTFnZEM3Z2l3SWZIdE1nelUtbVdJVTJpVjRZRF9CWVVWREpEb2xLZC1fcjFzbFdJdTFHWEFWSTJ5UXNxdzBpeVVXdDI0c3VEMnMzSHE2WUEyTDlNLTNVQ2N6bk5NaUxxSWx3eUpoRWZiVWgweWJqTW5DWXp2d3R3VUwxdjRNamZpTTZhUUZqT0FTdlNLbVdiU3dOU3ZDOFRBOHVKb245R3Nt?oc=5",
-  "source": "Reuters India Tech",
-  "category": "trending",
-  "published_at": "2026-12-28T02:33:51Z",
-  "summary": "Petroecuador resumes crude oil exports from Esmeraldas refinery after emergency Reuters",
-  "image_url": null
- },
- {
-  "id": "55360b4a6c6466c1",
-  "title": "Keeping watch over Mount Fuji, Japan's sleeping giant",
-  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TX0pXX1BZdFJMd2swaXhOVGNmWThBejJNLUswWXNZVnItUUpXNS1kTkRaWHRIaG5hQnhtY1B2WlJSbnZtN24zdlh1d29pSC1mZ09acDloT1dLTEFDWnZFSldHUzQ3V2M?oc=5",
-  "source": "Reuters Chips",
-  "category": "trending",
-  "published_at": "2026-12-28T02:32:23Z",
-  "summary": "Keeping watch over Mount Fuji, Japan's sleeping giant Reuters",
-  "image_url": null
- },
- {
-  "id": "7efb2693def6ea88",
-  "title": "Hornets flip big deficit into comeback win over Heat",
-  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa0pMM19oeUhoZkI2QUFvczR6a0ZuanBJSTB2bFFiQXdaQ0ZFVTVQNmZjWk5nMTVTMzdHR1doLXpiZzRlQldwM0QzVnh1NnJUaXN6ajU0X1MtdHNsY21adlVpc1QyUHlFM0h2dk82SWpobG1uRWMyUHZrYi1mdjhtQWdmY0Z0RnlhRjJpN01rOGpQdEdKRVE2STdTMWJ2MzVsemR6akk2X256OWpicVFDag?oc=5",
-  "source": "Reuters Media",
-  "category": "tech-ai",
-  "published_at": "2026-12-28T02:31:12Z",
-  "summary": "Hornets flip big deficit into comeback win over Heat Reuters",
-  "image_url": null
- },
- {
-  "id": "13820e7cf9579790",
-  "title": "The Profit Report Card, India’s AI Epicentre & More…",
-  "url": "https://inc42.com/buzz/the-profit-report-card-indias-ai-epicentre-more/",
-  "source": "Inc42",
-  "category": "trending",
-  "published_at": "2026-12-28T02:30:33Z",
-  "summary": "Indian Startups’ Profitability Check For years, Paytm and Meesho symbolised India’s cash-burning startup era. In 2026, both flipped the script…",
-  "image_url": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/FTR-Daily-Brief-75.png"
  }
 ]
