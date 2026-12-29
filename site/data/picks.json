@@ -1,67 +1,5 @@
 [
  {
-  "run_at": "2026-11-28T06:31:23Z",
-  "categories": {
-   "gaming": {
-    "status": "curation_failed",
-    "error": "claude CLI error: Failed to authenticate: OAuth session expired and could not be refreshed",
-    "picks": [],
-    "usage": null
-   },
-   "tech-ai": {
-    "status": "curation_failed",
-    "error": "claude CLI error: Failed to authenticate: OAuth session expired and could not be refreshed",
-    "picks": [],
-    "usage": null
-   },
-   "trending": {
-    "status": "curation_failed",
-    "error": "claude CLI error: Failed to authenticate: OAuth session expired and could not be refreshed",
-    "picks": [],
-    "usage": null
-   }
-  },
-  "usage_total": {
-   "input_tokens": 0,
-   "cache_creation_input_tokens": 0,
-   "cache_read_input_tokens": 0,
-   "output_tokens": 0,
-   "thinking_tokens": 0,
-   "cost_usd_equiv": 0.0
-  }
- },
- {
-  "run_at": "2026-11-28T10:31:41Z",
-  "categories": {
-   "gaming": {
-    "status": "curation_failed",
-    "error": "claude CLI error: Failed to authenticate: OAuth session expired and could not be refreshed",
-    "picks": [],
-    "usage": null
-   },
-   "tech-ai": {
-    "status": "curation_failed",
-    "error": "claude CLI error: Failed to authenticate: OAuth session expired and could not be refreshed",
-    "picks": [],
-    "usage": null
-   },
-   "trending": {
-    "status": "curation_failed",
-    "error": "claude CLI error: Failed to authenticate: OAuth session expired and could not be refreshed",
-    "picks": [],
-    "usage": null
-   }
-  },
-  "usage_total": {
-   "input_tokens": 0,
-   "cache_creation_input_tokens": 0,
-   "cache_read_input_tokens": 0,
-   "output_tokens": 0,
-   "thinking_tokens": 0,
-   "cost_usd_equiv": 0.0
-  }
- },
- {
   "run_at": "2026-11-28T14:39:07Z",
   "categories": {
    "gaming": {
@@ -27206,6 +27144,162 @@
    "output_tokens": 11082,
    "thinking_tokens": 8964,
    "cost_usd_equiv": 0.014875
+  }
+ },
+ {
+  "run_at": "2026-12-28T14:34:50Z",
+  "categories": {
+   "gaming": {
+    "status": "curation_failed",
+    "error": "claude CLI timed out after 300s",
+    "picks": [],
+    "usage": null
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "377b0039751805a4",
+      "title": "Judge orders closer look at 50 disputed Apple documents in Epic Games case",
+      "url": "https://9to5mac.com/2026/12/28/judge-orders-closer-look-at-50-disputed-apple-documents-in-epic-games-case/",
+      "source": "9to5Mac",
+      "published_at": "2026-12-28T14:34:50Z",
+      "post": "A judge will review 50 Apple documents that Epic Games says Apple improperly withheld.\n\nThe review is part of the ongoing fight over Apple's proposed App Store commissions.",
+      "reason": "Apple versus Epic, with the App Store fee fight that gamers and iPhone users already have strong views on.",
+      "card_text": "50 disputed Apple documents",
+      "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2024/03/epic-app-store.jpg?quality=82&strip=all&w=1600",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Apple Inc."
+       },
+       {
+        "source": "wikimedia",
+        "query": "Epic Games"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Epic Games v. Apple case docket on CourtListener",
+       "url": "https://www.google.com/search?q=Epic+Games+v+Apple+docket+courtlistener"
+      },
+      "reply_idea": {
+       "text": "Epic says Apple improperly withheld these documents. The judge is now reviewing all 50 himself, in a case over App Store commissions.",
+       "accounts_url": "https://x.com/search?q=Epic+Apple+documents+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Epic+Apple+documents+judge&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Lee_Perry_Gameplay_Designer_Gears_of_War.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Lee_Perry_Gameplay_Designer_Gears_of_War.jpg/960px-Lee_Perry_Gameplay_Designer_Gears_of_War.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Lee_Perry_Gameplay_Designer_Gears_of_War.jpg",
+        "source": "wikimedia",
+        "credit": "Microsoft Corporation",
+        "license": "CC BY-SA 4.0",
+        "query": "Epic Games",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "64c11c067fd039bc",
+      "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+      "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+      "source": "The Verge",
+      "published_at": "2026-12-28T14:34:50Z",
+      "post": "Springer Nature's websites, including Nature and BioMed Central, have been offline for three days.\n\nThe publisher says it detected a cyberattack on December 24 and suspended some systems.",
+      "reason": "Three days of outages on major sites after a cyberattack, with a concrete date and names.",
+      "card_text": "Offline for three days",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Springer Nature"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Nature journal"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Nature.com homepage showing outage notice",
+       "url": "https://www.google.com/search?q=Nature.com+down+cyberattack+Springer+Nature"
+      },
+      "reply_idea": {
+       "text": "Springer Nature says it suspended some systems after a cyberattack on December 24. Nature and BioMed Central sites were still unavailable three days later.",
+       "accounts_url": "https://x.com/search?q=Springer+Nature+cyberattack+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Springer+Nature+cyberattack+Nature+offline&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Nature_cover%2C_November_4%2C_1869.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Nature_cover%2C_November_4%2C_1869.jpg/960px-Nature_cover%2C_November_4%2C_1869.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Nature_cover,_November_4,_1869.jpg",
+        "source": "wikimedia",
+        "credit": "Nature journal",
+        "license": "Public domain",
+        "query": "Nature journal",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Nature_volume_536_number_7617_cover_displaying_an_artist%E2%80%99s_impression_of_Proxima_Centauri_b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Nature_volume_536_number_7617_cover_displaying_an_artist%E2%80%99s_impression_of_Proxima_Centauri_b.jpg/960px-Nature_volume_536_number_7617_cover_displaying_an_artist%E2%80%99s_impression_of_Proxima_Centauri_b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Nature_volume_536_number_7617_cover_displaying_an_artist%E2%80%99s_impression_of_Proxima_Centauri_b.jpg",
+        "source": "wikimedia",
+        "credit": "ESO/M. Kornmesser (photo displayed on the magazine cover)",
+        "license": "CC BY 4.0",
+        "query": "Nature journal",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Journal_impact_factor_Nature_Plos_One.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Journal_impact_factor_Nature_Plos_One.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Journal_impact_factor_Nature_Plos_One.png",
+        "source": "wikimedia",
+        "credit": "Peteruetz",
+        "license": "CC BY-SA 4.0",
+        "query": "Nature journal",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Nature_citations_per_article%2C_2013-2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/92/Nature_citations_per_article%2C_2013-2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Nature_citations_per_article,_2013-2015.jpg",
+        "source": "wikimedia",
+        "credit": "Vincent Larivière, Véronique Kiermer, Catriona J. MacCallum, Marcia McNutt, Mark Patterson, Bernd Pulverer, Sowmya Swaminathan, Stuart Taylor, Stephen Curry",
+        "license": "CC BY-SA 4.0",
+        "query": "Nature journal",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 4,
+     "cache_creation_input_tokens": 14129,
+     "cache_read_input_tokens": 14129,
+     "output_tokens": 3736,
+     "thinking_tokens": 3047,
+     "cost_usd_equiv": 0.00508399
+    }
+   },
+   "trending": {
+    "status": "curation_failed",
+    "error": "claude CLI timed out after 300s",
+    "picks": [],
+    "usage": null
+   }
+  },
+  "usage_total": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 14129,
+   "cache_read_input_tokens": 14129,
+   "output_tokens": 3736,
+   "thinking_tokens": 3047,
+   "cost_usd_equiv": 0.005084
   }
  }
 ]
