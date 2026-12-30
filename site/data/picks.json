@@ -1,36 +1,5 @@
 [
  {
-  "run_at": "2026-11-29T10:32:35Z",
-  "categories": {
-   "gaming": {
-    "status": "curation_failed",
-    "error": "claude CLI error: Failed to authenticate: OAuth session expired and could not be refreshed",
-    "picks": [],
-    "usage": null
-   },
-   "tech-ai": {
-    "status": "curation_failed",
-    "error": "claude CLI error: Failed to authenticate: OAuth session expired and could not be refreshed",
-    "picks": [],
-    "usage": null
-   },
-   "trending": {
-    "status": "curation_failed",
-    "error": "claude CLI error: Failed to authenticate: OAuth session expired and could not be refreshed",
-    "picks": [],
-    "usage": null
-   }
-  },
-  "usage_total": {
-   "input_tokens": 0,
-   "cache_creation_input_tokens": 0,
-   "cache_read_input_tokens": 0,
-   "output_tokens": 0,
-   "thinking_tokens": 0,
-   "cost_usd_equiv": 0.0
-  }
- },
- {
   "run_at": "2026-11-29T11:50:04Z",
   "categories": {
    "gaming": {
@@ -28041,6 +28010,254 @@
    "output_tokens": 12301,
    "thinking_tokens": 9887,
    "cost_usd_equiv": 0.016068
+  }
+ },
+ {
+  "run_at": "2026-12-29T10:44:27Z",
+  "categories": {
+   "gaming": {
+    "status": "curation_failed",
+    "error": "claude CLI timed out after 300s",
+    "picks": [],
+    "usage": null
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "711573dcb6334a91",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source": "The Verge",
+      "published_at": "2026-12-29T11:11:29Z",
+      "post": "Anthropic has removed a hidden module from the Claude Desktop app that quietly gathered information about some users' devices.\n\nUsers called it spyware after developer WildVariable uncovered the undisclosed \"Umber Finch\" module.",
+      "reason": "Famous AI company, hidden spying on users, and a fast backlash. Everyone has a laptop.",
+      "card_text": "Undisclosed \"Umber Finch\" module",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Anthropic"
+       },
+       {
+        "source": "openverse",
+        "query": "laptop privacy"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Claude Desktop release notes or download page",
+       "url": "https://www.google.com/search?q=Claude+Desktop+release+notes"
+      },
+      "reply_idea": {
+       "text": "The module reportedly collected information about some users' devices without being disclosed. Anthropic has removed it, but it shipped without any notice to users first.",
+       "accounts_url": "https://x.com/search?q=Claude+Desktop+Umber+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Claude+Desktop+Umber+Finch+spyware&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Anthropic_Logo_2.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/da/Anthropic_Logo_2.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Anthropic_Logo_2.webp",
+        "source": "wikimedia",
+        "credit": "https://brandfetch.com/anthropic.com?view=library&library=default&collection=logos&asset=idBLFXf2oS",
+        "license": "CC0",
+        "query": "Anthropic",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Old_key_and_laptop.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Old_key_and_laptop.jpg/960px-Old_key_and_laptop.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=61970624",
+        "source": "openverse",
+        "credit": "Old key and laptop by User:Nikowsk (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "laptop privacy",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854098999333%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854098999333%29.jpg/960px-Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854098999333%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._(54098999333).jpg",
+        "source": "wikimedia",
+        "credit": "Department for Science, Innovation and Technology",
+        "license": "CC BY 2.0",
+        "query": "Anthropic",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Partially_closing_laptop_for_privacy.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Partially_closing_laptop_for_privacy.jpg/960px-Partially_closing_laptop_for_privacy.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=89437950",
+        "source": "openverse",
+        "credit": "Partially closing laptop for privacy by MarkJFernandes (wikimedia)",
+        "license": "CC0",
+        "query": "laptop privacy",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "1ccc36232bf1ee75",
+      "title": "Microsoft admits Windows 11's Photos app was built by AI, guided by humans",
+      "url": "https://www.windowscentral.com/microsoft/windows-11/microsoft-details-how-it-rebuilt-the-windows-11-photos-app-using-ai-agents-are-vibecoded-apps-the-future-of-windows",
+      "source": "Windows Central",
+      "published_at": "2026-12-29T09:48:54Z",
+      "post": "Microsoft says the new Photos app for Windows 11 was built in 8 months, mostly by AI agents.\n\nHuman engineers guided the work, and Microsoft has confirmed the AI-built origin.",
+      "reason": "Core Windows app built mostly by AI sparks debate over quality and AI in Windows.",
+      "card_text": "Windows 11 Photos app built in 8 months",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/CExGGotR6Jz7prmbtkekBE-1920-80.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Windows 11"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Microsoft"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Photos app listing on the Microsoft Store",
+       "url": "https://www.google.com/search?q=Microsoft+Photos+app+Windows+11+Microsoft+Store"
+      },
+      "reply_idea": {
+       "text": "Microsoft says AI agents, guided by its engineers, built the Windows 11 Photos app in 8 months. The real test is whether it runs without bugs for everyday users.",
+       "accounts_url": "https://x.com/search?q=Windows+11+Photos+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Windows+11+Photos+AI+built&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/About_box_Windows_10.0.22631.4460_%28Windows_11_Pro_23H2%29_%28DE%29_2024-12-17_094421.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/About_box_Windows_10.0.22631.4460_%28Windows_11_Pro_23H2%29_%28DE%29_2024-12-17_094421.png/960px-About_box_Windows_10.0.22631.4460_%28Windows_11_Pro_23H2%29_%28DE%29_2024-12-17_094421.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:About_box_Windows_10.0.22631.4460_(Windows_11_Pro_23H2)_(DE)_2024-12-17_094421.png",
+        "source": "wikimedia",
+        "credit": "OS: Microsoft Corporation Screenshot: PantheraLeo1359531 😺 ( talk)",
+        "license": "Public domain",
+        "query": "Windows 11",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Windows_10-11_update_screen_notice.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/39/Windows_10-11_update_screen_notice.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Windows_10-11_update_screen_notice.png",
+        "source": "wikimedia",
+        "credit": "Software: Microsoft Screenshot: User:Wikipedian5122024",
+        "license": "Public domain",
+        "query": "Windows 11",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 6,
+     "cache_creation_input_tokens": 30386,
+     "cache_read_input_tokens": 15193,
+     "output_tokens": 2704,
+     "thinking_tokens": 1935,
+     "cost_usd_equiv": 0.00814973
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "881626e6b182607c",
+      "title": "US regulator expands Tesla door handle probe to 3.7 million vehicles",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTzNHaTA0Z3l5bzByN0hiUFdJQThVQU56c1BCeS01MFZHQWhFY2lJYUlJVjBnX3o4SWptYkNwc3JCMm5Zc3ZaVjA3WUpoOHpFekp1RGxpQUlFWHUzaUZqTEc3NzdpV1FUSV8yNnZ2ako0NGhMYV9naU1VTVpzMjZ5X0J3bklmcFJVa3dQTmJObFFaNk9hRmQ3cGF5OHVIUjRiYW5oTFFlNTNlNnc?oc=5",
+      "source": "Reuters Business",
+      "published_at": "2026-12-29T10:44:27Z",
+      "post": "A US regulator has widened its probe into Tesla door handles to 3.7 million vehicles.\n\nThe bigger scope puts millions of Tesla owners inside the investigation.",
+      "reason": "Named brand, millions of owners affected, and a safety probe that keeps growing.",
+      "card_text": "3.7 million vehicles",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Tesla, Inc."
+       },
+       {
+        "source": "openverse",
+        "query": "car door handle"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "NHTSA investigation page for Tesla door handles",
+       "url": "https://www.google.com/search?q=NHTSA+Tesla+door+handle+investigation"
+      },
+      "reply_idea": {
+       "text": "The US regulator has widened its Tesla door handle probe to 3.7 million vehicles. Owners of those cars are now part of the investigation.",
+       "accounts_url": "https://x.com/search?q=Tesla+door+handle+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=Tesla+door+handle+probe&f=top"
+      },
+      "images": [
+       {
+        "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL2ZyZGV0YWlsX2Rvb3JfZG9vcl9oYW5kbGUtaW1hZ2Uta3liYnJjMXUuanBn.jpg",
+        "thumb": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL2ZyZGV0YWlsX2Rvb3JfZG9vcl9oYW5kbGUtaW1hZ2Uta3liYnJjMXUuanBn.jpg",
+        "page_url": "https://www.rawpixel.com/image/6025955/car-door-handle-free-public-domain-cc0-photo",
+        "source": "openverse",
+        "credit": "Car door handle by unknown (rawpixel)",
+        "license": "CC0",
+        "query": "car door handle",
+        "score": 9
+       },
+       {
+        "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvZnJjYXJfZG9vcl9oYW5kbGVfd2hpdGUtaW1hZ2Uta3liZTVrdTguanBn.jpg",
+        "thumb": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvZnJjYXJfZG9vcl9oYW5kbGVfd2hpdGUtaW1hZ2Uta3liZTVrdTguanBn.jpg",
+        "page_url": "https://www.rawpixel.com/image/6040342/photo-image-public-domain-door-white",
+        "source": "openverse",
+        "credit": "White car door handle by unknown (rawpixel)",
+        "license": "CC0",
+        "query": "car door handle",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Close-up_of_a_car_door_handle.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Close-up_of_a_car_door_handle.jpg/960px-Close-up_of_a_car_door_handle.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=188528874",
+        "source": "openverse",
+        "credit": "Close-up of a car door handle by Shixart1985 (wikimedia)",
+        "license": "CC BY 2.0",
+        "query": "car door handle",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Car_door_handle.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Car_door_handle.jpg/960px-Car_door_handle.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=179602587",
+        "source": "openverse",
+        "credit": "Car door handle by WikiGrower1 (wikimedia)",
+        "license": "CC BY 4.0",
+        "query": "car door handle",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 22932,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 2373,
+     "thinking_tokens": 2016,
+     "cost_usd_equiv": 0.00578341
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 8,
+   "cache_creation_input_tokens": 53318,
+   "cache_read_input_tokens": 16224,
+   "output_tokens": 5077,
+   "thinking_tokens": 3951,
+   "cost_usd_equiv": 0.013933
   }
  }
 ]

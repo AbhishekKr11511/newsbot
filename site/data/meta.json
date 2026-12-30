@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-29T06:30:05Z",
+ "last_run_at": "2026-12-29T10:44:27Z",
  "categories": [
   {
    "id": "gaming",
@@ -15,8 +15,12 @@
   }
  ],
  "feed_errors": [
+  "BBC Technology: ReadTimeout: HTTPSConnectionPool(host='feeds.bbci.co.uk', port=443): Read timed out. (read timeout=15)",
+  "VGC: ReadTimeout: HTTPSConnectionPool(host='www.videogameschronicle.com', port=443): Read timed out. (read timeout=15)",
+  "Insider Gaming: TimeoutError: feed download took too long",
+  "GameSpot: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
   "PC Gamer: ValueError: feed too large",
-  "Skill Up: HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCZ7AeeVbyslLM_8-nVy2B8Q"
+  "Reuters India Tech: ReadTimeout: HTTPSConnectionPool(host='news.google.com', port=443): Read timed out. (read timeout=15)"
  ],
  "card": {
   "handle": "@nomicsexpress",
