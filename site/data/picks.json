@@ -27242,5 +27242,442 @@
    "thinking_tokens": 7389,
    "cost_usd_equiv": 0.01452
   }
+ },
+ {
+  "run_at": "2026-12-30T06:30:06Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "b0d49e426a94d7e8",
+      "title": "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else",
+      "url": "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness",
+      "source": "Eurogamer",
+      "published_at": "2026-12-29T15:14:20Z",
+      "post": "Actor George Anthony Richardson is suing Rockstar Games, claiming his likeness was used for GTA 6's Boobie Ike.\n\nThe character is credited to a different actor, who has now hit back at the claim. Boobie has already drawn fan backlash.",
+      "reason": "Lawsuit against Rockstar plus existing fan anger over a GTA 6 character.",
+      "card_text": "Lawsuit claims likeness used for Boobie Ike",
+      "image_url": "https://assetsio.gnwcdn.com/GTA-6-Bricked-Up---Header.png?width=690&quality=85&format=jpg&auto=webp",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Grand Theft Auto VI"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Rockstar Games"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Eurogamer story on the Boobie Ike lawsuit and the credited actor's response",
+       "url": "https://www.google.com/search?q=GTA+6+Boobie+Ike+lawsuit+Eurogamer"
+      },
+      "reply_idea": {
+       "text": "The lawsuit says Boobie Ike was based on Richardson's likeness, but the character is credited to a different actor. That gap is the core of the case.",
+       "accounts_url": "https://x.com/search?q=Boobie+Ike+lawsuit%2C+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Boobie+Ike+lawsuit%2C+GTA+6+Boobie&f=top"
+      },
+      "images": []
+     },
+     {
+      "article_id": "4419f08b13891d41",
+      "title": "Kingdom Come director is making an “AI slop” RPG all by himself in three weeks",
+      "url": "https://www.dexerto.com/gaming/kingdom-come-director-is-making-an-ai-slop-rpg-all-by-himself-in-three-weeks-3439945/",
+      "source": "Dexerto",
+      "published_at": "2026-12-29T16:55:07Z",
+      "post": "Kingdom Come: Deliverance director Daniel Vávra has left Warhorse Studios to build an open-world RPG prototype.\n\nHe is making it alone, with AI as his only colleague, and says it will take three weeks.",
+      "reason": "Famous director going solo with AI sparks a debate over AI in game development.",
+      "card_text": "AI as his only colleague",
+      "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/29/Henry-reaction-KCD2.jpg?width=1080&quality=75&format=auto",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Kingdom Come: Deliverance"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Warhorse Studios"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Vávra's post or interview about the AI-built RPG prototype",
+       "url": "https://www.google.com/search?q=Daniel+V%C3%A1vra+AI+RPG+prototype"
+      },
+      "reply_idea": {
+       "text": "Vávra is the Kingdom Come director who left Warhorse Studios. Now he's building an RPG prototype with AI as his only colleague, in three weeks.",
+       "accounts_url": "https://x.com/search?q=Daniel+Vavra+AI+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Daniel+Vavra+AI+RPG%2C+Kingdom+Come+AI&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1771300/3b3bcdecd51d41df8efbddb97fa87034238ba99f/header.jpg?t=1797938913",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1771300/3b3bcdecd51d41df8efbddb97fa87034238ba99f/header.jpg?t=1797938913",
+        "page_url": "https://store.steampowered.com/app/1771300/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Kingdom Come: Deliverance",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1771300/ss_935ddb59f90bc2c21c706132cb9b446fe7851c19.1920x1080.jpg?t=1797938913",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1771300/ss_935ddb59f90bc2c21c706132cb9b446fe7851c19.600x338.jpg?t=1797938913",
+        "page_url": "https://store.steampowered.com/app/1771300/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Kingdom Come: Deliverance",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1771300/ss_709f3329562cd2cfe6db70bac908b3e72eaef83b.1920x1080.jpg?t=1797938913",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1771300/ss_709f3329562cd2cfe6db70bac908b3e72eaef83b.600x338.jpg?t=1797938913",
+        "page_url": "https://store.steampowered.com/app/1771300/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Kingdom Come: Deliverance",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "aef58e3b9e562655",
+      "title": "Emergency Physicians Ask Rockstar To Remove Hospital Violence From GTA 6: ‘This Is Not A Game, It Is A Reality We Face Every Day’",
+      "url": "https://kotaku.com/grand-theft-auto-6-gta6-hospital-mission-scene-violence-2001014480",
+      "source": "Kotaku",
+      "published_at": "2026-12-29T16:30:53Z",
+      "post": "The American College of Emergency Physicians wants Rockstar to remove hospital violence from GTA 6.\n\nIt asks for in-game hospitals to be \"protected environments where players cannot engage in violence.\"",
+      "reason": "Real-world doctors versus game violence splits gamers on censorship and realism.",
+      "card_text": "\"This is not a game, it is a reality\"",
+      "image_url": "https://kotaku.com/app/uploads/2026/12/luciaambulance-1280x720.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Grand Theft Auto VI"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Rockstar Games"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "The American College of Emergency Physicians statement on GTA 6 hospitals",
+       "url": "https://www.google.com/search?q=ACEP+Rockstar+GTA+6+hospital+violence+statement"
+      },
+      "reply_idea": {
+       "text": "The group wants in-game hospitals to be places where players cannot commit violence. Their point is that real emergency rooms face violence every day.",
+       "accounts_url": "https://x.com/search?q=GTA+6+hospital+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=GTA+6+hospital+violence%2C+ACEP+Rockstar&f=top"
+      },
+      "images": []
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 15318,
+     "cache_read_input_tokens": 0,
+     "output_tokens": 5828,
+     "thinking_tokens": 4681,
+     "cost_usd_equiv": 0.0059778
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "91e4d69ff76f2535",
+      "title": "PlayStation has been training AI on your personal data for months",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "source": "The Verge",
+      "published_at": "2026-12-29T13:57:14Z",
+      "post": "Sony may have been using automatically collected PlayStation account data to train its AI systems for months.\n\nOwners were only told about the change last week.",
+      "reason": "Privacy, AI training and PlayStation owners' own data: an easy side to pick.",
+      "card_text": "Told owners only last week",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "PlayStation 5"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Sony Interactive Entertainment"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "PlayStation privacy policy page or notice on AI data use",
+       "url": "https://www.google.com/search?q=PlayStation+privacy+policy+AI+training+data"
+      },
+      "reply_idea": {
+       "text": "The Verge reports Sony only told owners last week, but the data may have been used for months. Many players will ask why it was not disclosed sooner.",
+       "accounts_url": "https://x.com/search?q=PlayStation+AI+training+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=PlayStation+AI+training+data&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Sony_Interactive_Entertainment_San_Mateo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Sony_Interactive_Entertainment_San_Mateo.jpg/960px-Sony_Interactive_Entertainment_San_Mateo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Sony_Interactive_Entertainment_San_Mateo.jpg",
+        "source": "wikimedia",
+        "credit": "Coolcaesar",
+        "license": "CC BY-SA 4.0",
+        "query": "Sony Interactive Entertainment",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Sony_Online_Entertainment_headquarters_20080217.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Sony_Online_Entertainment_headquarters_20080217.jpg/960px-Sony_Online_Entertainment_headquarters_20080217.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Sony_Online_Entertainment_headquarters_20080217.jpg",
+        "source": "wikimedia",
+        "credit": "Coolcaesar at English Wikipedia",
+        "license": "CC BY-SA 3.0",
+        "query": "Sony Interactive Entertainment",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Sony_Computer_Entertainment_%28Aoyama_Yasuda_Bldg.%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Sony_Computer_Entertainment_%28Aoyama_Yasuda_Bldg.%29.jpg/960px-Sony_Computer_Entertainment_%28Aoyama_Yasuda_Bldg.%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Sony_Computer_Entertainment_(Aoyama_Yasuda_Bldg.).jpg",
+        "source": "wikimedia",
+        "credit": "Lombroso",
+        "license": "Public domain",
+        "query": "Sony Interactive Entertainment",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Sony_Interactive_Entertainment_Taiwan_booth%2C_Comic_Exhibition_20160816a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Sony_Interactive_Entertainment_Taiwan_booth%2C_Comic_Exhibition_20160816a.jpg/960px-Sony_Interactive_Entertainment_Taiwan_booth%2C_Comic_Exhibition_20160816a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Sony_Interactive_Entertainment_Taiwan_booth,_Comic_Exhibition_20160816a.jpg",
+        "source": "wikimedia",
+        "credit": "Solomon203",
+        "license": "CC BY-SA 4.0",
+        "query": "Sony Interactive Entertainment",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "5b0855f65289d699",
+      "title": "Windows File History may be lying about your backups",
+      "url": "https://www.windowscentral.com/microsoft/windows-help/windows-file-history-backup-failure-check",
+      "source": "Windows Central",
+      "published_at": "2026-12-29T17:19:47Z",
+      "post": "Windows users say File History can mark a backup as finished without copying any new personal files.\n\nReports are still coming in during December, months after Microsoft's confirmed September fix.",
+      "reason": "People trust backups; a fake 'done' status hits everyone who relies on them.",
+      "card_text": "Backup says done, no new files copied",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/iDNraWNZSErVPHreyPjAD9-1920-80.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Windows 11"
+       },
+       {
+        "source": "openverse",
+        "query": "backup hard drive"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Microsoft support page on Windows File History backups",
+       "url": "https://www.google.com/search?q=Windows+File+History+backup+support+Microsoft"
+      },
+      "reply_idea": {
+       "text": "A backup that reports success but copies no new files is the worst kind of failure, because you only find out when you need a restore.",
+       "accounts_url": "https://x.com/search?q=Windows+File+History+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Windows+File+History+backup&f=top"
+      },
+      "images": [
+       {
+        "url": "https://cdn.stocksnap.io/img-thumbs/960w/2J3PLNMO9M.jpg",
+        "thumb": "https://cdn.stocksnap.io/img-thumbs/960w/2J3PLNMO9M.jpg",
+        "page_url": "https://stocksnap.io/photo/computer-hard-2J3PLNMO9M",
+        "source": "openverse",
+        "credit": "Computer Hard by Lenharth Systems (stocksnap)",
+        "license": "CC0",
+        "query": "backup hard drive",
+        "score": 6
+       },
+       {
+        "url": "https://cdn.stocksnap.io/img-thumbs/960w/IAJTFKGKFF.jpg",
+        "thumb": "https://cdn.stocksnap.io/img-thumbs/960w/IAJTFKGKFF.jpg",
+        "page_url": "https://stocksnap.io/photo/computer-hard-IAJTFKGKFF",
+        "source": "openverse",
+        "credit": "Computer Hard by Lenharth Systems (stocksnap)",
+        "license": "CC0",
+        "query": "backup hard drive",
+        "score": 6
+       }
+      ]
+     },
+     {
+      "article_id": "97ecd65aa4af351b",
+      "title": "Apple rolls out age confirmation for new Apple Accounts in California",
+      "url": "https://9to5mac.com/2026/12/29/apple-account-age-requirement-california/",
+      "source": "9to5Mac",
+      "published_at": "2026-12-30T00:14:24Z",
+      "post": "Apple is rolling out age confirmation for new Apple Accounts in California, starting today.\n\nApple says the change is to comply with the state's new age assurance law.",
+      "reason": "Forced age checks and privacy concerns affect every new account holder in California.",
+      "card_text": "New Apple Accounts: age confirmation",
+      "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2023/12/Apple-Park.jpg?quality=82&strip=all&w=1600",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Apple Inc."
+       },
+       {
+        "source": "openverse",
+        "query": "age verification phone"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Apple support document on age assurance in California",
+       "url": "https://www.google.com/search?q=Apple+age+assurance+California+support+document"
+      },
+      "reply_idea": {
+       "text": "Apple says the age check is needed to comply with California's new age assurance law, which took effect today. Privacy versus age checks is the argument to watch.",
+       "accounts_url": "https://x.com/search?q=Apple+age+confirmation+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Apple+age+confirmation+California&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Apple_Headquarters_in_Cupertino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Apple_Headquarters_in_Cupertino.jpg/960px-Apple_Headquarters_in_Cupertino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Apple_Headquarters_in_Cupertino.jpg",
+        "source": "wikimedia",
+        "credit": "Joe Ravi ( Shutterstock iStock Dreamstime)",
+        "license": "CC BY-SA 3.0",
+        "query": "Apple Inc.",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Aerial_view_of_Apple_Park_dllu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Aerial_view_of_Apple_Park_dllu.jpg/960px-Aerial_view_of_Apple_Park_dllu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Apple_Park_dllu.jpg",
+        "source": "wikimedia",
+        "credit": "Daniel L. Lu (user:dllu)",
+        "license": "CC BY-SA 4.0",
+        "query": "Apple Inc.",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Apple_park_cupertino_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Apple_park_cupertino_2019.jpg/960px-Apple_park_cupertino_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Apple_park_cupertino_2019.jpg",
+        "source": "wikimedia",
+        "credit": "Arne Müseler",
+        "license": "CC BY-SA 3.0 de",
+        "query": "Apple Inc.",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/IMessage_logo_%28Apple_Inc.%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/56/IMessage_logo_%28Apple_Inc.%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:IMessage_logo_(Apple_Inc.).png",
+        "source": "wikimedia",
+        "credit": "Apple Inc.",
+        "license": "Public domain",
+        "query": "Apple Inc.",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 15596,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 4061,
+     "thinking_tokens": 3135,
+     "cost_usd_equiv": 0.00516021
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "00ef96c81573b4a0",
+      "title": "Social media ban for children under 15 goes into effect in Greece on New Year’s Day",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcS0zd0dMNHEzU2Rsd1FqSV81ZV9lUXNTd3VZQ3J6cG40Nm94NFdRMHUwV3UyOERscVZ3Z0VDMUtiZzFfOUY1S2d0NndSQ3phUDZEeTBmWmVfMTZCcldVTmwwLURrOTQ4R3RRU2Z4a1oyZDQwNUZESlBEUXY1MHVuMk9meVlBOWF0V0VNTTJOOWs3LWNIWndmR09n?oc=5",
+      "source": "AP Business",
+      "published_at": "2026-12-30T05:00:00Z",
+      "post": "Greece's social media ban for children under 15 takes effect on New Year's Day.\n\nIt means under-15s in Greece lose access to social media, and other countries will be watching to see if they follow.",
+      "reason": "Kids and social media is a debate every parent has an opinion on, with a concrete rule starting now.",
+      "card_text": "Ban for under-15s from New Year's Day",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Greece"
+       },
+       {
+        "source": "openverse",
+        "query": "teenager smartphone"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Greek government announcement on the under-15 social media ban",
+       "url": "https://www.google.com/search?q=Greece+social+media+ban+under+15+government"
+      },
+      "reply_idea": {
+       "text": "Greece's ban on social media for under-15s starts New Year's Day. Is a government ban the right way to protect kids online, or should parents decide?",
+       "accounts_url": "https://x.com/search?q=Greece+social+media+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=Greece+social+media+ban+under+15&f=top"
+      },
+      "images": [
+       {
+        "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHg2OTg5MjQtaW1hZ2Uta3d2eGg5NjkuanBn.jpg",
+        "thumb": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHg2OTg5MjQtaW1hZ2Uta3d2eGg5NjkuanBn.jpg",
+        "page_url": "https://www.rawpixel.com/image/5921379/photo-image-public-domain-student-woman",
+        "source": "openverse",
+        "credit": "Free woman using social media by unknown (rawpixel)",
+        "license": "CC0",
+        "query": "teenager smartphone",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Keep_in_touch_%2835168590506%29.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Keep_in_touch_%2835168590506%29.jpg/960px-Keep_in_touch_%2835168590506%29.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=146218723",
+        "source": "openverse",
+        "credit": "Keep in touch (35168590506) by Gauthier DELECROIX - 郭天 from Qingdao, China (wikimedia)",
+        "license": "CC BY 2.0",
+        "query": "teenager smartphone",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 20923,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 2123,
+     "thinking_tokens": 1743,
+     "cost_usd_equiv": 0.00525661
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 51837,
+   "cache_read_input_tokens": 2062,
+   "output_tokens": 12012,
+   "thinking_tokens": 9559,
+   "cost_usd_equiv": 0.016395
+  }
  }
 ]
