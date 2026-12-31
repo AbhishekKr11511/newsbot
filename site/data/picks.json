@@ -1,52 +1,5 @@
 [
  {
-  "run_at": "2026-11-30T22:30:32Z",
-  "categories": {
-   "gaming": {
-    "status": "no_candidates",
-    "error": null,
-    "picks": [],
-    "usage": null
-   },
-   "tech-ai": {
-    "status": "ok",
-    "error": null,
-    "picks": [],
-    "usage": {
-     "model": "claude-haiku-5-5",
-     "input_tokens": 2,
-     "cache_creation_input_tokens": 8862,
-     "cache_read_input_tokens": 0,
-     "output_tokens": 347,
-     "thinking_tokens": 293,
-     "cost_usd_equiv": 0.0019461
-    }
-   },
-   "trending": {
-    "status": "ok",
-    "error": null,
-    "picks": [],
-    "usage": {
-     "model": "claude-haiku-5-5",
-     "input_tokens": 4,
-     "cache_creation_input_tokens": 4697,
-     "cache_read_input_tokens": 6759,
-     "output_tokens": 338,
-     "thinking_tokens": 276,
-     "cost_usd_equiv": 0.00119739
-    }
-   }
-  },
-  "usage_total": {
-   "input_tokens": 6,
-   "cache_creation_input_tokens": 13559,
-   "cache_read_input_tokens": 6759,
-   "output_tokens": 685,
-   "thinking_tokens": 569,
-   "cost_usd_equiv": 0.003143
-  }
- },
- {
   "run_at": "2026-12-01T18:33:43Z",
   "categories": {
    "gaming": {
@@ -27574,6 +27527,514 @@
    "output_tokens": 1994,
    "thinking_tokens": 1586,
    "cost_usd_equiv": 0.007072
+  }
+ },
+ {
+  "run_at": "2026-12-31T02:30:07Z",
+  "categories": {
+   "gaming": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "8d00adc791bb3fa4",
+      "title": "Xbox Ends 2026 with More Changes, More Drama, and Still No Plan",
+      "url": "https://www.polygon.com/xbox-2026-year-in-review/",
+      "source": "Polygon",
+      "published_at": "2026-12-30T10:32:18Z",
+      "post": "Xbox has laid off 3,200 people, and Halo has gone to Activision under new CEO Asha Sharma.\n\nPolygon says the reset came without explaining what comes next for Xbox.",
+      "reason": "Big brand, 3,200 layoffs, Halo moved to a rival publisher, and no plan given.",
+      "card_text": "3,200 layoffs and Halo sent to Activision",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/xbox-25th-anniversary.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Xbox"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Halo (video game series)"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Xbox Wire official news page on the company changes",
+       "url": "https://www.google.com/search?q=Xbox+Wire+Asha+Sharma+reset"
+      },
+      "reply_idea": {
+       "text": "Xbox's reset came without explaining what comes next. Halo moving to Activision is the part many fans will argue about.",
+       "accounts_url": "https://x.com/search?q=Xbox+layoffs+Halo+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=Xbox+layoffs+Halo+Activision&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Halo_star%2C_Walk_of_Game.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Halo_star%2C_Walk_of_Game.JPG/960px-Halo_star%2C_Walk_of_Game.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Halo_star,_Walk_of_Game.JPG",
+        "source": "wikimedia",
+        "credit": "BrokenSphere",
+        "license": "CC BY-SA 3.0",
+        "query": "Halo (video game series)",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/RTX_2014_-_Halo_Spartan_helmet_%2814594370363%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/RTX_2014_-_Halo_Spartan_helmet_%2814594370363%29.jpg/960px-RTX_2014_-_Halo_Spartan_helmet_%2814594370363%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:RTX_2014_-_Halo_Spartan_helmet_(14594370363).jpg",
+        "source": "wikimedia",
+        "credit": "Daniel Benavides from Austin, TX",
+        "license": "CC BY 2.0",
+        "query": "Halo (video game series)",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Halo_Fireteam_Raven_on_Timezone_at_the_Ayala_Malls_Central_Bloc_%282024-06-01%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Halo_Fireteam_Raven_on_Timezone_at_the_Ayala_Malls_Central_Bloc_%282024-06-01%29.jpg/960px-Halo_Fireteam_Raven_on_Timezone_at_the_Ayala_Malls_Central_Bloc_%282024-06-01%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Halo_Fireteam_Raven_on_Timezone_at_the_Ayala_Malls_Central_Bloc_(2024-06-01).jpg",
+        "source": "wikimedia",
+        "credit": "Wide Awake!",
+        "license": "CC BY 4.0",
+        "query": "Halo (video game series)",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Day_4_at_NYCC_2015_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Day_4_at_NYCC_2015_24.jpg/960px-Day_4_at_NYCC_2015_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Day_4_at_NYCC_2015_24.jpg",
+        "source": "wikimedia",
+        "credit": "LostplanetKD73",
+        "license": "CC0",
+        "query": "Halo (video game series)",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "0db0fec89a3df26a",
+      "title": "Ex-GTA dev says Rockstar paid someone $64K to campaign “against the game” to boost sales",
+      "url": "https://www.dexerto.com/gaming/ex-gta-dev-says-rockstar-paid-someone-64k-to-campaign-against-the-game-to-boost-sales-3440323/",
+      "source": "Dexerto",
+      "published_at": "2026-12-30T17:57:55Z",
+      "post": "Former GTA developer Obbe Vermeij claims Rockstar paid a publicist $64,000 to stir up outrage over the 1997 original Grand Theft Auto.\n\nHe says the campaign to boost sales reached the House of Lords.",
+      "reason": "Specific dollar figure, a Rockstar accusation, and a claim that reached Parliament.",
+      "card_text": "$64,000 to stir up outrage",
+      "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/08/gta-6-realism-parts-never-made-it.jpg?width=1080&quality=75&format=auto",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "steam",
+        "query": "Grand Theft Auto"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Rockstar Games"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Dexerto article with Obbe Vermeij's claim about the $64,000 publicist",
+       "url": "https://www.google.com/search?q=Obbe+Vermeij+Rockstar+%2464%2C000+publicist"
+      },
+      "reply_idea": {
+       "text": "Vermeij's claim puts a price on the 1997 GTA outrage: $64,000 to a publicist. Whether it is true is the part people will argue about.",
+       "accounts_url": "https://x.com/search?q=GTA+1997+publicist+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=GTA+1997+publicist+%2464000&f=top"
+      },
+      "images": [
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+        "page_url": "https://store.steampowered.com/app/3240220/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Grand Theft Auto",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Rockstar_Games_buses_at_E3_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Rockstar_Games_buses_at_E3_2005.jpg/960px-Rockstar_Games_buses_at_E3_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Rockstar_Games_buses_at_E3_2005.jpg",
+        "source": "wikimedia",
+        "credit": "Cian Ginty",
+        "license": "Attribution",
+        "query": "Rockstar Games",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/d61184a98c1cf2db2b08b2999c04b0519e3615bb/ss_d61184a98c1cf2db2b08b2999c04b0519e3615bb.1920x1080.jpg?t=1781187782",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/d61184a98c1cf2db2b08b2999c04b0519e3615bb/ss_d61184a98c1cf2db2b08b2999c04b0519e3615bb.600x338.jpg?t=1781187782",
+        "page_url": "https://store.steampowered.com/app/3240220/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Grand Theft Auto",
+        "score": 9
+       },
+       {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/8340fd391012e12be7e4c02e65801a2648a6b60e/ss_8340fd391012e12be7e4c02e65801a2648a6b60e.1920x1080.jpg?t=1781187782",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/8340fd391012e12be7e4c02e65801a2648a6b60e/ss_8340fd391012e12be7e4c02e65801a2648a6b60e.600x338.jpg?t=1781187782",
+        "page_url": "https://store.steampowered.com/app/3240220/",
+        "source": "steam",
+        "credit": "Official art · Steam",
+        "license": "Promotional",
+        "query": "Grand Theft Auto",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "da9aad567fbaab90",
+      "title": "TotalBiscuit’s Widow Condems Twitch’s ‘Ghoulish’ New Lootbox-Style Emotes Based On Her Deceased Husband’s Likeness [Update]",
+      "url": "https://kotaku.com/totalbiscuits-widow-condems-twitchs-ghoulish-new-lootbox-style-emotes-based-on-her-deceased-husbands-likeness-2001014840",
+      "source": "Kotaku",
+      "published_at": "2026-12-30T19:49:10Z",
+      "post": "Twitch has released lootbox-style emotes that remodel the late creator TotalBiscuit as an anime catgirl and a rolling egg.\n\nHis widow calls them ghoulish.",
+      "reason": "Dead creator's likeness turned into paid lootbox-style emotes, with the widow speaking out.",
+      "card_text": "\"Ghoulish\"",
+      "image_url": "https://kotaku.com/app/uploads/2026/12/Twitch-banner-with-TotalBiscuit-LUL-emote-1280x720.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "TotalBiscuit"
+       },
+       {
+        "source": "openverse",
+        "query": "video game emote"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Twitch emote listing for the new TotalBiscuit LUL emotes",
+       "url": "https://www.google.com/search?q=TotalBiscuit+LUL+emote+Twitch"
+      },
+      "reply_idea": {
+       "text": "Turning a late creator into paid lootbox-style emotes is the line many viewers will argue about. His widow has called the new versions ghoulish.",
+       "accounts_url": "https://x.com/search?q=TotalBiscuit+Twitch+emotes+%28from%3APirat_Nation+OR+from%3ADexerto+OR+from%3AIGN+OR+from%3AInsiderGaming+OR+from%3AVGC_News%29&f=top",
+       "top_url": "https://x.com/search?q=TotalBiscuit+Twitch+emotes+ghoulish&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Chelimo%2C_Farah%2C_Lagat_react_to_Rio_Games_5K_finish_%2828517081564%29.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Chelimo%2C_Farah%2C_Lagat_react_to_Rio_Games_5K_finish_%2828517081564%29.jpg/960px-Chelimo%2C_Farah%2C_Lagat_react_to_Rio_Games_5K_finish_%2828517081564%29.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=50807308",
+        "source": "openverse",
+        "credit": "Chelimo, Farah, Lagat react to Rio Games 5K finish (28517081564) by U.S. Army (wikimedia)",
+        "license": "CC BY 2.0",
+        "query": "video game emote",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Bombs_emotions%2832%29.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Bombs_emotions%2832%29.jpg/960px-Bombs_emotions%2832%29.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=57083325",
+        "source": "openverse",
+        "credit": "Bombs emotions(32) by Lollipop (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "video game emote",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 13654,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 4286,
+     "thinking_tokens": 3199,
+     "cost_usd_equiv": 0.00488431
+    }
+   },
+   "tech-ai": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "b994a2d4b3c9a94a",
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "published_at": "2026-12-30T15:32:19Z",
+      "post": "Meta AI boss Alexandr Wang has apologised after leaked audio captured him using a slur and calling humans 'stupid'.\n\nHe says his comments were taken 'out of context'.",
+      "reason": "Famous Meta AI boss, leaked slur and insult about humans, apology-versus-context fight.",
+      "card_text": "Called humans 'stupid' in leaked audio",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9963/live/629e6a60-045f-11f2-bf77-69cfcc2b6d8b.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Alexandr Wang"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Meta Platforms"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Meta AI apology coverage or statement from Alexandr Wang",
+       "url": "https://www.google.com/search?q=Alexandr+Wang+apology+leaked+audio"
+      },
+      "reply_idea": {
+       "text": "Alexandr Wang says his remarks were taken out of context. The argument is whether a leaked private recording should be judged the same as a public statement.",
+       "accounts_url": "https://x.com/search?q=Alexandr+Wang+leaked+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Alexandr+Wang+leaked+audio+apology&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Meta_HQ_2023.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Meta_HQ_2023.png/960px-Meta_HQ_2023.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Meta_HQ_2023.png",
+        "source": "wikimedia",
+        "credit": "InvadingInvader",
+        "license": "CC BY-SA 4.0",
+        "query": "Meta Platforms",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Meta_Platforms_Headquarters_Menlo_Park_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Meta_Platforms_Headquarters_Menlo_Park_California.jpg/960px-Meta_Platforms_Headquarters_Menlo_Park_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Meta_Platforms_Headquarters_Menlo_Park_California.jpg",
+        "source": "wikimedia",
+        "credit": "LPS.1",
+        "license": "CC0",
+        "query": "Meta Platforms",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Meta_%28Facebook%29_campus_in_Bellevue%2C_Washington.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Meta_%28Facebook%29_campus_in_Bellevue%2C_Washington.jpg/960px-Meta_%28Facebook%29_campus_in_Bellevue%2C_Washington.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Meta_(Facebook)_campus_in_Bellevue,_Washington.jpg",
+        "source": "wikimedia",
+        "credit": "Exilexi",
+        "license": "CC BY 4.0",
+        "query": "Meta Platforms",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Meta_-_Facebook%2C_Instagram%2C_Whatsapp_-_Nein_Danke.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Meta_-_Facebook%2C_Instagram%2C_Whatsapp_-_Nein_Danke.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Meta_-_Facebook,_Instagram,_Whatsapp_-_Nein_Danke.png",
+        "source": "wikimedia",
+        "credit": "Fritzober",
+        "license": "CC0",
+        "query": "Meta Platforms",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "1dd445fa8b7ccca7",
+      "title": "New iPhone 20 Pro leak signals an unexpected size change",
+      "url": "https://9to5mac.com/2026/12/30/new-iphone-20-pro-leak-signals-an-unexpected-size-change/",
+      "source": "9to5Mac",
+      "published_at": "2026-12-30T14:58:50Z",
+      "post": "ASUS says more than 200 laptop models will not get a fix for a TouchPad security flaw.\n\nThe affected laptops are around a decade old, and the exploit is new.",
+      "reason": "Owners of 200+ laptop models told no fix is coming; promise-versus-reality fight.",
+      "card_text": "200+ models, no patch: ASUS says",
+      "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/iphone-17-pro-blue-angle-two.jpg?quality=82&strip=all&w=1600",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "ASUS"
+       },
+       {
+        "source": "openverse",
+        "query": "laptop touchpad"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "ASUS security advisory page for the TouchPad flaw",
+       "url": "https://www.google.com/search?q=ASUS+TouchPad+security+flaw+advisory"
+      },
+      "reply_idea": {
+       "text": "ASUS says the TouchPad flaw will not be patched on more than 200 laptop models. Owners of older machines are left with no official fix.",
+       "accounts_url": "https://x.com/search?q=ASUS+TouchPad+flaw+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=ASUS+TouchPad+flaw+unpatched&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Laptop_touchpad_20190320.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Laptop_touchpad_20190320.jpg/960px-Laptop_touchpad_20190320.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=77509507",
+        "source": "openverse",
+        "credit": "Laptop touchpad 20190320 by Santeri Viinamäki (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "laptop touchpad",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Child_interacting_with_a_laptop_touchpad_while_sitting_at_a_table.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Child_interacting_with_a_laptop_touchpad_while_sitting_at_a_table.jpg/960px-Child_interacting_with_a_laptop_touchpad_while_sitting_at_a_table.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=192098781",
+        "source": "openverse",
+        "credit": "Child interacting with a laptop touchpad while sitting at a table by Shixart1985 (wikimedia)",
+        "license": "CC BY 2.0",
+        "query": "laptop touchpad",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Touchpad_-_Trackpoint.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Touchpad_-_Trackpoint.jpg/960px-Touchpad_-_Trackpoint.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=18003",
+        "source": "openverse",
+        "credit": "Touchpad - Trackpoint by André Karwath aka Aka (wikimedia)",
+        "license": "CC BY-SA 2.5",
+        "query": "laptop touchpad",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Sony_Vaio_Touchpad.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Sony_Vaio_Touchpad.jpg/960px-Sony_Vaio_Touchpad.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=63034244",
+        "source": "openverse",
+        "credit": "Sony Vaio Touchpad by CinemaLover24680 (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "laptop touchpad",
+        "score": 9
+       }
+      ]
+     },
+     {
+      "article_id": "b0383381971fbc62",
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "source": "The Verge",
+      "published_at": "2026-12-30T11:00:48Z",
+      "post": "Google is removing its Camera Coach feature from Pixel 10 and Pixel 11 phones from January.\n\nThe tool was hyped at launch, and it is the latest Pixel AI feature Google has pulled.",
+      "reason": "A feature promoted at launch is being taken away; Pixel owners and AI skeptics will argue.",
+      "card_text": "Another hyped Pixel AI feature gone",
+      "image_url": null,
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Google Pixel"
+       },
+       {
+        "source": "wikimedia",
+        "query": "Google"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Google Pixel help page on Camera Coach removal",
+       "url": "https://www.google.com/search?q=Pixel+Camera+Coach+removed"
+      },
+      "reply_idea": {
+       "text": "Camera Coach was hyped at the Pixel 10 launch and is now being removed from Pixel 10 and Pixel 11 phones. Features promoted at launch then pulled is becoming a pattern.",
+       "accounts_url": "https://x.com/search?q=Pixel+Camera+Coach+%28from%3Averge+OR+from%3ATechCrunch+OR+from%3AWindowsCentral+OR+from%3ADexerto+OR+from%3APirat_Nation%29&f=top",
+       "top_url": "https://x.com/search?q=Pixel+Camera+Coach+removed&f=top"
+      },
+      "images": []
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 14302,
+     "cache_read_input_tokens": 1031,
+     "output_tokens": 3812,
+     "thinking_tokens": 2746,
+     "cost_usd_equiv": 0.0047769100000000005
+    }
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "5921afe44a4dd4f3",
+      "title": "Mint Explainer | Will SIM binding make messaging apps safer?",
+      "url": "https://www.livemint.com/technology/will-sim-binding-make-your-smartphone-safer-11798629005042.html",
+      "source": "Mint Technology",
+      "published_at": "2026-12-30T12:45:45Z",
+      "post": "India is making messaging apps link each account to an active, registered SIM card, under a new mandatory rule.\n\nThe aim is to curb scams and make offenders easier to trace. Every user of these apps will be affected.",
+      "reason": "Affects millions of everyday messaging users in India; safety versus privacy is an easy argument.",
+      "card_text": "Messaging accounts tied to a SIM",
+      "image_url": "https://www.livemint.com/lm-img/img/2026/12/30/1600x900/logo/2-0-1425298377-iStock-522762953-0_1679747809484_1798629157329_3Kzn_750f17c3-943a-4e27-be31-bf5f89981d1f_PMXl.jpg",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "WhatsApp"
+       },
+       {
+        "source": "openverse",
+        "query": "SIM card phone"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Official government notice on SIM binding for messaging apps",
+       "url": "https://www.google.com/search?q=SIM+binding+messaging+apps+India+notice"
+      },
+      "reply_idea": {
+       "text": "The rule ties each messaging account to an active registered SIM, aimed at cutting scams and making offenders easier to trace. Users will argue about where safety ends and privacy begins.",
+       "accounts_url": "https://x.com/search?q=SIM+binding+WhatsApp+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=SIM+binding+WhatsApp+India&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/WhatsApp_-_27476653873.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/WhatsApp_-_27476653873.jpg/960px-WhatsApp_-_27476653873.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:WhatsApp_-_27476653873.jpg",
+        "source": "wikimedia",
+        "credit": "microsiervos",
+        "license": "CC BY 2.0",
+        "query": "WhatsApp",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Huawei_NM_Card.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Huawei_NM_Card.jpg/960px-Huawei_NM_Card.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=95284612",
+        "source": "openverse",
+        "credit": "Huawei NM Card by Mkouklis(2) (wikimedia)",
+        "license": "CC BY-SA 4.0",
+        "query": "SIM card phone",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Bienvenidos_a_WhatsApp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Bienvenidos_a_WhatsApp.jpg/960px-Bienvenidos_a_WhatsApp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Bienvenidos_a_WhatsApp.jpg",
+        "source": "wikimedia",
+        "credit": "microsiervos",
+        "license": "CC BY 2.0",
+        "query": "WhatsApp",
+        "score": 9
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Ufed_mobile_phone_imaging_device_%288661348282%29.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Ufed_mobile_phone_imaging_device_%288661348282%29.jpg/960px-Ufed_mobile_phone_imaging_device_%288661348282%29.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=122328171",
+        "source": "openverse",
+        "credit": "Ufed mobile phone imaging device (8661348282) by jon crel (wikimedia)",
+        "license": "CC BY 2.0",
+        "query": "SIM card phone",
+        "score": 9
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 18460,
+     "cache_read_input_tokens": 3171,
+     "output_tokens": 2272,
+     "thinking_tokens": 1881,
+     "cost_usd_equiv": 0.00485991
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 46416,
+   "cache_read_input_tokens": 5233,
+   "output_tokens": 10370,
+   "thinking_tokens": 7826,
+   "cost_usd_equiv": 0.014521
   }
  }
 ]

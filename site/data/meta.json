@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-30T10:32:18Z",
+ "last_run_at": "2026-12-31T02:30:07Z",
  "categories": [
   {
    "id": "gaming",
@@ -15,13 +15,7 @@
   }
  ],
  "feed_errors": [
-  "Reuters Technology: ReadTimeout: HTTPSConnectionPool(host='news.google.com', port=443): Read timed out. (read timeout=15)",
-  "The Verge: ReadTimeout: HTTPSConnectionPool(host='www.theverge.com', port=443): Read timed out. (read timeout=15)",
-  "Windows Central: ChunkedEncodingError: ('Connection broken: IncompleteRead(114688 bytes read, 72704 more expected)', IncompleteRead(114688 bytes read, 72704 more expected))",
-  "IGN: ReadTimeout: HTTPSConnectionPool(host='feeds.feedburner.com', port=443): Read timed out. (read timeout=15)",
-  "PC Gamer: ChunkedEncodingError: (\"Connection broken: BrokenPipeError(32, 'Broken pipe')\", BrokenPipeError(32, 'Broken pipe'))",
-  "Kotaku: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-  "Skill Up: TimeoutError: feed download took too long"
+  "PC Gamer: ValueError: feed too large"
  ],
  "card": {
   "handle": "@nomicsexpress",
