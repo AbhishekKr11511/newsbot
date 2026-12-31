@@ -28036,5 +28036,118 @@
    "thinking_tokens": 7826,
    "cost_usd_equiv": 0.014521
   }
+ },
+ {
+  "run_at": "2026-12-31T06:37:47Z",
+  "categories": {
+   "gaming": {
+    "status": "curation_failed",
+    "error": "claude CLI timed out after 300s",
+    "picks": [],
+    "usage": null
+   },
+   "tech-ai": {
+    "status": "curation_failed",
+    "error": "claude CLI timed out after 300s",
+    "picks": [],
+    "usage": null
+   },
+   "trending": {
+    "status": "ok",
+    "error": null,
+    "picks": [
+     {
+      "article_id": "be1c068a1efdc88f",
+      "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
+      "url": "https://economictimes.indiatimes.com/tech/technology/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law/articleshow/137187877.cms",
+      "source": "ET Tech",
+      "published_at": "2026-12-31T04:21:47Z",
+      "post": "A US judge has refused to block California's youth social media law, rejecting a bid by Google, Meta and TikTok.\n\nThe companies said the law breaks free speech protections, but the judge said they were unlikely to show that.",
+      "reason": "Kids, social media and free speech, with Google, Meta and TikTok losing the ruling. Parents and tech users will split.",
+      "card_text": "Judge says kids' social media law stands",
+      "image_url": "https://img.etimg.com/photo/msid-137187877,imgsize-1167193.cms",
+      "flags": [],
+      "image_searches": [
+       {
+        "source": "wikimedia",
+        "query": "Meta Platforms"
+       },
+       {
+        "source": "openverse",
+        "query": "teenager smartphone"
+       }
+      ],
+      "screenshot_idea": {
+       "text": "Court ruling on California youth social media law, from the court's case page",
+       "url": "https://www.google.com/search?q=Judge+Davila+California+youth+social+media+law+ruling"
+      },
+      "reply_idea": {
+       "text": "The judge found Google, Meta and TikTok were unlikely to show the law broke the First Amendment or Section 230. The fight over kids and social media is far from over.",
+       "accounts_url": "https://x.com/search?q=California+youth+social+%28from%3ABBCBreaking+OR+from%3AReuters+OR+from%3AAP+OR+from%3ADexerto%29&f=top",
+       "top_url": "https://x.com/search?q=California+youth+social+media+law&f=top"
+      },
+      "images": [
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Meta_HQ_2023.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Meta_HQ_2023.png/960px-Meta_HQ_2023.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Meta_HQ_2023.png",
+        "source": "wikimedia",
+        "credit": "InvadingInvader",
+        "license": "CC BY-SA 4.0",
+        "query": "Meta Platforms",
+        "score": null
+       },
+       {
+        "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHg2OTg5MjQtaW1hZ2Uta3d2eGg5NjkuanBn.jpg",
+        "thumb": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHg2OTg5MjQtaW1hZ2Uta3d2eGg5NjkuanBn.jpg",
+        "page_url": "https://www.rawpixel.com/image/5921379/photo-image-public-domain-student-woman",
+        "source": "openverse",
+        "credit": "Free woman using social media by unknown (rawpixel)",
+        "license": "CC0",
+        "query": "teenager smartphone",
+        "score": null
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Meta_Platforms_Headquarters_Menlo_Park_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Meta_Platforms_Headquarters_Menlo_Park_California.jpg/960px-Meta_Platforms_Headquarters_Menlo_Park_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Meta_Platforms_Headquarters_Menlo_Park_California.jpg",
+        "source": "wikimedia",
+        "credit": "LPS.1",
+        "license": "CC0",
+        "query": "Meta Platforms",
+        "score": null
+       },
+       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Keep_in_touch_%2835168590506%29.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Keep_in_touch_%2835168590506%29.jpg/960px-Keep_in_touch_%2835168590506%29.jpg",
+        "page_url": "https://commons.wikimedia.org/w/index.php?curid=146218723",
+        "source": "openverse",
+        "credit": "Keep in touch (35168590506) by Gauthier DELECROIX - 郭天 from Qingdao, China (wikimedia)",
+        "license": "CC BY 2.0",
+        "query": "teenager smartphone",
+        "score": null
+       }
+      ]
+     }
+    ],
+    "usage": {
+     "model": "claude-haiku-5-5",
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 21400,
+     "cache_read_input_tokens": 0,
+     "output_tokens": 3060,
+     "thinking_tokens": 2654,
+     "cost_usd_equiv": 0.0058102
+    }
+   }
+  },
+  "usage_total": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 21400,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 3060,
+   "thinking_tokens": 2654,
+   "cost_usd_equiv": 0.00581
+  }
  }
 ]

@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-31T02:30:07Z",
+ "last_run_at": "2026-12-31T06:37:47Z",
  "categories": [
   {
    "id": "gaming",
@@ -15,7 +15,8 @@
   }
  ],
  "feed_errors": [
-  "PC Gamer: ValueError: feed too large"
+  "Windows Central: ReadTimeout: HTTPSConnectionPool(host='www.windowscentral.com', port=443): Read timed out. (read timeout=15)",
+  "Skill Up: HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCZ7AeeVbyslLM_8-nVy2B8Q"
  ],
  "card": {
   "handle": "@nomicsexpress",
