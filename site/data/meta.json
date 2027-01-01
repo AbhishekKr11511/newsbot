@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-31T22:47:15Z",
+ "last_run_at": "2027-01-01T10:30:19Z",
  "categories": [
   {
    "id": "gaming",
@@ -15,7 +15,9 @@
   }
  ],
  "feed_errors": [
-  "IGN: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  "VGC: TimeoutError: feed download took too long",
+  "Insider Gaming: TimeoutError: feed download took too long",
+  "IGN: ReadTimeout: HTTPSConnectionPool(host='feeds.feedburner.com', port=443): Read timed out. (read timeout=15)"
  ],
  "card": {
   "handle": "@nomicsexpress",
