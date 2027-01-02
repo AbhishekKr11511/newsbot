@@ -1,5 +1,5 @@
 {
- "last_run_at": "2027-01-01T10:30:19Z",
+ "last_run_at": "2027-01-01T22:30:05Z",
  "categories": [
   {
    "id": "gaming",
@@ -15,9 +15,9 @@
   }
  ],
  "feed_errors": [
-  "VGC: TimeoutError: feed download took too long",
-  "Insider Gaming: TimeoutError: feed download took too long",
-  "IGN: ReadTimeout: HTTPSConnectionPool(host='feeds.feedburner.com', port=443): Read timed out. (read timeout=15)"
+  "EE Times: TimeoutError: feed download took too long",
+  "Dexerto: TimeoutError: feed download took too long",
+  "VGC: ConnectTimeout: HTTPSConnectionPool(host='www.videogameschronicle.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.videogameschronicle.com', port=443) at 0x109d0cbf0>, 'Connection to www.videogameschronicle.com timed out. (connect timeout=15)'))"
  ],
  "card": {
   "handle": "@nomicsexpress",
